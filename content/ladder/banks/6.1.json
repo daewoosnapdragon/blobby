@@ -259,7 +259,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the whole subject, describing words and all.",
+      "prompt": "Tap every word in the whole subject.",
       "words": [
         "Grandpa",
         "planted",
@@ -424,14 +424,14 @@
     {
       "type": "pick_one",
       "stretch": true,
-      "prompt": "The boy in the dinosaur costume roared at his sister. Which part is the whole subject?",
+      "prompt": "The girl in the astronaut helmet saluted her brother. Which part is the whole subject?",
       "choices": [
-        "The boy",
-        "roared at his sister",
-        "The boy in the dinosaur costume"
+        "The girl",
+        "saluted her brother",
+        "The girl in the astronaut helmet"
       ],
       "answer": 2,
-      "picture": "t-rex"
+      "picture": "astronaut"
     },
     {
       "type": "build_it",
@@ -442,7 +442,8 @@
         "mysterious",
         "package",
         "arrived",
-        "yesterday."
+        "for",
+        "Grandpa."
       ],
       "distractors": [
         "Arrived"
@@ -660,7 +661,7 @@
       ],
       "items": [
         {
-          "text": "Is very fun.",
+          "text": "Is very windy.",
           "group": 1
         },
         {
@@ -676,7 +677,7 @@
           "group": 0
         },
         {
-          "text": "It is very fun.",
+          "text": "It is very windy.",
           "group": 0
         },
         {
@@ -967,16 +968,17 @@
       "prompt": "Put it in order.",
       "tiles": [
         "The",
-        "fearless",
-        "firefighter",
-        "climbed",
+        "careful",
+        "plumber",
+        "fixed",
         "the",
-        "ladder."
+        "leaky",
+        "pipe."
       ],
       "distractors": [
-        "climb"
+        "fix"
       ],
-      "picture": "ladder"
+      "picture": "wrench"
     },
     {
       "type": "find_fix",
@@ -1007,8 +1009,8 @@
       "before": "The hungry seagull",
       "after": ".",
       "choices": [
-        "my french fries",
-        "stole my french fries",
+        "my French fries",
+        "stole my French fries",
         "very hungry"
       ],
       "answer": 1,
@@ -1017,7 +1019,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the whole subject, describing words and all.",
+      "prompt": "Tap every word in the whole subject.",
       "words": [
         "Milo",
         "and",
@@ -1161,7 +1163,7 @@
       "prompt": "Match each one to what it is missing.",
       "pairs": [
         {
-          "left": "Is very fun.",
+          "left": "Was too heavy.",
           "right": "a subject"
         },
         {
@@ -1207,8 +1209,9 @@
       "tiles": [
         "Blobby",
         "sneezed",
-        "glitter",
-        "everywhere."
+        "a",
+        "sparkly",
+        "rainbow."
       ],
       "distractors": [
         "Sneezed"
@@ -1329,17 +1332,18 @@
       "prompt": "Build the sentence. The subject is long!",
       "tiles": [
         "The",
-        "girl",
+        "baby",
         "with",
         "the",
-        "striped",
-        "umbrella",
-        "waved."
+        "yellow",
+        "rattle",
+        "fell",
+        "asleep."
       ],
       "distractors": [
-        "wave"
+        "fall"
       ],
-      "picture": "umbrella"
+      "picture": "baby"
     },
     {
       "type": "picture_first",
@@ -1540,21 +1544,24 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Them",
-        "built",
-        "a",
-        "sandcastle",
-        "on",
+        "Finn",
+        "and",
+        "Ruby",
+        "went",
+        "to",
         "the",
-        "beach."
+        "beach.",
+        "Built",
+        "a",
+        "sandcastle."
       ],
-      "wrongIndex": 0,
+      "wrongIndex": 7,
       "fixes": [
-        "They",
-        "Their",
-        "Themselves"
+        "Building",
+        "They built",
+        "Builds"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "type": "tap_all",
@@ -1738,17 +1745,21 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Him",
-        "scored",
+        "Otto",
+        "kicked",
+        "the",
+        "ball",
+        "hard.",
+        "Scored",
         "the",
         "winning",
         "goal."
       ],
-      "wrongIndex": 0,
+      "wrongIndex": 5,
       "fixes": [
-        "His",
-        "Himself",
-        "He"
+        "Scores",
+        "Scoring",
+        "He scored"
       ],
       "answer": 2,
       "picture": "soccer-ball"
@@ -1759,16 +1770,16 @@
       "prompt": "Put it in order.",
       "tiles": [
         "They",
-        "slid",
+        "floated",
         "down",
         "the",
-        "icy",
-        "hill."
+        "lazy",
+        "river."
       ],
       "distractors": [
-        "Slid"
+        "Floated"
       ],
-      "picture": "sled"
+      "picture": "ring-buoy"
     },
     {
       "type": "tap_all",
@@ -1832,15 +1843,15 @@
     {
       "type": "fill_blank",
       "stretch": true,
-      "before": "The tiny hummingbird with green feathers",
-      "after": "above the flowers.",
+      "before": "The bees in the old oak tree",
+      "after": "all afternoon.",
       "choices": [
-        "green",
-        "hovering",
-        "hovered"
+        "buzzing",
+        "buzzed",
+        "busy"
       ],
-      "answer": 2,
-      "picture": "hibiscus"
+      "answer": 1,
+      "picture": "honeybee"
     },
     {
       "type": "build_it",
@@ -1862,21 +1873,25 @@
       "type": "find_fix",
       "stretch": true,
       "words": [
-        "Nova",
-        "and",
-        "me",
-        "painted",
-        "a",
-        "mural."
+        "The",
+        "old",
+        "bridge",
+        "over",
+        "the",
+        "river",
+        "cracked.",
+        "Needs",
+        "repairs",
+        "now."
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 7,
       "fixes": [
-        "mine",
-        "my",
-        "I"
+        "It needs",
+        "Need",
+        "Needing"
       ],
-      "answer": 2,
-      "picture": "artist-palette"
+      "answer": 0,
+      "picture": "bridge-at-night"
     },
     {
       "type": "pick_one",
@@ -1894,20 +1909,20 @@
       "stretch": false,
       "prompt": "Tap every word in the whole subject.",
       "words": [
-        "Zara's",
+        "Ruby's",
         "pet",
-        "hamster",
-        "escaped",
-        "from",
+        "turtle",
+        "hid",
+        "inside",
         "its",
-        "cage."
+        "shell."
       ],
       "answers": [
         0,
         1,
         2
       ],
-      "picture": "hamster"
+      "picture": "turtle"
     },
     {
       "type": "match_pairs",
@@ -2048,21 +2063,23 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Us",
-        "planted",
-        "sunflowers",
-        "in",
-        "the",
-        "school",
-        "garden."
-      ],
-      "wrongIndex": 0,
-      "fixes": [
         "Our",
-        "Ourselves",
-        "We"
+        "class",
+        "planted",
+        "sunflowers.",
+        "Grew",
+        "taller",
+        "than",
+        "the",
+        "fence."
       ],
-      "answer": 2,
+      "wrongIndex": 4,
+      "fixes": [
+        "Growing",
+        "They grew",
+        "Grows"
+      ],
+      "answer": 1,
       "picture": "sunflower"
     },
     {
@@ -2098,15 +2115,15 @@
         "Both",
         "of",
         "my",
-        "cousins",
-        "visited",
-        "the",
-        "planetarium."
+        "uncles",
+        "climbed",
+        "Mount",
+        "Halla."
       ],
       "distractors": [
-        "visit"
+        "climb"
       ],
-      "picture": "ringed-planet"
+      "picture": "mountain"
     },
     {
       "type": "tap_all",
@@ -2232,7 +2249,7 @@
     {
       "type": "tap_all",
       "stretch": true,
-      "prompt": "Tap the whole subject, describing words and all.",
+      "prompt": "Tap every word in the whole subject.",
       "words": [
         "Ruby,",
         "Pip,",
@@ -2481,16 +2498,15 @@
         "a",
         "lost",
         "kitten.",
-        "Her",
-        "named",
+        "Named",
         "it",
         "Pepper."
       ],
       "wrongIndex": 5,
       "fixes": [
-        "She",
-        "Herself",
-        "Hers"
+        "She named",
+        "Naming",
+        "Names"
       ],
       "answer": 0,
       "picture": "cat"
@@ -2504,13 +2520,15 @@
         "lost",
         "his",
         "kite.",
-        "He",
-        "searched",
-        "the",
-        "park."
+        "It",
+        "was",
+        "stuck",
+        "in",
+        "a",
+        "tree."
       ],
       "distractors": [
-        "Searched"
+        "Was"
       ],
       "picture": "kite"
     },
@@ -2620,17 +2638,16 @@
         "studied",
         "the",
         "meteor.",
-        "Them",
-        "discovered",
+        "Discovered",
         "tiny",
         "crystals",
         "inside."
       ],
       "wrongIndex": 5,
       "fixes": [
-        "Themselves",
-        "Their",
-        "They"
+        "Discovering",
+        "Discovers",
+        "They discovered"
       ],
       "answer": 2,
       "picture": "meteor"
@@ -2645,12 +2662,14 @@
         "the",
         "aquarium.",
         "It",
-        "was",
-        "very",
-        "crowded."
+        "had",
+        "a",
+        "giant",
+        "shark",
+        "tank."
       ],
       "distractors": [
-        "Was"
+        "Had"
       ],
       "picture": "tropical-fish"
     },
@@ -2885,8 +2904,10 @@
       "prompt": "Put it in order.",
       "tiles": [
         "A",
-        "sleepy",
         "dinosaur",
+        "with",
+        "a",
+        "cold",
         "snored",
         "on",
         "the",
@@ -3155,16 +3176,16 @@
       "prompt": "Put it in order.",
       "tiles": [
         "The",
-        "drama",
+        "art",
         "club",
         "painted",
-        "the",
-        "scenery."
+        "a",
+        "mural."
       ],
       "distractors": [
         "Painted"
       ],
-      "picture": "performing-arts"
+      "picture": "artist-palette"
     },
     {
       "type": "picture_first",
@@ -3226,14 +3247,14 @@
     {
       "type": "odd_one_out",
       "stretch": false,
-      "prompt": "Three of these words can be the subject of a sentence. Which one cannot?",
+      "prompt": "Three of these could start \"___ barked at the mail carrier.\" Which one could not?",
       "words": [
-        "Them",
-        "We",
-        "She",
-        "They"
+        "My neighbor's beagle",
+        "The puppy with floppy ears",
+        "Barked loudly",
+        "A scruffy dog"
       ],
-      "answer": 0
+      "answer": 2
     },
     {
       "type": "tap_all",
@@ -3416,16 +3437,15 @@
       "prompt": "Put it in order.",
       "tiles": [
         "A",
-        "wolf",
-        "howled",
+        "rooster",
+        "crowed",
         "at",
-        "the",
-        "moon."
+        "sunrise."
       ],
       "distractors": [
-        "howl"
+        "crow"
       ],
-      "picture": "wolf"
+      "picture": "rooster"
     },
     {
       "type": "right_wrong",
@@ -3565,16 +3585,15 @@
         "I",
         "called",
         "Pip.",
-        "Him",
-        "answered",
+        "Answered",
         "right",
         "away."
       ],
       "wrongIndex": 3,
       "fixes": [
-        "His",
-        "He",
-        "Himself"
+        "Answers",
+        "He answered",
+        "Answering"
       ],
       "answer": 1,
       "picture": "telephone"

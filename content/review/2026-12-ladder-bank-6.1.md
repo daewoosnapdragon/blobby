@@ -1,6 +1,7 @@
 # Ladder bank 6.1 (batch 2: starting codes, Dec 1)
 
-Kyla, this is the new bank for G3's starting target. The re-tag kept nothing for 6.1, so every question is new and
+Kyla, this is the new bank for G3's starting target (updated after the first review: build-it orders, pronoun-case
+items replaced, near-duplicates varied). The re-tag kept nothing for 6.1, so every question is new and
 all of them are listed below. Nothing here is in the app yet.
 
 **How to read it:**
@@ -29,14 +30,14 @@ all of them are listed below. Nothing here is in the app yet.
   is / are + -ing, will, -er / -est and compound sentences with a comma (5.8). There are no because / when / if
   or before / after clauses, no dialogue, and no plural possessives. When a subject has an of-phrase or a where-phrase
   (*a family of otters*, *the chef with the tall hat*), the verb is past tense or both nouns are singular (*the
-  tallest building in our city glows*), so agreement across a phrase (7.7) is never tested. Collective nouns (*the drama club*) also only take past verbs.
-- Watch for (no subject): 42 questions. Find and fix replaces the verb that starts the second sentence
+  tallest building in our city glows*), so agreement across a phrase (7.7) is never tested. Collective nouns (*the art club*) also only take past verbs.
+- Watch for (no subject): 49 questions. Find and fix replaces the verb that starts the second sentence
   with a subject + verb (*~~Was~~ windy* → *It was*); other questions sort, spot or build sentences with and without
-  a subject. A few stretch find-and-fix questions use he / they after *and* (*Milo and Otto both walks* → *walk*,
-  the week 4 edit), with *both* so that only the verb can fix them, and a few practice subject pronouns (*~~Them~~
-  built a sandcastle* → *They*).
+  a subject. Two stretch find-and-fix questions fix the verb after a subject with *and* (*Milo and Otto both
+  walks* → *walk*, the week 4 edit), with *both* so that only the verb can fix them. Subject pronoun case (*Them
+  built* → *They*) is 5.4, so it is not tested here; *They* / *He* only appear as the missing subject.
 - Build it has exactly one order: no "A and B" parts that can swap, no movable time words or adverbs, and no
-  describing word that could sensibly sit on another noun. Two-sentence builds use a pronoun (*He*, *It*) that
+  describing word that could sensibly sit on another noun. Two-sentence builds use *It* in the second sentence, which
   points back to the first sentence, so the order is fixed.
 - Stretch questions use long subjects with a where- or with-phrase, subjects with *and*, compound sentences with
   two subjects, predicates with two verbs, "which word starts the predicate?", and the three-way sort (complete /
@@ -104,7 +105,7 @@ all of them are listed below. Nothing here is in the app yet.
    the subject · both the subject and the predicate · **the predicate**
 
 16. **6.1 · Tap them all** (picture: tulip)
-   Tap the whole subject, describing words and all.  
+   Tap every word in the whole subject.  
    **Grandpa** · planted · forty · tulip · bulbs · in · the · garden.
 
 17. **⭐ 6.1 · Sort it**
@@ -135,13 +136,13 @@ all of them are listed below. Nothing here is in the app yet.
 23. **6.1 · Fill the blank** (picture: snowman) · *watch for*
    We built a snow fort. \_\_\_ was enormous.   **It** · Very · Was
 
-24. **⭐ 6.1 · Pick one** (picture: t-rex)
-   The boy in the dinosaur costume roared at his sister. Which part is the whole subject?  
-   The boy · roared at his sister · **The boy in the dinosaur costume**
+24. **⭐ 6.1 · Pick one** (picture: astronaut)
+   The girl in the astronaut helmet saluted her brother. Which part is the whole subject?  
+   The girl · saluted her brother · **The girl in the astronaut helmet**
 
 25. **6.1 · Build it** (picture: package)
    Put it in order.  
-   **A mysterious package arrived yesterday.**   Extra tile: *Arrived*
+   **A mysterious package arrived for Grandpa.**   Extra tile: *Arrived*
 
 26. **6.1 · Picture first** (picture: octopus)
    Which sentence about the picture has a subject and a predicate?  
@@ -189,8 +190,8 @@ all of them are listed below. Nothing here is in the app yet.
 
 37. **6.1 · Sort it** · *watch for*
    Does it have a subject? Sort the sentences.  
-   Has a subject: **We visited the castle.**, **It is very fun.**, **The beagle barked all night.**  
-   Missing a subject: **Is very fun.**, **Barked all night.**, **Visited the castle yesterday.**
+   Has a subject: **We visited the castle.**, **It is very windy.**, **The beagle barked all night.**  
+   Missing a subject: **Is very windy.**, **Barked all night.**, **Visited the castle yesterday.**
 
 38. **6.1 · Find and fix** (picture: pill) · *watch for*
    Theo has a cold. ~~Needs~~ some medicine.  
@@ -256,19 +257,19 @@ all of them are listed below. Nothing here is in the app yet.
    Who or what is the sentence about? Tap every word of the whole subject.  
    **Nova** · **and** · **her** · **grandmother** · baked · a · lemon · pie.
 
-54. **6.1 · Build it** (picture: ladder)
+54. **6.1 · Build it** (picture: wrench)
    Put it in order.  
-   **The fearless firefighter climbed the ladder.**   Extra tile: *climb*
+   **The careful plumber fixed the leaky pipe.**   Extra tile: *fix*
 
 55. **6.1 · Find and fix** (picture: goat) · *silly* · *watch for*
    A goat wandered into our classroom. ~~Ate~~ my homework.  
    Fix: Eaten · Eats · **It ate**
 
 56. **6.1 · Fill the blank** (picture: french-fries)
-   The hungry seagull \_\_\_.   my french fries · **stole my french fries** · very hungry
+   The hungry seagull \_\_\_.   my French fries · **stole my French fries** · very hungry
 
 57. **6.1 · Tap them all** (picture: deciduous-tree)
-   Tap the whole subject, describing words and all.  
+   Tap every word in the whole subject.  
    **Milo** · **and** · **Otto** · built · a · treehouse · in · the · backyard.
 
 58. **⭐ 6.1 · Sort it**
@@ -298,7 +299,7 @@ all of them are listed below. Nothing here is in the app yet.
 
 64. **⭐ 6.1 · Match pairs** (picture: koala) · *watch for*
    Match each one to what it is missing.  
-   Is very fun. → **a subject** · The sleepy koala. → **a predicate** · The koala yawned. → **nothing**
+   Was too heavy. → **a subject** · The sleepy koala. → **a predicate** · The koala yawned. → **nothing**
 
 65. **6.1 · Odd one out** · *silly*
    Three of these are predicates. Which one is a subject?  
@@ -309,7 +310,7 @@ all of them are listed below. Nothing here is in the app yet.
 
 67. **6.1 · Build it** · *silly*
    Put it in order.  
-   **Blobby sneezed glitter everywhere.**   Extra tile: *Sneezed*
+   **Blobby sneezed a sparkly rainbow.**   Extra tile: *Sneezed*
 
 68. **6.1 · Pick one** (picture: cloud-with-lightning)
    The thunder rattled our windows. Which part is the whole subject?  
@@ -335,9 +336,9 @@ all of them are listed below. Nothing here is in the app yet.
 73. **⭐ 6.1 · Fill the blank** (picture: automobile) · *mentor sentence*
    The old car with no antifreeze \_\_\_.   with no heater · **froze in the cold** · in the cold
 
-74. **⭐ 6.1 · Build it** (picture: umbrella)
+74. **⭐ 6.1 · Build it** (picture: baby)
    Build the sentence. The subject is long!  
-   **The girl with the striped umbrella waved.**   Extra tile: *wave*
+   **The baby with the yellow rattle fell asleep.**   Extra tile: *fall*
 
 75. **6.1 · Picture first** (picture: snowman) · *watch for*
    Look at the picture. Which one would your teacher write?  
@@ -383,9 +384,9 @@ all of them are listed below. Nothing here is in the app yet.
    Which one would your teacher write?  
    Went to the park. Was crowded. · We went to the park. Was crowded. · **We went to the park. It was crowded.**
 
-86. **6.1 · Find and fix**
-   ~~Them~~ built a sandcastle on the beach.  
-   Fix: **They** · Their · Themselves
+86. **6.1 · Find and fix** · *watch for*
+   Finn and Ruby went to the beach. ~~Built~~ a sandcastle.  
+   Fix: Building · **They built** · Builds
 
 87. **6.1 · Tap them all** (picture: sled)
    Tap every word in the whole subject.  
@@ -427,13 +428,13 @@ all of them are listed below. Nothing here is in the app yet.
    Which sentence has a long subject?  
    **The old lighthouse on the rocky island flashed.** · It flashed. · The lighthouse flashed its bright light across the dark sea.
 
-97. **6.1 · Find and fix** (picture: soccer-ball)
-   ~~Him~~ scored the winning goal.  
-   Fix: His · Himself · **He**
+97. **6.1 · Find and fix** (picture: soccer-ball) · *watch for*
+   Otto kicked the ball hard. ~~Scored~~ the winning goal.  
+   Fix: Scores · Scoring · **He scored**
 
-98. **6.1 · Build it** (picture: sled)
+98. **6.1 · Build it** (picture: ring-buoy)
    Put it in order.  
-   **They slid down the icy hill.**   Extra tile: *Slid*
+   **They floated down the lazy river.**   Extra tile: *Floated*
 
 99. **⭐ 6.1 · Tap them all** (picture: penguin) · *silly*
    Tap the whole subject, describing words and all.  
@@ -444,24 +445,24 @@ all of them are listed below. Nothing here is in the app yet.
    Subject: **Zara's kitten**, **Every student**, **The thunderstorm**  
    Predicate: **knocked out the power**, **received a gold sticker**, **climbed the curtains**
 
-101. **⭐ 6.1 · Fill the blank** (picture: hibiscus)
-   The tiny hummingbird with green feathers \_\_\_ above the flowers.   green · hovering · **hovered**
+101. **⭐ 6.1 · Fill the blank** (picture: honeybee)
+   The bees in the old oak tree \_\_\_ all afternoon.   buzzing · **buzzed** · busy
 
 102. **6.1 · Build it** (picture: wheel)
    Put it in order.  
    **Pip repaired the wobbly wheel.**   Extra tile: *repair*
 
-103. **⭐ 6.1 · Find and fix** (picture: artist-palette)
-   Nova and ~~me~~ painted a mural.  
-   Fix: mine · my · **I**
+103. **⭐ 6.1 · Find and fix** (picture: bridge-at-night) · *watch for*
+   The old bridge over the river cracked. ~~Needs~~ repairs now.  
+   Fix: **It needs** · Need · Needing
 
 104. **6.1 · Pick one** · *mentor sentence*
    The old car with no antifreeze froze in the cold. → The old car froze in the cold. What got cut?  
    the verb · part of the predicate · **part of the subject**
 
-105. **6.1 · Tap them all** (picture: hamster)
+105. **6.1 · Tap them all** (picture: turtle)
    Tap every word in the whole subject.  
-   **Zara's** · **pet** · **hamster** · escaped · from · its · cage.
+   **Ruby's** · **pet** · **turtle** · hid · inside · its · shell.
 
 106. **⭐ 6.1 · Match pairs**
    Match each long subject to its predicate.  
@@ -495,9 +496,9 @@ all of them are listed below. Nothing here is in the app yet.
    Who or what is the sentence about? Tap every word of the whole subject.  
    **Everyone** · **in** · **the** · **audience** · gasped.
 
-114. **6.1 · Find and fix** (picture: sunflower)
-   ~~Us~~ planted sunflowers in the school garden.  
-   Fix: Our · Ourselves · **We**
+114. **6.1 · Find and fix** (picture: sunflower) · *watch for*
+   Our class planted sunflowers. ~~Grew~~ taller than the fence.  
+   Fix: Growing · **They grew** · Grows
 
 115. **6.1 · Pick one** (picture: basketball)
    Otto loves basketball. He practices every day. What is the subject of the second sentence?  
@@ -506,9 +507,9 @@ all of them are listed below. Nothing here is in the app yet.
 116. **6.1 · Fill the blank** (picture: 1st-place-medal)
    Ruby \_\_\_.   **won the spelling bee** · a champion · the spelling bee
 
-117. **6.1 · Build it** (picture: ringed-planet)
+117. **6.1 · Build it** (picture: mountain)
    Put it in order.  
-   **Both of my cousins visited the planetarium.**   Extra tile: *visit*
+   **Both of my uncles climbed Mount Halla.**   Extra tile: *climb*
 
 118. **6.1 · Tap them all** (picture: sandwich)
    Tap every word in the whole subject.  
@@ -536,7 +537,7 @@ all of them are listed below. Nothing here is in the app yet.
    **ordered a pizza with extra fish** · with extra fish · A walrus
 
 124. **⭐ 6.1 · Tap them all**
-   Tap the whole subject, describing words and all.  
+   Tap every word in the whole subject.  
    **Ruby,** · **Pip,** · **and** · **Theo** · scrubbed · the · paint · off · the · desks.
 
 125. **⭐ 6.1 · Build it** (picture: stadium)
@@ -590,13 +591,13 @@ all of them are listed below. Nothing here is in the app yet.
    Tap every word in the predicate.  
    The · volcano · **rumbled** · **all** · **night.**
 
-138. **6.1 · Find and fix** (picture: cat)
-   Zara found a lost kitten. ~~Her~~ named it Pepper.  
-   Fix: **She** · Herself · Hers
+138. **6.1 · Find and fix** (picture: cat) · *watch for*
+   Zara found a lost kitten. ~~Named~~ it Pepper.  
+   Fix: **She named** · Naming · Names
 
 139. **⭐ 6.1 · Build it** (picture: kite) · *watch for*
    Build two sentences. Each one needs a subject.  
-   **Theo lost his kite. He searched the park.**   Extra tile: *Searched*
+   **Theo lost his kite. It was stuck in a tree.**   Extra tile: *Was*
 
 140. **⭐ 6.1 · Pick one** (picture: ship)
    Which one is missing a predicate?  
@@ -618,13 +619,13 @@ all of them are listed below. Nothing here is in the app yet.
 144. **6.1 · Fill the blank** (picture: trumpet) · *silly*
    My pet goldfish \_\_\_.   a trumpet player · the trumpet · **plays the trumpet**
 
-145. **⭐ 6.1 · Find and fix** (picture: meteor)
-   The scientists studied the meteor. ~~Them~~ discovered tiny crystals inside.  
-   Fix: Themselves · Their · **They**
+145. **⭐ 6.1 · Find and fix** (picture: meteor) · *watch for*
+   The scientists studied the meteor. ~~Discovered~~ tiny crystals inside.  
+   Fix: Discovering · Discovers · **They discovered**
 
 146. **⭐ 6.1 · Build it** (picture: tropical-fish) · *watch for*
    Build two sentences. Each one needs a subject.  
-   **We visited the aquarium. It was very crowded.**   Extra tile: *Was*
+   **We visited the aquarium. It had a giant shark tank.**   Extra tile: *Had*
 
 147. **6.1 · Tap them all** (picture: wolf)
    Tap every word in the predicate.  
@@ -680,7 +681,7 @@ all of them are listed below. Nothing here is in the app yet.
 
 160. **6.1 · Build it** (picture: t-rex) · *silly*
    Put it in order.  
-   **A sleepy dinosaur snored on the bus.**   Extra tile: *snore*
+   **A dinosaur with a cold snored on the bus.**   Extra tile: *snore*
 
 161. **6.1 · Fill the blank** (picture: giraffe) · *watch for*
    Our class visited the zoo. \_\_\_ saw a baby giraffe.   Us · **We** · Saw
@@ -734,9 +735,9 @@ all of them are listed below. Nothing here is in the app yet.
    Subject: **The farmers**, **Pip**, **The ice cream truck**  
    Predicate: **harvested the pumpkins**, **spilled his juice**, **parked outside our school**
 
-174. **6.1 · Build it** (picture: performing-arts)
+174. **6.1 · Build it** (picture: artist-palette)
    Put it in order.  
-   **The drama club painted the scenery.**   Extra tile: *Painted*
+   **The art club painted a mural.**   Extra tile: *Painted*
 
 175. **6.1 · Picture first** (picture: owl)
    The owl hooted at the moon. Which part is the predicate?  
@@ -754,8 +755,8 @@ all of them are listed below. Nothing here is in the app yet.
    hooted in the dark forest → **The owl** · galloped across the field → **The horse** · buzzed around the hive → **The bees**
 
 179. **6.1 · Odd one out**
-   Three of these words can be the subject of a sentence. Which one cannot?  
-   **Them** · We · She · They
+   Three of these could start "\_\_\_ barked at the mail carrier." Which one could not?  
+   My neighbor's beagle · The puppy with floppy ears · **Barked loudly** · A scruffy dog
 
 180. **⭐ 6.1 · Tap them all** (picture: dog)
    Tap every word in the predicate.  
@@ -789,9 +790,9 @@ all of them are listed below. Nothing here is in the app yet.
    Finn and Pip found a map. ~~Followed~~ it to a hidden cave.  
    Fix: Follows · **They followed** · Following
 
-188. **6.1 · Build it** (picture: wolf)
+188. **6.1 · Build it** (picture: rooster)
    Put it in order.  
-   **A wolf howled at the moon.**   Extra tile: *howl*
+   **A rooster crowed at sunrise.**   Extra tile: *crow*
 
 189. **6.1 · Right or wrong** · *silly* · *watch for*
    Are these sentences right?  
@@ -825,9 +826,9 @@ all of them are listed below. Nothing here is in the app yet.
 196. **6.1 · Fill the blank** (picture: zzz)
    \_\_\_ snored through the whole movie.   Snored loudly · **My grandpa** · Through the movie
 
-197. **6.1 · Find and fix** (picture: telephone)
-   I called Pip. ~~Him~~ answered right away.  
-   Fix: His · **He** · Himself
+197. **6.1 · Find and fix** (picture: telephone) · *watch for*
+   I called Pip. ~~Answered~~ right away.  
+   Fix: Answers · **He answered** · Answering
 
 198. **6.1 · Build it** (picture: giraffe) · *silly*
    Put it in order.  
