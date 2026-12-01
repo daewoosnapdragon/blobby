@@ -982,7 +982,7 @@
         "Grandma."
       ],
       "distractors": [
-        "planed"
+        "plannd"
       ],
       "picture": "party-popper"
     },
@@ -1606,7 +1606,7 @@
       "prompt": "When does it happen? Sort the sentences.",
       "groups": [
         "Already happened",
-        "Happens every day"
+        "Happens again and again"
       ],
       "items": [
         {
@@ -1626,7 +1626,7 @@
           "group": 0
         },
         {
-          "text": "Yesterday Pip chased a squirrel.",
+          "text": "Yesterday Milo chased a squirrel.",
           "group": 0
         },
         {
@@ -1772,14 +1772,14 @@
       "tiles": [
         "Last",
         "night",
-        "Pip",
-        "whimpered",
+        "Milo",
+        "shivered",
         "during",
         "the",
         "thunderstorm."
       ],
       "distractors": [
-        "whimperred"
+        "shiverred"
       ],
       "picture": "cloud-with-lightning"
     },
@@ -2116,11 +2116,11 @@
           "group": 0
         },
         {
-          "text": "Pip will bake a pie.",
+          "text": "Otto will bake a pie.",
           "group": 1
         },
         {
-          "text": "Pip baked a birthday cake.",
+          "text": "Milo baked a birthday cake.",
           "group": 0
         }
       ]
@@ -2141,7 +2141,7 @@
         "floor."
       ],
       "distractors": [
-        "moped"
+        "mopt"
       ]
     },
     {
@@ -2177,7 +2177,7 @@
       "words": [
         "A shark will bake a cake.",
         "Blobby painted his toes green.",
-        "Pip whistled a tune.",
+        "Zara whistled a tune.",
         "A cow danced on the roof."
       ],
       "answer": 0
@@ -2696,15 +2696,15 @@
       "pairs": [
         {
           "left": "Yesterday the baby",
-          "right": "giggled at Pip."
+          "right": "giggled at Milo."
         },
         {
           "left": "Right now the babies",
-          "right": "are giggling at Pip."
+          "right": "are giggling at Milo."
         },
         {
           "left": "Tomorrow the baby",
-          "right": "will giggle at Pip."
+          "right": "will giggle at Milo."
         }
       ],
       "picture": "baby"
@@ -2811,8 +2811,7 @@
       "answers": [
         2,
         6
-      ],
-      "picture": "spouting-whale"
+      ]
     },
     {
       "type": "build_it",
@@ -3225,7 +3224,7 @@
           "group": 0
         },
         {
-          "text": "Last night Pip bark and growled.",
+          "text": "Last night Otto cough and sneezed.",
           "group": 1
         },
         {
@@ -3237,7 +3236,7 @@
           "group": 1
         },
         {
-          "text": "Last night Pip barked and growled.",
+          "text": "Last night Otto coughed and sneezed.",
           "group": 0
         }
       ]
@@ -3284,8 +3283,7 @@
         "measuring",
         "measures"
       ],
-      "answer": 0,
-      "picture": "t-rex"
+      "answer": 0
     },
     {
       "type": "match_pairs",
@@ -3348,7 +3346,7 @@
       "prompt": "How do these verbs become past? Sort them.",
       "groups": [
         "Ends in e: add -d",
-        "Ends in w, x, or y: add -ed"
+        "Ends in w, x, or vowel + y: just add -ed"
       ],
       "items": [
         {

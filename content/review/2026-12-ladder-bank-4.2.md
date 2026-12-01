@@ -4,6 +4,13 @@ Kyla, this is the question bank for G2's next target, 4.2. It becomes the class 
 from 4.1. The 46 questions already in the bank from the re-tag (batch 1) stay as questions 1–46. The 154 new ones
 come after them and are all listed here. Nothing here is in the app yet.
 
+**Changed after the content review (Dec 1):** the questions keep their numbers and were edited in place.
+- #87: the second group is now *Happens again and again*. #170: the group is now *Ends in w, x, or vowel + y: just add -ed*.
+- #144 and #166 no longer have pictures.
+- #57 and #111: the extra tiles are now non-words (*plannd*, *mopt*) instead of real words.
+- Cast: Pip (the dog) now appears only in dog scenes (#59, 83, 84, 123, 175). #87, #94, #110, #113, #138 and #164 now
+  use Milo, Otto or Zara. #94 is *Last night Milo shivered during the thunderstorm.*, and #164 uses *Otto coughed and sneezed*.
+
 **How to read it:**
 - Correct answers are in **bold**. ⭐ marks a stretch question.
 - *silly* marks a silly sentence (about 1 in 8). *mentor sentence* marks a 4.2 mentor sentence from the ladder,
@@ -50,7 +57,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
   - There is only one determiner, or two that are the same (the … the), so no a / the / my can trade places.
   - There's no "A and B" that could swap. Where two actions are joined by *and*, the second one ends the sentence
     on the period tile (…and laughed. / …and cheered. / …and asked for ice.).
-  - The extra tile is a misspelling (scrubed, planed, openned) or a present verb after a past time word, so it
+  - The extra tile is a misspelling (scrubed, plannd, openned) or a present verb after a past time word, so it
     can't build a second right sentence.
 - **Tap them all.** The prompts say exactly what to tap (every past verb, the verbs that doubled the last letter,
   the verbs that just add -d, the verbs with a spelling mistake). No -ed adjectives or nouns ending in -ed (bed,
@@ -102,7 +109,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 57. **⭐ 4.2 · Build it** (picture: party-popper)
    Build the sentence.  
-   **Two days ago we planned a surprise party for Grandma.**   Extra tile: *planed*
+   **Two days ago we planned a surprise party for Grandma.**   Extra tile: *plannd*
 
 58. **⭐ 4.2 · Find and fix**
    Our teacher ~~openned~~ the window, and a cool breeze floated into the room.  
@@ -223,8 +230,8 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 87. **4.2 · Sort it**
    When does it happen? Sort the sentences.  
-   Already happened: **Last night we played chess.**, **Last week I helped Grandma.**, **Yesterday Pip chased a squirrel.**  
-   Happens every day: **Every night we play chess.**, **Every morning we feed the fish.**, **Every week I help Grandma.**
+   Already happened: **Last night we played chess.**, **Last week I helped Grandma.**, **Yesterday Milo chased a squirrel.**  
+   Happens again and again: **Every night we play chess.**, **Every morning we feed the fish.**, **Every week I help Grandma.**
 
 88. **4.2 · Build it** (picture: fish) · *silly*
    Build it!  
@@ -253,7 +260,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 94. **⭐ 4.2 · Build it** (picture: cloud-with-lightning)
    Put the words in order.  
-   **Last night Pip whimpered during the thunderstorm.**   Extra tile: *whimperred*
+   **Last night Milo shivered during the thunderstorm.**   Extra tile: *shiverred*
 
 95. **⭐ 4.2 · Fill the blank** (picture: fire-engine)
    Last week our class \_\_\_ a fire station, and a firefighter showed us the hoses.   **visited** · visitted · visit
@@ -316,12 +323,12 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 110. **4.2 · Sort it** · *silly*
    Already happened or not yet? Sort them.  
-   Already happened: **Blobby painted the bus purple.**, **A whale tickled a crab.**, **Pip baked a birthday cake.**  
-   Will happen: **A whale will sing at our school.**, **Blobby will paint the sun green.**, **Pip will bake a pie.**
+   Already happened: **Blobby painted the bus purple.**, **A whale tickled a crab.**, **Milo baked a birthday cake.**  
+   Will happen: **A whale will sing at our school.**, **Blobby will paint the sun green.**, **Otto will bake a pie.**
 
 111. **4.2 · Build it**
    Build the sentence.  
-   **An hour ago I mopped the sticky kitchen floor.**   Extra tile: *moped*
+   **An hour ago I mopped the sticky kitchen floor.**   Extra tile: *mopt*
 
 112. **⭐ 4.2 · Find and fix** (picture: fishing-pole)
    Last summer we ~~staied~~ at a cabin and fished in the river.  
@@ -329,7 +336,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 113. **4.2 · Odd one out** · *silly*
    Three of these already happened. Which one has not happened yet?  
-   **A shark will bake a cake.** · Blobby painted his toes green. · Pip whistled a tune. · A cow danced on the roof.
+   **A shark will bake a cake.** · Blobby painted his toes green. · Zara whistled a tune. · A cow danced on the roof.
 
 114. **4.2 · Pick one** (picture: owl)
    One of these is right. Tap it.  
@@ -431,7 +438,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 138. **4.2 · Match pairs** (picture: baby)
    Match each start to its ending.  
-   Yesterday the baby → **giggled at Pip.** · Right now the babies → **are giggling at Pip.** · Tomorrow the baby → **will giggle at Pip.**
+   Yesterday the baby → **giggled at Milo.** · Right now the babies → **are giggling at Milo.** · Tomorrow the baby → **will giggle at Milo.**
 
 139. **4.2 · Build it** (picture: cat)
    Build the sentence.  
@@ -452,7 +459,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
    Which sentence tells about the past?  
    **Last spring we planted sunflowers.** · Next spring we will plant sunflowers. · Every spring we plant sunflowers.
 
-144. **⭐ 4.2 · Tap them all** (picture: spouting-whale)
+144. **⭐ 4.2 · Tap them all**
    This happened yesterday. Tap the verbs that should be in the past.  
    Yesterday · we · **visit** · the · museum · and · **look** · at · a · giant · whale · skeleton.
 
@@ -534,14 +541,14 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 
 164. **⭐ 4.2 · Sort it**
    Sort the sentences.  
-   Every verb is past: **Yesterday we baked bread and sliced it.**, **On Monday I fixed my kite and tested it.**, **Last night Pip barked and growled.**  
-   A verb is not past yet: **Last night Pip bark and growled.**, **On Monday I fix my kite and tested it.**, **Yesterday we baked bread and slice it.**
+   Every verb is past: **Yesterday we baked bread and sliced it.**, **On Monday I fixed my kite and tested it.**, **Last night Otto coughed and sneezed.**  
+   A verb is not past yet: **Last night Otto cough and sneezed.**, **On Monday I fix my kite and tested it.**, **Yesterday we baked bread and slice it.**
 
 165. **4.2 · Build it** (picture: ice-skate)
    Build the sentence.  
    **Last winter we skated on a frozen pond.**   Extra tile: *skateed*
 
-166. **⭐ 4.2 · Find and fix** (picture: t-rex)
+166. **⭐ 4.2 · Find and fix**
    Last month the scientists ~~measurred~~ the dinosaur bones and numbered each one.  
    Fix: **measured** · measuring · measures
 
@@ -560,7 +567,7 @@ questions 47–200 (67 stretch, so the whole bank ends near one third).
 170. **⭐ 4.2 · Sort it**
    How do these verbs become past? Sort them.  
    Ends in e: add -d: **giggle**, **wave**, **smile**  
-   Ends in w, x, or y: add -ed: **enjoy**, **mix**, **snow**
+   Ends in w, x, or vowel + y: just add -ed: **enjoy**, **mix**, **snow**
 
 171. **⭐ 4.2 · Build it** (picture: clapping-hands)
    Build it!  
