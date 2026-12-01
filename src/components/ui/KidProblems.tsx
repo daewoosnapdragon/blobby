@@ -15,14 +15,14 @@ export function WhoAreYouScreen() {
   );
 }
 
-/** A lesson or week the kid can't open (locked, not theirs, or a bad link). */
-export function NotOpenScreen() {
+/** A lesson, week or night the kid can't open (locked, not theirs, or a bad link). */
+export function NotOpenScreen({ message = 'Let’s go back to your plan.', backLabel = 'Back to my plan' }: { message?: string; backLabel?: string } = {}) {
   return (
     <ProblemScreen
       title="This isn’t open yet"
-      message="Let’s go back to your plan."
+      message={message}
       parentNote={koKid.notOpen}
-      action={<PillButton href="/">Back to my plan</PillButton>}
+      action={<PillButton href="/">{backLabel}</PillButton>}
     />
   );
 }

@@ -22,8 +22,10 @@ export default async function NightPage({ params, searchParams }: { params: Prom
     data = await openNight(student.id, position);
   } catch (e) {
     // A night that isn't open yet (or past 5, or no class target): the same screen as a locked lesson.
-    if (e instanceof NotFoundError) return <NotOpenScreen />;
+    if (e instanceof NotFoundError) return <NotOpenScreen message="Let’s go back home." backLabel="Back home" />;
     throw e;
   }
-  return <NightScreen data={data} hat={blobScene(sceneNow(sp['scene-date']), 12).hat} />;
+  // Keyed by the night: a refresh that brings another night (a sibling switched in) starts a fresh play, never a
+  // mix of two kids' questions and comeback queues.
+  return <NightScreen key={data.night.id} data={data} hat={blobScene(sceneNow(sp['scene-date']), 12).hat} />;
 }

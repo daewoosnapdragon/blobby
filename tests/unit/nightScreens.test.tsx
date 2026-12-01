@@ -14,7 +14,9 @@ vi.mock('next/navigation', () => ({
 }));
 
 const KID = '00000000-0000-4000-8000-000000000002';
-const NIGHT_ID = '00000000-0000-4000-8000-0000000000n1';
+const NIGHT_ID = '00000000-0000-4000-8000-0000000000a1';
+const NIGHT_B = '00000000-0000-4000-8000-0000000000b2';
+const OTHER_KID = '00000000-0000-4000-8000-000000000003';
 
 // ---- server data, mocked per test --------------------------------------------------------------------
 const home: HomeData = {
@@ -45,12 +47,14 @@ vi.mock('@/lib/db/nights', async () => ({
 
 // ---- the kid APIs ------------------------------------------------------------------------------------
 const calls: { url: string; body: unknown }[] = [];
+const okComplete = { status: 200, data: { starsAwarded: 12, weekDone: false, nightStars: 10, bonusStars: 2, weekStars: 32, studentId: KID } };
+let completeRes: { status: number; data: unknown } = okComplete;
 vi.mock('@/lib/kidApi', async (orig) => ({
   ...(await orig<typeof import('@/lib/kidApi')>()),
   postWithRetry: vi.fn(async (url: string, body: unknown) => {
     calls.push({ url, body });
     if (url === '/api/attempt') return { status: 200, data: { starsAwarded: 0, studentId: KID } };
-    return { status: 200, data: { starsAwarded: 12, weekDone: false, nightStars: 10, bonusStars: 2, weekStars: 32, studentId: KID } };
+    return completeRes;
   }),
 }));
 
@@ -64,6 +68,7 @@ beforeEach(() => {
   calls.length = 0;
   refresh.mockClear();
   openNight.mockReset();
+  completeRes = okComplete;
 });
 
 async function renderHome() {
@@ -198,6 +203,29 @@ describe('NightScreen', () => {
   });
 });
 
+describe('NightScreen after a sibling switch', () => {
+  afterEach(() => { document.body.innerHTML = ''; });
+  const playOne = () => { fireEvent.click(btn('a right')); fireEvent.click(btn('Next')); };
+
+  it('a completion naming another kid refreshes the page', async () => {
+    completeRes = { status: 200, data: { ...okComplete.data, studentId: OTHER_KID, starsAwarded: 10, bonusStars: 0 } };
+    render(<NightScreen data={nightData([pick('a')])} />);
+    playOne();
+    await waitFor(() => expect(refresh).toHaveBeenCalled());
+    expect(screen.queryByText(/didn’t save/)).toBeNull();
+  });
+
+  it('a 404 from night-complete refreshes instead of blaming the internet', async () => {
+    completeRes = { status: 404, data: null };
+    render(<NightScreen data={nightData([pick('a')])} />);
+    playOne();
+    await waitFor(() => expect(refresh).toHaveBeenCalled());
+    await act(async () => {});
+    expect(screen.queryByText(/didn’t save/)).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Try again' })).toBeNull();
+  });
+});
+
 describe('night page', () => {
   afterEach(() => { document.body.innerHTML = ''; });
   const page = (position: string) => NightPage({ params: Promise.resolve({ position }), searchParams: Promise.resolve({}) });
@@ -214,10 +242,32 @@ describe('night page', () => {
     expect(screen.getByText('3.1 · I can do it')).toBeInTheDocument();
   });
 
-  it('a locked night is not open', async () => {
+  it('a locked night is not open, with a way back home', async () => {
     const { NotFoundError } = await import('@/lib/db/kid');
     openNight.mockRejectedValue(new NotFoundError('night'));
     render(await page('3'));
     expect(screen.getByText('This isn’t open yet')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Back home/ })).toHaveAttribute('href', '/');
+  });
+
+  it('a refresh that brings another night (another kid) starts a fresh play', async () => {
+    openNight.mockResolvedValue(nightData([pick('a'), pick('b')]));
+    const { rerender } = render(await page('1'));
+    fireEvent.click(btn('a wrong')); // a first-try miss queued for the comeback round
+    fireEvent.click(btn('Try again'));
+    fireEvent.click(btn('a right'));
+    fireEvent.click(btn('Next'));
+    expect(screen.getAllByText('Prompt b').length).toBeGreaterThan(0);
+    const other = nightData([pick('x'), pick('y')]);
+    openNight.mockResolvedValue({ ...other, student: { ...other.student, id: OTHER_KID }, night: { ...other.night, id: NIGHT_B } });
+    rerender(await page('1'));
+    // B's night from its first question, not A's place in the night
+    expect(screen.getAllByText('Prompt x').length).toBeGreaterThan(0);
+    fireEvent.click(btn('x right'));
+    fireEvent.click(btn('Next'));
+    fireEvent.click(btn('y right'));
+    fireEvent.click(btn('Next'));
+    // no comeback round carried over from A's miss
+    expect(screen.queryByText("Let's try these again")).toBeNull();
   });
 });

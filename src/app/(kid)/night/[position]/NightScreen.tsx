@@ -80,7 +80,9 @@ function NightPlay({ data, hat }: { data: NightData; hat: Hat | null }) {
     const page = latest.current;
     const r = await postWithRetry<CompleteRes>('/api/night-complete', { nightId: page.night.id, runId });
     if (r.status === 401) return setPhase('signedOut');
-    if (r.status === 404) router.refresh(); // the page re-renders as "not open"
+    // Not this kid's night (a sibling switched in) or not open: the refreshed page shows the right screen, so no
+    // "check the internet" error and no Try again that would finish another kid's night.
+    if (r.status === 404) return router.refresh();
     if (r.status !== 200 || !r.data) return setDone({ kind: 'error' });
     const res = r.data;
     const sameKid = res.studentId === page.student.id;
