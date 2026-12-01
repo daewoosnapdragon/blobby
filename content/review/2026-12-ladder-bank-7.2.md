@@ -3,6 +3,19 @@
 Kyla, this is the new question bank for G4's next target after 7.1, 7.2. There was no 7.2 bank before (the re-tag
 kept nothing for it), so all 200 questions are new and all are listed here. Nothing here is in the app yet.
 
+**Changed after the content review (Dec 2):** questions keep their numbers; these were edited in place.
+- Build it, two different determiners that could trade places (fixing *the* fence when *a* goat … ↔ fixing *a* fence
+  when *the* goat …): each build it now has one determiner word throughout, possessives that can't swap, or bare
+  nouns (#18, #44, #68, #89, #95, #108, #129, #139, #147, #162, #169, #175; #100 is now the cat, not a sleeping baby).
+  The three mentor builds are now pick one (#50, #56, #197), so there are 26 build its.
+  #1 (the Week 1 mentor sentence) keeps *a graph* / *the lights*: swapping them gives *a lights*, which isn't English.
+- #167 matches by *myself / themselves / himself / ourselves*, so only one matching works. #27 and #98 repeat the
+  noun in each ending (the snowman's head, a tent pole).
+- Six verb-form drills are now interrupted-action questions (#20, #30, #66, #138, #185, #191).
+- #23 starts *Last night,*. #91 no longer starts the second half with a comma. #186 has a comma before *and*.
+  Pictures removed or changed on #57, #76, #131, #148, #174.
+- Less repetition: *popped* is in 6 questions, *napping* in 5, a sleeping baby in 2, and Pip in 22.
+
 **How to read it:**
 - Correct answers are in **bold**. ⭐ marks a stretch question (about one third of the bank).
 - *silly* marks a silly sentence (about 1 in 8). *mentor sentence* / *edit sentence* marks a use of a 7.2 mentor
@@ -28,7 +41,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 - The interruption is always a short, single moment (popped, slammed, crashed, burst, cracked, snapped, tripped,
   hit, the lights went out), so the simple past is the only natural choice. "Was / were + -ing" on the quick action
   is only marked wrong for those moments. Two -ing actions that run side by side (I was reading while she was
-  cooking) are never marked wrong; where a sentence has two -ing actions, both are right (#121, #161, #186).
+  cooking) are never marked wrong; where a sentence has two -ing actions, both are tapped as right (#121, #161, #186).
 - The simple past is never offered as a wrong choice for the long action in a fill the blank (I drew a graph when
   the lights went out is fine English); it only appears in the Tuesday "Which one shows an action that got
   interrupted?" compare (#6, #80, #156), where the question is about meaning, as on the ladder.
@@ -45,12 +58,12 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 - Build it: each sentence has one order. The two parts could swap, so the order is locked by the capital letter on
   the first tile, the period on the last tile, and the comma on the when part's last word (When the balloon popped,
   …). No place phrase can move between was and -ing (the period sits on the last word), no adverb tile can move,
-  and no two people in a sentence can swap. Extra tiles never build a second right sentence (no "was" + -ing pair
+  no two people in a sentence can swap, and no two different determiners (a / the / my / its) can trade places. Extra tiles never build a second right sentence (no "was" + -ing pair
   for the quick action).
 - Grammar ceiling: 7.2, 7.1 (past progressive), Stage 7's "now expected" 6.4–6.7 (when / while clauses, the comma,
   collective nouns: the class / the audience / the herd / everyone → was, with *its* as the anchor), and earlier
   stages (4.3 irregular past). No modals, present perfect or past perfect, and no of-phrase subjects for was / were.
-- Types: 29 build it, 25 find and fix, 24 tap them all, 23 fill the blank, 23 pick one, 21 sort it, 17 match pairs, 16 odd one out, 14 right or wrong, 8 picture first.
+- Types: 26 build it, 25 find and fix, 24 tap them all, 23 fill the blank, 26 pick one, 21 sort it, 17 match pairs, 16 odd one out, 14 right or wrong, 8 picture first.
 - Mentor or edit sentences used: 9. Silly sentences: 25.
 
 
@@ -107,11 +120,11 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 14. **7.2 · Pick one** (picture: butterfly)
    Which one would your teacher write?  
-   **Pip was chasing a butterfly when he tripped over a log.** · Pip was chasing a butterfly when he was tripping over a log. · Pip chasing a butterfly when he tripped over a log.
+   **The puppy was chasing a butterfly when it tripped over a log.** · The puppy was chasing a butterfly when it was tripping over a log. · The puppy chasing a butterfly when it tripped over a log.
 
 15. **⭐ 7.2 · Sort it**
    Comma or no comma? Sort the sentences.  
-   Needs a comma: **When the window shattered the guests were dancing.**, **When Pip yelped Theo was setting the table.**  
+   Needs a comma: **When the window shattered the guests were dancing.**, **When the kettle shrieked Theo was setting the table.**  
    No comma: **Otto was building a robot when the screwdriver slipped.**, **The baby was napping when the vacuum roared to life.**
 
 16. **7.2 · Match pairs**
@@ -124,15 +137,15 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 18. **7.2 · Build it** (picture: goat) · *silly*
    Build the sentence.  
-   **Grandpa was fixing the fence when a goat butted him.**   Extra tile: *butting*
+   **Grandpa was fixing the fence when the goat butted him.**   Extra tile: *butting*
 
 19. **⭐ 7.2 · Right or wrong** (picture: cookie)
    Is this sentence right?  
    When the doorbell rang, the twins were baking cookies.   **Right** · Wrong
 
 20. **7.2 · Odd one out**
-   Three of these are spelled right. Which one is not?  
-   napping · hiking · **runing** · swimming
+   Three of these are written right. Which one needs a fix?  
+   was reading when the lamp fell · were sledding when the sled tipped over · **was hiking when a bear roar** · was painting when the brush slipped
 
 21. **⭐ 7.2 · Fill the blank** (picture: goal-net)
    When the referee blew the whistle, the players \_\_\_ toward the goal.   **were sprinting** · was sprinting · sprinting
@@ -142,7 +155,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Blobby · **was** · **practicing** · cartwheels · when · the · cake · toppled.
 
 23. **7.2 · Find and fix** (picture: cat)
-   I was ~~sleep~~ on the sofa when the cat leaped onto my chest.  
+   Last night, I was ~~sleep~~ on the sofa when the cat leaped onto my chest.  
    Fix: sleeps · **sleeping** · slept
 
 24. **7.2 · Build it** (picture: pancakes)
@@ -160,7 +173,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 27. **⭐ 7.2 · Match pairs**
    Match each long action to what interrupted it.  
-   Theo was blowing up a beach ball → **when the beach ball burst.** · Zara was carrying a tray of glasses → **when one glass slid off and shattered.** · Grandma was watering the tomatoes → **when the hose sprang a leak.** · The kids were building a snowman → **when its head rolled away.**
+   Theo was blowing up a beach ball → **when the beach ball burst.** · Zara was carrying a tray of glasses → **when one of the glasses slid off and shattered.** · Grandma was watering the tomatoes → **when the watering hose sprang a leak.** · The kids were building a snowman → **when the snowman's head rolled away.**
 
 28. **7.2 · Find and fix** (picture: yawning-face)
    The baby was ~~yawnning~~ when the radio clicked on.  
@@ -171,8 +184,8 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    The penguin was ice-skating when it sneezed.   **Right** · Wrong
 
 30. **7.2 · Odd one out**
-   Three of these use was or were the right way. Which one does not?  
-   we were · I was · **they was** · she was
+   Three of these show an action that got interrupted. Which one does not?  
+   We were baking when the oven door slammed. · Ruby was drawing when her crayon broke. · **Theo was humming a song.** · Otto was rowing when a fish jumped into the boat.
 
 31. **⭐ 7.2 · Build it** (picture: dragon)
    Start with When. Build the sentence.  
@@ -227,7 +240,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 44. **7.2 · Build it** (picture: bathtub) · *silly*
    Build the sentence.  
-   **Blobby was taking a bubble bath when the rubber duck quacked.**   Extra tile: *quacking*
+   **Blobby was taking a bubble bath when a rubber duck quacked.**   Extra tile: *quacking*
 
 45. **7.2 · Sort it**
    Which part is the background, and which part interrupted? Sort them.  
@@ -249,9 +262,9 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 49. **7.2 · Fill the blank** (picture: fireworks)
    The fireworks were lighting up the sky when a firecracker \_\_\_ right above our heads.   **exploded** · was exploding · explodes
 
-50. **⭐ 7.2 · Build it** (picture: video-game) · *mentor sentence (Week 3, Theo for Jun)*
-   Start with When. Build the mentor sentence.  
-   **When the power went out, Theo was playing his portable game.**   Extra tile: *played*
+50. **⭐ 7.2 · Pick one** (picture: video-game) · *mentor sentence (Week 3, Theo for Jun)*
+   Which one is the mentor sentence, written the right way?  
+   **When the power went out, Theo was playing his portable game.** · When the power went out Theo was playing his portable game. · When the power was going out, Theo was playing his portable game.
 
 51. **7.2 · Tap them all** (picture: watermelon)
    Tap the word that joins the two parts.  
@@ -274,17 +287,17 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    The quick action needs the simple past. Match each verb to its past form.  
    shake → **shook** · sting → **stung** · tear → **tore** · slide → **slid**
 
-56. **7.2 · Build it** (picture: deer) · *mentor sentence (Week 4, Zara for Mina)*
-   Build the sentence.  
-   **Zara was taking a photograph of the lake when a deer ran past her.**   Extra tile: *running*
+56. **7.2 · Pick one** (picture: deer) · *mentor sentence (Week 4, Zara for Mina)*
+   Which one has one long action and one quick action?  
+   **Zara was taking a photograph of the lake when a deer ran past her.** · Zara was taking a photograph of the lake when a deer was running past her. · Zara taking a photograph of the lake when a deer ran past her.
 
-57. **⭐ 7.2 · Right or wrong** (picture: drum)
+57. **⭐ 7.2 · Right or wrong**
    Is this sentence right?  
    When the cymbals crashed, the audience was dozing.   **Right** · Wrong
 
 58. **⭐ 7.2 · Odd one out**
    Three of these need a comma. Which one does not?  
-   When the train stopped we were singing. · When Pip barked the baby was napping. · **We were reading when the bell rang.** · When the vase fell Grandma was dusting.
+   When the train stopped we were singing. · When the dog barked the baby was napping. · **We were reading when the bell rang.** · When the vase fell Grandma was dusting.
 
 59. **7.2 · Fill the blank** (picture: bicycle)
    Otto and Milo \_\_\_ a bike tire when the pump broke.   was fixing · **were fixing** · fixing
@@ -315,8 +328,8 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Theo was tying his shoes, when the bus pulled up. · **Theo was tying his shoes when the bus pulled up.** · When the bus pulled up Theo was tying his shoes.
 
 66. **7.2 · Match pairs**
-   The long action needs -ing. Match each verb to its -ing form.  
-   sleep → **sleeping** · swim → **swimming** · ride → **riding** · dig → **digging**
+   Finish each sentence. Match the parts.  
+   Milo was carving a pumpkin → **when the pumpkin rolled off the table.** · Grandpa was reading the newspaper → **when the newspaper blew into the pond.** · Ruby was hanging up the laundry → **when a wet sock fell in the mud.** · Nova was lighting the candles → **when a candle tipped over.**
 
 67. **⭐ 7.2 · Find and fix** (picture: musical-notes)
    The class ~~were~~ singing its holiday song when the fire alarm went off.  
@@ -324,7 +337,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 68. **7.2 · Build it** (picture: dog)
    Put it in order.  
-   **Pip was chewing my slipper when the phone buzzed.**   Extra tile: *buzzing*
+   **Pip was chewing my slipper when my phone buzzed.**   Extra tile: *buzzing*
 
 69. **7.2 · Right or wrong** (picture: yarn)
    Is this sentence right?  
@@ -354,7 +367,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Build the sentence.  
    **The plumber was fixing a pipe when water sprayed everywhere.**   Extra tile: *spraying*
 
-76. **7.2 · Find and fix** (picture: chess-pawn)
+76. **7.2 · Find and fix**
    My cousins ~~was~~ playing chess with each other when Pip stole a knight.  
    Fix: **were** · is · be
 
@@ -368,7 +381,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 79. **⭐ 7.2 · Right or wrong**
    Is this sentence right?  
-   While the balloon popped, Pip was sleeping.   Right · **Wrong**
+   While the balloon burst, Pip was sleeping.   Right · **Wrong**
 
 80. **7.2 · Pick one**
    Which one shows an action that got interrupted?  
@@ -399,8 +412,8 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    When · the · thunder · **boomed,** · the · twins · were · reading, · and · Pip · **dove** · under · the · bed.
 
 87. **7.2 · Pick one** (picture: cupcake)
-   Nova was icing cupcakes when Pip snatched one. Which part is the long action?  
-   **Nova was icing cupcakes** · Pip snatched one · when
+   Nova was icing cupcakes when her brother snatched one. Which part is the long action?  
+   **Nova was icing cupcakes** · her brother snatched one · when
 
 88. **7.2 · Match pairs**
    Double the last letter! Match each verb to its simple past form.  
@@ -408,14 +421,14 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 89. **7.2 · Build it** (picture: giraffe) · *silly*
    Build a sentence with an interruption.  
-   **The giraffe was eating lunch when its necktie got caught in a tree.**   Extra tile: *getting*
+   **The giraffe was eating leaves when its necktie got tangled.**   Extra tile: *getting*
 
 90. **7.2 · Right or wrong** (picture: artist-palette)
    Is this sentence right?  
    Zara was painting a mural when a jar of paint was smashing on the floor.   Right · **Wrong**
 
 91. **⭐ 7.2 · Fill the blank** (picture: bubbles)
-   When the bubble \_\_\_, Pip was trying to catch it.   **popped** · was popping · pops
+   When the bubble \_\_\_ against the window, Pip was trying to catch it.   **burst** · was bursting · bursts
 
 92. **7.2 · Odd one out**
    Three of these are irregular past forms. Which one is regular?  
@@ -428,11 +441,11 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 94. **⭐ 7.2 · Sort it**
    Does it need a comma? Sort the sentences.  
    Needs a comma: **When the guinea pig squeaked the class was reading.**, **When the volcano erupted the villagers were sleeping.**  
-   No comma: **Grandma was humming when the kettle whistled.**, **Pip was snoozing when the mail carrier knocked.**
+   No comma: **Grandma was humming when the kettle whistled.**, **Grandpa was snoozing when the mail carrier knocked.**
 
 95. **7.2 · Build it** (picture: television) · *silly*
    Put it in order.  
-   **We were watching a movie when a moth landed on the screen.**   Extra tile: *landing*
+   **We were watching cartoons when a moth landed on Grandpa.**   Extra tile: *landing*
 
 96. **⭐ 7.2 · Pick one** (picture: bus)
    Which one would your teacher write?  
@@ -444,15 +457,15 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 98. **⭐ 7.2 · Match pairs** (picture: camping)
    Which interruption goes with each long action? Match them.  
-   Zara was paddling the canoe → **when an oar slipped into the lake.** · Otto was roasting a marshmallow → **when the marshmallow caught fire.** · The girls were pitching the tent → **when a pole cracked in half.** · Grandpa was casting his fishing line → **when the hook snagged a boot.**
+   Zara was paddling the canoe → **when an oar slipped into the lake.** · Otto was roasting a marshmallow → **when the marshmallow caught fire.** · The girls were pitching the tent → **when a tent pole cracked in half.** · Grandpa was casting his fishing line → **when the hook snagged a boot.**
 
 99. **⭐ 7.2 · Find and fix** (picture: coconut)
    Ruby was ~~lieing~~ in the hammock when a coconut thumped onto the sand.  
    Fix: **lying** · lyeing · lain
 
-100. **⭐ 7.2 · Build it** (picture: baby)
+100. **⭐ 7.2 · Build it** (picture: cat)
    Start with When. Build the sentence.  
-   **When the screen door banged, the baby was sleeping peacefully.**   Extra tile: *slept*
+   **When the screen door banged, the cat was grooming itself.**   Extra tile: *groomed*
 
 101. **7.2 · Sort it**
    Long action or quick action? Sort them.  
@@ -484,7 +497,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 108. **7.2 · Build it** (picture: steaming-bowl) · *silly*
    Build the sentence.  
-   **Milo was stirring the soup when a cricket hopped in.**   Extra tile: *hopping*
+   **Milo was stirring soup when a cricket hopped in.**   Extra tile: *hopping*
 
 109. **7.2 · Odd one out**
    Three of these show an interruption. Which one does not?  
@@ -500,7 +513,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 112. **7.2 · Sort it**
    Which went on for a while, and which happened quickly? Sort them.  
    Went on for a while: **Grandma was gardening**, **the kids were splashing**, **the radio was playing**  
-   Happened quickly: **a mole popped up**, **a cup tipped over**, **someone knocked once**
+   Happened quickly: **a mole peeked out**, **a cup tipped over**, **someone knocked once**
 
 113. **7.2 · Picture first** (picture: penguin) · *silly*
    Look at the picture. Which sentence is right?  
@@ -520,7 +533,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 117. **⭐ 7.2 · Match pairs**
    Match each sentence to its flipped version.  
-   Pip was snoozing when the mailbox clanged. → **When the mailbox clanged, Pip was snoozing.** · We were singing when the lights dimmed. → **When the lights dimmed, we were singing.** · Nova was sketching when the pencil broke. → **When the pencil broke, Nova was sketching.**
+   The cat was snoozing when the mailbox clanged. → **When the mailbox clanged, the cat was snoozing.** · We were singing when the lights dimmed. → **When the lights dimmed, we were singing.** · Nova was sketching when the pencil broke. → **When the pencil broke, Nova was sketching.**
 
 118. **7.2 · Right or wrong** (picture: snow-capped-mountain)
    Is this sentence right?  
@@ -535,7 +548,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 121. **⭐ 7.2 · Tap them all** (picture: shark)
    Tap the four words that show the long actions.  
-   While · the · lifeguard · **was** · **napping** · and · the · kids · **were** · **splashing,** · a · shark · fin · popped · up.
+   While · the · lifeguard · **was** · **napping** · and · the · kids · **were** · **splashing,** · a · shark · fin · appeared.
 
 122. **7.2 · Build it** (picture: feather)
    Put it in order.  
@@ -563,23 +576,23 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 128. **7.2 · Odd one out**
    Three of these are quick interruptions. Which one is a background action?  
-   the vase smashed · the cork popped · **the snow was falling** · the gate clicked
+   the vase smashed · the cork flew off · **the snow was falling** · the gate clicked
 
 129. **⭐ 7.2 · Build it** (picture: rose)
    Start with While. Build the sentence.  
-   **While Grandma was pruning the roses, a bee stung her thumb.**   Extra tile: *stinged*
+   **While Grandma was pruning roses, a thorn pricked her.**   Extra tile: *pricking*
 
 130. **7.2 · Fill the blank** (picture: mountain) · *silly*
    The hikers \_\_\_ a steep trail when a goat stole their map.   was climbing · **were climbing** · were climb
 
-131. **7.2 · Find and fix** (picture: tropical-fish)
+131. **7.2 · Find and fix** (picture: fish)
    The kids were ~~swiming~~ in the lake when a fish nibbled Finn's toe.  
    Fix: **swimming** · swim · swimed
 
 132. **⭐ 7.2 · Sort it**
    Right, or needs a fix? Sort the sentences.  
-   Right: **When the cork popped, everyone was laughing.**, **While the bread was baking, the timer went off.**  
-   Needs a fix: **When the cork popped, everyone were laughing.**, **While the glass shattered, Grandpa was dozing.**
+   Right: **When the cork flew off, everyone was laughing.**, **While the bread was baking, the timer went off.**  
+   Needs a fix: **When the cork flew off, everyone were laughing.**, **While the glass shattered, Grandpa was dozing.**
 
 133. **7.2 · Pick one** (picture: bus-stop)
    We were waiting for the bus when a truck splashed us. Which part is the quick action?  
@@ -601,12 +614,12 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Nova · was · balancing · a · spoon · on · her · nose · when · Otto · **bumped** · her · elbow.
 
 138. **7.2 · Odd one out**
-   Which one is not spelled right?  
-   dozing · flipping · **skiping** · tying
+   Theo was skiing when \_\_\_. Three of these need a fix. Which one is right?  
+   **he crashed into a snowbank** · he crash into a snowbank · he crashing into a snowbank · he were crashing into a snowbank
 
-139. **7.2 · Build it** (picture: spider)
+139. **7.2 · Build it** (picture: toothbrush)
    Build the sentence.  
-   **Finn was brushing his teeth when a spider dropped from the ceiling.**   Extra tile: *dropping*
+   **Finn was brushing his teeth when his brother burst in.**   Extra tile: *bursting*
 
 140. **7.2 · Pick one** · *edit sentence (Week 4)*
    Which one would your teacher write?  
@@ -638,9 +651,9 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 147. **⭐ 7.2 · Build it** (picture: castle)
    Start with When. Build the sentence.  
-   **When the drawbridge creaked open, the knights were polishing their armor.**   Extra tile: *was*
+   **When the drawbridge creaked open, the knights were polishing swords.**   Extra tile: *was*
 
-148. **7.2 · Find and fix** (picture: helicopter)
+148. **7.2 · Find and fix**
    Last Sunday, Otto was ~~fly~~ his drone when a gust of wind blew it into a tree.  
    Fix: **flying** · flew · flies
 
@@ -658,7 +671,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Needs a fix: **The pirates was dancing when the parrot squawked.**, **The robot was ironing socks when its battery die.**
 
 152. **7.2 · Fill the blank** (picture: puzzle-piece)
-   My grandparents \_\_\_ a jigsaw puzzle when Pip ran off with a piece.   **were finishing** · was finishing · finishing
+   My grandparents \_\_\_ a jigsaw puzzle when the cat ran off with a piece.   **were finishing** · was finishing · finishing
 
 153. **7.2 · Tap them all** (picture: bird) · *silly*
    Tap the two words that show the long action.  
@@ -696,9 +709,9 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Tap every word of the past progressive.  
    When · the · zipper · broke, · Theo · **was** · **packing** · his · suitcase, · and · his · sister · **was** · **folding** · towels.
 
-162. **7.2 · Build it** (picture: sunglasses)
+162. **7.2 · Build it**
    Put it in order.  
-   **The lifeguard was polishing her sunglasses when a seagull landed on the chair.**   Extra tile: *landing*
+   **The lifeguard was eating lunch when a seagull swooped down.**   Extra tile: *swooping*
 
 163. **7.2 · Sort it**
    Long action or quick action? Sort the verbs.  
@@ -719,7 +732,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 167. **7.2 · Match pairs**
    Match each subject to the rest of the sentence.  
-   I → **was packing my backpack when the strap ripped.** · The twins → **were flying their kite when it started to rain.** · Pip → **was chasing his tail when the doorbell rang.** · We → **were eating our lunch when a wasp appeared.**
+   I → **was humming to myself when the lights went out.** · The twins → **were teaching themselves to juggle when a ball hit the lamp.** · Pip → **was scratching himself when a flea jumped off.** · We → **were drying ourselves off when a towel blew away.**
 
 168. **7.2 · Tap them all** (picture: bread)
    Tap the verb that interrupted.  
@@ -727,7 +740,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 169. **⭐ 7.2 · Build it** (picture: stadium)
    Start with When. Build the sentence.  
-   **When the scoreboard flashed, the players were catching their breath.**   Extra tile: *was*
+   **When the scoreboard flashed, the players were stretching.**   Extra tile: *was*
 
 170. **7.2 · Fill the blank** (picture: violin) · *silly*
    A grasshopper was \_\_\_ its violin when the music stand toppled over.   **tuning** · tune · tuned
@@ -745,17 +758,17 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Which one would your teacher write?  
    **The toddler was blowing bubbles when one landed on Pip's nose.** · The toddler was blowing bubbles when one was landing on Pip's nose. · The toddler were blowing bubbles when one landed on Pip's nose.
 
-174. **7.2 · Find and fix** (picture: cupcake)
+174. **7.2 · Find and fix**
    My sister was ~~bakeing~~ muffins when the flour bag ripped.  
    Fix: **baking** · baked · bakking
 
 175. **7.2 · Build it** (picture: koala) · *silly*
    Build a sentence with an interruption.  
-   **Blobby was taking a selfie with a koala when the branch cracked.**   Extra tile: *cracking*
+   **Blobby was taking a selfie with a koala when a branch cracked.**   Extra tile: *cracking*
 
 176. **⭐ 7.2 · Right or wrong**
    Is this sentence right?  
-   While Pip sneezed, the baby was sleeping.   Right · **Wrong**
+   While the lamp crashed, Grandpa was dozing.   Right · **Wrong**
 
 177. **⭐ 7.2 · Match pairs**
    Match each verb to its simple past form.  
@@ -774,7 +787,7 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
 
 181. **⭐ 7.2 · Sort it**
    Comma or no comma? Sort the sentences.  
-   Needs a comma: **When the cuckoo clock chirped Grandpa was dozing.**, **When the mailbox flag popped up Pip was napping.**  
+   Needs a comma: **When the cuckoo clock chirped Grandpa was dozing.**, **When the mailbox flag flipped up the cat was snoozing.**  
    No comma: **Milo was whittling a stick when the bell rang.**, **The kids were rehearsing when the curtain fell.**
 
 182. **7.2 · Build it** (picture: t-shirt)
@@ -790,12 +803,12 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    **The cat was typing an email when the mouse squeaked.** · The cat were typing an email when the mouse squeaked. · The cat was type an email when the mouse squeaked.
 
 185. **7.2 · Odd one out**
-   Three of these past forms are spelled right. Which one is not?  
-   slipped · dropped · **sliped** · tripped
+   Three of these are punctuated right. Which one needs a fix?  
+   When the kettle whistled, Grandma was knitting. · Grandma was knitting when the kettle whistled. · **When the kettle whistled Grandma was knitting.** · When the phone buzzed, Grandma was knitting.
 
 186. **⭐ 7.2 · Tap them all** (picture: drum)
    Tap every word of the past progressive.  
-   The · singers · **were** · **warming** · up · and · the · drummer · **was** · **tuning** · his · drums · when · the · stage · lights · flickered.
+   The · singers · **were** · **warming** · up, · and · the · drummer · **was** · **tuning** · his · drums · when · the · stage · lights · flickered.
 
 187. **⭐ 7.2 · Pick one** (picture: bone)
    Flip it: Pip was chewing a bone when the gate slammed shut. Which one is right?  
@@ -813,9 +826,9 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    **While the twins were washing the car, the hose burst.**   Extra tile: *bursting*
 
 191. **7.2 · Sort it**
-   Regular or irregular? Sort the quick actions.  
-   Regular (-ed): **knocked**, **slipped**, **crashed**  
-   Irregular: **broke**, **stung**, **threw**
+   Long action or interruption? Sort the parts.  
+   Long action (was / were + -ing): **Ruby was snorkeling**, **we were sledding**, **the band was playing**  
+   Quick action (simple past): **a turtle bumped her mask**, **a sled tipped over**, **a guitar string broke**
 
 192. **7.2 · Right or wrong** (picture: frog)
    Is this sentence right?  
@@ -837,9 +850,9 @@ kept nothing for it), so all 200 questions are new and all are listed here. Noth
    Three of these can finish "Nova was reading when \_\_\_." Which one cannot?  
    the lamp fell · a moth landed on the page · the lights went out · **the phone ringing**
 
-197. **⭐ 7.2 · Build it** (picture: bicycle) · *mentor sentence (Week 2, flipped)*
-   Flip the mentor sentence. Start with When.  
-   **When a cyclist rang her bell, we were walking in the park.**   Extra tile: *ringing*
+197. **⭐ 7.2 · Pick one** (picture: bicycle) · *mentor sentence (Week 2, flipped)*
+   Flip the mentor sentence. Which one is right?  
+   **When a cyclist rang her bell, we were walking in the park.** · When a cyclist rang her bell we were walking in the park. · When a cyclist was ringing her bell, we were walking in the park.
 
 198. **7.2 · Fill the blank** (picture: stadium) · *silly*
    The fans \_\_\_ when the mascot's head fell off.   **were cheering** · was cheering · cheering
