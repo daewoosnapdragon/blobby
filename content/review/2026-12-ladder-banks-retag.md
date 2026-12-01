@@ -2955,3 +2955,6 @@ In a build_it the app accepts only one tile order. These sentences had two diffe
 - **4.4** #29 · Build it  
   Was: Nova and her friends were at the park. (→ "…the friends were at her park.")  
   Now: **Nova and her friends were at school.**
+- **1.2** #51 · Build it  
+  Was: My cat is a queen. Extra tiles: *my*, *Queen.* (extra *my* → "My cat is my queen.")  
+  Now: **My cat is a queen.** Extra tile: *Queen.* (sentence unchanged; extra tile *my* dropped)

@@ -856,3 +856,6 @@ In a build_it the app accepts only one tile order. These sentences had two diffe
 - **5.5** #13 · ⭐ Build it  
   Was: Grandpa grows the juiciest tomatoes in our town. (→ "…our juiciest tomatoes in the town.")  
   Now: **Grandpa grows the juiciest tomatoes in town.**
+- **5.5** #32 · Build it  
+  Was: Nova has the shortest hair in our class. (→ "…our shortest hair in the class.")  
+  Now: **Nova has the shortest hair in class.**

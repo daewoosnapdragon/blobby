@@ -46,6 +46,9 @@ const vowelStart = (word: string | undefined) => /^[aeiou]/i.test((word ?? '').r
 /** True when putting `det` before `next` (in place of `was`) breaks a/an agreement. */
 function breaksArticle(det: string, was: string, next: string | undefined): boolean {
   if (det !== 'a' && det !== 'an') return false;
+  // "a" / "an" can't go before a plural ("a benches"); guess plurals by a final -s (not -ss / -us: glass, bus).
+  const bare = (next ?? '').toLowerCase().replace(/[^a-z]+$/, '');
+  if (/s$/.test(bare) && !/(ss|us)$/.test(bare)) return true;
   // The original article tells us the next word's sound ("an hour"); otherwise guess from its first letter.
   const vowel = was === 'an' ? true : was === 'a' ? false : vowelStart(next);
   return (det === 'an') !== vowel;
@@ -54,6 +57,7 @@ function breaksArticle(det: string, was: string, next: string | undefined): bool
 /**
  * build_it: two different determiner tiles after the first tile can often trade places and still make a correct
  * sentence ("fixing the fence when a goat…" ↔ "fixing a fence when the goat…"), but the app accepts only one order.
+ * A determiner distractor that can replace a different determiner tile makes a second correct build too.
  * fill_blank: the blank renders with a space on each side, so `after` starting with punctuation (or `before` ending
  * with opening punctuation) shows a stray space.
  */
@@ -73,6 +77,15 @@ export function ladderBankWarnings(bank: LadderBankFile): string[] {
         }
       }
       if (pairs.length) out.push(`${where}: build_it determiners may trade places (${pairs.join(', ')}): ${q.tiles.join(' ')}`);
+      // A determiner distractor can stand in for a different determiner tile ("My cat is my queen." with extra "my"):
+      // a lowercase one anywhere after the first tile, a capitalized one for the first tile.
+      for (const d of q.distractors ?? []) {
+        const low = d.toLowerCase();
+        if (!DETERMINERS.has(low)) continue;
+        const slots = d === low ? dets : DETERMINERS.has(q.tiles[0].toLowerCase()) && d[0] !== low[0] ? [{ t: q.tiles[0], i: 0 }] : [];
+        const hits = slots.filter(({ t, i }) => t.toLowerCase() !== low && !breaksArticle(low, t.toLowerCase(), q.tiles[i + 1])).map(({ t }) => `"${t}"`);
+        if (hits.length) out.push(`${where}: build_it distractor "${d}" can replace ${hits.join(', ')}: ${q.tiles.join(' ')}`);
+      }
     }
     if (q.type === 'fill_blank') {
       // A straight " is closing when its side has an odd number of them ("I won!" ___ Zara. is fine).

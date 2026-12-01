@@ -68,11 +68,21 @@ describe('ladderBankWarnings', () => {
   it('ignores a pair whose swap would break a/an agreement', () => {
     expect(warn([build(['Nova', 'ate', 'an', 'apple', 'and', 'the', 'pear.'])])).toEqual([]);
     expect(warn([build(['Finn', 'saw', 'a', 'cat', 'near', 'an', 'owl.'])])).toEqual([]);
+    expect(warn([build(['Each', 'of', 'the', 'benches', 'has', 'a', 'cushion.'])])).toEqual([]);
   });
   it('does not warn for one determiner, a repeated determiner, or a capitalized first tile', () => {
     expect(warn([build(['Milo', 'kicked', 'the', 'ball.'])])).toEqual([]);
     expect(warn([build(['The', 'dog', 'chased', 'the', 'cat.'])])).toEqual([]);
     expect(warn([build(['Ruby', 'put', 'the', 'cup', 'on', 'the', 'shelf.'])])).toEqual([]);
+  });
+  it('warns for a determiner distractor that can stand in for a different determiner tile', () => {
+    const w = warn([build(['My', 'cat', 'is', 'a', 'queen.'], ['my']), build(['The', 'sun', 'is', 'hot.'], ['A'])]);
+    expect(w).toHaveLength(2);
+    expect(w[0]).toMatch(/3\.1, question 1: .*distractor "my".*"a"/);
+    expect(w[1]).toMatch(/3\.1, question 2: .*distractor "A".*"The"/);
+  });
+  it('ignores a determiner distractor that breaks a/an or matches the only slot', () => {
+    expect(warn([build(['I', 'ate', 'an', 'apple.'], ['a']), build(['An', 'owl', 'sat', 'on', 'a', 'branch.'], ['A']), build(['My', 'kite', 'is', 'red.'], ['my']), build(['I', 'see', 'an', 'owl', 'in', 'the', 'trees.'], ['a'])])).toEqual([]);
   });
   it('warns for a fill_blank whose after starts with punctuation or whose before ends with opening punctuation', () => {
     const w = warn([fill('Theo', '. Then he left.'), fill('Pip said, "', 'home."'), fill('Otto', 'home fast.')]);
