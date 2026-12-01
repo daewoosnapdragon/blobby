@@ -47,6 +47,8 @@ create table if not exists wp_nights (
   completed_at      timestamptz null,
   unique (student_id, week_start, position)
 );
+-- Which of question_ids are the kid's "just for you" picks, so a reload keeps their label.
+alter table wp_nights add column if not exists for_you_ids uuid[] not null default '{}';
 alter table wp_nights enable row level security;
 revoke all on wp_nights from anon, authenticated;
 

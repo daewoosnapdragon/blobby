@@ -445,6 +445,7 @@ export async function resetPracticeStudent(classId: string): Promise<void> {
     await tx`delete from wp_student_skills where student_id = ${s.id}`;
     await tx`delete from wp_track_runs where student_id = ${s.id}`;
     await tx`delete from wp_review_picks where student_id = ${s.id}`;
+    await tx`delete from wp_nights where student_id = ${s.id}`;
     await tx`update wp_students set blob_color = null where id = ${s.id}`;
   });
 }

@@ -10,6 +10,15 @@ export function seoulDate(now: Date): string {
   return fmt.format(now);
 }
 
+const DAY_MS = 86_400_000;
+
+/** The Seoul Monday (YYYY-MM-DD) of the Monday-to-Sunday week holding `now`. */
+export function weekStartOf(now: Date): string {
+  const day = Date.parse(`${seoulDate(now)}T00:00:00Z`);
+  const dow = new Date(day).getUTCDay(); // 0 = Sunday; a calendar date's weekday needs no time zone
+  return new Date(day - ((dow + 6) % 7) * DAY_MS).toISOString().slice(0, 10);
+}
+
 /** A week is open once the Seoul date reaches its opens_on date (ISO strings compare correctly). */
 export function isWeekOpen(opensOn: string, now: Date): boolean {
   return seoulDate(now) >= opensOn;

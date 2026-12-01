@@ -48,5 +48,5 @@ export interface WpPracticeDay { student_id: string; day: string; seconds: numbe
 export interface WpClassTarget { id: string; class_id: string; code: string; set_on: string; set_at: Date }
 export interface WpNight {
   id: string; student_id: string; week_start: string; position: number; target_code: string;
-  question_ids: string[]; bonus_question_id: string | null; opened_at: Date; completed_at: Date | null;
+  question_ids: string[]; for_you_ids: string[]; bonus_question_id: string | null; opened_at: Date; completed_at: Date | null;
 }

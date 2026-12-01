@@ -7,6 +7,7 @@ import { isPracticeBonus, lessonBonusSeed } from '../bonus';
 import { SESSION_COOKIE, verifyStudent } from '../session';
 import { UUID_RE } from '../uuid';
 import { isWeekOpen, seoulDate } from '../dates';
+import { atOrBelow, isCode } from '../ladder';
 import { STAR_VALUES, weekBonusDue } from '../stars';
 import { BLOB_COLOR_KEYS, type BlobColorKey } from '../blobColors';
 import { parseQuestion, type Question } from '../questions/schema';
@@ -80,7 +81,7 @@ export class NotFoundError extends Error {
 type Tx = postgres.TransactionSql;
 
 /** Serializes all progress writes for one student, so concurrent tabs can't race the week bonus. */
-async function lockStudent(tx: Tx, studentId: string): Promise<void> {
+export async function lockStudent(tx: Tx, studentId: string): Promise<void> {
   const rows = await tx`select id from wp_students where id = ${studentId} for update`;
   if (rows.length === 0) throw new NotFoundError('student');
 }
@@ -208,17 +209,29 @@ export async function recordAttempt(
     await lockStudent(tx, studentId);
     if (!UUID_RE.test(input.questionId)) throw new NotFoundError('question');
     // Soft-deleted questions still accept attempts: an in-progress lesson must be able to finish.
-    // A ladder bank question (no lesson, no grade) is answerable when its code is on the kid's review track.
-    const [q] = await tx<{ plan_id: string | null; opens_on: string | null; preview: boolean; bank: boolean }[]>`
-      select w.plan_id, w.opens_on, ${previewOf(tx, studentId)} as preview, (qu.lesson_id is null) as bank
-      from wp_questions qu left join wp_lessons l on l.id = qu.lesson_id left join wp_weeks w on w.id = l.week_id
-      where qu.id = ${input.questionId}
-        and (w.plan_id in (${assignedTo(tx, studentId)})
+    // A ladder bank question (no lesson, no grade) is answerable when it is in one of the kid's nights, its code is
+    // on the kid's review track, or its code is at or below the class's current target (Practice again draws
+    // bank questions that are in no night).
+    const [q] = await tx<{
+      plan_id: string | null; opens_on: string | null; preview: boolean; bank: boolean;
+      allowed: boolean; ladder: boolean; code: string | null; target: string | null;
+    }[]>`
+      select w.plan_id, w.opens_on, ${previewOf(tx, studentId)} as preview, (qu.lesson_id is null) as bank,
+        coalesce(w.plan_id in (${assignedTo(tx, studentId)})
           or qu.bank_grade = (select c.grade from wp_students s join wp_classes c on c.id = s.class_id where s.id = ${studentId})
           or (qu.lesson_id is null and qu.bank_grade is null
-            and exists (select 1 from wp_student_skills ss where ss.student_id = ${studentId} and ss.skill = qu.code)))`;
+            and (exists (select 1 from wp_student_skills ss where ss.student_id = ${studentId} and ss.skill = qu.code)
+              or exists (select 1 from wp_nights n where n.student_id = ${studentId} and qu.id = any(n.question_ids)))),
+          false) as allowed,
+        (qu.lesson_id is null and qu.bank_grade is null) as ladder, qu.code,
+        (select t.code from wp_class_targets t
+          where t.class_id = (select class_id from wp_students where id = ${studentId})
+          order by t.set_at desc, t.id limit 1) as target
+      from wp_questions qu left join wp_lessons l on l.id = qu.lesson_id left join wp_weeks w on w.id = l.week_id
+      where qu.id = ${input.questionId}`;
+    const underTarget = !!q && q.ladder && isCode(q.code) && isCode(q.target) && atOrBelow(q.code, q.target);
     // Bank questions belong to a grade or a code, not a week: no week to be open.
-    if (!q || (!q.bank && !weekIsOpen(q.opens_on, now, q.preview))) throw new NotFoundError('question');
+    if (!q || !(q.allowed || underTarget) || (!q.bank && !weekIsOpen(q.opens_on, now, q.preview))) throw new NotFoundError('question');
     const runId = input.runId && UUID_RE.test(input.runId) ? input.runId : null;
 
     // Answering anything counts as practicing today (a stamp), even a retry; never touches seconds already counted.
@@ -400,6 +413,22 @@ export async function starEventsFor(studentIds: string[]): Promise<{ studentId: 
            or a.class_id = (select class_id from wp_students where id = e.student_id))`;
 }
 
+/**
+ * Each kid's stars in one Seoul week (Monday `weekStart` to Sunday): every star event, whatever its plan, by the
+ * Seoul date it was earned. Kids with none map to 0.
+ */
+export async function weekStarsFor(studentIds: string[], weekStart: string): Promise<Map<string, number>> {
+  const out = new Map<string, number>(studentIds.map((id) => [id, 0]));
+  if (studentIds.length === 0) return out;
+  const rows = await sql<{ studentId: string; stars: number }[]>`
+    select student_id as "studentId", coalesce(sum(amount), 0)::int as stars from wp_star_events
+    where student_id = any(${studentIds}::uuid[])
+      and (created_at at time zone 'Asia/Seoul')::date between ${weekStart}::date and ${weekStart}::date + 6
+    group by student_id`;
+  for (const r of rows) out.set(r.studentId, r.stars);
+  return out;
+}
+
 /** Stars from the kid's assigned plan(s): the number on the home pill and the treasure chest. */
 export async function totalStarsFor(studentId: string): Promise<number> {
   return (await starEventsFor([studentId])).reduce((n, e) => n + e.amount, 0);
@@ -438,7 +467,7 @@ export interface LessonData {
   questions: LessonQuestion[];
 }
 
-function audioMap(raw: unknown): Record<string, string> {
+export function audioMap(raw: unknown): Record<string, string> {
   const out: Record<string, string> = {};
   if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
     for (const [k, v] of Object.entries(raw)) if (typeof v === 'string' && v) out[k] = v;
