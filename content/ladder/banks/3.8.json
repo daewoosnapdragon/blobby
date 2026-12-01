@@ -5,14 +5,16 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "She",
+        "My",
+        "sister",
+        "Zara",
         "don't",
         "come",
         "to",
         "the",
         "park."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fixes": [
         "doesn't",
         "not",
@@ -38,6 +40,7 @@
         "My",
         "little",
         "brother",
+        "Milo",
         "don't",
         "like",
         "ghost",
@@ -46,7 +49,7 @@
         "I",
         "do."
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fixes": [
         "doesn't",
         "isn't",
@@ -73,7 +76,8 @@
       "after": "like spicy food.",
       "choices": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "not"
       ],
       "answer": 0,
       "picture": "hot-pepper"
@@ -138,7 +142,8 @@
       "after": "like rainy days.",
       "choices": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "isn't"
       ],
       "answer": 1,
       "picture": "umbrella-with-rain-drops"
@@ -400,7 +405,8 @@
       "after": "want to climb the steep hill.",
       "choices": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
       "answer": 0
     },
@@ -667,10 +673,11 @@
       "before": "The puppy",
       "after": "want to go to bed.",
       "choices": [
+        "isn't",
         "don't",
         "doesn't"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "type": "build_it",
@@ -867,7 +874,8 @@
       "after": "hunt during the day.",
       "choices": [
         "doesn't",
-        "don't"
+        "don't",
+        "aren't"
       ],
       "answer": 1
     },

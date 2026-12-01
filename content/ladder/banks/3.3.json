@@ -95,7 +95,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that needs a capital letter.",
+      "prompt": "Tap every word that is missing its capital letter.",
       "words": [
         "my",
         "dog",
@@ -389,7 +389,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that needs a capital letter.",
+      "prompt": "Tap every word that is missing its capital letter.",
       "words": [
         "on",
         "Sunday,",
@@ -427,7 +427,7 @@
           "group": 1
         },
         {
-          "text": "seoul",
+          "text": "jeju",
           "group": 0
         },
         {
@@ -500,7 +500,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that needs a capital letter.",
+      "prompt": "Tap every word that is missing its capital letter.",
       "words": [
         "On",
         "saturday,",
@@ -572,7 +572,7 @@
       ],
       "wrongIndex": 6,
       "fixes": [
-        "beaches",
+        "Beaches",
         "beach",
         "Beachs"
       ],
@@ -584,9 +584,9 @@
       "stretch": false,
       "prompt": "Which one is written the right way?",
       "choices": [
-        "My cousin zara is from canada.",
-        "My Cousin Zara is from Canada.",
-        "My cousin Zara is from Canada."
+        "My cousin zara is from spain.",
+        "My Cousin Zara is from Spain.",
+        "My cousin Zara is from Spain."
       ],
       "answer": 2
     },
@@ -609,8 +609,7 @@
       "distractors": [
         "friday,",
         "seoul."
-      ],
-      "picture": "classical-building"
+      ]
     },
     {
       "type": "fill_blank",
@@ -673,7 +672,7 @@
       "stretch": false,
       "prompt": "Which one does not need a capital letter?",
       "words": [
-        "seoul",
+        "gwangju",
         "friday",
         "teacher",
         "theo"
@@ -740,7 +739,7 @@
     {
       "type": "tap_all",
       "stretch": true,
-      "prompt": "Tap every word that needs a capital letter.",
+      "prompt": "Tap every word that is missing its capital letter.",
       "words": [
         "In",
         "july,",
@@ -751,7 +750,7 @@
         "can",
         "come",
         "to",
-        "seoul."
+        "korea."
       ],
       "answers": [
         1,
@@ -904,7 +903,7 @@
         "the",
         "streets",
         "of",
-        "Seoul",
+        "Incheon",
         "sparkle",
         "with",
         "tiny",
@@ -931,10 +930,10 @@
       "stretch": true,
       "prompt": "Which sentence has the capital letters in the right places?",
       "choices": [
-        "On friday, Blobby can ride a dragon over Seoul.",
-        "On Friday, Blobby can ride a Dragon over Seoul.",
-        "On Friday, Blobby can ride a dragon over Seoul.",
-        "On Friday, blobby can ride a dragon over seoul."
+        "On friday, Blobby can ride a dragon over Paris.",
+        "On Friday, Blobby can ride a Dragon over Paris.",
+        "On Friday, Blobby can ride a dragon over Paris.",
+        "On Friday, blobby can ride a dragon over paris."
       ],
       "answer": 2,
       "picture": "dragon"
@@ -952,10 +951,10 @@
         "small",
         "town",
         "in",
-        "Canada."
+        "Australia."
       ],
       "distractors": [
-        "canada.",
+        "australia.",
         "Teacher"
       ],
       "picture": "teacher"

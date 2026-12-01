@@ -335,7 +335,7 @@
           "group": 0
         },
         {
-          "text": "a few polar bears",
+          "text": "a few whales",
           "group": 1
         }
       ],
@@ -413,7 +413,7 @@
         },
         {
           "left": "Is there",
-          "right": "a cookie in my bag?"
+          "right": "any milk in the cup?"
         },
         {
           "left": "Are there",
@@ -519,7 +519,7 @@
       "type": "fill_blank",
       "stretch": true,
       "before": "In the deep, dark ocean, there",
-      "after": "hundreds of glowing creatures.",
+      "after": "many strange, glowing creatures.",
       "choices": [
         "is",
         "are",
@@ -637,7 +637,7 @@
         "shelf,",
         "there",
         "is",
-        "dozens",
+        "piles",
         "of",
         "dusty",
         "old",
@@ -692,15 +692,18 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "There",
+        "Every",
+        "morning,",
+        "there",
         "is",
-        "four",
-        "apples",
-        "in",
-        "the",
-        "bowl."
+        "lots",
+        "of",
+        "cars",
+        "on",
+        "our",
+        "street."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fixes": [
         "are",
         "am",
@@ -713,9 +716,9 @@
       "stretch": true,
       "prompt": "Which sentence is right?",
       "choices": [
-        "There is a lot of bubbles in my bath.",
-        "There are a lot of bubbles in my bath.",
-        "There have a lot of bubbles in my bath."
+        "There is dozens of bubbles in my bath.",
+        "There are dozens of bubbles in my bath.",
+        "There have dozens of bubbles in my bath."
       ],
       "answer": 1,
       "picture": "bubbles"
@@ -759,7 +762,7 @@
       "prompt": "Which one goes with \"there is\"? The others go with \"there are\".",
       "words": [
         "several shiny coins",
-        "dozens of pearls",
+        "ten silver spoons",
         "a heavy treasure chest",
         "a few gold rings"
       ],
@@ -817,17 +820,17 @@
       "tiles": [
         "There",
         "are",
-        "countless",
-        "trees",
+        "seven",
+        "swings",
         "in",
         "the",
-        "park."
+        "playground."
       ],
       "distractors": [
         "is",
-        "tree"
+        "swing"
       ],
-      "picture": "national-park"
+      "picture": "playground-slide"
     },
     {
       "type": "fill_blank",
@@ -938,7 +941,7 @@
           "group": 0
         },
         {
-          "text": "dozens of wiggly worms",
+          "text": "two wiggly worms",
           "group": 1
         },
         {
@@ -1017,15 +1020,16 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "There",
+        "On",
+        "my",
+        "birthday",
+        "cake,",
+        "there",
         "is",
         "six",
-        "candles",
-        "on",
-        "the",
-        "cake."
+        "candles."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 5,
       "fixes": [
         "are",
         "am",

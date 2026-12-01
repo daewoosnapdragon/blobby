@@ -27,7 +27,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Look closely. Which one is written correctly?",
       "choices": [
         "Three kids are sitting.",
@@ -98,7 +98,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "The",
         "dog",
@@ -335,7 +335,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "A robot wrote these. Which one is right?",
       "choices": [
         "Three kids are siting on the rug.",
@@ -433,7 +433,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Which ones are right? Sort them.",
       "groups": [
         "Right",
@@ -543,7 +543,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "My",
         "mom",
@@ -611,7 +611,7 @@
     },
     {
       "type": "odd_one_out",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Three of these go with \"are playing\". Which one does not?",
       "words": [
         "Grandma and Grandpa",
@@ -692,7 +692,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "The",
         "baby",
@@ -746,7 +746,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Which ones are right? Sort them.",
       "groups": [
         "right",
@@ -787,7 +787,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "A robot wrote these. Which one is right?",
       "choices": [
         "The boys are playing soccer in the rain.",
@@ -799,7 +799,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "Be quiet! The baby",
       "after": "in the next room.",
       "choices": [
@@ -811,7 +811,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "Look! Pip and a crab",
       "after": "a sandcastle on the beach.",
       "choices": [
@@ -823,7 +823,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "Ruby",
         "is",

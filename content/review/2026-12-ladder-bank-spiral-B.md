@@ -2,7 +2,8 @@
 
 Kyla, this tops up four Stage 3 spiral banks to 60 questions each. They are written for Snapdragon G1 (read aloud),
 with the ⭐ stretch questions pitched for G2 review. Questions already in a bank from the re-tag (batch 1) stay as they
-are; the new ones are added after them and are the only ones listed here. Nothing here is in the app yet.
+are, except the few changed after review (listed under each code). The new ones are added after them and are listed
+here in full. Nothing here is in the app yet.
 
 **How to read it:**
 - Correct answers are in **bold**. ⭐ marks a stretch question.
@@ -21,11 +22,12 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 - Answers test capitals on special names (people, places, days, months, languages, holidays, streets, planets) and the words *common noun* / *proper noun*. The sentence's first word is always already right, so only the 3.3 skill is tested.
 - No he / she + verb-s, no past tense, no 's. Sentences use is / are, has, can + verb, and I / we / they + verb.
 - Pip is not given a pet type here (the re-tag already has *my dog pip*); the silly frog is named Blobby.
+- Place names are spread out: Seoul and Canada appear at most twice each in the new questions.
 - Mentor sentences used: 2. Silly sentences: 4.
 
 28. **3.3 · Sort it**
    Does it need a capital letter? Sort them.  
-   Capital letter: **ruby**, **seoul**, **friday**  
+   Capital letter: **ruby**, **jeju**, **friday**  
    No capital letter: **river**, **teacher**, **puppy**
 
 29. **3.3 · Find and fix**
@@ -38,7 +40,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Proper noun (a special name): **Korea**, **Saturday**, **Pacific Ocean**
 
 31. **3.3 · Tap them all**
-   Tap every word that needs a capital letter.  
+   Tap every word that is missing its capital letter.  
    On · **saturday,** · we · visit · **theo** · in · **daegu.**
 
 32. **⭐ 3.3 · Tap them all**
@@ -51,13 +53,13 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 
 34. **⭐ 3.3 · Find and fix** (picture: beach-with-umbrella)
    Ruby and Zara swim at the ~~Beach~~ near Busan on Sunday.  
-   Fix: beaches · **beach** · Beachs
+   Fix: Beaches · **beach** · Beachs
 
 35. **3.3 · Pick one**
    Which one is written the right way?  
-   My cousin zara is from canada. · My Cousin Zara is from Canada. · **My cousin Zara is from Canada.**
+   My cousin zara is from spain. · My Cousin Zara is from Spain. · **My cousin Zara is from Spain.**
 
-36. **⭐ 3.3 · Build it** (picture: classical-building)
+36. **⭐ 3.3 · Build it**
    Build it!  
    **On Friday, our class can visit a palace in Seoul.**   Extra tiles: *friday,*, *seoul.*
 
@@ -77,7 +79,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 
 41. **3.3 · Odd one out**
    Which one does not need a capital letter?  
-   seoul · friday · **teacher** · theo
+   gwangju · friday · **teacher** · theo
 
 42. **⭐ 3.3 · Find and fix** (picture: farmer) · *mentor sentence*
    We visit ~~farmer~~ Kim in Daegu on Sunday.  
@@ -92,8 +94,8 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Otto and I go to Sunny School.   **Right** · Wrong
 
 45. **⭐ 3.3 · Tap them all** (picture: airplane)
-   Tap every word that needs a capital letter.  
-   In · **july,** · my · cousins · from · **canada** · can · come · to · **seoul.**
+   Tap every word that is missing its capital letter.  
+   In · **july,** · my · cousins · from · **canada** · can · come · to · **korea.**
 
 46. **3.3 · Build it**
    Tap the tiles in order.  
@@ -124,7 +126,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    My · friend · **Otto** · and · I · live · in · **Seoul.**
 
 53. **⭐ 3.3 · Find and fix** (picture: sparkles)
-   In ~~december,~~ the streets of Seoul sparkle with tiny lights.  
+   In ~~december,~~ the streets of Incheon sparkle with tiny lights.  
    Fix: Decembers, · **December,** · december
 
 54. **⭐ 3.3 · Right or wrong**
@@ -133,11 +135,11 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 
 55. **⭐ 3.3 · Pick one** (picture: dragon) · *silly*
    Which sentence has the capital letters in the right places?  
-   On friday, Blobby can ride a dragon over Seoul. · On Friday, Blobby can ride a Dragon over Seoul. · **On Friday, Blobby can ride a dragon over Seoul.** · On Friday, blobby can ride a dragon over seoul.
+   On friday, Blobby can ride a dragon over Paris. · On Friday, Blobby can ride a Dragon over Paris. · **On Friday, Blobby can ride a dragon over Paris.** · On Friday, blobby can ride a dragon over paris.
 
 56. **⭐ 3.3 · Build it** (picture: teacher)
    Put it in order.  
-   **Our teacher is from a small town in Canada.**   Extra tiles: *canada.*, *Teacher*
+   **Our teacher is from a small town in Australia.**   Extra tiles: *australia.*, *Teacher*
 
 57. **⭐ 3.3 · Odd one out**
    Which one is a special name? It needs a capital letter.  
@@ -155,14 +157,27 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 60. **3.3 · Fill the blank** (picture: bus) · *mentor sentence*
    Ruby and Finn go to \_\_\_ with the bus driver.   sunny school · **Sunny School** · Sunny school
 
+### 3.3: re-tag questions changed after review
+
+New prompt: *Tap every word that is missing its capital letter.* (the old prompt also matched a first word that was already capitalized).
+
+6. **3.3 · Tap them all** (picture: dog)
+   Tap every word that is missing its capital letter.  
+   **my** · dog · **pip** · is · big.
+
+27. **3.3 · Tap them all**
+   Tap every word that is missing its capital letter.  
+   **on** · Sunday, · **zara** · and · I · baked · bread. · **it** · smelled · so · good.
+
 ---
 
 ## 3.4 · I can use is / are + -ing for now.
 
-**60 questions in the bank, 5 ⭐ stretch.** 56 came from the re-tag (1 stretch); the 4 new ones are below
+**60 questions in the bank, 17 ⭐ stretch.** 56 came from the re-tag (13 stretch); the 4 new ones are below
 (questions 57–60, 4 stretch).
 
-- Only 4 new questions were needed (the re-tag gave 56), so all 4 are ⭐. The bank still ends at 5 ⭐ of 60 (8%), well under ⅓, because the re-tag questions are almost all non-stretch and the bank is append-only.
+- Only 4 new questions were needed (the re-tag gave 56), so all 4 are ⭐.
+- After review, 12 existing re-tag questions that are genuinely harder (spelling traps like *sitting / running / writing*, a missing *is*, 6-item sorts, longer sentences) are now marked ⭐ too; their content is unchanged. They are listed after the new questions.
 - Plurals in right answers are plain -s (dogs, otters, penguins).
 - Mentor sentences used: 0. Silly sentences: 0.
 
@@ -183,6 +198,58 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Match the two parts of each sentence.  
    The careful baker → **is decorating a birthday cake.** · The brave firefighters → **are climbing a tall ladder.** · I → **am packing my suitcase for Jeju.**
 
+### 3.4: re-tag questions changed after review
+
+Content unchanged; now marked ⭐.
+
+3. **⭐ 3.4 · Pick one** (picture: chair)
+   Look closely. Which one is written correctly?  
+   **Three kids are sitting.** · Three kids siting. · Three Kids are sitting. · Three kids is sitting.
+
+8. **⭐ 3.4 · Find and fix** (picture: dog)
+   The dog is ~~run~~ in the yard.  
+   Fix: runing · **running** · runs
+
+23. **⭐ 3.4 · Pick one**
+   A robot wrote these. Which one is right?  
+   Three kids are siting on the rug. · **Three kids are sitting on the rug.** · Three kids is sitting on the rug.
+
+30. **⭐ 3.4 · Sort it**
+   Which ones are right? Sort them.  
+   Right: **She is singing.**, **They are clapping.**, **The dog is barking.**  
+   Not right: **He is swim.**, **We sleeping.**, **Two boys is running.**
+
+37. **⭐ 3.4 · Find and fix** (picture: cooking)
+   My mom ~~cooking~~ dinner.  
+   Fix: are cooking · **is cooking** · be cooking
+
+41. **⭐ 3.4 · Odd one out**
+   Three of these go with "are playing". Which one does not?  
+   Grandma and Grandpa · **Pip** · the puppies · you
+
+48. **⭐ 3.4 · Find and fix**
+   The baby ~~sleeping~~ on the bed.  
+   Fix: **is sleeping** · are sleeping · sleep
+
+51. **⭐ 3.4 · Sort it**
+   Which ones are right? Sort them.  
+   right: **She is singing.**, **They are dancing.**, **The dogs are barking.**  
+   not right: **We is laughing.**, **Nova running.**, **I are waiting.**
+
+53. **⭐ 3.4 · Pick one**
+   A robot wrote these. Which one is right?  
+   **The boys are playing soccer in the rain.** · The boys is playing soccer in the rain. · The boys playing soccer in the rain. · The boys are play soccer in the rain.
+
+54. **⭐ 3.4 · Fill the blank**
+   Be quiet! The baby \_\_\_ in the next room.   sleeping · **is sleeping** · are sleeping
+
+55. **⭐ 3.4 · Fill the blank**
+   Look! Pip and a crab \_\_\_ a sandcastle on the beach.   **are building** · is building · building
+
+56. **⭐ 3.4 · Find and fix**
+   Ruby is ~~write~~ a letter to her grandma.  
+   Fix: **writing** · writes · wrote
+
 ---
 
 ## 3.5 · I can use there is / there are.
@@ -191,9 +258,9 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 (questions 16–60, 22 stretch).
 
 - Plurals are plain -s only (no -es, -ies or irregular plurals in answers). No *there is* + a list of two things ("There is a cat and two dogs" is fine English, so it is avoided).
-- Find and fix anchors: a number word, *a / one*, or *several / dozens / hundreds* means only *is / are* can be the word to change. Two items fix the Korean-L1 *In my room have …* error (fix: *there is*).
+- Find and fix anchors: a number word, *a / one*, or *several / lots / piles / hundreds* means only *is / are* can be the word to change. Two items fix the Korean-L1 *In my room have …* error (fix: *there is*).
 - Two stretch items use *Is there …? / Are there …?* (question mark from 2.8).
-- Mentor sentences used: 3. Silly sentences: 7.
+- Mentor sentences used: 2. Silly sentences: 7.
 
 16. **3.5 · Build it** (picture: bathtub) · *silly*
    Put it in order.  
@@ -209,7 +276,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 19. **⭐ 3.5 · Sort it** (picture: snowflake)
    There is or there are? Sort them.  
    There is …: **a lonely penguin**, **an enormous iceberg**, **one tiny igloo**  
-   There are …: **several hungry seals**, **countless snowflakes**, **a few polar bears**
+   There are …: **several hungry seals**, **countless snowflakes**, **a few whales**
 
 20. **3.5 · Fill the blank**
    There \_\_\_ five ducks in the pond.   is · **are** · has
@@ -224,7 +291,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 
 23. **⭐ 3.5 · Match pairs**
    Match the two parts.  
-   There is → **a cookie on the plate.** · There are → **ten cookies in the jar.** · Is there → **a cookie in my bag?** · Are there → **any cookies in the oven?**
+   There is → **a cookie on the plate.** · There are → **ten cookies in the jar.** · Is there → **any milk in the cup?** · Are there → **any cookies in the oven?**
 
 24. **3.5 · Odd one out**
    Three of these go with "there is". Which one does not?  
@@ -253,7 +320,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    **There is one pencil in my bag.**   Extra tile: *are*
 
 31. **⭐ 3.5 · Fill the blank**
-   In the deep, dark ocean, there \_\_\_ hundreds of glowing creatures.   is · **are** · am
+   In the deep, dark ocean, there \_\_\_ many strange, glowing creatures.   is · **are** · am
 
 32. **⭐ 3.5 · Build it** (picture: artist-palette)
    Put the words in order.  
@@ -277,7 +344,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    There are: **ten carrots**, **two onions**, **some beans**
 
 37. **⭐ 3.5 · Find and fix** (picture: books)
-   On the top shelf, there ~~is~~ dozens of dusty old books.  
+   On the top shelf, there ~~is~~ piles of dusty old books.  
    Fix: be · am · **are**
 
 38. **⭐ 3.5 · Sort it** (picture: astronaut)
@@ -286,12 +353,12 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Not right: **There is three moons around the planet.**, **There are a comet in the sky.**, **In space have many stars.**
 
 39. **3.5 · Find and fix**
-   There ~~is~~ four apples in the bowl.  
+   Every morning, there ~~is~~ lots of cars on our street.  
    Fix: **are** · am · be
 
 40. **⭐ 3.5 · Pick one** (picture: bubbles)
    Which sentence is right?  
-   There is a lot of bubbles in my bath. · **There are a lot of bubbles in my bath.** · There have a lot of bubbles in my bath.
+   There is dozens of bubbles in my bath. · **There are dozens of bubbles in my bath.** · There have dozens of bubbles in my bath.
 
 41. **3.5 · Find and fix**
    There ~~are~~ one red ball under the bed.  
@@ -303,7 +370,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 
 43. **⭐ 3.5 · Odd one out**
    Which one goes with "there is"? The others go with "there are".  
-   several shiny coins · dozens of pearls · **a heavy treasure chest** · a few gold rings
+   several shiny coins · ten silver spoons · **a heavy treasure chest** · a few gold rings
 
 44. **⭐ 3.5 · Right or wrong**
    Is this sentence right?  
@@ -317,9 +384,9 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Which one matches the picture?  
    There is a sock. · **There are two socks.** · There is two socks.
 
-47. **3.5 · Build it** (picture: national-park) · *mentor sentence*
+47. **3.5 · Build it** (picture: playground-slide)
    Put the words in order.  
-   **There are countless trees in the park.**   Extra tiles: *is*, *tree*
+   **There are seven swings in the playground.**   Extra tiles: *is*, *swing*
 
 48. **3.5 · Fill the blank** (picture: crocodile) · *silly*
    Look out! There \_\_\_ a hungry crocodile in the swimming pool!   **is** · are · have
@@ -343,7 +410,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 53. **⭐ 3.5 · Sort it** (picture: cloud-with-rain)
    Count first! Then sort: there is or there are?  
    There is: **a bright red umbrella**, **a deep, muddy puddle**, **one soggy sandwich**  
-   There are: **hundreds of raindrops**, **dozens of wiggly worms**
+   There are: **hundreds of raindrops**, **two wiggly worms**
 
 54. **⭐ 3.5 · Find and fix**
    Inside the spooky cave, there ~~is~~ hundreds of sleeping bats.  
@@ -361,7 +428,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    There are a few clouds in the sky. · There is a kite in the tree. · There are many birds on the roof. · **There is several ants on my toast.**
 
 58. **3.5 · Find and fix** (picture: birthday-cake)
-   There ~~is~~ six candles on the cake.  
+   On my birthday cake, there ~~is~~ six candles.  
    Fix: **are** · am · be
 
 59. **3.5 · Picture first** (picture: nest-with-eggs)
@@ -381,10 +448,11 @@ are; the new ones are added after them and are the only ones listed here. Nothin
 - Base verb after don't / doesn't everywhere. No he / she + verb-s anywhere in a right answer (the -s rule is 5.2); positive sentences use I / we / they or *has*.
 - Find and fix: when don't / doesn't is the wrong word, the subject can't simply be swapped to make the sentence right (*My big brother Theo*, *Nova and her cousins*, *Both of my sisters*, weather *it*). doesn't + verb-s is tested with Fill the blank, Pick one, Sort it and Tap them all, not Find and fix (changing *doesn't* to *never* would also fix it).
 - No didn't / can't / won't as wrong choices (they would be right English).
+- After review, two re-tag Find and fix questions (1 and 3) got a name added to the subject so only *don't* can be fixed. They are listed after the new questions.
 - Mentor sentences used: 3. Silly sentences: 7.
 
 5. **3.8 · Fill the blank** (picture: hot-pepper)
-   I \_\_\_ like spicy food.   **don't** · doesn't
+   I \_\_\_ like spicy food.   **don't** · doesn't · not
 
 6. **⭐ 3.8 · Sort it**
    Don't or doesn't? Sort them.  
@@ -396,7 +464,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Fix: not · **don't** · doesn't
 
 8. **3.8 · Fill the blank** (picture: umbrella-with-rain-drops)
-   Milo \_\_\_ like rainy days.   don't · **doesn't**
+   Milo \_\_\_ like rainy days.   don't · **doesn't** · isn't
 
 9. **⭐ 3.8 · Find and fix**
    My big brother Theo ~~don't~~ eat breakfast on busy mornings.  
@@ -457,7 +525,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    The baby don't like loud noises.   Right · **Wrong**
 
 24. **3.8 · Fill the blank**
-   The three lazy goats on the farm \_\_\_ want to climb the steep hill.   **don't** · doesn't
+   The three lazy goats on the farm \_\_\_ want to climb the steep hill.   **don't** · doesn't · aren't
 
 25. **3.8 · Sort it**
    Which ones are right? Sort them.  
@@ -519,7 +587,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Fix: aren't · **don't** · isn't
 
 40. **3.8 · Fill the blank**
-   The puppy \_\_\_ want to go to bed.   don't · **doesn't**
+   The puppy \_\_\_ want to go to bed.   isn't · don't · **doesn't**
 
 41. **⭐ 3.8 · Build it** (picture: troll) · *silly*
    Put the words in order.  
@@ -562,7 +630,7 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Fix: isn't · **don't** · not
 
 51. **3.8 · Fill the blank**
-   Most owls \_\_\_ hunt during the day.   doesn't · **don't**
+   Most owls \_\_\_ hunt during the day.   doesn't · **don't** · aren't
 
 52. **3.8 · Pick one** (picture: tennis)
    Which one is right?  
@@ -599,3 +667,15 @@ are; the new ones are added after them and are the only ones listed here. Nothin
    Sort them: don't or doesn't?  
    don't: **three purple aliens**, **the dancing dinosaurs**, **you**  
    doesn't: **Blobby**, **my robot**, **a sleepy dragon**
+
+### 3.8: re-tag questions changed after review
+
+A name was added to the subject (*She* → *My sister Zara*; *My little brother* → *My little brother Milo*), so only *don't* can be fixed.
+
+1. **3.8 · Find and fix**
+   My sister Zara ~~don't~~ come to the park.  
+   Fix: **doesn't** · not · do
+
+3. **3.8 · Find and fix**
+   My little brother Milo ~~don't~~ like ghost stories, but I do.  
+   Fix: **doesn't** · isn't · aren't
