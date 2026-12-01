@@ -41,6 +41,13 @@ so questions should feel that way. No other teacher or class uses the app.
    - comprehension and background knowledge
    - one grammar-in-context question
    - read-aloud for G1–G2
+9. **One word-part question a night** (un-, mis-, anti-, port, …), from the Sheet's word part for each code
+   (Kyla, Dec 1: keep word parts).
+10. **Weekly stars.** Stars count Monday to Sunday. Each week Kyla adds them to Pokémon Classroom, and the
+    weekly count goes back to 0. Kids can also see their **total stars earned** ever, and a **class
+    leaderboard** for the week. Stars are never wiped (Kyla, Dec 1).
+11. **Winter break keeps each class on its last target** and leans on review of earlier codes (Kyla, Dec 1:
+    option a).
 
 ## Non-goals
 
@@ -64,6 +71,7 @@ so questions should feel that way. No other teacher or class uses the app.
   - Vocabulary should be rich, with stretch questions in every night.
 - **Kids are tested on a target the class hasn't reached.** Stretch can use the stage's "now expected" skills,
   never a later target. Example: G2 at 4.1 does not get irregular past (4.3) as a right answer.
+- **The leaderboard shames anyone.** It names only the top of the board, never a bottom rank (§10).
 - **Kids are punished:**
   - wrong answers never take stars away
   - unfinished nights simply lapse at the end of the week
@@ -174,6 +182,7 @@ How a night's questions come to exist:
   | Spiral | 4 | the stage's "Keep recycling" codes, this week's "Spiral back in" code, and any earlier class targets |
   | Just for you | 5 | the kid's personal track (§5) |
   | Passage | 1 passage, about 4 questions | the passage bank for the current or a recent code (§7) |
+  | Word part | 1 | the word part of the current code, or a recent code's (§8) |
 
   - Class slots are mixed across the night, not in blocks. Just-for-you questions keep their small label.
   - The passage comes about two-thirds of the way through, not last, so a tired kid still meets fresh questions
@@ -194,7 +203,12 @@ How a night's questions come to exist:
   - unique (`student_id`, `week_start`, `position`)
 - **Stars:** 10 per night finished (first time only), a 10-star week bonus when all 5 are done, and the existing
   bonus question (+2) chosen from the night's class questions. These use the same idempotent star events, with
-  `ref_id` = the night id or week key. Redoing a night pays nothing.
+  `ref_id` = the night id or week key. Redoing a night pays nothing. Free-practice stars keep working as today.
+  How stars are counted and shown is in §10.
+- **Winter break (Kyla: option a):** class targets freeze on the last target before break. The night's numbers
+  shift for break (tunable): current target **5**, recent **8**, spiral **7**. Recent and spiral then draw on all
+  the codes the class has done plus the stage's "now expected" and "Keep recycling" codes. Break needs no change
+  from Kyla: a `wp_breaks` row (or a constant) with the break's start and end dates switches the weights.
 - **Practice student:** "Try it as a student" plays real nights for the class's practice student, so Kyla sees
   exactly what kids get. **Reset practice student** also clears its nights.
 
@@ -322,7 +336,8 @@ How a night's questions come to exist:
   | Bank | Size |
   |---|---|
   | Current-target codes | about 200 questions (50 a week for up to 4 weeks) and 20 passages |
-  | Recent and spiral codes (earlier stages) | about 40 questions each |
+  | Recent and spiral codes (earlier stages) | about 60 questions each, enough for 5 weeks of break-weighted nights |
+  | Word parts | about 25 questions per word part |
 
 - **Reusing reviewed questions:** today's test-week and review-bank questions (about 730) are re-tagged with a
   ladder code **only where a question clearly practices one code**, and the rest are dropped. They mostly
@@ -331,11 +346,25 @@ How a night's questions come to exist:
 - **Order of writing:**
   1. The four starting codes (3.1, 4.1, 6.1, 7.1), and the earlier codes their recent and spiral slots draw on.
   2. Each class's next code (3.2, 4.2, 6.2, 7.2) a week ahead of when it's likely needed.
-  3. Passages.
+  3. Passages and word parts.
 
   After that, stay at least one code ahead of each class.
 - **Review files:** one per batch, in the style of `content/review/`, so Kyla can read new sentences in one
   place.
+
+### 8b. Word parts
+
+- **Where they come from:** the Sheet's Word parts tab and each code's "Word part" column (un- for 3.1,
+  re- for 3.2, mis- for 4.1, anti- for 6.1, port / aqua / manu for 7.1, …).
+- **Banks:** one bank per word part (`content/ladder/word-parts/<part>.json`), about 25 questions each. Questions
+  use the existing types, for example "*Untidy* means ___" (pick one), match word to meaning, sort words by part,
+  odd one out.
+- **In a night:** one question, from the current code's word part (or parts); in a week, about one night in
+  three draws from a recent code's part instead. Word-part questions join the comeback round but feed no ladder
+  track. They are tagged with their word part, not a code, so the importer accepts word-part keys from the
+  Word parts tab.
+- **Pitch:** the same advanced level as the grammar banks, with the words chosen for the grade of the class that
+  is on the code.
 
 ### 9. Phasing
 
@@ -343,18 +372,42 @@ How a night's questions come to exist:
 |---|---|---|
 | 1 | Codes (§1), class targets and Mondays (§2), weekly nights (§3), comeback round (§4), tracks in codes and pretest mapping (§5); banks for the starting codes and their recent and spiral codes | The test weeks (about Dec 10) |
 | 2 | Friday Write checklist (§6), error → code map | The first Friday Writes come back (about Dec 14) |
-| 3 | Reading passages (§7) and the passage bank | Before winter break |
+| 1 | Weekly stars, totals and leaderboard (§10) | The test weeks, since stars start counting then |
+| 3 | Reading passages (§7) and the passage bank; word parts (§8b) | Before winter break |
 
 **Fallback if Phase 1 is late for the test weeks:** load the 3.1 / 4.1 / 6.1 / 7.1 questions as a fixed
 one-week plan in today's lesson model, so kids still practice ladder content. Switch to nights when ready.
 *(Claude's call.)*
 
+### 10. Stars: weekly, total, leaderboard
+
+- **Weeks:** a star week is the homework week, Monday to Sunday (Seoul). Every star event belongs to the week
+  of its Seoul date. Nothing is ever deleted; "back to 0" is just a new week starting.
+- **No more plans in star totals:** today's totals only count star events of plans assigned to the kid
+  (`starEventsFor`). Night stars have no plan, so totals become "all of this kid's events" (weekly: those in
+  the week). The pre-break test-star reset (`docs/reset-test-stars.md`) is retired: Kyla said keep stars.
+  Test-week stars count in their week like any other.
+- **Kids see:**
+  - **This week's stars** in the home star pill (the number that goes to Pokémon Classroom). It resets each
+    Monday.
+  - **Total stars earned** since they started, on the stamps page (or a small "my stars" page), with a line
+    like "512 stars earned so far."
+  - **This week's leaderboard** for their class *(Claude's proposal, Kyla said "maybe")*: the **top 5** by this
+    week's stars, with blob colors and display names, plus the kid's own count ("You: 84 ⭐"). Kids outside the
+    top 5 see only their own number, never a rank. Ties share a place. It resets with the week. The practice
+    student never appears.
+- **Kyla sees,** on the class page:
+  - each kid's stars **this week** and **last week** (last week is the number she enters into Pokémon Classroom
+    on Monday morning), and their total
+  - a week picker for older weeks
+  - "Copy" puts the list as name + stars on the clipboard, to make the entry quick. *(Claude's call.)*
+
 ## Open questions for Kyla
 
-- **Winter break:** the class targets freeze on the last target before break, and nights keep mixing. But only
-  one or two targets will be done by then, and 25 nights × 10 current-target questions is more than a 200-question bank
-  without repeats. Should break nights lean harder on the recent and spiral slots? Or should Kyla step the
-  target forward through break as review of codes she has taught before?
+- None left. Answered Dec 1:
+  - winter break (option a)
+  - stars (keep them; weekly; total and leaderboard)
+  - word parts (keep)
 
 ## Left to the builder
 
