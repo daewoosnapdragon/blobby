@@ -713,8 +713,9 @@ What the reasons cover:
    There are plenty of \_\_\_ on the top shelf.   **books** · book · bookes
 
 7. **⭐ 3.2 · Find and fix** · from G3 review bank, *plurals* → 3.2
-   Milo read three ~~storys~~ about ghosts and two about dragons.
-   Fix: **stories** · story · storyes
+   Milo draws three ~~sketchs~~ of ghosts and two of dragons.
+   Fix: **sketches** · sketch · sketch's
+   *(Replaced after the 3.2 review: the original, "Milo read three storys…" → stories, had a y → ies answer, above 3.2.)*
 
 8. **3.2 · Find and fix** · from G3 review bank, *plurals* → 3.2
    Every student took two ~~book~~ from the box by the door.

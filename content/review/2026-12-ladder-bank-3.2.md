@@ -39,9 +39,9 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 - Mentor and edit sentences used: 8. Silly sentences: 25. Watch for (-s for -es): 30.
 - Type mix (new): Build it 30, Find and fix 28, Tap them all 22, Sort it 22, Fill the blank 20, Match pairs 18,
   Pick one 16, Odd one out 12, Picture first 10, Right or wrong 10.
-- Note on a re-tag question already in the bank: question 7 (*Milo read three ~~storys~~ …*, fix **stories**)
-  has a y → ies answer. It was kept by the re-tag and banks are append-only, so it is unchanged here; you may
-  want to delete it in the app.
+- Re-tag question 7 had a y → ies answer (*storys* → *stories*), above 3.2. Since nothing is loaded yet, it was
+  replaced in place (same position, still ⭐): Milo draws three ~~sketchs~~ of ghosts and two of dragons.
+  Fix: **sketches** · sketch · sketch's
 
 13. **3.2 · Build it** (picture: package) · *watch for*
    Put it in order.  
@@ -153,7 +153,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
    Finn · wishes · for · two · **watches** · and · a · box · of · **matches.**
 
 41. **⭐ 3.2 · Odd one out**
-   Which word does not take -es?  
+   Which word just adds -s?  
    **horse** · bus · glass · peach
 
 42. **3.2 · Find and fix** (picture: package) · *mentor sentence* · *watch for*
@@ -310,7 +310,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 81. **⭐ 3.2 · Find and fix** (picture: compass)
    The sailors carry two brass ~~compass.~~  
-   Fix: compasss · compass's · **compasses**
+   Fix: compasss. · compass's. · **compasses.**
 
 82. **3.2 · Build it** (picture: backpack)
    Put the words in order.  
@@ -419,7 +419,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 109. **⭐ 3.2 · Find and fix** (picture: toothbrush)
    Theo has a few new ~~toothbrushs.~~  
-   Fix: toothbrush's · **toothbrushes** · toothbrush
+   Fix: toothbrush's. · **toothbrushes.** · toothbrush.
 
 110. **3.2 · Sort it** (picture: artist-palette)
    Sort the art words. -s or -es?  
@@ -446,7 +446,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 116. **3.2 · Find and fix** (picture: rabbit) · *silly*
    A rabbit sells nine ~~carrotes.~~  
-   Fix: carrot's · **carrots** · carrot
+   Fix: carrot's. · **carrots.** · carrot.
 
 117. **3.2 · Tap them all** (picture: artist-palette)
    Tap every naming word that ends in -es.  
@@ -477,7 +477,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 124. **⭐ 3.2 · Picture first** (picture: houses)
    Which words match the picture?  
-   **two houses** · two housees · two house
+   **three houses** · three housees · three house
 
 125. **⭐ 3.2 · Tap them all**
    Tap every naming word for more than one.  
@@ -602,7 +602,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 156. **3.2 · Find and fix** (picture: couch-and-lamp)
    Pip naps on one of the ~~couchs.~~  
-   Fix: couch's · **couches** · couch
+   Fix: couch's. · **couches.** · couch.
 
 157. **3.2 · Build it** · *silly*
    Put the words in order.  
@@ -652,7 +652,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 169. **3.2 · Find and fix** (picture: beach-with-umbrella) · *watch for*
    Our town has two sandy ~~beachs.~~  
-   Fix: **beaches** · beach · beach's
+   Fix: **beaches.** · beach. · beach's.
 
 170. **3.2 · Sort it** (picture: dress)
    Sort the clothes words. -s or -es?  
@@ -676,7 +676,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
 
 175. **⭐ 3.2 · Find and fix** (picture: hamster) · *silly*
    My hamster owns seven tiny ~~sandboxs.~~  
-   Fix: sandbox's · **sandboxes** · sandbox
+   Fix: sandbox's. · **sandboxes.** · sandbox.
 
 176. **3.2 · Build it** (picture: giraffe) · *silly*
    Make a sentence from the tiles.  
@@ -701,11 +701,11 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
    Which word does not take -es?  
    fox · box · sandbox · **sock**
 
-182. **⭐ 3.2 · Build it** (picture: pie)
+182. **⭐ 3.2 · Build it**
    Put the words in order.  
    **We bake a dozen peach tarts.**   Extra tile: *peaches*
 
-183. **3.2 · Find and fix** (picture: cat)
+183. **3.2 · Find and fix**
    Both ~~kitten~~ are asleep.  
    Fix: **kittens** · kitten's · kittenes
 
@@ -732,7 +732,7 @@ questions are below, numbered 13–200 to match their place in the bank. Nothing
    Put it in order.  
    **Grandma makes three hot lunches.**   Extra tile: *lunchs.*
 
-190. **⭐ 3.2 · Find and fix** (picture: pie) · *watch for*
+190. **⭐ 3.2 · Find and fix** · *watch for*
    The baker fills two ~~boxs~~ with peach tarts.  
    Fix: **boxes** · box · box's
 

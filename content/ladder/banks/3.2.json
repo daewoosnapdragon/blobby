@@ -94,21 +94,21 @@
       "stretch": true,
       "words": [
         "Milo",
-        "read",
+        "draws",
         "three",
-        "storys",
-        "about",
+        "sketchs",
+        "of",
         "ghosts",
         "and",
         "two",
-        "about",
+        "of",
         "dragons."
       ],
       "wrongIndex": 3,
       "fixes": [
-        "stories",
-        "story",
-        "storyes"
+        "sketches",
+        "sketch",
+        "sketch's"
       ],
       "answer": 0
     },
@@ -723,7 +723,7 @@
     {
       "type": "odd_one_out",
       "stretch": true,
-      "prompt": "Which word does not take -es?",
+      "prompt": "Which word just adds -s?",
       "words": [
         "horse",
         "bus",
@@ -1485,9 +1485,9 @@
       ],
       "wrongIndex": 5,
       "fixes": [
-        "compasss",
-        "compass's",
-        "compasses"
+        "compasss.",
+        "compass's.",
+        "compasses."
       ],
       "answer": 2,
       "picture": "compass"
@@ -1998,9 +1998,9 @@
       ],
       "wrongIndex": 5,
       "fixes": [
-        "toothbrush's",
-        "toothbrushes",
-        "toothbrush"
+        "toothbrush's.",
+        "toothbrushes.",
+        "toothbrush."
       ],
       "answer": 1,
       "picture": "toothbrush"
@@ -2123,9 +2123,9 @@
       ],
       "wrongIndex": 4,
       "fixes": [
-        "carrot's",
-        "carrots",
-        "carrot"
+        "carrot's.",
+        "carrots.",
+        "carrot."
       ],
       "answer": 1,
       "picture": "rabbit"
@@ -2269,9 +2269,9 @@
       "picture": "houses",
       "prompt": "Which words match the picture?",
       "choices": [
-        "two houses",
-        "two housees",
-        "two house"
+        "three houses",
+        "three housees",
+        "three house"
       ],
       "answer": 0
     },
@@ -2863,9 +2863,9 @@
       ],
       "wrongIndex": 6,
       "fixes": [
-        "couch's",
-        "couches",
-        "couch"
+        "couch's.",
+        "couches.",
+        "couch."
       ],
       "answer": 1,
       "picture": "couch-and-lamp"
@@ -3093,9 +3093,9 @@
       ],
       "wrongIndex": 5,
       "fixes": [
-        "beaches",
-        "beach",
-        "beach's"
+        "beaches.",
+        "beach.",
+        "beach's."
       ],
       "answer": 0,
       "picture": "beach-with-umbrella"
@@ -3205,9 +3205,9 @@
       ],
       "wrongIndex": 5,
       "fixes": [
-        "sandbox's",
-        "sandboxes",
-        "sandbox"
+        "sandbox's.",
+        "sandboxes.",
+        "sandbox."
       ],
       "answer": 1,
       "picture": "hamster"
@@ -3333,8 +3333,7 @@
       ],
       "distractors": [
         "peaches"
-      ],
-      "picture": "pie"
+      ]
     },
     {
       "type": "find_fix",
@@ -3351,8 +3350,7 @@
         "kitten's",
         "kittenes"
       ],
-      "answer": 0,
-      "picture": "cat"
+      "answer": 0
     },
     {
       "type": "tap_all",
@@ -3492,8 +3490,7 @@
         "box",
         "box's"
       ],
-      "answer": 0,
-      "picture": "pie"
+      "answer": 0
     },
     {
       "type": "right_wrong",
