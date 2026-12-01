@@ -205,5 +205,12 @@ describe('ladder homework (0005)', () => {
       const rows = await sql`select code from wp_class_targets where class_id = ${ids[g]}`;
       expect(rows.map((r) => r.code), `grade ${g}`).toEqual([want[g]]);
     }
+    // The starting targets begin with the first bellringer week (Mon 2026-12-07), or today if that has passed, so a
+    // migration run early in December doesn't make that week "Week 2".
+    const [{ setOn, expected }] = await sql`
+      select set_on::text as "setOn", greatest((now() at time zone 'Asia/Seoul')::date, date '2026-12-07')::text as expected
+      from wp_class_targets where class_id = ${ids[1]}`;
+    expect(setOn).toBe(expected);
+    expect(setOn >= '2026-12-07').toBe(true);
   });
 });

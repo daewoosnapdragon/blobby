@@ -30,6 +30,18 @@ describe('class targets', () => {
     expect(weeksOn('2026-11-30', '2026-11-30')).toBe(1);
   });
 
+  it('a target set on a future date (the migration seeds Mon 2026-12-07) is week 1 until then, and in its first week', async () => {
+    const { weeksOn, currentTarget } = await T();
+    expect(weeksOn('2026-12-07', '2026-12-01')).toBe(1);
+    expect(weeksOn('2026-12-07', '2026-12-07')).toBe(1);
+    expect(weeksOn('2026-12-07', '2026-12-13')).toBe(1);
+    expect(weeksOn('2026-12-07', '2026-12-14')).toBe(2);
+    const [c] = await sql`insert into wp_classes (grade, name, class_code) values (2, 'Future start', 'FUT234') returning id`;
+    await sql`insert into wp_class_targets (class_id, code, set_on) values (${c.id}, '4.1', '2026-12-07')`;
+    expect(await currentTarget(c.id, NOW)).toEqual({ code: '4.1', setOn: '2026-12-07', weeks: 1 });
+    expect(await currentTarget(c.id, new Date('2026-12-07T03:00:00Z'))).toEqual({ code: '4.1', setOn: '2026-12-07', weeks: 1 });
+  });
+
   it('moveOn twice in a row advances once', async () => {
     const { moveOn, currentTarget } = await T();
     const [a, b] = await Promise.all([moveOn(CLASS.id, '3.1', NOW), moveOn(CLASS.id, '3.1', NOW)]);

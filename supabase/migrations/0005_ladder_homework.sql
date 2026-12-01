@@ -25,11 +25,12 @@ create index if not exists wp_class_targets_class_idx on wp_class_targets (class
 alter table wp_class_targets enable row level security;
 revoke all on wp_class_targets from anon, authenticated;
 
--- Starting target by grade, once per class.
+-- Starting target by grade, once per class. It starts with the first bellringer week (Mon 2026-12-07), or today if
+-- that has passed, so a run earlier in December doesn't make that week "Week 2" (a future date counts as week 1).
 insert into wp_class_targets (class_id, code, set_on)
 select c.id,
        case c.grade when 1 then '3.1' when 2 then '4.1' when 3 then '6.1' when 4 then '7.1' end,
-       (now() at time zone 'Asia/Seoul')::date
+       greatest((now() at time zone 'Asia/Seoul')::date, date '2026-12-07')
 from wp_classes c
 where c.grade in (1, 2, 3, 4)
   and not exists (select 1 from wp_class_targets t where t.class_id = c.id);
