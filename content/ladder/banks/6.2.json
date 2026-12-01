@@ -1,0 +1,3540 @@
+{
+  "code": "6.2",
+  "questions": [
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every question.",
+      "words": [
+        "Did Pip bury the bone in the garden?",
+        "Pip buried the bone in the garden.",
+        "Where did Pip bury the bone?",
+        "Dig up the bone."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the command.",
+      "tiles": [
+        "Hang",
+        "your",
+        "wet",
+        "coat",
+        "here."
+      ],
+      "distractors": [
+        "here?"
+      ],
+      "picture": "coat"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "What a multicolored rainbow! What type of sentence is this?",
+      "choices": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "answer": 3,
+      "picture": "rainbow"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Where",
+        "did",
+        "Theo",
+        "hide",
+        "the",
+        "flashlight."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "flashlight?",
+        "flashlight,",
+        "Flashlight."
+      ],
+      "answer": 0,
+      "picture": "flashlight"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it ask or tell? Sort them.",
+      "groups": [
+        "Question",
+        "Statement"
+      ],
+      "items": [
+        {
+          "text": "Is the lake frozen?",
+          "group": 0
+        },
+        {
+          "text": "The lake is frozen.",
+          "group": 1
+        },
+        {
+          "text": "Do koalas drink water?",
+          "group": 0
+        },
+        {
+          "text": "Koalas sleep most of the day.",
+          "group": 1
+        },
+        {
+          "text": "How many moons does Jupiter have?",
+          "group": 0
+        },
+        {
+          "text": "Jupiter is the largest planet.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "It is so bright.",
+          "right": "Statement"
+        },
+        {
+          "left": "Can you see it?",
+          "right": "Question"
+        },
+        {
+          "left": "Take a picture.",
+          "right": "Command"
+        },
+        {
+          "left": "Wow, the fireworks are dazzling!",
+          "right": "Exclamation"
+        }
+      ],
+      "picture": "fireworks"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Did you take your",
+      "after": "",
+      "choices": [
+        "multivitamin?",
+        "multivitamin.",
+        "multivitamin!"
+      ],
+      "answer": 0,
+      "picture": "pill"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are commands. Which one is not?",
+      "words": [
+        "Sharpen your pencil.",
+        "Raise your hand.",
+        "Otto sharpened his pencil.",
+        "Line up at the door."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Does",
+        "your",
+        "grandma",
+        "knit",
+        "sweaters?"
+      ],
+      "distractors": [
+        "sweaters."
+      ],
+      "picture": "yarn"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every sentence that shows a strong feeling.",
+      "words": [
+        "Oh no, the milk spilled everywhere!",
+        "Wipe up the milk.",
+        "The milk is in the fridge.",
+        "What a sticky mess!"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "glass-of-milk"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "Why is the sky blue!",
+      "right": false
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Statement or command? Sort them.",
+      "groups": [
+        "Statement",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Feed the goldfish two tiny flakes.",
+          "group": 1
+        },
+        {
+          "text": "Nova feeds the goldfish every morning.",
+          "group": 0
+        },
+        {
+          "text": "Water the sunflowers.",
+          "group": 1
+        },
+        {
+          "text": "Grandpa watered the sunflowers.",
+          "group": 0
+        },
+        {
+          "text": "Stack the chairs against the wall.",
+          "group": 1
+        },
+        {
+          "text": "The janitor stacked the chairs.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is a command?",
+      "choices": [
+        "Milo built a robot out of cardboard.",
+        "Did Milo build a robot?",
+        "Build a robot out of cardboard.",
+        "What a clever robot!"
+      ],
+      "answer": 2,
+      "picture": "robot"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Wow,",
+        "it's",
+        "snowing!",
+        "Put",
+        "on",
+        "your",
+        "boots.",
+        "What",
+        "did",
+        "you",
+        "do",
+        "with",
+        "your",
+        "mittens."
+      ],
+      "wrongIndex": 13,
+      "fixes": [
+        "mittens?",
+        "mittens!",
+        "Mittens."
+      ],
+      "answer": 0,
+      "picture": "gloves"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence type to what it does.",
+      "pairs": [
+        {
+          "left": "Statement",
+          "right": "It tells something."
+        },
+        {
+          "left": "Question",
+          "right": "It asks something."
+        },
+        {
+          "left": "Command",
+          "right": "It tells someone to do something."
+        },
+        {
+          "left": "Exclamation",
+          "right": "It shows a strong feeling."
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "What",
+        "an",
+        "enormous",
+        "blue",
+        "whale!"
+      ],
+      "distractors": [
+        "whale."
+      ],
+      "picture": "whale"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every command.",
+      "words": [
+        "Please return your library books.",
+        "Ruby returned her library books.",
+        "Return the scissors to the basket.",
+        "Are the scissors in the basket?",
+        "What a sharp pair of scissors!"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "scissors"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "a gigantic pumpkin!",
+      "choices": [
+        "What",
+        "Where",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "The rain is coming in! → The rain is coming in. What changed?",
+      "choices": [
+        "An exclamation became a statement.",
+        "A question became a command.",
+        "A statement became an exclamation."
+      ],
+      "answer": 0,
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which end mark does each one need? Sort them.",
+      "groups": [
+        "?",
+        "!"
+      ],
+      "items": [
+        {
+          "text": "Where did you find that shell",
+          "group": 0
+        },
+        {
+          "text": "What a shiny shell",
+          "group": 1
+        },
+        {
+          "text": "Is the shell heavy",
+          "group": 0
+        },
+        {
+          "text": "What a loud seagull",
+          "group": 1
+        },
+        {
+          "text": "Can a hermit crab change shells",
+          "group": 0
+        },
+        {
+          "text": "Wow, the waves are enormous",
+          "group": 1
+        }
+      ],
+      "picture": "spiral-shell"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are statements. Which one is a command?",
+      "words": [
+        "Theo fixed the squeaky door.",
+        "Our class has a pet turtle.",
+        "Fix the squeaky door.",
+        "The pool closes at six."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "How",
+        "many",
+        "planets",
+        "does",
+        "our",
+        "solar",
+        "system",
+        "have."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "have?",
+        "has.",
+        "Have."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make it a question.",
+      "tiles": [
+        "Are",
+        "the",
+        "penguins",
+        "asleep?"
+      ],
+      "distractors": [
+        "asleep."
+      ],
+      "picture": "penguin"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence a command?",
+      "sentence": "Grandpa watered the tomatoes.",
+      "right": false,
+      "picture": "tomato"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "What type is each sentence? Match them.",
+      "pairs": [
+        {
+          "left": "Oh no, Pip ate my homework!",
+          "right": "Exclamation"
+        },
+        {
+          "left": "Did Pip eat your homework?",
+          "right": "Question"
+        },
+        {
+          "left": "Pip ate my homework.",
+          "right": "Statement"
+        },
+        {
+          "left": "Hide your homework from Pip.",
+          "right": "Command"
+        }
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every sentence that needs a question mark.",
+      "words": [
+        "Did you hear the thunder",
+        "Close the window",
+        "The thunder is loud",
+        "Is the storm getting closer"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "cloud-with-lightning"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which end mark does this question need? Where do sea turtles lay their eggs",
+      "choices": [
+        "?",
+        ".",
+        "!"
+      ],
+      "answer": 0,
+      "picture": "turtle"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the statement.",
+      "tiles": [
+        "Octopuses",
+        "have",
+        "three",
+        "hearts."
+      ],
+      "distractors": [
+        "hearts?"
+      ],
+      "picture": "octopus"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences into the 4 types.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Blobby wears a tuxedo on Tuesdays.",
+          "group": 0
+        },
+        {
+          "text": "Why is Blobby wearing a tuxedo?",
+          "group": 1
+        },
+        {
+          "text": "Iron the tuxedo, please.",
+          "group": 2
+        },
+        {
+          "text": "What a fancy tuxedo!",
+          "group": 3
+        }
+      ],
+      "picture": "man-in-tuxedo"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Wow, the cake is taller than",
+      "after": "",
+      "choices": [
+        "Theo!",
+        "Theo.",
+        "Theo?"
+      ],
+      "answer": 0,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Please",
+        "clean",
+        "your",
+        "room.",
+        "it",
+        "is",
+        "so",
+        "messy!"
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "It",
+        "They",
+        "Is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are questions. Which one is not?",
+      "words": [
+        "Is the volcano still active?",
+        "Do penguins have knees?",
+        "What a messy kitchen!",
+        "When does the library close?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Wow, it's snowing! → It's snowing. Which one shows a strong feeling?",
+      "choices": [
+        "Wow, it's snowing!",
+        "It's snowing.",
+        "Both of them"
+      ],
+      "answer": 0,
+      "picture": "cloud-with-snow"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every statement.",
+      "words": [
+        "My little sister collects shells.",
+        "Collect five shells.",
+        "Did your sister collect shells?",
+        "Grandma knitted a multicolored scarf.",
+        "Knit me a scarf, please."
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the polite command.",
+      "tiles": [
+        "Please",
+        "pass",
+        "me",
+        "the",
+        "glue",
+        "stick."
+      ],
+      "distractors": [
+        "stick?"
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "What a delicious pie!",
+      "right": true,
+      "picture": "pie"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Brush your teeth.",
+          "right": "Command"
+        },
+        {
+          "left": "Do sharks have teeth?",
+          "right": "Question"
+        },
+        {
+          "left": "Sharks have sharp teeth.",
+          "right": "Statement"
+        }
+      ],
+      "picture": "shark"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "your seat belt.",
+      "choices": [
+        "Buckle",
+        "Buckled",
+        "Buckles"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it ask, or does it tell you to do something? Sort them.",
+      "groups": [
+        "Question",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Did you brush Pip's fur?",
+          "group": 0
+        },
+        {
+          "text": "Brush Pip's fur.",
+          "group": 1
+        },
+        {
+          "text": "Where is the hairbrush?",
+          "group": 0
+        },
+        {
+          "text": "Grab the hairbrush from the drawer.",
+          "group": 1
+        },
+        {
+          "text": "Does Pip like baths?",
+          "group": 0
+        },
+        {
+          "text": "Dry Pip with a towel.",
+          "group": 1
+        }
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "What",
+        "did",
+        "Milo",
+        "find",
+        "in",
+        "the",
+        "attic!"
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "attic?",
+        "attic.",
+        "Attic!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "volcano",
+      "prompt": "Look at the picture. Which sentence is a question?",
+      "choices": [
+        "The volcano is erupting!",
+        "Is the volcano erupting?",
+        "Run away from the volcano."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is a statement?",
+      "choices": [
+        "Count the coins in the jar.",
+        "Theo counted the coins in the jar.",
+        "How many coins are in the jar?",
+        "What a heavy jar!"
+      ],
+      "answer": 1,
+      "picture": "coin"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every exclamation.",
+      "words": [
+        "What a brave firefighter!",
+        "The firefighter climbed the ladder.",
+        "Bring the hose closer.",
+        "Oh no, the kitten is stuck!"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "firefighter"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the command.",
+      "tiles": [
+        "Lock",
+        "the",
+        "hamster",
+        "cage."
+      ],
+      "distractors": [
+        "cage?"
+      ],
+      "picture": "hamster"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are exclamations. Which one is not?",
+      "words": [
+        "What a strange noise!",
+        "Oh no, I lost my ticket!",
+        "Where is my ticket?",
+        "We won the championship!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "What a fantastic magic",
+      "after": "",
+      "choices": [
+        "trick!",
+        "trick.",
+        "trick?"
+      ],
+      "answer": 0,
+      "picture": "magic-wand"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Exclamation or statement? Look at the end mark.",
+      "groups": [
+        "Exclamation",
+        "Statement"
+      ],
+      "items": [
+        {
+          "text": "The bridge is shaking!",
+          "group": 0
+        },
+        {
+          "text": "The bridge is made of stone.",
+          "group": 1
+        },
+        {
+          "text": "Our tent is floating away!",
+          "group": 0
+        },
+        {
+          "text": "Our tent is green.",
+          "group": 1
+        },
+        {
+          "text": "The puppy is chewing my shoe!",
+          "group": 0
+        },
+        {
+          "text": "The puppy is asleep.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence a question?",
+      "sentence": "Ask Ruby about the spelling bee.",
+      "right": false
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each type to an example.",
+      "pairs": [
+        {
+          "left": "Command",
+          "right": "Unplug the toaster."
+        },
+        {
+          "left": "Question",
+          "right": "Is the toast burning?"
+        },
+        {
+          "left": "Exclamation",
+          "right": "What a smoky kitchen!"
+        },
+        {
+          "left": "Statement",
+          "right": "The toast is ready."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Grandma",
+        "baked",
+        "three",
+        "pies",
+        "this",
+        "morning.",
+        "Why",
+        "did",
+        "she",
+        "bake",
+        "so",
+        "many."
+      ],
+      "wrongIndex": 11,
+      "fixes": [
+        "many?",
+        "many!",
+        "Many."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the question.",
+      "tiles": [
+        "When",
+        "does",
+        "the",
+        "night",
+        "market",
+        "open?"
+      ],
+      "distractors": [
+        "open."
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence that gives an order.",
+      "words": [
+        "Grab a flashlight from the drawer.",
+        "Theo grabbed a flashlight.",
+        "Did Theo grab a flashlight?",
+        "Turn off the flashlight, please.",
+        "What a bright flashlight!"
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is written right?",
+      "choices": [
+        "Can octopuses change color!",
+        "Can octopuses change color?",
+        "Can octopuses change color."
+      ],
+      "answer": 1,
+      "picture": "octopus"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Asking or a big feeling? Sort them.",
+      "groups": [
+        "Question",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Did you see the shooting star?",
+          "group": 0
+        },
+        {
+          "text": "What a bright shooting star!",
+          "group": 1
+        },
+        {
+          "text": "Are the stars out tonight?",
+          "group": 0
+        },
+        {
+          "text": "Wow, a cow is jumping over the moon!",
+          "group": 1
+        },
+        {
+          "text": "What is the brightest star?",
+          "group": 0
+        },
+        {
+          "text": "What a beautiful sunset!",
+          "group": 1
+        }
+      ],
+      "picture": "glowing-star"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "what",
+        "a",
+        "gigantic",
+        "sandcastle!"
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "What",
+        "Where",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Pip chased a squirrel up a tree.",
+          "right": "Statement"
+        },
+        {
+          "left": "Where did the squirrel go?",
+          "right": "Question"
+        },
+        {
+          "left": "Call Pip back inside.",
+          "right": "Command"
+        },
+        {
+          "left": "Wow, that squirrel is wearing a cape!",
+          "right": "Exclamation"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Did Ruby win the spelling",
+      "after": "",
+      "choices": [
+        "bee?",
+        "bee.",
+        "bee!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are statements. Which one is not?",
+      "words": [
+        "The library opens at nine.",
+        "Our class has twenty-two students.",
+        "Is the library open?",
+        "Finn left his umbrella at school."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "Are the strawberries ripe?",
+      "right": true,
+      "picture": "strawberry"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "What",
+        "a",
+        "juicy",
+        "mango!"
+      ],
+      "distractors": [
+        "mango?"
+      ],
+      "picture": "mango"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every question.",
+      "words": [
+        "Is Otto's kite stuck in the tree?",
+        "Climb the tree carefully.",
+        "Otto's kite is stuck in the tree.",
+        "How did the kite get up there?"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "kite"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Please be quiet in the library. What type of sentence is this?",
+      "choices": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "answer": 2,
+      "picture": "books"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences by type.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "The dragon snores very loudly.",
+          "group": 0
+        },
+        {
+          "text": "Does the dragon snore?",
+          "group": 1
+        },
+        {
+          "text": "Tiptoe past the dragon.",
+          "group": 2
+        },
+        {
+          "text": "Oh no, the dragon is awake!",
+          "group": 3
+        },
+        {
+          "text": "What a grumpy dragon!",
+          "group": 3
+        },
+        {
+          "text": "Give the dragon a pillow.",
+          "group": 2
+        }
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "What",
+        "did",
+        "the",
+        "class",
+        "watch",
+        "in",
+        "the",
+        "multimedia",
+        "room."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "room?",
+        "room!",
+        "Room."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "penguin",
+      "prompt": "Look at the picture. Which sentence is a command?",
+      "choices": [
+        "Penguins can't fly.",
+        "Can penguins fly?",
+        "Count the penguins on the ice.",
+        "What a cute penguin!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Please feed the hamster.",
+          "right": "Command"
+        },
+        {
+          "left": "The hamster is so tiny.",
+          "right": "Statement"
+        },
+        {
+          "left": "The hamster escaped!",
+          "right": "Exclamation"
+        }
+      ],
+      "picture": "hamster"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "your helmet on the bike path.",
+      "choices": [
+        "Wear",
+        "You",
+        "Wearing"
+      ],
+      "answer": 0,
+      "picture": "bicycle"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the statement.",
+      "tiles": [
+        "The",
+        "bakery",
+        "sells",
+        "fresh",
+        "bagels."
+      ],
+      "distractors": [
+        "Does"
+      ],
+      "picture": "bagel"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence that is written right.",
+      "words": [
+        "Where did you park the car?",
+        "What a muddy car!",
+        "Did you wash the car!",
+        "Is the car clean."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "picture": "automobile"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are questions. Which one is an exclamation?",
+      "words": [
+        "What time does the movie start?",
+        "What did Zara draw on the poster?",
+        "What a dusty attic!",
+        "What is inside the box?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence a statement?",
+      "sentence": "Theo is building a birdhouse.",
+      "right": true
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it need a question mark or an exclamation mark? Sort them.",
+      "groups": [
+        "Needs ?",
+        "Needs !"
+      ],
+      "items": [
+        {
+          "text": "Did Blobby eat the whole pizza",
+          "group": 0
+        },
+        {
+          "text": "What a gigantic pizza",
+          "group": 1
+        },
+        {
+          "text": "Who ordered the pizza",
+          "group": 0
+        },
+        {
+          "text": "Oh no, the pizza is burning",
+          "group": 1
+        },
+        {
+          "text": "Is there any pizza left",
+          "group": 0
+        }
+      ],
+      "picture": "pizza"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence asks something?",
+      "choices": [
+        "The parade starts at noon.",
+        "When does the parade start?",
+        "Watch the parade from the balcony.",
+        "What a colorful parade!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Why",
+        "did",
+        "the",
+        "chicken",
+        "wear",
+        "sunglasses."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "sunglasses?",
+        "sunglass.",
+        "Sunglasses."
+      ],
+      "answer": 0,
+      "picture": "chicken"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the question.",
+      "tiles": [
+        "How",
+        "many",
+        "legs",
+        "does",
+        "a",
+        "spider",
+        "have?"
+      ],
+      "distractors": [
+        "has?"
+      ],
+      "picture": "spider"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Grab a jump rope.",
+          "right": "Command"
+        },
+        {
+          "left": "Theo can jump rope for ten minutes.",
+          "right": "Statement"
+        },
+        {
+          "left": "How long can Theo jump rope?",
+          "right": "Question"
+        },
+        {
+          "left": "Wow, Theo jumped one hundred times!",
+          "right": "Exclamation"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every command.",
+      "words": [
+        "Tie your shoelaces.",
+        "Your shoelaces are untied.",
+        "Clap three times.",
+        "Ruby clapped three times."
+      ],
+      "answers": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "did you put my scissors?",
+      "choices": [
+        "Where",
+        "What a",
+        "Please"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Who is it about? A command has a hidden you. Sort them.",
+      "groups": [
+        "Statement",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Measure the flour with this cup.",
+          "group": 1
+        },
+        {
+          "text": "Grandma measured the flour.",
+          "group": 0
+        },
+        {
+          "text": "Crack two eggs into the bowl.",
+          "group": 1
+        },
+        {
+          "text": "Nova cracked the eggs.",
+          "group": 0
+        },
+        {
+          "text": "Stir the batter.",
+          "group": 1
+        },
+        {
+          "text": "The batter is lumpy.",
+          "group": 0
+        }
+      ],
+      "picture": "egg"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "What a great game! → It was a great game. Which one shows a strong feeling?",
+      "choices": [
+        "It was a great game.",
+        "What a great game!",
+        "Neither of them"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "What a gigantic sunflower.",
+      "right": false,
+      "picture": "sunflower"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Finn",
+        "found",
+        "a",
+        "strange",
+        "rock.",
+        "What",
+        "do",
+        "you",
+        "think",
+        "it",
+        "is."
+      ],
+      "wrongIndex": 10,
+      "fixes": [
+        "is?",
+        "is!",
+        "Is."
+      ],
+      "answer": 0,
+      "picture": "rock"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the command.",
+      "tiles": [
+        "Hold",
+        "the",
+        "ladder",
+        "steady."
+      ],
+      "distractors": [
+        "Holds"
+      ],
+      "picture": "ladder"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence that needs an exclamation mark.",
+      "words": [
+        "What a scary thunderstorm",
+        "Is the storm over",
+        "What an enormous hailstone",
+        "Did the power go out"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "cloud-with-lightning-and-rain"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are commands. Which one is a question?",
+      "words": [
+        "Pack an extra sweater.",
+        "Bring your swimsuit on Friday.",
+        "Did you pack a sweater?",
+        "Choose a book from the shelf."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Statement, question, command, or exclamation? Match them.",
+      "pairs": [
+        {
+          "left": "Zara keeps her paintbrushes in a jar.",
+          "right": "Statement"
+        },
+        {
+          "left": "Please wash the multicolored paintbrushes.",
+          "right": "Command"
+        },
+        {
+          "left": "Which paintbrush is the smallest?",
+          "right": "Question"
+        },
+        {
+          "left": "What a beautiful painting!",
+          "right": "Exclamation"
+        }
+      ],
+      "picture": "artist-palette"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "four-leaf-clover",
+      "prompt": "Look at the picture. Which sentence shows a strong feeling?",
+      "choices": [
+        "I found a four-leaf clover!",
+        "Look for a four-leaf clover.",
+        "Did you find a clover?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "What type is each sentence? Sort them.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Our bus is stuck in the snow.",
+          "group": 0
+        },
+        {
+          "text": "Is the bus late again?",
+          "group": 1
+        },
+        {
+          "text": "Wait inside the warm lobby.",
+          "group": 2
+        },
+        {
+          "text": "Oh no, the bus is sliding!",
+          "group": 3
+        }
+      ],
+      "picture": "bus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Why",
+        "is",
+        "the",
+        "freezer",
+        "door",
+        "open!"
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "open?",
+        "opened!",
+        "Open!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "Oh",
+        "no,",
+        "the",
+        "sandcastle",
+        "is",
+        "crumbling!"
+      ],
+      "distractors": [
+        "crumbling."
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every question.",
+      "words": [
+        "Can penguins swim fast?",
+        "Penguins have short legs.",
+        "Watch the penguins waddle.",
+        "Are penguins birds?"
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Wow, Zara scored three",
+      "after": "",
+      "choices": [
+        "goals!",
+        "goals.",
+        "goals?"
+      ],
+      "answer": 0,
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence an exclamation?",
+      "sentence": "What a slippery sidewalk!",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is a question?",
+      "choices": [
+        "What a tall giraffe!",
+        "How tall is the giraffe?",
+        "Measure the giraffe.",
+        "The giraffe is very tall."
+      ],
+      "answer": 1,
+      "picture": "giraffe"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "concert",
+        "starts",
+        "at",
+        "noon.",
+        "Where",
+        "can",
+        "we",
+        "sit."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "sit?",
+        "sits.",
+        "Sit."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it a question or a command? Sort them.",
+      "groups": [
+        "Question",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Do your homework.",
+          "group": 1
+        },
+        {
+          "text": "Do you have homework?",
+          "group": 0
+        },
+        {
+          "text": "Make your bed.",
+          "group": 1
+        },
+        {
+          "text": "Did you make your bed?",
+          "group": 0
+        },
+        {
+          "text": "Open the box carefully.",
+          "group": 1
+        },
+        {
+          "text": "Is the box empty?",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to what it does.",
+      "pairs": [
+        {
+          "left": "Close the gate.",
+          "right": "tells someone to do something"
+        },
+        {
+          "left": "The gate is open.",
+          "right": "tells something"
+        },
+        {
+          "left": "Is the gate locked?",
+          "right": "asks something"
+        },
+        {
+          "left": "Oh no, the goats are driving the tractor!",
+          "right": "shows a strong feeling"
+        }
+      ],
+      "picture": "goat"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Turn it into a question: The museum is open.",
+      "tiles": [
+        "Is",
+        "the",
+        "museum",
+        "open?"
+      ],
+      "distractors": [
+        "open."
+      ],
+      "picture": "classical-building"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence whose end mark needs fixing.",
+      "words": [
+        "Where is the remote control!",
+        "Turn on the lamp.",
+        "What a cozy room!",
+        "Did you lock the door."
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are commands. Which one is a statement?",
+      "words": [
+        "Fold the map carefully.",
+        "Pack the snacks.",
+        "Dad folded the map.",
+        "Check the weather."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is a command?",
+      "choices": [
+        "Blobby juggles pancakes.",
+        "Juggle three pancakes.",
+        "Can Blobby juggle pancakes?",
+        "What a wobbly pancake!"
+      ],
+      "answer": 1,
+      "picture": "pancakes"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "did",
+        "Pip",
+        "really",
+        "eat",
+        "my",
+        "sandwich?"
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "Did",
+        "Do",
+        "Done"
+      ],
+      "answer": 0,
+      "picture": "sandwich"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences: statement, question, command, or exclamation.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "The robot vacuum ate my sock.",
+          "group": 0
+        },
+        {
+          "text": "Why is the robot vacuum beeping?",
+          "group": 1
+        },
+        {
+          "text": "Turn off the robot vacuum.",
+          "group": 2
+        },
+        {
+          "text": "Oh no, it is chasing Pip!",
+          "group": 3
+        },
+        {
+          "text": "Where did my sock go?",
+          "group": 1
+        },
+        {
+          "text": "Empty the robot vacuum, please.",
+          "group": 2
+        }
+      ],
+      "picture": "robot"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Is",
+        "the",
+        "astronaut",
+        "floating?"
+      ],
+      "distractors": [
+        "floating."
+      ],
+      "picture": "astronaut"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every exclamation.",
+      "words": [
+        "Wow, the comet is so bright!",
+        "The comet has a long tail.",
+        "Look at the comet.",
+        "What a dazzling comet!"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "comet"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Read the end mark and the first word. Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Do your chores.",
+          "right": "Command"
+        },
+        {
+          "left": "Do you have chores?",
+          "right": "Question"
+        },
+        {
+          "left": "I have three chores.",
+          "right": "Statement"
+        },
+        {
+          "left": "What a long list of chores!",
+          "right": "Exclamation"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "the presents under the bed.",
+      "choices": [
+        "Hide",
+        "Hid",
+        "Hiding"
+      ],
+      "answer": 0,
+      "picture": "wrapped-gift"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "Does the bus stop here.",
+      "right": false,
+      "picture": "bus"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these show a strong feeling. Which one does not?",
+      "words": [
+        "What a gigantic wave!",
+        "Oh no, my sandcastle collapsed!",
+        "The waves are gentle today.",
+        "Wow, the water is freezing!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "The ceiling is leaking! What type of sentence is this?",
+      "choices": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Question or statement? Sort them.",
+      "groups": [
+        "Question",
+        "Statement"
+      ],
+      "items": [
+        {
+          "text": "Is your grandpa a pirate?",
+          "group": 0
+        },
+        {
+          "text": "My grandpa is a pirate.",
+          "group": 1
+        },
+        {
+          "text": "Are the cookies warm?",
+          "group": 0
+        },
+        {
+          "text": "The cookies are warm.",
+          "group": 1
+        }
+      ],
+      "picture": "cookie"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "the",
+        "aquarium",
+        "tomorrow.",
+        "What",
+        "will",
+        "we",
+        "see",
+        "there."
+      ],
+      "wrongIndex": 11,
+      "fixes": [
+        "there?",
+        "their?",
+        "There."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the statement.",
+      "tiles": [
+        "Giraffes",
+        "have",
+        "long",
+        "tongues."
+      ],
+      "distractors": [
+        "tongues?"
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every statement.",
+      "words": [
+        "The ceiling is dripping.",
+        "Grab a bucket.",
+        "Is the roof broken?",
+        "Dad will fix the roof tomorrow.",
+        "Oh no, the floor is flooding!"
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "clown-face",
+      "prompt": "Look at the picture. Which exclamation is written right?",
+      "choices": [
+        "What a funny clown!",
+        "What a funny clown?",
+        "What a funny clown."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Grandpa grows pumpkins.",
+          "right": "Statement"
+        },
+        {
+          "left": "Pick the biggest pumpkin.",
+          "right": "Command"
+        },
+        {
+          "left": "Is that pumpkin singing?",
+          "right": "Question"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Oh no, the canoe is",
+      "after": "",
+      "choices": [
+        "sinking!",
+        "sinking.",
+        "sinking?"
+      ],
+      "answer": 0,
+      "picture": "canoe"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Command or exclamation? Sort them.",
+      "groups": [
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Hold on tight.",
+          "group": 0
+        },
+        {
+          "text": "What a bumpy ride!",
+          "group": 1
+        },
+        {
+          "text": "Wow, we are going so fast!",
+          "group": 1
+        },
+        {
+          "text": "Keep your arms inside the car.",
+          "group": 0
+        },
+        {
+          "text": "The roller coaster is enormous!",
+          "group": 1
+        },
+        {
+          "text": "Wait in line for the roller coaster.",
+          "group": 0
+        }
+      ],
+      "picture": "roller-coaster"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence a command?",
+      "sentence": "Please feed Pip at six o'clock.",
+      "right": true
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "How",
+        "old",
+        "is",
+        "your",
+        "baby",
+        "brother!"
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "brother?",
+        "brothers!",
+        "Brother!"
+      ],
+      "answer": 0,
+      "picture": "baby"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "Wow,",
+        "the",
+        "waterfall",
+        "is",
+        "enormous!"
+      ],
+      "distractors": [
+        "enormous."
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every question.",
+      "words": [
+        "What a noisy parrot!",
+        "What does the parrot eat?",
+        "Feed the parrot some seeds.",
+        "Can the parrot do math?"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "picture": "parrot"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which end mark does this sentence need? What a slimy slug",
+      "choices": [
+        "!",
+        "?",
+        "."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are questions. Which one is a command?",
+      "words": [
+        "Do you like broccoli?",
+        "Do the dishes after dinner.",
+        "Does Otto like broccoli?",
+        "Did Pip eat the broccoli?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Pip is wearing Blobby's sunglasses.",
+          "right": "Statement"
+        },
+        {
+          "left": "Take off those sunglasses.",
+          "right": "Command"
+        },
+        {
+          "left": "Why is Pip wearing sunglasses?",
+          "right": "Question"
+        },
+        {
+          "left": "What a cool dog!",
+          "right": "Exclamation"
+        }
+      ],
+      "picture": "sunglasses"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which end mark does each one need? Sort them.",
+      "groups": [
+        "?",
+        "!"
+      ],
+      "items": [
+        {
+          "text": "Do whales sleep",
+          "group": 0
+        },
+        {
+          "text": "What a gigantic whale",
+          "group": 1
+        },
+        {
+          "text": "Where do whales go in winter",
+          "group": 0
+        },
+        {
+          "text": "Wow, that whale just winked at me",
+          "group": 1
+        }
+      ],
+      "picture": "whale"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Milo",
+        "built",
+        "a",
+        "robot",
+        "out",
+        "of",
+        "cardboard.",
+        "How",
+        "does",
+        "it",
+        "move."
+      ],
+      "wrongIndex": 10,
+      "fixes": [
+        "move?",
+        "moves.",
+        "Move."
+      ],
+      "answer": 0,
+      "picture": "robot"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "your name at the top of the page.",
+      "choices": [
+        "Write",
+        "Wrote",
+        "Writes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "potted-plant",
+      "prompt": "Look at the picture. Which sentence is a statement?",
+      "choices": [
+        "Please water the plants.",
+        "Did you water the plants?",
+        "Nova waters the plants every Sunday.",
+        "What a thirsty plant!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the command.",
+      "tiles": [
+        "Erase",
+        "the",
+        "whiteboard."
+      ],
+      "distractors": [
+        "whiteboard?"
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every command.",
+      "words": [
+        "Please sign the birthday card.",
+        "Ruby signed the birthday card.",
+        "Hide the card from Theo.",
+        "Did Theo see the card?",
+        "What a funny card!"
+      ],
+      "answers": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "Where is the nearest library?",
+      "right": true
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "What type is each sentence? Sort them.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "The snow is so deep.",
+          "group": 0
+        },
+        {
+          "text": "The snow is so deep!",
+          "group": 2
+        },
+        {
+          "text": "Is the snow deep?",
+          "group": 1
+        },
+        {
+          "text": "Wow, it's snowing again!",
+          "group": 2
+        },
+        {
+          "text": "It's snowing again.",
+          "group": 0
+        },
+        {
+          "text": "Is it snowing again?",
+          "group": 1
+        }
+      ],
+      "picture": "snowman"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "What",
+        "a",
+        "sunny",
+        "day!",
+        "Where",
+        "did",
+        "you",
+        "put",
+        "the",
+        "sunscreen."
+      ],
+      "wrongIndex": 9,
+      "fixes": [
+        "sunscreen?",
+        "sunscreen!",
+        "Sunscreen."
+      ],
+      "answer": 0,
+      "picture": "sun"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "baby",
+      "prompt": "Look at the picture. Which sentence asks a question?",
+      "choices": [
+        "Why is the baby crying?",
+        "The baby is crying.",
+        "Rock the baby gently."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each type to an example.",
+      "pairs": [
+        {
+          "left": "Command",
+          "right": "Wash the mud off Pip."
+        },
+        {
+          "left": "Question",
+          "right": "Did you roll in the mud?"
+        },
+        {
+          "left": "Statement",
+          "right": "Pip rolled in the mud."
+        },
+        {
+          "left": "Exclamation",
+          "right": "What a muddy dog!"
+        }
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these end with the right mark. Which one does not?",
+      "words": [
+        "Did you see the parade?",
+        "What a loud drum!",
+        "Where are the clowns!",
+        "March to the music."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Why",
+        "is",
+        "the",
+        "river",
+        "so",
+        "muddy?"
+      ],
+      "distractors": [
+        "muddy."
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every sentence that needs a question mark.",
+      "words": [
+        "Is the pool open today",
+        "Grab your goggles",
+        "What time does the pool close",
+        "What a cold pool"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "goggles"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "a loud thunderstorm!",
+      "choices": [
+        "What",
+        "Is",
+        "How"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Statement or command? Sort them.",
+      "groups": [
+        "Statement",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Bring a towel.",
+          "group": 1
+        },
+        {
+          "text": "Nova brought a towel.",
+          "group": 0
+        },
+        {
+          "text": "Pour the lemonade.",
+          "group": 1
+        },
+        {
+          "text": "Finn poured the lemonade.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Close the window in the multimedia room, please. What type of sentence is this?",
+      "choices": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Our",
+        "bus",
+        "is",
+        "stuck",
+        "in",
+        "traffic.",
+        "When",
+        "will",
+        "we",
+        "get",
+        "to",
+        "the",
+        "museum."
+      ],
+      "wrongIndex": 12,
+      "fixes": [
+        "museum?",
+        "museum!",
+        "Museum."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence a statement?",
+      "sentence": "Pack your lunch for the field trip.",
+      "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "What",
+        "a",
+        "huge",
+        "sandwich!"
+      ],
+      "distractors": [
+        "sandwich?"
+      ],
+      "picture": "sandwich"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every exclamation.",
+      "words": [
+        "Our team won the trophy!",
+        "Our team practiced on Monday.",
+        "Did our team win?",
+        "Hold up the trophy.",
+        "What a shiny trophy!"
+      ],
+      "answers": [
+        0,
+        4
+      ],
+      "picture": "trophy"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Statement, question, command, or exclamation? Match them.",
+      "pairs": [
+        {
+          "left": "The dinosaur skeleton is enormous!",
+          "right": "Exclamation"
+        },
+        {
+          "left": "The dinosaur skeleton is in Hall B.",
+          "right": "Statement"
+        },
+        {
+          "left": "Is that skeleton dancing?",
+          "right": "Question"
+        },
+        {
+          "left": "Stay behind the rope.",
+          "right": "Command"
+        }
+      ],
+      "picture": "t-rex"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are statements. Which one is not?",
+      "words": [
+        "Pip sleeps under the kitchen table.",
+        "Ruby is reading a mystery novel.",
+        "Read the mystery novel tonight.",
+        "The snow melted overnight."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Where did you find that",
+      "after": "",
+      "choices": [
+        "seashell?",
+        "seashell!",
+        "seashell."
+      ],
+      "answer": 0,
+      "picture": "spiral-shell"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences into the 4 types.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Blobby is baking a cake.",
+          "group": 0
+        },
+        {
+          "text": "Is the cake ready?",
+          "group": 1
+        },
+        {
+          "text": "Take the cake out of the oven.",
+          "group": 2
+        },
+        {
+          "text": "Oh no, the cake is on fire!",
+          "group": 3
+        },
+        {
+          "text": "Who ate the frosting?",
+          "group": 1
+        }
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is a command?",
+      "choices": [
+        "You are brave.",
+        "Be brave.",
+        "Are you brave?",
+        "What a brave knight!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Put",
+        "on",
+        "your",
+        "coat.",
+        "it",
+        "is",
+        "freezing",
+        "outside."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "It",
+        "Its",
+        "They"
+      ],
+      "answer": 0,
+      "picture": "coat"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the polite command.",
+      "tiles": [
+        "Please",
+        "wipe",
+        "your",
+        "muddy",
+        "boots."
+      ],
+      "distractors": [
+        "Wipes"
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every question.",
+      "words": [
+        "Where is the treasure map?",
+        "What a mysterious map!",
+        "Follow the map to the cave.",
+        "Did the pirates bury the treasure?"
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Bats sleep upside down.",
+          "right": "Statement"
+        },
+        {
+          "left": "Do bats sleep upside down?",
+          "right": "Question"
+        },
+        {
+          "left": "Wow, that bat is upside down!",
+          "right": "Exclamation"
+        }
+      ],
+      "picture": "bat"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Why is the ice cream",
+      "after": "",
+      "choices": [
+        "melting?",
+        "melting.",
+        "melting!"
+      ],
+      "answer": 0,
+      "picture": "ice-cream"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is the end mark right?",
+      "sentence": "What a cozy blanket.",
+      "right": false
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Question or exclamation? Read the first words.",
+      "groups": [
+        "Question",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "What a tall tower!",
+          "group": 1
+        },
+        {
+          "text": "What is the tallest tower?",
+          "group": 0
+        },
+        {
+          "text": "What a busy street!",
+          "group": 1
+        },
+        {
+          "text": "What street do you live on?",
+          "group": 0
+        },
+        {
+          "text": "What a cute kitten!",
+          "group": 1
+        },
+        {
+          "text": "What is the kitten's name?",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are commands. Which one is an exclamation?",
+      "words": [
+        "Plant the seeds in a row.",
+        "Wow, the seeds sprouted!",
+        "Water the seeds every day.",
+        "Cover the seeds with soil."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "ice",
+      "prompt": "Look at the picture. Which sentence shows a strong feeling?",
+      "choices": [
+        "The ice is thin.",
+        "Oh no, the ice is cracking!",
+        "Stay off the ice."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Pip",
+        "is",
+        "barking",
+        "at",
+        "the",
+        "door.",
+        "What",
+        "does",
+        "he",
+        "hear."
+      ],
+      "wrongIndex": 9,
+      "fixes": [
+        "hear?",
+        "hears.",
+        "Hear."
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Can",
+        "kangaroos",
+        "walk",
+        "backward?"
+      ],
+      "distractors": [
+        "backward."
+      ],
+      "picture": "kangaroo"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence with the right end mark.",
+      "words": [
+        "Wow, the stadium is packed!",
+        "Did you bring the tickets!",
+        "Find our seats.",
+        "Where are our seats."
+      ],
+      "answers": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it tell you to do something? Sort them.",
+      "groups": [
+        "Command",
+        "Not a command"
+      ],
+      "items": [
+        {
+          "text": "Feed Pip his dinner.",
+          "group": 0
+        },
+        {
+          "text": "Pip ate his dinner.",
+          "group": 1
+        },
+        {
+          "text": "Is Pip hungry?",
+          "group": 1
+        },
+        {
+          "text": "Fill the water bowl.",
+          "group": 0
+        },
+        {
+          "text": "What a hungry dog!",
+          "group": 1
+        }
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each type to an example.",
+      "pairs": [
+        {
+          "left": "Command",
+          "right": "Tighten the bolts on your bike."
+        },
+        {
+          "left": "Question",
+          "right": "Is your bike tire flat?"
+        },
+        {
+          "left": "Statement",
+          "right": "My bike has a flat tire."
+        },
+        {
+          "left": "Exclamation",
+          "right": "Oh no, my tire popped!"
+        }
+      ],
+      "picture": "bicycle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Yes, I did. What type of sentence is this?",
+      "choices": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "you finish your science project?",
+      "choices": [
+        "Did",
+        "Please",
+        "What a"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence a question?",
+      "sentence": "What a strange question!",
+      "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the statement.",
+      "tiles": [
+        "A",
+        "cheetah",
+        "is",
+        "the",
+        "fastest",
+        "land",
+        "animal."
+      ],
+      "distractors": [
+        "Is"
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every command.",
+      "words": [
+        "Line up quietly.",
+        "Grab your lunch box.",
+        "The bell rang.",
+        "Are we late?"
+      ],
+      "answers": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are commands. Which one is not?",
+      "words": [
+        "Be careful on the stairs.",
+        "Bring a snack for the bus.",
+        "Bees make honey.",
+        "Bake the cookies for ten minutes."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "How",
+        "did",
+        "the",
+        "magician",
+        "do",
+        "that",
+        "trick!"
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "trick?",
+        "tricks!",
+        "Trick!"
+      ],
+      "answer": 0,
+      "picture": "magic-wand"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Calm news or a strong feeling? Sort them by the end mark.",
+      "groups": [
+        "Statement",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Our goldfish is swimming.",
+          "group": 0
+        },
+        {
+          "text": "Our goldfish jumped out of the bowl!",
+          "group": 1
+        },
+        {
+          "text": "The bowl is on the shelf.",
+          "group": 0
+        },
+        {
+          "text": "Wow, the goldfish is flipping!",
+          "group": 1
+        },
+        {
+          "text": "Theo cleaned the bowl.",
+          "group": 0
+        },
+        {
+          "text": "The water is everywhere!",
+          "group": 1
+        }
+      ],
+      "picture": "fish"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "top-hat",
+      "prompt": "Look at the picture. Which question is written right?",
+      "choices": [
+        "Where did you buy that hat?",
+        "Where did you buy that hat!",
+        "Where did you buy that hat."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "What type is each sentence? Match them.",
+      "pairs": [
+        {
+          "left": "Look at the dolphins.",
+          "right": "Command"
+        },
+        {
+          "left": "The dolphins are playing basketball!",
+          "right": "Exclamation"
+        },
+        {
+          "left": "Are the dolphins jumping?",
+          "right": "Question"
+        },
+        {
+          "left": "Dolphins breathe air.",
+          "right": "Statement"
+        }
+      ],
+      "picture": "dolphin"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Why",
+        "do",
+        "sloths",
+        "move",
+        "so",
+        "slowly?"
+      ],
+      "distractors": [
+        "slowly."
+      ],
+      "picture": "sloth"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence that needs an exclamation mark.",
+      "words": [
+        "What a terrible storm",
+        "Did the storm knock down the tree",
+        "What a huge branch",
+        "Is anyone hurt"
+      ],
+      "answers": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence a command?",
+      "sentence": "Sweep the sand off the porch.",
+      "right": true
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Oh no, the kitten is unraveling my",
+      "after": "",
+      "choices": [
+        "yarn!",
+        "yarn?",
+        "yarns?"
+      ],
+      "answer": 0,
+      "picture": "yarn"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Question or command? Sort them.",
+      "groups": [
+        "Question",
+        "Command"
+      ],
+      "items": [
+        {
+          "text": "Can you whistle?",
+          "group": 0
+        },
+        {
+          "text": "Whistle a song.",
+          "group": 1
+        },
+        {
+          "text": "Do you know this song?",
+          "group": 0
+        },
+        {
+          "text": "Sing the chorus again.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "monkey",
+      "prompt": "Look at the picture. Which sentence is an exclamation?",
+      "choices": [
+        "What did you see at the zoo?",
+        "What a funny monkey!",
+        "Feed the monkeys.",
+        "The monkeys are eating bananas."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Grandma",
+        "is",
+        "visiting",
+        "this",
+        "weekend.",
+        "What",
+        "will",
+        "we",
+        "cook",
+        "for",
+        "her."
+      ],
+      "wrongIndex": 10,
+      "fixes": [
+        "her?",
+        "she.",
+        "Her."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the command.",
+      "tiles": [
+        "Wipe",
+        "your",
+        "muddy",
+        "paws."
+      ],
+      "distractors": [
+        "paws?"
+      ],
+      "picture": "paw-prints"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every statement.",
+      "words": [
+        "Sea otters hold hands.",
+        "Watch the sea otters.",
+        "Do sea otters sleep in the water?",
+        "Sea otters eat clams."
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "picture": "otter"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to its type.",
+      "pairs": [
+        {
+          "left": "Be quiet in the hospital.",
+          "right": "Command"
+        },
+        {
+          "left": "The hospital is very quiet.",
+          "right": "Statement"
+        },
+        {
+          "left": "Is the hospital far away?",
+          "right": "Question"
+        }
+      ],
+      "picture": "hospital"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are exclamations. Which one is not?",
+      "words": [
+        "What a huge snowman!",
+        "Wow, the snow is so deep!",
+        "Oh no, the snowman is wearing my scarf!",
+        "Roll a big snowball."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which end mark does this question need? Why did the dinosaurs disappear",
+      "choices": [
+        "!",
+        "?",
+        "."
+      ],
+      "answer": 1,
+      "picture": "sauropod"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort each sentence by type.",
+      "groups": [
+        "Statement",
+        "Question",
+        "Command",
+        "Exclamation"
+      ],
+      "items": [
+        {
+          "text": "Ruby plays the cello.",
+          "group": 0
+        },
+        {
+          "text": "Does Ruby practice every day?",
+          "group": 1
+        },
+        {
+          "text": "Tune the cello first.",
+          "group": 2
+        },
+        {
+          "text": "What a beautiful song!",
+          "group": 3
+        },
+        {
+          "text": "Listen to Ruby's solo.",
+          "group": 2
+        },
+        {
+          "text": "What a talented cellist!",
+          "group": 3
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Where",
+        "do",
+        "penguins",
+        "build",
+        "their",
+        "nests!"
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "nests?",
+        "nest!",
+        "Nests!"
+      ],
+      "answer": 0,
+      "picture": "penguin"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence an exclamation?",
+      "sentence": "What is your favorite color?",
+      "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the question.",
+      "tiles": [
+        "Why",
+        "is",
+        "the",
+        "baby",
+        "giraffe",
+        "so",
+        "tall?"
+      ],
+      "distractors": [
+        "tall!"
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence that is written right.",
+      "words": [
+        "Did the snowplow come yet?",
+        "What a snowy morning!",
+        "Shovel the sidewalk.",
+        "Where is my shovel.",
+        "Is school canceled!"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "your boots on the mat, please.",
+      "choices": [
+        "Leave",
+        "Left",
+        "Leaving"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence asks something?",
+      "choices": [
+        "Do the puzzle with Zara.",
+        "Do you like puzzles?",
+        "Zara does a puzzle every night.",
+        "What a tricky puzzle!"
+      ],
+      "answer": 1,
+      "picture": "puzzle-piece"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each type to its job.",
+      "pairs": [
+        {
+          "left": "Question",
+          "right": "asks"
+        },
+        {
+          "left": "Exclamation",
+          "right": "shows a strong feeling"
+        },
+        {
+          "left": "Command",
+          "right": "gives an order"
+        },
+        {
+          "left": "Statement",
+          "right": "tells"
+        }
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it need a question mark or an exclamation mark? Sort them.",
+      "groups": [
+        "Needs ?",
+        "Needs !"
+      ],
+      "items": [
+        {
+          "text": "Are the cupcakes ready",
+          "group": 0
+        },
+        {
+          "text": "What a delicious cupcake",
+          "group": 1
+        },
+        {
+          "text": "Who put pickles on the cupcakes",
+          "group": 0
+        },
+        {
+          "text": "Wow, there are sprinkles everywhere",
+          "group": 1
+        }
+      ],
+      "picture": "cupcake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "What",
+        "a",
+        "mess!",
+        "please",
+        "pick",
+        "up",
+        "your",
+        "toys."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "Please",
+        "Pleased",
+        "Plays"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the exclamation.",
+      "tiles": [
+        "What",
+        "a",
+        "slippery",
+        "fish!"
+      ],
+      "distractors": [
+        "fish."
+      ],
+      "picture": "fish"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every command.",
+      "words": [
+        "Turn the page.",
+        "Read the next chapter.",
+        "Milo read the whole book.",
+        "Is the book scary?"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "picture": "books"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "ghost",
+      "prompt": "Look at the picture. Which sentence is a statement?",
+      "choices": [
+        "Is that a ghost?",
+        "A ghost is floating in the hallway.",
+        "What a spooky ghost!",
+        "Run from the ghost."
+      ],
+      "answer": 1
+    }
+  ]
+}
