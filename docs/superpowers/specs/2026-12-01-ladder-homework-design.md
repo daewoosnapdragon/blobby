@@ -371,8 +371,8 @@ How a night's questions come to exist:
 | Phase | What | Needed by |
 |---|---|---|
 | 1 | Codes (§1), class targets and Mondays (§2), weekly nights (§3), comeback round (§4), tracks in codes and pretest mapping (§5); banks for the starting codes and their recent and spiral codes | The test weeks (about Dec 10) |
-| 2 | Friday Write checklist (§6), error → code map | The first Friday Writes come back (about Dec 14) |
 | 1 | Weekly stars, totals and leaderboard (§10) | The test weeks, since stars start counting then |
+| 2 | Friday Write checklist (§6), error → code map | The first Friday Writes come back (about Dec 14) |
 | 3 | Reading passages (§7) and the passage bank; word parts (§8b) | Before winter break |
 
 **Fallback if Phase 1 is late for the test weeks:** load the 3.1 / 4.1 / 6.1 / 7.1 questions as a fixed
