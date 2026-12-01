@@ -65,6 +65,984 @@
         "Milo doesn't like carrots."
       ],
       "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "like spicy food.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 0,
+      "picture": "hot-pepper"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Don't or doesn't? Sort them.",
+      "groups": [
+        "don't",
+        "doesn't"
+      ],
+      "items": [
+        {
+          "text": "you",
+          "group": 0
+        },
+        {
+          "text": "our science teacher",
+          "group": 1
+        },
+        {
+          "text": "my grandparents",
+          "group": 0
+        },
+        {
+          "text": "the weather",
+          "group": 1
+        },
+        {
+          "text": "the twins",
+          "group": 0
+        },
+        {
+          "text": "Blobby",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "no",
+        "like",
+        "snakes."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "not",
+        "don't",
+        "doesn't"
+      ],
+      "answer": 1,
+      "picture": "snake"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo",
+      "after": "like rainy days.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 1,
+      "picture": "umbrella-with-rain-drops"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "big",
+        "brother",
+        "Theo",
+        "don't",
+        "eat",
+        "breakfast",
+        "on",
+        "busy",
+        "mornings."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "doesn't",
+        "isn't",
+        "not"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "My",
+        "dog",
+        "doesn't",
+        "like",
+        "the",
+        "vet."
+      ],
+      "distractors": [
+        "don't",
+        "likes"
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every sentence that is right.",
+      "words": [
+        "I don't like the dark.",
+        "Finn don't like the dark.",
+        "We don't like the dark.",
+        "Zara doesn't likes the dark."
+      ],
+      "answers": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Our sleepy hamster",
+      "after": "wake up until the evening.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": 1,
+      "picture": "hamster"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Ruby don't like spiders.",
+        "Ruby doesn't like spiders.",
+        "Ruby doesn't likes spiders."
+      ],
+      "answer": 1,
+      "picture": "spider"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Make each sentence a \"not\" sentence. Match them.",
+      "pairs": [
+        {
+          "left": "I like peas.",
+          "right": "I don't like peas."
+        },
+        {
+          "left": "We play chess.",
+          "right": "We don't play chess."
+        },
+        {
+          "left": "Finn has a bike.",
+          "right": "Finn doesn't have a bike."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "It",
+        "don't",
+        "snow",
+        "in",
+        "summer."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "isn't",
+        "doesn't",
+        "aren't"
+      ],
+      "answer": 1,
+      "picture": "snowflake"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "Blobby",
+        "doesn't",
+        "like",
+        "green",
+        "spaghetti."
+      ],
+      "distractors": [
+        "likes",
+        "don't"
+      ],
+      "picture": "spaghetti"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My cat doesn't",
+      "after": "disgusting fish.",
+      "choices": [
+        "eats",
+        "eat",
+        "eating"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Nova",
+        "and",
+        "her",
+        "cousins",
+        "doesn't",
+        "watch",
+        "scary",
+        "movies",
+        "at",
+        "night."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "answer": 0,
+      "picture": "popcorn"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"doesn't\". Which one does not?",
+      "words": [
+        "my mom",
+        "the puppy",
+        "Otto",
+        "my friends"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "grandpa",
+        "doesn't",
+        "drink",
+        "coffee",
+        "after",
+        "dinner."
+      ],
+      "distractors": [
+        "drinks",
+        "don't"
+      ],
+      "picture": "hot-beverage"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "We doesn't have a car.",
+        "We no have a car.",
+        "We don't have a car."
+      ],
+      "answer": 2,
+      "picture": "automobile"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every don't or doesn't that needs fixing.",
+      "words": [
+        "I",
+        "don't",
+        "like",
+        "thunder.",
+        "My",
+        "dog",
+        "don't",
+        "like",
+        "it.",
+        "My",
+        "cats",
+        "doesn't",
+        "like",
+        "it."
+      ],
+      "answers": [
+        6,
+        11
+      ],
+      "picture": "cloud-with-lightning"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The baby don't like loud noises.",
+      "right": false,
+      "picture": "baby"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The three lazy goats on the farm",
+      "after": "want to climb the steep hill.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "Theo doesn't like olives.",
+          "group": 0
+        },
+        {
+          "text": "Ruby don't like olives.",
+          "group": 1
+        },
+        {
+          "text": "They don't like olives.",
+          "group": 0
+        },
+        {
+          "text": "My cats doesn't like olives.",
+          "group": 1
+        },
+        {
+          "text": "Finn doesn't likes olives.",
+          "group": 1
+        },
+        {
+          "text": "You don't like olives.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "My",
+        "little",
+        "cousins",
+        "don't",
+        "want",
+        "to",
+        "go",
+        "home",
+        "yet."
+      ],
+      "distractors": [
+        "doesn't",
+        "wants"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "not",
+        "like",
+        "broccoli."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": 1,
+      "picture": "broccoli"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Dragons doesn't brush their teeth.",
+        "Dragons don't brush their teeth.",
+        "Dragons don't brushes their teeth."
+      ],
+      "answer": 1,
+      "picture": "dragon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "best",
+        "friend",
+        "Ruby",
+        "don't",
+        "like",
+        "scary",
+        "roller",
+        "coasters."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "isn't",
+        "not",
+        "doesn't"
+      ],
+      "answer": 2,
+      "picture": "roller-coaster"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "My",
+        "parents",
+        "don't",
+        "drink",
+        "cola."
+      ],
+      "distractors": [
+        "doesn't",
+        "drinks"
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "You",
+      "after": "need a coat today.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 0,
+      "picture": "coat"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence with no mistakes.",
+      "words": [
+        "My uncle doesn't eat meat.",
+        "Penguins don't live in the jungle.",
+        "My sister don't eat sushi.",
+        "A snail doesn't has legs."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "picture": "penguin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"don't\". Which one does not?",
+      "words": [
+        "we",
+        "my sisters",
+        "Ruby",
+        "you"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Even on hot summer days, my grandma",
+      "after": "turn on the air conditioner.",
+      "choices": [
+        "don't",
+        "isn't",
+        "doesn't"
+      ],
+      "answer": 2,
+      "picture": "sun"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "pet",
+        "dinosaur",
+        "not",
+        "like",
+        "vegetables."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "doesn't",
+        "don't",
+        "no"
+      ],
+      "answer": 0,
+      "picture": "sauropod"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "I",
+        "don't",
+        "like",
+        "cold",
+        "soup."
+      ],
+      "distractors": [
+        "doesn't",
+        "no"
+      ],
+      "picture": "bowl-with-spoon"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence has no mistakes?",
+      "choices": [
+        "My brother don't like soccer, but my friends do.",
+        "My brother doesn't like soccer, but my friends do.",
+        "My brother doesn't like soccer, but my friends does.",
+        "My brother doesn't likes soccer, but my friends do."
+      ],
+      "answer": 1,
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "We don't eat candy for breakfast.",
+      "right": true,
+      "picture": "candy"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Both",
+        "of",
+        "my",
+        "sisters",
+        "doesn't",
+        "enjoy",
+        "long",
+        "car",
+        "trips."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "aren't",
+        "don't",
+        "isn't"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The puppy",
+      "after": "want to go to bed.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "The",
+        "grumpy",
+        "troll",
+        "doesn't",
+        "share",
+        "his",
+        "cookies."
+      ],
+      "distractors": [
+        "shares",
+        "don't"
+      ],
+      "picture": "troll"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Nova don't eat mushrooms.",
+        "Nova doesn't eat mushrooms.",
+        "Nova no eat mushrooms."
+      ],
+      "answer": 1,
+      "picture": "mushroom"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Most",
+        "cats",
+        "don't",
+        "likes",
+        "swimming",
+        "in",
+        "cold",
+        "water."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "liked",
+        "like",
+        "liking"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "My mom doesn't drink milk.",
+        "My mom don't drink milk.",
+        "My mom doesn't drinks milk."
+      ],
+      "answer": 0,
+      "picture": "glass-of-milk"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "We",
+        "don't",
+        "run",
+        "in",
+        "the",
+        "hallway."
+      ],
+      "distractors": [
+        "doesn't",
+        "runs"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "don't",
+        "wants",
+        "a",
+        "haircut."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "want",
+        "wanting",
+        "wanted"
+      ],
+      "answer": 0,
+      "picture": "scissors"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Right or not right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The library doesn't open on Sundays.",
+          "group": 0
+        },
+        {
+          "text": "Our car doesn't starts in the cold.",
+          "group": 1
+        },
+        {
+          "text": "My old sneakers don't fit anymore.",
+          "group": 0
+        },
+        {
+          "text": "These markers doesn't work.",
+          "group": 1
+        },
+        {
+          "text": "The bakery don't sell donuts.",
+          "group": 1
+        },
+        {
+          "text": "My glasses don't feel comfortable.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ghosts",
+      "after": "eat pizza.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 0,
+      "picture": "pizza"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Our",
+        "teacher",
+        "doesn't",
+        "give",
+        "homework",
+        "on",
+        "Fridays."
+      ],
+      "distractors": [
+        "gives",
+        "don't"
+      ],
+      "picture": "teacher"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "and",
+        "I",
+        "doesn't",
+        "like",
+        "hot",
+        "weather."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "isn't",
+        "don't",
+        "not"
+      ],
+      "answer": 1,
+      "picture": "sun"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Most owls",
+      "after": "hunt during the day.",
+      "choices": [
+        "doesn't",
+        "don't"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "They doesn't play tennis.",
+        "They don't plays tennis.",
+        "They don't play tennis."
+      ],
+      "answer": 2,
+      "picture": "tennis"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Blobby",
+        "and",
+        "the",
+        "other",
+        "aliens",
+        "doesn't",
+        "need",
+        "rockets",
+        "to",
+        "fly."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "aren't",
+        "isn't",
+        "don't"
+      ],
+      "answer": 2,
+      "picture": "alien"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Otto doesn't wants to swim.",
+      "right": false,
+      "picture": "person-swimming"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every don't or doesn't that is right.",
+      "words": [
+        "My",
+        "grandma",
+        "doesn't",
+        "like",
+        "cats,",
+        "and",
+        "my",
+        "grandpa",
+        "don't",
+        "like",
+        "dogs.",
+        "We",
+        "don't",
+        "have",
+        "a",
+        "pet."
+      ],
+      "answers": [
+        2,
+        12
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "We",
+        "don't",
+        "go",
+        "to",
+        "school",
+        "on",
+        "Sunday."
+      ],
+      "distractors": [
+        "doesn't",
+        "goes"
+      ],
+      "picture": "school"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence has no mistakes?",
+      "choices": [
+        "My baby brother don't know how to whistle yet.",
+        "My baby brother doesn't knows how to whistle yet.",
+        "My baby brother doesn't know how to whistle yet.",
+        "My baby brother not know how to whistle yet."
+      ],
+      "answer": 2,
+      "picture": "baby"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I don't like dishonest friends. My cat",
+      "after": "like baths.",
+      "choices": [
+        "don't",
+        "doesn't"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "In",
+        "the",
+        "desert,",
+        "it",
+        "don't",
+        "rain",
+        "very",
+        "often."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "aren't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": 1,
+      "picture": "desert"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them: don't or doesn't?",
+      "groups": [
+        "don't",
+        "doesn't"
+      ],
+      "items": [
+        {
+          "text": "Blobby",
+          "group": 1
+        },
+        {
+          "text": "three purple aliens",
+          "group": 0
+        },
+        {
+          "text": "my robot",
+          "group": 1
+        },
+        {
+          "text": "the dancing dinosaurs",
+          "group": 0
+        },
+        {
+          "text": "a sleepy dragon",
+          "group": 1
+        },
+        {
+          "text": "you",
+          "group": 0
+        }
+      ],
+      "picture": "robot"
     }
   ]
 }

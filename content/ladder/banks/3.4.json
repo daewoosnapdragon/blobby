@@ -841,6 +841,108 @@
         "wrote"
       ],
       "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "The",
+        "playful",
+        "dogs",
+        "are",
+        "chasing",
+        "bubbles",
+        "in",
+        "the",
+        "garden."
+      ],
+      "distractors": [
+        "is",
+        "chase"
+      ],
+      "picture": "bubbles"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is or are? Sort them.",
+      "groups": [
+        "___ is dancing.",
+        "___ are dancing."
+      ],
+      "items": [
+        {
+          "text": "My grandma and grandpa",
+          "group": 1
+        },
+        {
+          "text": "The tall giraffe at the zoo",
+          "group": 0
+        },
+        {
+          "text": "Three hungry penguins",
+          "group": 1
+        },
+        {
+          "text": "Our science teacher",
+          "group": 0
+        },
+        {
+          "text": "Nova and her cousins",
+          "group": 1
+        },
+        {
+          "text": "The tiny robot on my desk",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Look!",
+        "Two",
+        "clever",
+        "otters",
+        "is",
+        "floating",
+        "on",
+        "their",
+        "backs",
+        "in",
+        "the",
+        "river."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "otter"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "The careful baker",
+          "right": "is decorating a birthday cake."
+        },
+        {
+          "left": "The brave firefighters",
+          "right": "are climbing a tall ladder."
+        },
+        {
+          "left": "I",
+          "right": "am packing my suitcase for Jeju."
+        }
+      ],
+      "picture": "birthday-cake"
     }
   ]
 }
