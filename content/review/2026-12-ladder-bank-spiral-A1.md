@@ -530,9 +530,9 @@ Nothing here is in the app yet.
    Which one is right?  
    **You are an excellent chef.** · You is an excellent chef. · You am an excellent chef.
 
-31. **2.1 · Match pairs**
-   Match the start to the end.  
-   Hooray! I → **am the winner.** · Yawn! I → **am so sleepy.** · Wow! You → **are so fast.**
+31. **2.1 · Odd one out**
+   One of these has a mistake. Which one?  
+   Hooray! I am the winner. · **Wow! You am so fast.** · Yawn! I am so sleepy. · Brr! You are so cold.
 
 32. **2.1 · Sort it**
    Who does it go with? Sort them.  
@@ -623,7 +623,7 @@ Nothing here is in the app yet.
    You are a lollipop. · I am a jelly bean. · **You is a marshmallow.** · I am a gumdrop.
 
 54. **2.1 · Tap them all**
-   Tap every word that is not right.  
+   Tap every am, is or are that is not right.  
    You · **am** · my · friend. · I · **is** · lucky. · You · are · kind.
 
 55. **⭐ 2.1 · Right or wrong** (picture: family)

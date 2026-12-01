@@ -477,23 +477,16 @@
       "picture": "woman-cook"
     },
     {
-      "type": "match_pairs",
+      "type": "odd_one_out",
       "stretch": false,
-      "prompt": "Match the start to the end.",
-      "pairs": [
-        {
-          "left": "Hooray! I",
-          "right": "am the winner."
-        },
-        {
-          "left": "Yawn! I",
-          "right": "am so sleepy."
-        },
-        {
-          "left": "Wow! You",
-          "right": "are so fast."
-        }
-      ]
+      "prompt": "One of these has a mistake. Which one?",
+      "words": [
+        "Hooray! I am the winner.",
+        "Wow! You am so fast.",
+        "Yawn! I am so sleepy.",
+        "Brr! You are so cold."
+      ],
+      "answer": 1
     },
     {
       "type": "sort_it",
@@ -874,7 +867,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that is not right.",
+      "prompt": "Tap every am, is or are that is not right.",
       "words": [
         "You",
         "am",
