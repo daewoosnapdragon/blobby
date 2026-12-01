@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { defineConfig } from '@playwright/test';
 import { E2E_DATABASE_URL, E2E_PORT, E2E_SESSION_SECRET } from './tests/e2e/fixtures/seed';
+import { E2E_ANON_KEY, E2E_AUTH_URL, E2E_TEACHER } from './tests/e2e/fixtures/fakeAuth';
 
 // The bundled browser build can mismatch this Playwright version; fall back to the preinstalled Chromium.
 const chromium = process.env.PW_CHROMIUM_PATH ?? (fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined);
@@ -25,6 +26,10 @@ export default defineConfig({
       E2E_DATABASE_URL,
       SESSION_SECRET: E2E_SESSION_SECRET,
       NEXT_TELEMETRY_DISABLED: '1',
+      // Teacher auth goes to tests/e2e/fixtures/fakeAuth.ts, which only nights.spec.ts starts; elsewhere no one is signed in.
+      SUPABASE_URL: E2E_AUTH_URL,
+      SUPABASE_ANON_KEY: E2E_ANON_KEY,
+      TEACHER_EMAILS: E2E_TEACHER.email,
     },
   },
 });
