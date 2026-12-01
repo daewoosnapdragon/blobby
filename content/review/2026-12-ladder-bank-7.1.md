@@ -4,6 +4,19 @@ Kyla, this is the new question bank for G4's starting target, 7.1. The one quest
 re-tag (batch 1) stays as question 1; the 199 new ones are added after it and are all listed here. Nothing here is
 in the app yet.
 
+**Changed after the content review (Dec 1):** questions keep their numbers; these were edited in place.
+- Find and fix with a second fixable word: #1 now starts with *Both* (Both Theo and Milo ~~was~~ playing soccer), #52
+  is *Milo and I* (not *We*, which *Everyone* could replace), #85 adds *by herself*.
+- Build it: #163 adds *in its bowl*, so the extra *were* tile can't build a right sentence. #199 is now *The crowd
+  was cheering for the runners at the finish line*, with the extra tile *cheer*.
+- #76: both choices are about one owl and one branch. #83 matches by grammar (its, one another, herself), not by
+  what time of day animals are awake. #179: *stoping* replaces *siting*, which is a real word. #186: *tap-danced* /
+  *tap-dancing*. #72 and #198 now have *its*.
+- #17 and #116 are marked as edit sentences.
+- Less repetition: the second *orchestra* (#131) is now *the cast*. *lie / lying* is in 4 questions (#89, #115,
+  #147, #164). *herd*, *crowd* and *flock* are in 3 questions each. #9, #64 and #190 no longer copy the approved
+  sample.
+
 **How to read it:**
 - Correct answers are in **bold**. ⭐ marks a stretch question (about one third of the bank).
 - *silly* marks a silly sentence (about 1 in 8). *mentor sentence* marks a use of a 7.1 mentor sentence (or its
@@ -53,10 +66,10 @@ in the app yet.
   picture.
 - Types: 30 build it, 31 find and fix (with the re-tag question), 22 tap them all, 24 fill the blank, 20 sort it,
   18 match pairs, 20 pick one, 14 odd one out, 9 picture first, 12 right or wrong.
-- Mentor sentences used: 7. Silly sentences: 24.
+- Mentor or edit sentences used: 9. Silly sentences: 24.
 
 1. **7.1 · Find and fix** (picture: soccer-ball) · *from the re-tag*
-   Theo and Milo ~~was~~ playing soccer.  
+   Both Theo and Milo ~~was~~ playing soccer.  
    Fix: is · **were** · am
 
 2. **7.1 · Build it** (picture: camping)
@@ -85,11 +98,11 @@ in the app yet.
 
 8. **7.1 · Match pairs**
    Match each verb to its -ing form.  
-   run → **running** · make → **making** · lie → **lying** · swim → **swimming**
+   run → **running** · make → **making** · dance → **dancing** · swim → **swimming**
 
 9. **7.1 · Odd one out**
    Three of these are was / were + -ing. Which one is not?  
-   was whispering · were gliding · **was shiver** · were giggling
+   was tiptoeing · were snoring · **was sneeze** · were munching
 
 10. **7.1 · Right or wrong** (picture: night-with-stars) · *silly*
    Is this sentence right?  
@@ -119,7 +132,7 @@ in the app yet.
    was: **the audience**, **the flock**, **everyone**  
    were: **the musicians**, **both birds**, **you**
 
-17. **7.1 · Pick one** (picture: fallen-leaf)
+17. **7.1 · Pick one** (picture: fallen-leaf) · *mentor sentence*
    Which one would your teacher write?  
    **The leaves were falling, and the kids were laughing.** · The leaves was falling, and the kids was laughing. · The leaves were fall, and the kids were laughing.
 
@@ -202,7 +215,7 @@ in the app yet.
 
 37. **⭐ 7.1 · Odd one out**
    Three of these go with was. Which one goes with were?  
-   the audience · the flock · everyone · **the dancers**
+   the audience · the team · everyone · **the dancers**
 
 38. **7.1 · Build it** (picture: lighthouse)
    Build a sentence that sets the scene.  
@@ -221,11 +234,11 @@ in the app yet.
 
 42. **⭐ 7.1 · Tap them all**
    Tap the -ing words that are spelled correctly.  
-   **running** · swiming · **baking** · writeing · **lying** · shoping
+   **running** · swiming · **baking** · writeing · **sitting** · shoping
 
-43. **⭐ 7.1 · Right or wrong** (picture: sailboat)
+43. **⭐ 7.1 · Right or wrong** (picture: ferry)
    Is this sentence right?  
-   The flock was swooping over the harbor.   **Right** · Wrong
+   Our class was singing songs on the ferry.   **Right** · Wrong
 
 44. **7.1 · Build it** (picture: paw-prints)
    Build the sentence.  
@@ -260,7 +273,7 @@ in the app yet.
    **Otto was juggling three watermelons on a unicycle.**   Extra tile: *juggle*
 
 52. **⭐ 7.1 · Find and fix** (picture: closed-umbrella)
-   We ~~was~~ huddling together under one small umbrella.  
+   Milo and I ~~was~~ huddling together under one small umbrella.  
    Fix: is · be · **were**
 
 53. **7.1 · Tap them all** (picture: sun)
@@ -297,7 +310,7 @@ in the app yet.
 
 61. **7.1 · Tap them all**
    Tap every subject that goes with was.  
-   **I** · we · **the crowd** · you · **my sister** · the kittens
+   **I** · we · **my uncle** · you · **my sister** · the kittens
 
 62. **7.1 · Match pairs** (picture: parrot) · *silly*
    Match the parts.  
@@ -308,7 +321,7 @@ in the app yet.
 
 64. **7.1 · Build it**
    Build a sentence that sets the scene.  
-   **At midnight, the raccoons were rummaging through our trash cans.**   Extra tile: *was*
+   **At dawn, the rabbits were nibbling the lettuce in our garden.**   Extra tile: *was*
 
 65. **⭐ 7.1 · Find and fix** (picture: artist-palette)
    The class ~~were~~ finishing its mural before lunch.  
@@ -340,7 +353,7 @@ in the app yet.
    Fix: **swimming** · swim · swims
 
 72. **⭐ 7.1 · Fill the blank** (picture: elephant)
-   The herd \_\_\_ slowly toward the watering hole.   were moving · was move · **was moving**
+   The herd \_\_\_ slowly toward its favorite watering hole.   were moving · was move · **was moving**
 
 73. **7.1 · Match pairs**
    Match each mistake to its fix.  
@@ -357,7 +370,7 @@ in the app yet.
 
 76. **⭐ 7.1 · Pick one** (picture: owl)
    Which one sets the scene for a spooky story?  
-   An owl hooted, and a branch scraped against the window. · **Owls were hooting, and branches were scraping against the window.**
+   An owl hooted, and a branch scraped against the window. · **An owl was hooting, and a branch was scraping against the window.**
 
 77. **7.1 · Build it**
    Build the sentence.  
@@ -369,7 +382,7 @@ in the app yet.
 
 79. **7.1 · Tap them all** (picture: drum)
    Tap the background action (was / were + -ing).  
-   The · crowd · **was** · **chanting,** · and · then · the · drummer · dropped · his · sticks.
+   The · fans · **were** · **chanting,** · and · then · the · drummer · dropped · his · sticks.
 
 80. **7.1 · Picture first** (picture: cat)
    Look at the picture. Which sentence is right?  
@@ -383,15 +396,15 @@ in the app yet.
    was drizzling · **slammed** · were rustling · was flickering
 
 83. **7.1 · Match pairs** (picture: rooster)
-   Match each time to what was happening.  
-   At 6 o'clock in the morning, → **the roosters were crowing.** · At noon, → **the sun was blazing overhead.** · At midnight, → **the owls were hooting in the forest.**
+   Match the parts.  
+   The rooster → **was flapping its wings on the fence.** · The owls → **were hooting at one another.** · Grandma → **was humming to herself in the garden.**
 
 84. **7.1 · Build it** (picture: person-cartwheeling) · *silly*
    Build a sentence that shows what was happening.  
    **Blobby was practicing cartwheels in the library.**   Extra tile: *practice*
 
 85. **⭐ 7.1 · Find and fix** (picture: shower)
-   While Zara ~~were~~ brushing her teeth, Finn was singing in the shower.  
+   While Zara ~~were~~ brushing her teeth by herself, Finn was singing in the shower.  
    Fix: are · be · **was**
 
 86. **⭐ 7.1 · Sort it**
@@ -488,7 +501,7 @@ in the app yet.
 
 109. **⭐ 7.1 · Odd one out**
    Three of these are spelled correctly. Which one is not?  
-   hopping · writing · lying · **swiming**
+   hopping · writing · skating · **swiming**
 
 110. **⭐ 7.1 · Right or wrong** (picture: party-popper)
    Is this sentence right?  
@@ -515,7 +528,7 @@ in the app yet.
    Drop the e: **hike**, **wave**  
    Just add -ing: **sing**, **climb**
 
-116. **⭐ 7.1 · Pick one**
+116. **⭐ 7.1 · Pick one** · *mentor sentence*
    Which one fixes "The kids was play outside when it got dark"?  
    The kids was playing outside when it got dark. · **The kids were playing outside when it got dark.** · The kids were play outside when it got dark.
 
@@ -574,9 +587,9 @@ in the app yet.
 130. **7.1 · Fill the blank** (picture: leaf-fluttering-in-wind) · *silly*
    The wind \_\_\_ Grandpa's wig across the parking lot.   **was blowing** · were blowing · was blow
 
-131. **⭐ 7.1 · Build it** (picture: violin)
+131. **⭐ 7.1 · Build it** (picture: performing-arts)
    Build a sentence that sets the scene.  
-   **The orchestra was tuning its instruments backstage.**   Extra tile: *were*
+   **The cast was rehearsing its final scene backstage.**   Extra tile: *were*
 
 132. **⭐ 7.1 · Find and fix**
    Finn was ~~hoping~~ across the hopscotch squares.  
@@ -692,7 +705,7 @@ in the app yet.
 
 160. **⭐ 7.1 · Tap them all**
    Tap every subject that goes with was.  
-   **everyone** · the triplets · **the herd** · you · **nobody** · the cows
+   **everyone** · the triplets · **the pack** · you · **nobody** · the wolves
 
 161. **⭐ 7.1 · Match pairs** (picture: goose)
    Match each subject to the rest of the sentence.  
@@ -703,7 +716,7 @@ in the app yet.
 
 163. **7.1 · Build it** (picture: fish) · *silly*
    Put it in order.  
-   **My goldfish was reading a mystery novel.**   Extra tile: *were*
+   **My goldfish was reading a mystery novel in its bowl.**   Extra tile: *were*
 
 164. **7.1 · Find and fix** (picture: dog)
    The tired puppy was ~~lieing~~ on the doormat.  
@@ -743,11 +756,11 @@ in the app yet.
 
 173. **7.1 · Match pairs**
    Match each mistake to its fix.  
-   was dance → **was dancing** · were swiming → **were swimming** · was lieing → **was lying**
+   was dance → **was dancing** · were swiming → **were swimming** · was skateing → **was skating**
 
 174. **7.1 · Right or wrong** (picture: beach-with-umbrella)
    Is this sentence right?  
-   I was lieing on the beach towel.   Right · **Wrong**
+   I was smileing at the waves.   Right · **Wrong**
 
 175. **⭐ 7.1 · Sort it**
    Is it correct, or does it need a fix? Sort them.  
@@ -768,11 +781,11 @@ in the app yet.
 
 179. **⭐ 7.1 · Tap them all**
    Tap the -ing words that are spelled correctly.  
-   **making** · siting · **digging** · hopeing · **tying** · skateing
+   **making** · stoping · **digging** · hopeing · **tying** · skateing
 
 180. **⭐ 7.1 · Odd one out**
    Three of these go with was. Which one goes with were?  
-   nobody · everybody · the herd · **the cows**
+   nobody · everybody · the swarm · **the bees**
 
 181. **7.1 · Fill the blank** (picture: classical-building) · *silly*
    The dinosaurs \_\_\_ a conga line through the museum.   **were leading** · was leading · were lead
@@ -783,7 +796,7 @@ in the app yet.
 
 183. **⭐ 7.1 · Build it** (picture: deciduous-tree)
    Put it in order.  
-   **Milo was lying in the grass under an oak tree.**   Extra tile: *lieing*
+   **Milo was napping in the grass under an oak tree.**   Extra tile: *naping*
 
 184. **7.1 · Find and fix** (picture: french-fries) · *silly*
    Three seagulls ~~was~~ fighting over a single french fry.  
@@ -796,7 +809,7 @@ in the app yet.
 
 186. **7.1 · Pick one** (picture: alien) · *silly*
    Which one sets the scene?  
-   Two aliens tap danced on the roof, and the moon giggled. · **Two aliens were tap dancing on the roof, and the moon was giggling.**
+   Two aliens tap-danced on the roof, and the moon giggled. · **Two aliens were tap-dancing on the roof, and the moon was giggling.**
 
 187. **7.1 · Tap them all** (picture: trumpet)
    Tap every word of the past progressive (was / were + -ing).  
@@ -811,7 +824,7 @@ in the app yet.
 
 190. **7.1 · Build it** · *silly*
    Build the sentence.  
-   **Two penguins were waltzing on an iceberg.**   Extra tile: *was*
+   **Two snowmen were sunbathing on the roof.**   Extra tile: *was*
 
 191. **7.1 · Find and fix** (picture: beach-with-umbrella)
    Pip was ~~make~~ a sandcastle with a deep moat.  
@@ -842,12 +855,12 @@ in the app yet.
    Tap the background action (was / were + -ing).  
    The · kittens · **were** · **napping** · in · a · sunbeam, · and · suddenly · the · doorbell · rang.
 
-198. **⭐ 7.1 · Fill the blank** (picture: microphone)
-   The crowd \_\_\_ the singer's name.   were chanting · was chant · **was chanting**
+198. **⭐ 7.1 · Fill the blank** (picture: guitar)
+   The band \_\_\_ its loudest song for the encore.   were playing · was play · **was playing**
 
 199. **⭐ 7.1 · Build it** (picture: chequered-flag)
    Build a sentence that shows what was happening.  
-   **The crowd was cheering as the runners crossed the finish line.**   Extra tile: *were*
+   **The crowd was cheering for the runners at the finish line.**   Extra tile: *cheer*
 
 200. **7.1 · Find and fix** (picture: ice-skate)
    Ruby was ~~skateing~~ on the frozen pond.  

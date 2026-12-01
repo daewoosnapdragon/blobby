@@ -5,6 +5,7 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
+        "Both",
         "Theo",
         "and",
         "Milo",
@@ -12,7 +13,7 @@
         "playing",
         "soccer."
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fixes": [
         "is",
         "were",
@@ -162,8 +163,8 @@
           "right": "making"
         },
         {
-          "left": "lie",
-          "right": "lying"
+          "left": "dance",
+          "right": "dancing"
         },
         {
           "left": "swim",
@@ -176,10 +177,10 @@
       "stretch": false,
       "prompt": "Three of these are was / were + -ing. Which one is not?",
       "words": [
-        "was whispering",
-        "were gliding",
-        "was shiver",
-        "were giggling"
+        "was tiptoeing",
+        "were snoring",
+        "was sneeze",
+        "were munching"
       ],
       "answer": 2
     },
@@ -700,7 +701,7 @@
       "prompt": "Three of these go with was. Which one goes with were?",
       "words": [
         "the audience",
-        "the flock",
+        "the team",
         "everyone",
         "the dancers"
       ],
@@ -797,7 +798,7 @@
         "swiming",
         "baking",
         "writeing",
-        "lying",
+        "sitting",
         "shoping"
       ],
       "answers": [
@@ -810,9 +811,9 @@
       "type": "right_wrong",
       "stretch": true,
       "prompt": "Is this sentence right?",
-      "sentence": "The flock was swooping over the harbor.",
+      "sentence": "Our class was singing songs on the ferry.",
       "right": true,
-      "picture": "sailboat"
+      "picture": "ferry"
     },
     {
       "type": "build_it",
@@ -968,7 +969,9 @@
       "type": "find_fix",
       "stretch": true,
       "words": [
-        "We",
+        "Milo",
+        "and",
+        "I",
         "was",
         "huddling",
         "together",
@@ -977,7 +980,7 @@
         "small",
         "umbrella."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fixes": [
         "is",
         "be",
@@ -1141,7 +1144,7 @@
       "words": [
         "I",
         "we",
-        "the crowd",
+        "my uncle",
         "you",
         "my sister",
         "the kittens"
@@ -1191,15 +1194,16 @@
       "prompt": "Build a sentence that sets the scene.",
       "tiles": [
         "At",
-        "midnight,",
+        "dawn,",
         "the",
-        "raccoons",
+        "rabbits",
         "were",
-        "rummaging",
-        "through",
+        "nibbling",
+        "the",
+        "lettuce",
+        "in",
         "our",
-        "trash",
-        "cans."
+        "garden."
       ],
       "distractors": [
         "was"
@@ -1356,7 +1360,7 @@
       "type": "fill_blank",
       "stretch": true,
       "before": "The herd",
-      "after": "slowly toward the watering hole.",
+      "after": "slowly toward its favorite watering hole.",
       "choices": [
         "were moving",
         "was move",
@@ -1433,7 +1437,7 @@
       "prompt": "Which one sets the scene for a spooky story?",
       "choices": [
         "An owl hooted, and a branch scraped against the window.",
-        "Owls were hooting, and branches were scraping against the window."
+        "An owl was hooting, and a branch was scraping against the window."
       ],
       "answer": 1,
       "picture": "owl"
@@ -1486,8 +1490,8 @@
       "prompt": "Tap the background action (was / were + -ing).",
       "words": [
         "The",
-        "crowd",
-        "was",
+        "fans",
+        "were",
         "chanting,",
         "and",
         "then",
@@ -1543,19 +1547,19 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match each time to what was happening.",
+      "prompt": "Match the parts.",
       "pairs": [
         {
-          "left": "At 6 o'clock in the morning,",
-          "right": "the roosters were crowing."
+          "left": "The rooster",
+          "right": "was flapping its wings on the fence."
         },
         {
-          "left": "At noon,",
-          "right": "the sun was blazing overhead."
+          "left": "The owls",
+          "right": "were hooting at one another."
         },
         {
-          "left": "At midnight,",
-          "right": "the owls were hooting in the forest."
+          "left": "Grandma",
+          "right": "was humming to herself in the garden."
         }
       ],
       "picture": "rooster"
@@ -1587,7 +1591,9 @@
         "were",
         "brushing",
         "her",
-        "teeth,",
+        "teeth",
+        "by",
+        "herself,",
         "Finn",
         "was",
         "singing",
@@ -2051,7 +2057,7 @@
       "words": [
         "hopping",
         "writing",
-        "lying",
+        "skating",
         "swiming"
       ],
       "answer": 3
@@ -2437,17 +2443,18 @@
       "prompt": "Build a sentence that sets the scene.",
       "tiles": [
         "The",
-        "orchestra",
+        "cast",
         "was",
-        "tuning",
+        "rehearsing",
         "its",
-        "instruments",
+        "final",
+        "scene",
         "backstage."
       ],
       "distractors": [
         "were"
       ],
-      "picture": "violin"
+      "picture": "performing-arts"
     },
     {
       "type": "find_fix",
@@ -2994,10 +3001,10 @@
       "words": [
         "everyone",
         "the triplets",
-        "the herd",
+        "the pack",
         "you",
         "nobody",
-        "the cows"
+        "the wolves"
       ],
       "answers": [
         0,
@@ -3049,7 +3056,10 @@
         "reading",
         "a",
         "mystery",
-        "novel."
+        "novel",
+        "in",
+        "its",
+        "bowl."
       ],
       "distractors": [
         "were"
@@ -3241,8 +3251,8 @@
           "right": "were swimming"
         },
         {
-          "left": "was lieing",
-          "right": "was lying"
+          "left": "was skateing",
+          "right": "was skating"
         }
       ]
     },
@@ -3250,7 +3260,7 @@
       "type": "right_wrong",
       "stretch": false,
       "prompt": "Is this sentence right?",
-      "sentence": "I was lieing on the beach towel.",
+      "sentence": "I was smileing at the waves.",
       "right": false,
       "picture": "beach-with-umbrella"
     },
@@ -3348,7 +3358,7 @@
       "prompt": "Tap the -ing words that are spelled correctly.",
       "words": [
         "making",
-        "siting",
+        "stoping",
         "digging",
         "hopeing",
         "tying",
@@ -3367,8 +3377,8 @@
       "words": [
         "nobody",
         "everybody",
-        "the herd",
-        "the cows"
+        "the swarm",
+        "the bees"
       ],
       "answer": 3
     },
@@ -3415,7 +3425,7 @@
       "tiles": [
         "Milo",
         "was",
-        "lying",
+        "napping",
         "in",
         "the",
         "grass",
@@ -3425,7 +3435,7 @@
         "tree."
       ],
       "distractors": [
-        "lieing"
+        "naping"
       ],
       "picture": "deciduous-tree"
     },
@@ -3492,8 +3502,8 @@
       "stretch": false,
       "prompt": "Which one sets the scene?",
       "choices": [
-        "Two aliens tap danced on the roof, and the moon giggled.",
-        "Two aliens were tap dancing on the roof, and the moon was giggling."
+        "Two aliens tap-danced on the roof, and the moon giggled.",
+        "Two aliens were tap-dancing on the roof, and the moon was giggling."
       ],
       "answer": 1,
       "picture": "alien"
@@ -3549,12 +3559,12 @@
       "prompt": "Build the sentence.",
       "tiles": [
         "Two",
-        "penguins",
+        "snowmen",
         "were",
-        "waltzing",
+        "sunbathing",
         "on",
-        "an",
-        "iceberg."
+        "the",
+        "roof."
       ],
       "distractors": [
         "was"
@@ -3696,15 +3706,15 @@
     {
       "type": "fill_blank",
       "stretch": true,
-      "before": "The crowd",
-      "after": "the singer's name.",
+      "before": "The band",
+      "after": "its loudest song for the encore.",
       "choices": [
-        "were chanting",
-        "was chant",
-        "was chanting"
+        "were playing",
+        "was play",
+        "was playing"
       ],
       "answer": 2,
-      "picture": "microphone"
+      "picture": "guitar"
     },
     {
       "type": "build_it",
@@ -3715,16 +3725,16 @@
         "crowd",
         "was",
         "cheering",
-        "as",
+        "for",
         "the",
         "runners",
-        "crossed",
+        "at",
         "the",
         "finish",
         "line."
       ],
       "distractors": [
-        "were"
+        "cheer"
       ],
       "picture": "chequered-flag"
     },
