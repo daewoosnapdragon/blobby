@@ -29,7 +29,7 @@ function render(band: LadderBundleBand, banks: LadderBankFile[], part?: Part): s
   const width = Math.max(4, ...codes.map((c) => c.code.length));
   const header = [
     `-- Blobby ladder questions: bundle ${band.n}, ${band.title}${part ? ` (part ${part.i} of ${part.of})` : ''}.`,
-    '-- Paste all of this into the Supabase SQL editor and press Run.',
+    '-- Copy all of this to a new Supabase SQL editor query and press Run (choose "Run without RLS" if asked).',
     '-- Safe to run more than once: it adds questions that are missing and updates ones that changed.',
     '-- Questions you deleted in the app stay deleted. If anything goes wrong, nothing changes.',
     '-- Load migration 0005 first. The bundles can go in any order, before the new app is deployed.',
