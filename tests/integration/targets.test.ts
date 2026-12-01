@@ -1,0 +1,53 @@
+import { describe, it, expect, beforeAll, afterAll } from 'vitest';
+import { resetTestDb, TEST_DATABASE_URL } from './helpers/db';
+import { seed, CLASS } from '../e2e/fixtures/seed';
+
+process.env.DATABASE_URL = TEST_DATABASE_URL;
+process.env.SESSION_SECRET = 'int-secret';
+
+let sql: Awaited<ReturnType<typeof resetTestDb>>;
+const T = () => import('../../src/lib/db/targets');
+const NOW = new Date('2026-12-01T03:00:00Z'); // Tuesday in Seoul
+
+beforeAll(async () => {
+  sql = await resetTestDb();
+  await seed(sql);
+  // The migration seeds classes that exist when it runs; this class was created after, so give it the grade-1 start.
+  await sql`insert into wp_class_targets (class_id, code, set_on) values (${CLASS.id}, '3.1', '2026-12-01')`;
+});
+afterAll(async () => { await sql.end(); });
+
+describe('class targets', () => {
+  it('starts on 3.1 in week 1', async () => {
+    const { currentTarget } = await T();
+    expect(await currentTarget(CLASS.id, NOW)).toEqual({ code: '3.1', setOn: '2026-12-01', weeks: 1 });
+  });
+
+  it('counts Seoul weeks, Monday to Sunday', async () => {
+    const { weeksOn } = await T();
+    expect(weeksOn('2026-12-01', '2026-12-06')).toBe(1);
+    expect(weeksOn('2026-12-01', '2026-12-07')).toBe(2);
+    expect(weeksOn('2026-11-30', '2026-11-30')).toBe(1);
+  });
+
+  it('moveOn twice in a row advances once', async () => {
+    const { moveOn, currentTarget } = await T();
+    const [a, b] = await Promise.all([moveOn(CLASS.id, '3.1', NOW), moveOn(CLASS.id, '3.1', NOW)]);
+    expect(a.code).toBe('3.2');
+    expect(b.code).toBe('3.2');
+    expect((await currentTarget(CLASS.id, NOW))?.code).toBe('3.2');
+    const [{ n }] = await sql<{ n: number }[]>`select count(*)::int as n from wp_class_targets where class_id = ${CLASS.id}`;
+    expect(n).toBe(2);
+    expect((await moveOn(CLASS.id, '3.1', NOW)).code).toBe('3.2');
+    const [{ m }] = await sql<{ m: number }[]>`select count(*)::int as m from wp_class_targets where class_id = ${CLASS.id}`;
+    expect(m).toBe(2);
+  });
+
+  it('setTarget back to 3.1 leaves 3.2 as history; a bad code throws', async () => {
+    const { setTarget, targetHistory, currentTarget } = await T();
+    await setTarget(CLASS.id, '3.1', NOW);
+    expect((await currentTarget(CLASS.id, NOW))?.code).toBe('3.1');
+    expect(await targetHistory(CLASS.id)).toEqual(['3.2']);
+    await expect(setTarget(CLASS.id, '9.99', NOW)).rejects.toThrow();
+  });
+});

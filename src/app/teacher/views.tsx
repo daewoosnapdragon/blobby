@@ -79,10 +79,12 @@ export function ClassesView({ classes }: { classes: ClassCard[] }) {
 
 export type SortKey = 'name' | 'stars';
 
-export function ClassListView({ classId, className, classCode, rows, sort, tryAction, resetAction, reset }: {
+export function ClassListView({ classId, className, classCode, rows, sort, tryAction, resetAction, reset, targetCard }: {
   classId: string; className: string; classCode: string; rows: StudentStats[]; sort: SortKey;
   /** "Try it as a student" and its reset; left out, the buttons are not shown */
   tryAction?: (formData: FormData) => Promise<void>; resetAction?: (formData: FormData) => Promise<void>; reset?: boolean;
+  /** the class's homework target card, shown above the student list */
+  targetCard?: React.ReactNode;
 }) {
   const sorted = [...rows].sort((a, b) =>
     sort === 'stars' ? b.stars - a.stars || a.displayName.localeCompare(b.displayName) : a.displayName.localeCompare(b.displayName));
@@ -110,6 +112,7 @@ export function ClassListView({ classId, className, classCode, rows, sort, tryAc
         </div>
       ) : null}
       {reset ? <p role="status" className={styles.okNote}>The practice student is back to a fresh start.</p> : null}
+      {targetCard}
       {rows.length === 0 ? (
         <p className={styles.empty}>No kids in this class yet.</p>
       ) : (
