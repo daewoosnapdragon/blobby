@@ -82,11 +82,11 @@ describe('resetTestStars', () => {
     // Retired (design §10): stars are never deleted now. Kept working in case it is ever run by hand.
     const { getHome } = await import('@/lib/db/kid');
     const { totalStarsFor } = await import('@/lib/db/kid');
-    expect((await getHome(MINA, NOW)).totalStars).toBe(10 + 10 + 1); // every plan, and none
+    expect(await totalStarsFor(MINA)).toBe(10 + 10 + 1); // every plan, and none
     await resetTestStars(sql, { dryRun: false });
     const h = await getHome(MINA, NOW);
     expect(h.plan?.title).toBe('Winter');
-    expect(h.totalStars).toBe(10 + 1);
+    expect(await totalStarsFor(MINA)).toBe(10 + 1);
     expect(await totalStarsFor(LEO)).toBe(0);
   });
 

@@ -33,6 +33,12 @@ afterAll(async () => {
   await sql.end();
 });
 
+// recordAttempt files a free-practice star under home's plan with a one-row lookup; it must agree with getHome.
+const samePlan = async (now: Date) => {
+  const { getHome, currentPlanId } = await import('@/lib/db/kid');
+  expect(await currentPlanId(KID, now)).toBe((await getHome(KID, now)).plan?.id ?? null);
+};
+
 describe('the current plan on home', () => {
   it('is the test plan while its weeks are open and not done, even though winter was imported later', async () => {
     const { getHome } = await import('@/lib/db/kid');
@@ -40,6 +46,7 @@ describe('the current plan on home', () => {
     expect(h.plan).toEqual({ id: TEST, title: 'Test weeks' });
     expect(h.weeks.map((w) => w.id)).toEqual([T1, T2]);
     expect(h.currentWeekId).toBe(T1);
+    await samePlan(DURING_TESTS);
   });
 
   it('stays the test plan when its weeks are done but no winter week is open yet', async () => {
@@ -48,6 +55,7 @@ describe('the current plan on home', () => {
     const h = await getHome(KID, DURING_TESTS);
     expect(h.plan?.id).toBe(TEST);
     expect(h.currentWeekId).toBe(T2);
+    await samePlan(DURING_TESTS);
   });
 
   it('moves to the winter plan once the test weeks are done and a winter week opens', async () => {
@@ -56,6 +64,7 @@ describe('the current plan on home', () => {
     expect(h.plan).toEqual({ id: WINTER, title: 'Winter' });
     expect(h.weeks.map((w) => w.id)).toEqual([W1, W2]);
     expect(h.currentWeekId).toBe(W1);
+    await samePlan(WINTER_OPEN);
   });
 
   it('falls back to the newest plan when no plan has an open week', async () => {
@@ -63,6 +72,28 @@ describe('the current plan on home', () => {
     const h = await getHome(KID, new Date('2026-10-01T03:00:00Z'));
     expect(h.plan?.id).toBe(WINTER);
     expect(h.currentWeekId).toBeNull();
+    await samePlan(new Date('2026-10-01T03:00:00Z'));
+  });
+
+  it('the one-row lookup is null with no plan, and counts a zero-lesson open week as not done', async () => {
+    const { currentPlanId } = await import('@/lib/db/kid');
+    const [c] = await sql`insert into wp_classes (grade, name, class_code) values (3, 'None', 'NON333') returning id`;
+    const [k] = await sql`insert into wp_students (id, class_id, display_name, link_secret) values (gen_random_uuid(), ${c.id}, 'N', 'none-secret') returning id`;
+    expect(await currentPlanId(k.id, WINTER_OPEN)).toBeNull();
+    // an older plan with an open, lesson-less week beats the newer plan whose open week is done
+    const [p] = await sql`insert into wp_plans (title, kind, created_at) values ('Old empty', 'test', '2026-01-01') returning id`;
+    await sql`insert into wp_plan_assignments (plan_id, student_id) values (${p.id}, ${KID})`;
+    await sql`insert into wp_weeks (plan_id, position, skill, opens_on) values (${p.id}, 1, 'Empty', '2026-01-01')`;
+    await sql`insert into wp_lesson_completions (student_id, lesson_id) values (${KID}, ${L.w1}), (${KID}, ${L.w2}) on conflict do nothing`;
+    try {
+      await samePlan(new Date('2027-01-13T03:00:00Z'));
+      expect(await currentPlanId(KID, new Date('2027-01-13T03:00:00Z'))).toBe(p.id);
+    } finally {
+      await sql`delete from wp_lesson_completions where student_id = ${KID} and lesson_id in (${L.w1}, ${L.w2})`;
+      await sql`delete from wp_plan_assignments where plan_id = ${p.id}`;
+      await sql`delete from wp_weeks where plan_id = ${p.id}`;
+      await sql`delete from wp_plans where id = ${p.id}`;
+    }
   });
 });
 

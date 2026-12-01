@@ -193,13 +193,13 @@ describe('weeks with no opens_on', () => {
 
 describe('getHome and setBlobColor', () => {
   it('returns the assigned plan, weeks, open/done flags, and stars of every plan', async () => {
-    const { getHome } = await import('@/lib/db/kid');
+    const { getHome, totalStarsFor } = await import('@/lib/db/kid');
     // MINA's 99-star event is on a plan she isn't assigned: stars no longer depend on plans
     const home = await getHome(MINA, NOW);
     expect(home.student).toEqual({ id: MINA, displayName: 'Mina', blobColor: null });
     expect(home.plan).toEqual({ id: P.plan, title: 'Winter' });
     const earned = 10 + 10 + 10 + 10 /* 3 lessons + bonus */ + 2; /* soft-deleted free, a bonus that day */
-    expect(home.totalStars).toBe(earned + 99);
+    expect(await totalStarsFor(MINA)).toBe(earned + 99);
     // the pill: this Seoul week only (every star above was earned at NOW, except the seeded 99)
     expect(home.weekStars).toBe(earned);
     expect(home.weeks.map((w) => [w.skill, w.open, w.done])).toEqual([
@@ -227,7 +227,7 @@ describe('getHome and setBlobColor', () => {
   });
 
   it('a student with no plan gets plan null', async () => {
-    const { getHome } = await import('@/lib/db/kid');
+    const { getHome, totalStarsFor } = await import('@/lib/db/kid');
     const other = id(7);
     const cls = id(8);
     await sql`insert into wp_classes (id, grade, name, class_code) values (${cls}, 2, 'G2', 'QQQ222')`;
@@ -235,7 +235,7 @@ describe('getHome and setBlobColor', () => {
     const h = await getHome(other, NOW);
     expect(h.plan).toBeNull();
     expect(h.weeks).toEqual([]);
-    expect(h.totalStars).toBe(0);
+    expect(await totalStarsFor(other)).toBe(0);
     expect(h.weekStars).toBe(0);
     expect(h.currentWeekId).toBeNull();
   });

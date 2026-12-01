@@ -259,7 +259,7 @@ export async function recordAttempt(
     if (input.correct && input.context === 'free') {
       // A bank question belongs to no plan: its star is filed under the plan on the kid's home screen, or under no
       // plan when there is none. Either way it pays: stars no longer depend on plans (design §10).
-      const planId = q.plan_id ?? (await getHome(studentId, now)).plan?.id ?? null;
+      const planId = q.plan_id ?? (await currentPlanId(studentId, now, tx));
       // The day of this answer decides, not the day the set was loaded.
       const amount = isPracticeBonus(studentId, seoulDate(now), input.questionId) ? STAR_VALUES.freeBonus : STAR_VALUES.freeCorrect;
       const [ev] = await tx`
@@ -296,8 +296,6 @@ export async function practicedDays(studentId: string, month: string): Promise<s
 
 export interface HomeData {
   student: { id: string; displayName: string; blobColor: string | null };
-  /** every star ever earned */
-  totalStars: number;
   /** this Seoul week's stars: the home pill */
   weekStars: number;
   plan: { id: string; title: string } | null;
@@ -342,6 +340,33 @@ async function weeksByPlan(studentId: string, planIds: string[], now: Date, prev
 }
 
 /**
+ * The id of the plan home shows (getHome's rule below), in one query, or null with no plan: the newest assigned plan
+ * with an open week that isn't done (a week is done when it has lessons and all are finished), else the newest with
+ * any open week, else the newest overall.
+ */
+export async function currentPlanId(studentId: string, now: Date = new Date(), tx: Tx | typeof sql = sql): Promise<string | null> {
+  const today = seoulDate(now);
+  const [row] = await tx<{ id: string }[]>`
+    with weeks as (
+      select w.plan_id,
+        (${previewOf(tx, studentId)} or (w.opens_on is not null and w.opens_on <= ${today}::date)) as open,
+        (exists (select 1 from wp_lessons l where l.week_id = w.id)
+          and not exists (
+            select 1 from wp_lessons l where l.week_id = w.id
+              and not exists (select 1 from wp_lesson_completions c where c.lesson_id = l.id and c.student_id = ${studentId}))) as done
+      from wp_weeks w where w.plan_id in (${assignedTo(tx, studentId)})
+    )
+    select p.id from wp_plans p
+    where p.id in (${assignedTo(tx, studentId)})
+    order by
+      exists (select 1 from weeks w where w.plan_id = p.id and w.open and not w.done) desc,
+      exists (select 1 from weeks w where w.plan_id = p.id and w.open) desc,
+      p.created_at desc, p.id
+    limit 1`;
+  return row?.id ?? null;
+}
+
+/**
  * Home shows one plan. Several can be assigned at once (the winter plan is imported while the test weeks
  * still run), so the current one is: the newest assigned plan with an open week that isn't done, else the
  * newest with any open week, else the newest overall.
@@ -353,8 +378,8 @@ export async function getHome(studentId: string, now: Date = new Date()): Promis
   const plans = await sql<{ id: string; title: string }[]>`
     select id, title from wp_plans where id in (${assignedTo(sql, studentId)})
     order by created_at desc, id`;
-  const [total, weekStars, byPlan] = await Promise.all([
-    totalStarsFor(studentId), weekStarsOf(studentId, now), weeksByPlan(studentId, plans.map((p) => p.id), now, student.is_preview),
+  const [weekStars, byPlan] = await Promise.all([
+    weekStarsOf(studentId, now), weeksByPlan(studentId, plans.map((p) => p.id), now, student.is_preview),
   ]);
   const weeksOf = (p: { id: string }) => byPlan.get(p.id) ?? [];
   const plan =
@@ -368,7 +393,6 @@ export async function getHome(studentId: string, now: Date = new Date()): Promis
 
   return {
     student: { id: student.id, displayName: student.display_name, blobColor: student.blob_color },
-    totalStars: total,
     weekStars,
     plan: plan ? { id: plan.id, title: plan.title } : null,
     weeks,
