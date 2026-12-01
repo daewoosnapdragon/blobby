@@ -1,10 +1,13 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
 import { resetTestDb } from './helpers/db';
 
 const TABLES = [
   'wp_classes', 'wp_students', 'wp_plans', 'wp_plan_assignments', 'wp_weeks',
   'wp_lessons', 'wp_questions', 'wp_attempts', 'wp_lesson_completions',
   'wp_star_events', 'wp_practice_days', 'wp_student_skills', 'wp_track_runs', 'wp_review_picks',
+  'wp_class_targets', 'wp_nights', 'wp_breaks',
 ];
 
 let sql: Awaited<ReturnType<typeof resetTestDb>>;
@@ -17,7 +20,7 @@ async function rejects(p: PromiseLike<unknown>, code: string) {
 const CHECK = '23514', UNIQUE = '23505';
 
 describe('lockdown', () => {
-  it('has all 14 tables', async () => {
+  it('has every wp_ table', async () => {
     const rows = await sql`select tablename from pg_tables where schemaname='public' and tablename like 'wp\\_%'`;
     expect(rows.map((r) => r.tablename).sort()).toEqual([...TABLES].sort());
   });
@@ -154,5 +157,64 @@ describe('review tracks', () => {
     await rejects(sql`insert into wp_student_skills (student_id, skill, source, state) values (${s.id}, 'be', 'magic', 'active')`, CHECK);
     await rejects(sql`insert into wp_student_skills (student_id, skill, source, state) values (${s.id}, 'be', 'auto', 'gone')`, CHECK);
     await rejects(sql`insert into wp_student_skills (student_id, skill, source, state) values (${s.id}, 'past-tense', 'auto', 'active')`, UNIQUE);
+  });
+});
+
+describe('ladder homework (0005)', () => {
+  it('new tables exist and anon cannot select them', async () => {
+    for (const t of ['wp_class_targets', 'wp_nights', 'wp_breaks']) {
+      const [r] = await sql`select to_regclass(${'public.' + t}) as reg`;
+      expect(r.reg, t).not.toBeNull();
+    }
+    for (const t of ['wp_class_targets', 'wp_nights']) {
+      await expect(sql.begin(async (tx) => {
+        await tx.unsafe('set local role anon');
+        await tx.unsafe(`select * from ${t}`);
+      })).rejects.toMatchObject({ code: '42501' });
+    }
+  });
+  it('indexes attempts by kid, question and time (first-open lookups)', async () => {
+    const [r] = await sql`select indexdef from pg_indexes where indexname = 'wp_attempts_student_question_idx'`;
+    expect(r?.indexdef).toMatch(/ON public\.wp_attempts USING btree \(student_id, question_id, created_at DESC\)/);
+  });
+  it('a bank row with only a code inserts; no lesson, grade or code is rejected', async () => {
+    const [q] = await sql`insert into wp_questions (code, position, type, payload) values ('3.1', 1, 'pick_one', '{}'::jsonb) returning stretch`;
+    expect(q.stretch).toBe(false);
+    await rejects(sql`insert into wp_questions (code, position, type, payload) values ('3.1', 1, 'pick_one', '{}'::jsonb)`, UNIQUE);
+    await rejects(sql`insert into wp_questions (position, type, payload) values (1, 'pick_one', '{}'::jsonb)`, CHECK);
+  });
+  it('writing is a skill source; night reasons are star reasons', async () => {
+    const [c] = await sql`insert into wp_classes (grade, name, class_code) values (2, 'Night check', 'NGT234') returning id`;
+    const [s] = await sql`insert into wp_students (id, class_id, display_name, link_secret) values (gen_random_uuid(), ${c.id}, 'K', 'ngt-1') returning id`;
+    await sql`insert into wp_student_skills (student_id, skill, source, state) values (${s.id}, 'w', 'writing', 'active')`;
+    for (const r of ['night', 'night_bonus', 'night_week'])
+      await sql`insert into wp_star_events (student_id, amount, reason, ref_id) values (${s.id}, 10, ${r}, gen_random_uuid())`;
+    await rejects(sql`insert into wp_star_events (student_id, amount, reason, ref_id) values (${s.id}, 10, 'night_x', gen_random_uuid())`, CHECK);
+    await sql`insert into wp_nights (student_id, week_start, position, target_code, question_ids) values (${s.id}, '2026-11-30', 1, '4.1', '{}')`;
+    await rejects(sql`insert into wp_nights (student_id, week_start, position, target_code, question_ids) values (${s.id}, '2026-11-30', 6, '4.1', '{}')`, CHECK);
+    await rejects(sql`insert into wp_nights (student_id, week_start, position, target_code, question_ids) values (${s.id}, '2026-11-30', 1, '4.1', '{}')`, UNIQUE);
+    await rejects(sql`insert into wp_breaks (start_on, end_on) values ('2026-12-20', '2026-12-19')`, CHECK);
+  });
+  it('seeds one target per class by grade, and applying the file again changes nothing', async () => {
+    const ids: Record<number, string> = {};
+    for (const g of [1, 2, 3, 4]) {
+      const [c] = await sql`insert into wp_classes (grade, name, class_code) values (${g}, ${'Seed ' + g}, ${'SD' + g + '234'}) returning id`;
+      ids[g] = c.id;
+    }
+    const file = fs.readFileSync(path.resolve(__dirname, '../../supabase/migrations/0005_ladder_homework.sql'), 'utf8');
+    await sql.unsafe(file);
+    await sql.unsafe(file);
+    const want: Record<number, string> = { 1: '3.1', 2: '4.1', 3: '6.1', 4: '7.1' };
+    for (const g of [1, 2, 3, 4]) {
+      const rows = await sql`select code from wp_class_targets where class_id = ${ids[g]}`;
+      expect(rows.map((r) => r.code), `grade ${g}`).toEqual([want[g]]);
+    }
+    // The starting targets begin with the first bellringer week (Mon 2026-12-07), or today if that has passed, so a
+    // migration run early in December doesn't make that week "Week 2".
+    const [{ setOn, expected }] = await sql`
+      select set_on::text as "setOn", greatest((now() at time zone 'Asia/Seoul')::date, date '2026-12-07')::text as expected
+      from wp_class_targets where class_id = ${ids[1]}`;
+    expect(setOn).toBe(expected);
+    expect(setOn >= '2026-12-07').toBe(true);
   });
 });

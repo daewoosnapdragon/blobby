@@ -1,0 +1,1048 @@
+{
+  "code": "3.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the one with capitals and periods in the right places.",
+      "choices": [
+        "ruby is my friend.",
+        "Ruby is my friend.",
+        "Ruby is my Friend."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My brother is",
+      "after": "",
+      "choices": [
+        "finn.",
+        "Finn.",
+        "Finn"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "milo",
+        "is",
+        "in",
+        "my",
+        "class."
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "Milo",
+        "Milo.",
+        "milo."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Finn",
+        "has",
+        "a",
+        "red",
+        "ball."
+      ],
+      "distractors": [
+        "finn"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "Ruby",
+          "group": 0
+        },
+        {
+          "text": "milo",
+          "group": 1
+        },
+        {
+          "text": "Theo",
+          "group": 0
+        },
+        {
+          "text": "finn",
+          "group": 1
+        },
+        {
+          "text": "Otto",
+          "group": 0
+        },
+        {
+          "text": "nova",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that is missing its capital letter.",
+      "words": [
+        "my",
+        "dog",
+        "pip",
+        "is",
+        "big."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three names are written the right way. Which one is not?",
+      "words": [
+        "Zara",
+        "Pip",
+        "blobby",
+        "Milo"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "and Milo are friends.",
+      "choices": [
+        "nova",
+        "Nova",
+        "nova."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "play",
+        "with",
+        "otto."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "Otto.",
+        "Otto",
+        "otto,"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "Ruby",
+        "is",
+        "at",
+        "the",
+        "beach."
+      ],
+      "distractors": [
+        "ruby",
+        "are"
+      ],
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "nova",
+        "and",
+        "theo",
+        "like",
+        "pizza."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "pizza"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the capital letters and periods right?",
+      "choices": [
+        "I like milo.",
+        "i like Milo.",
+        "I like Milo."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the one with capitals and periods in the right places.",
+      "choices": [
+        "otto and i are friends.",
+        "Otto and I are friends.",
+        "Otto and i are friends."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence starts and ends the right way?",
+      "choices": [
+        "My name is Theo.",
+        "My name is theo.",
+        "my name is Theo."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I play with",
+      "after": "every day.",
+      "choices": [
+        "ruby",
+        "Ruby"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "has a green hat.",
+      "choices": [
+        "theo",
+        "Theo"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "sit",
+        "next",
+        "to",
+        "finn."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "Finn.",
+        "Finn",
+        "finn,"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "I",
+        "see",
+        "Otto",
+        "at",
+        "school."
+      ],
+      "distractors": [
+        "otto",
+        "i"
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Dad and zara like soup.",
+      "right": false
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the one with capitals and periods in the right places.",
+      "choices": [
+        "I went to the park with nova.",
+        "I went to the park with Nova.",
+        "i went to the park with Nova."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My best friend is",
+      "after": ".",
+      "choices": [
+        "finn",
+        "Finn"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo has swim class on",
+      "after": ".",
+      "choices": [
+        "monday",
+        "Monday"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "and",
+        "milo",
+        "are",
+        "brothers."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "Milo",
+        "Milos",
+        "milo."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "My",
+        "sister",
+        "lives",
+        "in",
+        "Busan."
+      ],
+      "distractors": [
+        "busan."
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does the word always start with a capital letter?",
+      "groups": [
+        "always a capital",
+        "no capital needed"
+      ],
+      "items": [
+        {
+          "text": "monday",
+          "group": 0
+        },
+        {
+          "text": "theo",
+          "group": 0
+        },
+        {
+          "text": "korea",
+          "group": 0
+        },
+        {
+          "text": "apple",
+          "group": 1
+        },
+        {
+          "text": "school",
+          "group": 1
+        },
+        {
+          "text": "dog",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "We went to the zoo on sunday.",
+      "right": false
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that is missing its capital letter.",
+      "words": [
+        "on",
+        "Sunday,",
+        "zara",
+        "and",
+        "I",
+        "baked",
+        "bread.",
+        "it",
+        "smelled",
+        "so",
+        "good."
+      ],
+      "answers": [
+        0,
+        2,
+        7
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it need a capital letter? Sort them.",
+      "groups": [
+        "Capital letter",
+        "No capital letter"
+      ],
+      "items": [
+        {
+          "text": "ruby",
+          "group": 0
+        },
+        {
+          "text": "river",
+          "group": 1
+        },
+        {
+          "text": "jeju",
+          "group": 0
+        },
+        {
+          "text": "teacher",
+          "group": 1
+        },
+        {
+          "text": "friday",
+          "group": 0
+        },
+        {
+          "text": "puppy",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "teacher",
+        "is",
+        "from",
+        "japan."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "Japan.",
+        "japans.",
+        "Japan"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Common noun or proper noun? Sort them.",
+      "groups": [
+        "Common noun (any one)",
+        "Proper noun (a special name)"
+      ],
+      "items": [
+        {
+          "text": "country",
+          "group": 0
+        },
+        {
+          "text": "Korea",
+          "group": 1
+        },
+        {
+          "text": "Saturday",
+          "group": 1
+        },
+        {
+          "text": "ocean",
+          "group": 0
+        },
+        {
+          "text": "Pacific Ocean",
+          "group": 1
+        },
+        {
+          "text": "astronaut",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that is missing its capital letter.",
+      "words": [
+        "On",
+        "saturday,",
+        "we",
+        "visit",
+        "theo",
+        "in",
+        "daegu."
+      ],
+      "answers": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every common noun: a naming word that is not a special name.",
+      "words": [
+        "Nova",
+        "and",
+        "her",
+        "grandpa",
+        "sit",
+        "by",
+        "a",
+        "quiet",
+        "lake",
+        "near",
+        "Busan."
+      ],
+      "answers": [
+        3,
+        8
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "We",
+        "meet",
+        "Ruby",
+        "at",
+        "the",
+        "park."
+      ],
+      "distractors": [
+        "ruby"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Ruby",
+        "and",
+        "Zara",
+        "swim",
+        "at",
+        "the",
+        "Beach",
+        "near",
+        "Busan",
+        "on",
+        "Sunday."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "Beaches",
+        "beach",
+        "Beachs"
+      ],
+      "answer": 1,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is written the right way?",
+      "choices": [
+        "My cousin zara is from spain.",
+        "My Cousin Zara is from Spain.",
+        "My cousin Zara is from Spain."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build it!",
+      "tiles": [
+        "On",
+        "Friday,",
+        "we",
+        "can",
+        "visit",
+        "a",
+        "palace",
+        "in",
+        "Seoul."
+      ],
+      "distractors": [
+        "friday,",
+        "seoul."
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Our art class is on",
+      "after": ".",
+      "choices": [
+        "Tuesday",
+        "tuesday"
+      ],
+      "answer": 0,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence has every capital letter in the right place?",
+      "choices": [
+        "Our school trip to gyeongju is on Wednesday.",
+        "Our school trip to Gyeongju is on Wednesday.",
+        "Our School trip to Gyeongju is on Wednesday.",
+        "Our school trip to Gyeongju is on wednesday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the naming word to a special name.",
+      "pairs": [
+        {
+          "left": "a girl",
+          "right": "Ruby"
+        },
+        {
+          "left": "a city",
+          "right": "Busan"
+        },
+        {
+          "left": "a day",
+          "right": "Monday"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Ruby and her dad can climb",
+      "after": "on Jeju Island.",
+      "choices": [
+        "mount halla",
+        "Mount Halla",
+        "Mount halla"
+      ],
+      "answer": 1,
+      "picture": "mountain"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one does not need a capital letter?",
+      "words": [
+        "gwangju",
+        "friday",
+        "teacher",
+        "theo"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "We",
+        "visit",
+        "farmer",
+        "Kim",
+        "in",
+        "Daegu",
+        "on",
+        "Sunday."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "Farmer",
+        "farmers",
+        "Farmers"
+      ],
+      "answer": 0,
+      "picture": "farmer"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each common noun to a proper noun.",
+      "pairs": [
+        {
+          "left": "a country",
+          "right": "Canada"
+        },
+        {
+          "left": "a month",
+          "right": "October"
+        },
+        {
+          "left": "a planet",
+          "right": "Mars"
+        },
+        {
+          "left": "a language",
+          "right": "English"
+        },
+        {
+          "left": "a holiday",
+          "right": "Chuseok"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Otto and I go to Sunny School.",
+      "right": true,
+      "picture": "school"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that is missing its capital letter.",
+      "words": [
+        "In",
+        "july,",
+        "my",
+        "cousins",
+        "from",
+        "canada",
+        "can",
+        "come",
+        "to",
+        "korea."
+      ],
+      "answers": [
+        1,
+        5,
+        9
+      ],
+      "picture": "airplane"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "I",
+        "see",
+        "Zara",
+        "on",
+        "Monday."
+      ],
+      "distractors": [
+        "monday.",
+        "zara"
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Blobby",
+        "is",
+        "a",
+        "friendly",
+        "alien",
+        "from",
+        "Mars."
+      ],
+      "distractors": [
+        "mars."
+      ],
+      "picture": "alien"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "We play with finn on sunday.",
+        "We play with Finn on Sunday.",
+        "We play with Finn on sunday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the naming words: common noun or proper noun?",
+      "groups": [
+        "Common noun",
+        "Proper noun"
+      ],
+      "items": [
+        {
+          "text": "school",
+          "group": 0
+        },
+        {
+          "text": "Sunny School",
+          "group": 1
+        },
+        {
+          "text": "street",
+          "group": 0
+        },
+        {
+          "text": "Maple Street",
+          "group": 1
+        },
+        {
+          "text": "river",
+          "group": 0
+        },
+        {
+          "text": "Han River",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "pet",
+        "frog",
+        "blobby",
+        "can",
+        "sing",
+        "in",
+        "the",
+        "bath."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "Blobby",
+        "blobbys",
+        "Blobbys"
+      ],
+      "answer": 0,
+      "picture": "frog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Every summer, Theo and his family fly to",
+      "after": "to see his grandma.",
+      "choices": [
+        "new york",
+        "New york",
+        "New York"
+      ],
+      "answer": 2,
+      "picture": "statue-of-liberty"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every special name.",
+      "words": [
+        "My",
+        "friend",
+        "Otto",
+        "and",
+        "I",
+        "live",
+        "in",
+        "Seoul."
+      ],
+      "answers": [
+        2,
+        7
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "In",
+        "december,",
+        "the",
+        "streets",
+        "of",
+        "Incheon",
+        "sparkle",
+        "with",
+        "tiny",
+        "lights."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "Decembers,",
+        "December,",
+        "december"
+      ],
+      "answer": 1,
+      "picture": "sparkles"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "On thursday, Nova and Finn can visit a big museum in Daejeon.",
+      "right": false
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence has the capital letters in the right places?",
+      "choices": [
+        "On friday, Blobby can ride a dragon over Paris.",
+        "On Friday, Blobby can ride a Dragon over Paris.",
+        "On Friday, Blobby can ride a dragon over Paris.",
+        "On Friday, blobby can ride a dragon over paris."
+      ],
+      "answer": 2,
+      "picture": "dragon"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Our",
+        "teacher",
+        "is",
+        "from",
+        "a",
+        "small",
+        "town",
+        "in",
+        "Australia."
+      ],
+      "distractors": [
+        "australia.",
+        "Teacher"
+      ],
+      "picture": "teacher"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Which one is a special name? It needs a capital letter.",
+      "words": [
+        "planet",
+        "rocket",
+        "saturn",
+        "comet"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every proper noun.",
+      "words": [
+        "My",
+        "best",
+        "friend",
+        "Zara",
+        "can",
+        "speak",
+        "English,",
+        "Korean,",
+        "and",
+        "a",
+        "little",
+        "Japanese."
+      ],
+      "answers": [
+        3,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Proper noun or common noun? Sort them.",
+      "groups": [
+        "Proper noun",
+        "Common noun"
+      ],
+      "items": [
+        {
+          "text": "Blobby",
+          "group": 0
+        },
+        {
+          "text": "spaceship",
+          "group": 1
+        },
+        {
+          "text": "Mars",
+          "group": 0
+        },
+        {
+          "text": "pancake",
+          "group": 1
+        },
+        {
+          "text": "Saturday",
+          "group": 0
+        },
+        {
+          "text": "alien",
+          "group": 1
+        }
+      ],
+      "picture": "rocket"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby and Finn go to",
+      "after": "with the bus driver.",
+      "choices": [
+        "sunny school",
+        "Sunny School",
+        "Sunny school"
+      ],
+      "answer": 1,
+      "picture": "bus"
+    }
+  ]
+}

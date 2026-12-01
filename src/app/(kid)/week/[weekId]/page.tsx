@@ -26,7 +26,7 @@ export default async function WeekPage({ params }: { params: Promise<{ weekId: s
     <main className={styles.screen}>
       <div className={styles.top}>
         <Link href="/" className={styles.back} aria-label="Back to my plan"><BackIcon /></Link>
-        <StarCount value={home.totalStars} />
+        <StarCount value={home.weekStars} />
       </div>
 
       <header className={styles.head}>

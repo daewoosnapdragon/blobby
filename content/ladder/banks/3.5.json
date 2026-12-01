@@ -1,0 +1,1065 @@
+{
+  "code": "3.5",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "There is a two people in the room.",
+        "There are two people in the room.",
+        "There is two people in the room."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "There are books on the desk.",
+        "There is books on the desk.",
+        "There are book on the desk."
+      ],
+      "answer": 0,
+      "picture": "books"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "There is very many birds in the sky.",
+        "There are many bird in the sky.",
+        "There are many birds in the sky."
+      ],
+      "answer": 2,
+      "picture": "bird"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There",
+      "after": "a cat under the table.",
+      "choices": [
+        "is",
+        "are",
+        "have"
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There",
+      "after": "many children in the park.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1,
+      "picture": "playground-slide"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "is",
+        "three",
+        "dogs",
+        "in",
+        "the",
+        "yard."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "are",
+        "a",
+        "girl",
+        "at",
+        "the",
+        "door."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "were",
+        "am",
+        "is"
+      ],
+      "answer": 2,
+      "picture": "door"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "There",
+        "are",
+        "two",
+        "cats",
+        "on",
+        "the",
+        "sofa."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "cat"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "There",
+        "is",
+        "an",
+        "elephant",
+        "in",
+        "my",
+        "lunchbox."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "elephant"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "There is or there are?",
+      "groups": [
+        "There is",
+        "There are"
+      ],
+      "items": [
+        {
+          "text": "a big tree",
+          "group": 0
+        },
+        {
+          "text": "many stars",
+          "group": 1
+        },
+        {
+          "text": "an old car",
+          "group": 0
+        },
+        {
+          "text": "three boxes",
+          "group": 1
+        },
+        {
+          "text": "one cookie",
+          "group": 0
+        },
+        {
+          "text": "some kids",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "There is a frog in the pond.",
+      "right": true,
+      "picture": "frog"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"there are\". Which one does not?",
+      "words": [
+        "three cats",
+        "a pencil",
+        "two apples",
+        "many books"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "There is a",
+          "right": "bird in the tree."
+        },
+        {
+          "left": "There are two",
+          "right": "birds in the tree."
+        },
+        {
+          "left": "There is an",
+          "right": "owl in the tree."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "is",
+        "five",
+        "people",
+        "on",
+        "the",
+        "bus."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "bus"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "There",
+        "are",
+        "many",
+        "apples",
+        "in",
+        "the",
+        "basket."
+      ],
+      "distractors": [
+        "is",
+        "apple"
+      ],
+      "picture": "basket"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "There",
+        "are",
+        "three",
+        "spiders",
+        "in",
+        "my",
+        "bathtub."
+      ],
+      "distractors": [
+        "is",
+        "spider"
+      ],
+      "picture": "bathtub"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There",
+      "after": "a rainbow over the school.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "picture": "rainbow"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "In",
+        "our",
+        "classroom,",
+        "there",
+        "is",
+        "twenty",
+        "shiny",
+        "desks."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "There is or there are? Sort them.",
+      "groups": [
+        "There is …",
+        "There are …"
+      ],
+      "items": [
+        {
+          "text": "a lonely penguin",
+          "group": 0
+        },
+        {
+          "text": "several hungry seals",
+          "group": 1
+        },
+        {
+          "text": "an enormous iceberg",
+          "group": 0
+        },
+        {
+          "text": "countless snowflakes",
+          "group": 1
+        },
+        {
+          "text": "one tiny igloo",
+          "group": 0
+        },
+        {
+          "text": "a few whales",
+          "group": 1
+        }
+      ],
+      "picture": "snowflake"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There",
+      "after": "five ducks in the pond.",
+      "choices": [
+        "is",
+        "are",
+        "has"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "There",
+        "are",
+        "a",
+        "sleepy",
+        "owl",
+        "in",
+        "the",
+        "old",
+        "oak",
+        "tree."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "owl"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "In",
+        "my",
+        "room,",
+        "have",
+        "a",
+        "soft",
+        "bed."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "there are",
+        "there is",
+        "it have"
+      ],
+      "answer": 1,
+      "picture": "bed"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the two parts.",
+      "pairs": [
+        {
+          "left": "There is",
+          "right": "a cookie on the plate."
+        },
+        {
+          "left": "There are",
+          "right": "ten cookies in the jar."
+        },
+        {
+          "left": "Is there",
+          "right": "any milk in the cup?"
+        },
+        {
+          "left": "Are there",
+          "right": "any cookies in the oven?"
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"there is\". Which one does not?",
+      "words": [
+        "a red bike",
+        "one green frog",
+        "two blue kites",
+        "an old map"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every sentence that is right.",
+      "words": [
+        "There is a bee on the flower.",
+        "There are a bee on the flower.",
+        "There are three bees on the flower.",
+        "There is three bees on the flower."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "picture": "blossom"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "In my backyard have a tall cherry tree.",
+        "In my backyard, there are a tall cherry tree.",
+        "In my backyard, there is a tall cherry tree.",
+        "In my backyard, it is a tall cherry tree."
+      ],
+      "answer": 2,
+      "picture": "cherry-blossom"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There is one fearless cat. There",
+      "after": "two scared dogs.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Behind the old castle, there",
+      "after": "a secret garden full of roses.",
+      "choices": [
+        "are",
+        "is",
+        "have"
+      ],
+      "answer": 1,
+      "picture": "castle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "There is two kites in the sky.",
+        "There are two kites in the sky.",
+        "There are two kite in the sky."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "There",
+        "is",
+        "one",
+        "pencil",
+        "in",
+        "my",
+        "bag."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "pencil"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "In the deep, dark ocean, there",
+      "after": "many strange, glowing creatures.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "There",
+        "are",
+        "six",
+        "colorful",
+        "paintings",
+        "on",
+        "the",
+        "classroom",
+        "wall."
+      ],
+      "distractors": [
+        "is",
+        "painting"
+      ],
+      "picture": "artist-palette"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "There are a big dog in the yard.",
+      "right": false,
+      "picture": "dog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every sentence with no mistakes.",
+      "words": [
+        "There are countless shells on the sandy beach.",
+        "There is a crab under every rock.",
+        "There is many seagulls above the waves.",
+        "There are a tiny boat near the shore."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "picture": "crab"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build it!",
+      "tiles": [
+        "There",
+        "are",
+        "four",
+        "chilly",
+        "penguins",
+        "in",
+        "our",
+        "kitchen",
+        "freezer."
+      ],
+      "distractors": [
+        "is",
+        "penguin"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is or are? Sort them.",
+      "groups": [
+        "There is",
+        "There are"
+      ],
+      "items": [
+        {
+          "text": "one tomato",
+          "group": 0
+        },
+        {
+          "text": "ten carrots",
+          "group": 1
+        },
+        {
+          "text": "a potato",
+          "group": 0
+        },
+        {
+          "text": "two onions",
+          "group": 1
+        },
+        {
+          "text": "some beans",
+          "group": 1
+        },
+        {
+          "text": "an eggplant",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "On",
+        "the",
+        "top",
+        "shelf,",
+        "there",
+        "is",
+        "piles",
+        "of",
+        "dusty",
+        "old",
+        "books."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "be",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "books"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Right or not right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "There are five rockets on the launch pad.",
+          "group": 0
+        },
+        {
+          "text": "There is three moons around the planet.",
+          "group": 1
+        },
+        {
+          "text": "There is an astronaut in the rocket.",
+          "group": 0
+        },
+        {
+          "text": "There are a comet in the sky.",
+          "group": 1
+        },
+        {
+          "text": "There are many craters on the moon.",
+          "group": 0
+        },
+        {
+          "text": "In space have many stars.",
+          "group": 1
+        }
+      ],
+      "picture": "astronaut"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Every",
+        "morning,",
+        "there",
+        "is",
+        "lots",
+        "of",
+        "cars",
+        "on",
+        "our",
+        "street."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "There is dozens of bubbles in my bath.",
+        "There are dozens of bubbles in my bath.",
+        "There have dozens of bubbles in my bath."
+      ],
+      "answer": 1,
+      "picture": "bubbles"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "are",
+        "one",
+        "red",
+        "ball",
+        "under",
+        "the",
+        "bed."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "am",
+        "is",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "There is a pig in my bed.",
+        "There are a pig in my bed.",
+        "There is a pigs in my bed."
+      ],
+      "answer": 0,
+      "picture": "pig"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Which one goes with \"there is\"? The others go with \"there are\".",
+      "words": [
+        "several shiny coins",
+        "ten silver spoons",
+        "a heavy treasure chest",
+        "a few gold rings"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "There is several tiny boats bobbing on the lake.",
+      "right": false
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every \"is\" that should be \"are\".",
+      "words": [
+        "There",
+        "is",
+        "a",
+        "calm",
+        "lake.",
+        "There",
+        "is",
+        "two",
+        "little",
+        "boats.",
+        "There",
+        "is",
+        "many",
+        "noisy",
+        "ducks."
+      ],
+      "answers": [
+        6,
+        11
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "There is a sock.",
+        "There are two socks.",
+        "There is two socks."
+      ],
+      "answer": 1,
+      "picture": "socks"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "There",
+        "are",
+        "seven",
+        "swings",
+        "in",
+        "the",
+        "playground."
+      ],
+      "distractors": [
+        "is",
+        "swing"
+      ],
+      "picture": "playground-slide"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Look out! There",
+      "after": "a hungry crocodile in the swimming pool!",
+      "choices": [
+        "is",
+        "are",
+        "have"
+      ],
+      "answer": 0,
+      "picture": "crocodile"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "At",
+        "the",
+        "end",
+        "of",
+        "our",
+        "street,",
+        "have",
+        "a",
+        "tiny",
+        "bakery."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "there is",
+        "there are",
+        "it has"
+      ],
+      "answer": 0,
+      "picture": "baguette-bread"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts.",
+      "pairs": [
+        {
+          "left": "There is a",
+          "right": "goat on the boat."
+        },
+        {
+          "left": "There is an",
+          "right": "octopus on the boat."
+        },
+        {
+          "left": "There are three",
+          "right": "pigs on the boat."
+        }
+      ],
+      "picture": "sailboat"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which question is right?",
+      "choices": [
+        "Is there any seats left on the bus?",
+        "Are there any seat left on the bus?",
+        "Are there any seats left on the bus?"
+      ],
+      "answer": 2,
+      "picture": "bus"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Is",
+        "there",
+        "a",
+        "frog",
+        "in",
+        "your",
+        "pocket?"
+      ],
+      "distractors": [
+        "Are"
+      ],
+      "picture": "frog"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Count first! Then sort: there is or there are?",
+      "groups": [
+        "There is",
+        "There are"
+      ],
+      "items": [
+        {
+          "text": "a bright red umbrella",
+          "group": 0
+        },
+        {
+          "text": "hundreds of raindrops",
+          "group": 1
+        },
+        {
+          "text": "a deep, muddy puddle",
+          "group": 0
+        },
+        {
+          "text": "two wiggly worms",
+          "group": 1
+        },
+        {
+          "text": "one soggy sandwich",
+          "group": 0
+        }
+      ],
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Inside",
+        "the",
+        "spooky",
+        "cave,",
+        "there",
+        "is",
+        "hundreds",
+        "of",
+        "sleeping",
+        "bats."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "are",
+        "be",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "There",
+        "are",
+        "ten",
+        "crayons",
+        "in",
+        "the",
+        "box."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "On my plate, there",
+      "after": "a big waffle.",
+      "choices": [
+        "is",
+        "are",
+        "have"
+      ],
+      "answer": 0,
+      "picture": "waffle"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Which sentence is NOT right?",
+      "words": [
+        "There are a few clouds in the sky.",
+        "There is a kite in the tree.",
+        "There are many birds on the roof.",
+        "There is several ants on my toast."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "On",
+        "my",
+        "birthday",
+        "cake,",
+        "there",
+        "is",
+        "six",
+        "candles."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "There is some eggs in the nest.",
+        "There are some eggs in the nest.",
+        "There are some egg in the nest."
+      ],
+      "answer": 1,
+      "picture": "nest-with-eggs"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "In my bag, there is a useless pen, and there",
+      "after": "three books.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 1
+    }
+  ]
+}

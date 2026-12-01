@@ -1,0 +1,948 @@
+{
+  "code": "3.4",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Finn is play soccer.",
+        "Finn is playing soccer.",
+        "Finn playing soccer."
+      ],
+      "answer": 1,
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Two children reading.",
+        "Two children is reading.",
+        "Two children are reading."
+      ],
+      "answer": 2,
+      "picture": "open-book"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Look closely. Which one is written correctly?",
+      "choices": [
+        "Three kids are sitting.",
+        "Three kids siting.",
+        "Three Kids are sitting.",
+        "Three kids is sitting."
+      ],
+      "answer": 0,
+      "picture": "chair"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo is",
+      "after": "TV.",
+      "choices": [
+        "watch",
+        "watching",
+        "watches"
+      ],
+      "answer": 1,
+      "picture": "television"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The children",
+      "after": "swimming.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1,
+      "picture": "person-swimming"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The baby is",
+      "after": "in her bed.",
+      "choices": [
+        "sleep",
+        "sleeps",
+        "sleeping"
+      ],
+      "answer": 2,
+      "picture": "baby"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "mom",
+        "is",
+        "do",
+        "her",
+        "work."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "doing",
+        "does",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "dog",
+        "is",
+        "run",
+        "in",
+        "the",
+        "yard."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "runing",
+        "running",
+        "runs"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "and",
+        "I",
+        "is",
+        "eating",
+        "lunch."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "sandwich"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "The",
+        "cat",
+        "is",
+        "eating",
+        "fish."
+      ],
+      "distractors": [
+        "eat"
+      ],
+      "picture": "cat"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "Two",
+        "bears",
+        "are",
+        "riding",
+        "bikes."
+      ],
+      "distractors": [
+        "is",
+        "ride"
+      ],
+      "picture": "bear"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Where does each one go?",
+      "groups": [
+        "is running",
+        "are running"
+      ],
+      "items": [
+        {
+          "text": "the dog",
+          "group": 0
+        },
+        {
+          "text": "the dogs",
+          "group": 1
+        },
+        {
+          "text": "Nova and Finn",
+          "group": 1
+        },
+        {
+          "text": "my dad",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        },
+        {
+          "text": "it",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The rabbit is jump.",
+      "right": false,
+      "picture": "rabbit"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "is cooking",
+        "is sing",
+        "is eating",
+        "is drawing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the words that go together.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am jumping"
+        },
+        {
+          "left": "Blobby",
+          "right": "is jumping"
+        },
+        {
+          "left": "the kids",
+          "right": "are jumping"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "The cows are dancing.",
+        "The cows dancing.",
+        "The cows is dancing."
+      ],
+      "answer": 0,
+      "picture": "cow"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo is",
+      "after": "his teeth.",
+      "choices": [
+        "brush",
+        "brushing",
+        "brushes"
+      ],
+      "answer": 1,
+      "picture": "toothbrush"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "is",
+        "watch",
+        "a",
+        "movie."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "watches",
+        "watching",
+        "watched"
+      ],
+      "answer": 1,
+      "picture": "popcorn"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "My",
+        "dad",
+        "is",
+        "washing",
+        "the",
+        "car."
+      ],
+      "distractors": [
+        "wash"
+      ],
+      "picture": "automobile"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Theo is eating a banana.",
+      "right": true,
+      "picture": "banana"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Two girls jumping.",
+        "Two girls is jumping.",
+        "Two girls are jumping."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "She is watch TV.",
+        "She is watching TV.",
+        "She watching TV."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Three kids are siting on the rug.",
+        "Three kids are sitting on the rug.",
+        "Three kids is sitting on the rug."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The cat is",
+      "after": "a picture.",
+      "choices": [
+        "draw",
+        "drawing",
+        "draws"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The birds",
+      "after": "singing.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "eating an apple.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Mom",
+        "is",
+        "cook",
+        "dinner."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "cooking",
+        "cooks",
+        "cooked"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "and",
+        "Otto",
+        "is",
+        "playing",
+        "tag."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "boys",
+        "are",
+        "playing",
+        "soccer."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "She is singing.",
+          "group": 0
+        },
+        {
+          "text": "They are clapping.",
+          "group": 0
+        },
+        {
+          "text": "The dog is barking.",
+          "group": 0
+        },
+        {
+          "text": "He is swim.",
+          "group": 1
+        },
+        {
+          "text": "We sleeping.",
+          "group": 1
+        },
+        {
+          "text": "Two boys is running.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The pig is ride a bike.",
+      "right": false
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The boy riding a bike.",
+        "The boy are riding a bike.",
+        "The boy is riding a bike."
+      ],
+      "answer": 2,
+      "picture": "bicycle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The ducks is playing tag.",
+        "The ducks are playing tag.",
+        "The ducks playing tag."
+      ],
+      "answer": 1,
+      "picture": "duck"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Grandpa",
+      "after": "drinking his tea.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "picture": "teacup-without-handle"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Two girls are singing, and one girl",
+      "after": "dancing.",
+      "choices": [
+        "are",
+        "is",
+        "were"
+      ],
+      "answer": 1,
+      "picture": "microphone"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "and",
+        "Finn",
+        "is",
+        "running."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "person-running"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "mom",
+        "cooking",
+        "dinner."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are cooking",
+        "is cooking",
+        "be cooking"
+      ],
+      "answer": 1,
+      "picture": "cooking"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "The",
+        "kids",
+        "are",
+        "playing",
+        "in",
+        "the",
+        "snow."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "snowman"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "Grandpa",
+          "right": "is singing."
+        },
+        {
+          "left": "The kids",
+          "right": "are singing."
+        },
+        {
+          "left": "I",
+          "right": "am singing."
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Look! The babies",
+      "after": "sleeping.",
+      "choices": [
+        "is",
+        "are",
+        "was"
+      ],
+      "answer": 1,
+      "picture": "baby"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these go with \"are playing\". Which one does not?",
+      "words": [
+        "Grandma and Grandpa",
+        "Pip",
+        "the puppies",
+        "you"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The girl reading a book.",
+        "The girl is reading a book.",
+        "The girl are reading a book."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Otto is drinking his juice.",
+        "Otto drinking his juice.",
+        "Otto is drink his juice."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The boys is running in the park.",
+        "The boys running in the park.",
+        "The boys are running in the park."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Look! Nova",
+      "after": "in the pool.",
+      "choices": [
+        "is swimming",
+        "swimming",
+        "is swim"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My parents",
+      "after": "cooking dinner.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I am",
+      "after": "a picture.",
+      "choices": [
+        "draw",
+        "draws",
+        "drawing"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "baby",
+        "sleeping",
+        "on",
+        "the",
+        "bed."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "is sleeping",
+        "are sleeping",
+        "sleep"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "are",
+        "play",
+        "tag",
+        "outside."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "playing",
+        "plays",
+        "played"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "dog",
+        "is",
+        "chasing",
+        "a",
+        "ball."
+      ],
+      "distractors": [
+        "are",
+        "chase"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "right",
+        "not right"
+      ],
+      "items": [
+        {
+          "text": "She is singing.",
+          "group": 0
+        },
+        {
+          "text": "They are dancing.",
+          "group": 0
+        },
+        {
+          "text": "The dogs are barking.",
+          "group": 0
+        },
+        {
+          "text": "We is laughing.",
+          "group": 1
+        },
+        {
+          "text": "Nova running.",
+          "group": 1
+        },
+        {
+          "text": "I are waiting.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Look! The cat is climb a tree.",
+      "right": false
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The boys are playing soccer in the rain.",
+        "The boys is playing soccer in the rain.",
+        "The boys playing soccer in the rain.",
+        "The boys are play soccer in the rain."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Be quiet! The baby",
+      "after": "in the next room.",
+      "choices": [
+        "sleeping",
+        "is sleeping",
+        "are sleeping"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Look! Pip and a crab",
+      "after": "a sandcastle on the beach.",
+      "choices": [
+        "are building",
+        "is building",
+        "building"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Ruby",
+        "is",
+        "write",
+        "a",
+        "letter",
+        "to",
+        "her",
+        "grandma."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "writing",
+        "writes",
+        "wrote"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "The",
+        "playful",
+        "dogs",
+        "are",
+        "chasing",
+        "bubbles",
+        "in",
+        "the",
+        "garden."
+      ],
+      "distractors": [
+        "is",
+        "chase"
+      ],
+      "picture": "bubbles"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is or are? Sort them.",
+      "groups": [
+        "___ is dancing.",
+        "___ are dancing."
+      ],
+      "items": [
+        {
+          "text": "My grandma and grandpa",
+          "group": 1
+        },
+        {
+          "text": "The tall giraffe at the zoo",
+          "group": 0
+        },
+        {
+          "text": "Three hungry penguins",
+          "group": 1
+        },
+        {
+          "text": "Our science teacher",
+          "group": 0
+        },
+        {
+          "text": "Nova and her cousins",
+          "group": 1
+        },
+        {
+          "text": "The tiny robot on my desk",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Look!",
+        "Two",
+        "clever",
+        "otters",
+        "is",
+        "floating",
+        "on",
+        "their",
+        "backs",
+        "in",
+        "the",
+        "river."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "otter"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "The careful baker",
+          "right": "is decorating a birthday cake."
+        },
+        {
+          "left": "The brave firefighters",
+          "right": "are climbing a tall ladder."
+        },
+        {
+          "left": "I",
+          "right": "am packing my suitcase for Jeju."
+        }
+      ],
+      "picture": "birthday-cake"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { getHome, practiceAvailable, studentFromRequest, type HomeData } from '@/lib/db/kid';
+import { getWeekNights, type WeekNights } from '@/lib/db/nights';
 import { seoulDate } from '@/lib/dates';
 import { blobScene } from '@/lib/scene';
 import { sceneNow } from '@/lib/sceneOverride';
@@ -13,7 +14,7 @@ import { NotYou } from '@/components/auth/NotYou';
 import { StarCount } from '@/components/ui/StarCount';
 import { PillButton } from '@/components/ui/PillButton';
 import { MuteToggle } from '@/components/ui/MuteToggle';
-import { ArrowIcon, CheckIcon, ChestIcon, DiceIcon, LockIcon, Sparkle } from '@/components/ui/icons';
+import { ArrowIcon, CheckIcon, ChestIcon, DiceIcon, LockIcon, Sparkle, StarIcon } from '@/components/ui/icons';
 import { PokeBlob } from './home/PokeBlob';
 import { Rail } from './home/Rail';
 import styles from './home/home.module.css';
@@ -74,6 +75,89 @@ function ThisWeek({ home, color, hat }: { home: HomeData; color: BlobColorKey; h
   );
 }
 
+type Nights = WeekNights & { target: NonNullable<WeekNights['target']> };
+type Night = WeekNights['nights'][number];
+
+function nightsLine(nights: Night[]): string {
+  const left = nights.filter((n) => !n.done).length;
+  if (left === 0) return 'Week done!';
+  return `${left} more ${left === 1 ? 'night' : 'nights'} to finish the week`;
+}
+
+/** The night to play next: the first open one not done yet (none once the week is done). */
+const nextNight = (nights: Night[]) => nights.find((n) => n.open && !n.done) ?? null;
+
+/** Homework weeks: the class's target and this week's 5 nights (in place of "this week" of a plan). */
+function TonightCard({ nights, color, hat }: { nights: Nights; color: BlobColorKey; hat: 'santa' | 'seollal' | null }) {
+  const done = nights.nights.filter((n) => n.done).length;
+  const next = nextNight(nights.nights);
+  return (
+    <section className={styles.weekCard} aria-labelledby="this-week">
+      <PokeBlob color={color} hat={hat} />
+      <Sparkle size={26} className={styles.cardSparkle} />
+      <div className={styles.weekCardBody}>
+        <span className={styles.tagYellow}>This week</span>
+        <h2 id="this-week" className={`${styles.skill} ${styles.target}`}>{nights.target.label}</h2>
+        <p className={styles.line}>{nightsLine(nights.nights)}</p>
+        <div className={styles.dots} role="img" aria-label={`${done} of ${nights.nights.length} nights done`}>
+          {nights.nights.map((n) => <span key={n.position} className={n.done ? styles.dotDone : styles.dot} />)}
+        </div>
+        <div className={styles.grow} />
+        {next ? <div className={styles.action}><PillButton size="md" href={`/night/${next.position}`}>Keep going</PillButton></div> : null}
+      </div>
+    </section>
+  );
+}
+
+function NightTile({ n, current, color }: { n: Night; current: boolean; color: BlobColorKey }) {
+  let label: string, tile: React.ReactNode, tileBg: string, kind: 'done' | 'current' | 'locked';
+  if (n.done) {
+    kind = 'done';
+    tileBg = weekTileColor(n.position - 1);
+    label = `Night ${n.position} · done`;
+    tile = <CheckIcon />;
+  } else if (current) {
+    kind = 'current';
+    tileBg = '#FFE59A';
+    label = `Night ${n.position} · you are here`;
+    tile = <span className={styles.hereBlob}><MiniBlob color={color} size={64} stroke blink="late" breathe eyes="small" /></span>;
+  } else {
+    kind = 'locked';
+    tileBg = '#E6DFD7';
+    label = `Night ${n.position}`;
+    tile = <LockIcon />;
+  }
+  const inner = (
+    <>
+      <span className={`${styles.tile} ${kind === 'current' ? styles.tileHere : ''}`} style={{ background: tileBg }}>{tile}</span>
+      <span className={kind === 'current' ? styles.weekLabelStrong : styles.weekLabel}>{label}</span>
+    </>
+  );
+  const cls = `${styles.weekTile} ${styles.nightTile} ${styles[kind]}`;
+  // Done nights stay open to play again (no new stars); later ones open in order.
+  return n.open ? (
+    <Link href={`/night/${n.position}`} className={cls} data-current={current ? '' : undefined}>{inner}</Link>
+  ) : (
+    <div className={cls}>{inner}</div>
+  );
+}
+
+function NightsRail({ nights, color }: { nights: Nights; color: BlobColorKey }) {
+  const next = nextNight(nights.nights);
+  const done = nights.nights.filter((n) => n.done).length;
+  return (
+    <section className={styles.plan} aria-labelledby="nights-title">
+      <div className={styles.planHead}>
+        <h2 id="nights-title" className={styles.planTitle}>This week’s nights</h2>
+        <span className={styles.planCount}>{done} of {nights.nights.length} nights</span>
+      </div>
+      <Rail>
+        {nights.nights.map((n) => <NightTile key={n.position} n={n} current={n.position === next?.position} color={color} />)}
+      </Rail>
+    </section>
+  );
+}
+
 function WeekTile({ w, i, home, color, today, doneIndex }: { w: Week; i: number; home: HomeData; color: BlobColorKey; today: string; doneIndex: number }) {
   const final = i === home.weeks.length - 1 && home.weeks.length > 1;
   const current = w.id === home.currentWeekId;
@@ -130,7 +214,9 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
   const student = await studentFromRequest();
   if (!student) redirect('/join');
   if (!student.blob_color) redirect('/pick');
-  const [home, canPractice] = await Promise.all([getHome(student.id), practiceAvailable(student.id)]);
+  const [home, canPractice, weekNights] = await Promise.all([getHome(student.id), practiceAvailable(student.id), getWeekNights(student.id)]);
+  // A class with a ladder target does homework nights; otherwise the kid's plan, as before.
+  const nights: Nights | null = weekNights.target ? { ...weekNights, target: weekNights.target } : null;
   const color = toBlobColor(home.student.blobColor);
   const now = sceneNow(sp['scene-date']);
   const scene = blobScene(now, 12); // snow and hat come from the Seoul date; the time-of-day nudge is client-only
@@ -150,17 +236,22 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
           <NotYou compact />
         </div>
         <MuteToggle />
-        <StarCount value={home.totalStars} />
+        {/* This week's stars (they go back to 0 each Monday); tap for the class board and the total. */}
+        <Link href="/stars" className={styles.starLink} aria-label={`My stars: ${home.weekStars} this week`}>
+          <StarCount value={home.weekStars} />
+        </Link>
       </header>
 
       <NudgeLine />
 
       <div className={styles.layout}>
-        <ThisWeek home={home} color={color} hat={scene.hat} />
+        {nights ? <TonightCard nights={nights} color={color} hat={scene.hat} /> : <ThisWeek home={home} color={color} hat={scene.hat} />}
 
-        {home.plan ? (
+        {nights || home.plan ? (
           <div className={styles.side}>
-            {home.weeks.length > 0 ? (
+            {nights ? (
+              <NightsRail nights={nights} color={color} />
+            ) : home.plan && home.weeks.length > 0 ? (
               <section className={styles.plan} aria-labelledby="plan-title">
                 <div className={styles.planHead}>
                   <h2 id="plan-title" className={styles.planTitle}>{home.plan.title}</h2>
@@ -189,7 +280,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
                 <span className={styles.freeText}>
                   <span className={styles.freeTitle}>Free practice</span>
                   <span className={styles.freeSub}>
-                    {home.weeks.some((w) => w.open) ? 'Questions are on the way' : 'Opens when your first week does'}
+                    {nights || home.weeks.some((w) => w.open) ? 'Questions are on the way' : 'Opens when your first week does'}
                   </span>
                 </span>
               </div>
@@ -201,6 +292,11 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
       <Link href="/stamps" className={styles.stamps}>
         <span className={styles.stampsIcon}><MiniBlob color={color} size={30} /></span>
         <span className={styles.stampsTitle}>My stamps</span>
+        <span className={styles.stampsArrow}><ArrowIcon size={16} /></span>
+      </Link>
+      <Link href="/stars" className={styles.stamps}>
+        <span className={styles.stampsIcon}><StarIcon size={24} /></span>
+        <span className={styles.stampsTitle}>My stars</span>
         <span className={styles.stampsArrow}><ArrowIcon size={16} /></span>
       </Link>
     </main>

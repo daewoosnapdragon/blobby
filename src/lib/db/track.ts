@@ -2,7 +2,7 @@ import 'server-only';
 import type postgres from 'postgres';
 import { sql } from './admin';
 import { parseQuestion } from '../questions/schema';
-import { isSkillKey, type SkillKey } from '../skills';
+import { atOrBelow, isCode } from '../ladder';
 import { pickLessonBonus } from '../bonus';
 import { afterLesson, chooseReview, dueSkills, type BankItem, type RunAnswer, type TrackSkill } from '../track';
 import type { WpStudentSkill } from '../types';
@@ -13,6 +13,9 @@ type Tx = postgres.TransactionSql | typeof sql;
 /** After how many class questions the "just for you" questions go (fewer class questions: they go at the end). */
 const REVIEW_SLOTS = [4, 8, 12];
 
+// Tracks are ladder codes. Bank questions are ladder bank rows (lesson_id and bank_grade both null), matched on
+// wp_questions.code; questions without a code (old lessons, old grade banks) don't feed tracks or review picks.
+
 function audioMap(raw: unknown): Record<string, string> {
   const out: Record<string, string> = {};
   if (raw && typeof raw === 'object' && !Array.isArray(raw)) for (const [k, v] of Object.entries(raw)) if (typeof v === 'string' && v) out[k] = v;
@@ -20,7 +23,7 @@ function audioMap(raw: unknown): Record<string, string> {
 }
 
 function toTrack(r: WpStudentSkill): TrackSkill | null {
-  if (!isSkillKey(r.skill)) return null;
+  if (!isCode(r.skill)) return null;
   return { skill: r.skill, source: r.source, state: r.state, spacing: r.spacing, lessonsSince: r.lessons_since, removedByTeacher: r.removed_by_teacher, addedAt: new Date(r.added_at).toISOString() };
 }
 
@@ -41,35 +44,46 @@ async function saveTrack(tx: Tx, studentId: string, before: TrackSkill[], after:
   }
 }
 
+/** The code of the kid's class's current ladder target, or null when the class has none. */
+export async function classTargetCode(studentId: string): Promise<string | null> {
+  const [row] = await sql<{ code: string }[]>`
+    select t.code from wp_class_targets t
+    where t.class_id = (select class_id from wp_students where id = ${studentId})
+    order by t.set_at desc, t.id limit 1`;
+  return row && isCode(row.code) ? row.code : null;
+}
+
 /**
- * The kid's due review questions for one lesson, chosen from their grade's bank. The choice is saved per kid and
+ * The kid's due review questions for one lesson, chosen from the ladder banks of their due codes. The choice is saved per kid and
  * lesson, so answering one and reloading shows the same questions; finishing the lesson clears it (forgetPicks).
- * It is chosen again only if a saved question stopped being valid (deleted, or its skill no longer due).
+ * It is chosen again only if a saved question stopped being valid (deleted, or its code no longer due or now above
+ * the class's target).
  */
-export async function reviewQuestions(studentId: string, grade: number, lessonId: string, seed: string): Promise<LessonQuestion[]> {
-  const due = dueSkills(await loadTrack(sql, studentId));
+export async function reviewQuestions(studentId: string, lessonId: string, seed: string): Promise<LessonQuestion[]> {
+  const [track, target] = await Promise.all([loadTrack(sql, studentId), classTargetCode(studentId)]);
+  // Track codes above the class's target stay on the track but aren't drilled (spec §5), as in nights.
+  const due = dueSkills(track).filter((c) => target === null || atOrBelow(c, target));
   if (due.length === 0) return [];
-  const rows = await sql<{ id: string; skill: string; type: string; payload: unknown; audio: unknown; correct: boolean | null; seen: string | null }[]>`
-    select q.id, q.skill, q.type, q.payload, q.audio, last.correct, last.created_at::text as seen
+  const rows = await sql<{ id: string; code: string; type: string; payload: unknown; audio: unknown; correct: boolean | null; seen: string | null }[]>`
+    select q.id, q.code, q.type, q.payload, q.audio, last.correct, last.created_at::text as seen
     from wp_questions q
     left join lateral (
       select a.correct, a.created_at from wp_attempts a where a.question_id = q.id and a.student_id = ${studentId}
       order by a.created_at desc limit 1
     ) last on true
-    where q.bank_grade = ${grade} and q.skill = any(${due}::text[]) and q.deleted_at is null
-    order by q.skill, q.position`;
-  const bank = new Map<SkillKey, BankItem[]>();
+    where q.lesson_id is null and q.bank_grade is null and q.code = any(${due}::text[]) and q.deleted_at is null
+    order by q.code, q.position`;
+  const bank = new Map<string, BankItem[]>();
   const byId = new Map<string, LessonQuestion>();
   for (const r of rows) {
-    if (!isSkillKey(r.skill)) continue;
     try {
       const question = parseQuestion(r.type, r.payload);
       if (question.type === 'watch_answer') continue;
-      byId.set(r.id, { id: r.id, question, audio: audioMap(r.audio), skill: r.skill, forYou: true });
+      byId.set(r.id, { id: r.id, question, audio: audioMap(r.audio), skill: r.code, forYou: true });
     } catch { continue; }
-    const list = bank.get(r.skill) ?? [];
+    const list = bank.get(r.code) ?? [];
     list.push({ id: r.id, lastAnswer: r.correct === null ? null : r.correct ? 'right' : 'missed', lastSeen: r.seen });
-    bank.set(r.skill, list);
+    bank.set(r.code, list);
   }
   const [saved] = await sql<{ question_ids: string[] }[]>`
     select question_ids from wp_review_picks where student_id = ${studentId} and lesson_id = ${lessonId}`;
@@ -130,40 +144,48 @@ export function mixIn(cls: LessonQuestion[], review: LessonQuestion[]): LessonQu
 export async function countRun(tx: Tx, studentId: string, runId: string, now: Date): Promise<void> {
   const [fresh] = await tx`insert into wp_track_runs (student_id, run_id) values (${studentId}, ${runId}) on conflict do nothing returning run_id`;
   if (!fresh) return;
-  const answers = await tx<{ skill: string; correct: boolean; bank: boolean }[]>`
-    select q.skill, a.correct, (q.bank_grade is not null) as bank
+  // Every answer on a question with a code counts; "shown" codes are those whose ladder bank questions were in the run.
+  const answers = await tx<{ code: string; correct: boolean; bank: boolean }[]>`
+    select q.code, a.correct, (q.lesson_id is null and q.bank_grade is null) as bank
     from wp_attempts a join wp_questions q on q.id = a.question_id
-    where a.student_id = ${studentId} and a.run_id = ${runId} and q.skill is not null
+    where a.student_id = ${studentId} and a.run_id = ${runId} and q.code is not null
     order by a.created_at`;
-  const run: RunAnswer[] = answers.filter((a) => isSkillKey(a.skill)).map((a) => ({ skill: a.skill as SkillKey, right: a.correct }));
-  const shown = [...new Set(answers.filter((a) => a.bank && isSkillKey(a.skill)).map((a) => a.skill as SkillKey))];
+  const coded = answers.filter((a) => isCode(a.code));
+  const run: RunAnswer[] = coded.map((a) => ({ skill: a.code, right: a.correct }));
+  const shown = [...new Set(coded.filter((a) => a.bank).map((a) => a.code))];
   const before = await loadTrack(tx, studentId);
   const skills = [...new Set([...run.map((a) => a.skill), ...before.map((s) => s.skill)])];
-  const recentRows = await tx<{ skill: string; correct: boolean }[]>`
-    select skill, correct from (
-      select q.skill, a.correct, a.created_at, row_number() over (partition by q.skill order by a.created_at desc) as rn
+  const recentRows = await tx<{ code: string; correct: boolean }[]>`
+    select code, correct from (
+      select q.code, a.correct, a.created_at, row_number() over (partition by q.code order by a.created_at desc) as rn
       from wp_attempts a join wp_questions q on q.id = a.question_id
-      where a.student_id = ${studentId} and q.skill = any(${skills}::text[])
-    ) x where rn <= 6 order by skill, created_at`;
-  const recent = new Map<SkillKey, boolean[]>();
-  for (const r of recentRows) if (isSkillKey(r.skill)) recent.set(r.skill, [...(recent.get(r.skill) ?? []), r.correct]);
+      where a.student_id = ${studentId} and q.code = any(${skills}::text[])
+    ) x where rn <= 6 order by code, created_at`;
+  const recent = new Map<string, boolean[]>();
+  for (const r of recentRows) recent.set(r.code, [...(recent.get(r.code) ?? []), r.correct]);
   const after = afterLesson(before, run, recent, shown, now.toISOString());
   await saveTrack(tx, studentId, before, after);
 }
 
-/** Practice again: up to 5 questions on one skill: the kid's missed ones first, then the bank, then open class questions. */
-export async function skillPractice(studentId: string, grade: number, skill: SkillKey, openClassQuestionIds: Set<string>, missed: Set<string>): Promise<LessonQuestion[]> {
+/**
+ * Practice again: up to 5 questions on one ladder code: the kid's missed ones first, then the code's bank (unseen
+ * first), then open class questions with that code. The bank is left out when `bankOpen` is false.
+ */
+export async function skillPractice(
+  studentId: string, code: string, openClassQuestionIds: Set<string>, missed: Set<string>, bankOpen = true,
+): Promise<LessonQuestion[]> {
+  if (!isCode(code)) return [];
   const rows = await sql<{ id: string; type: string; payload: unknown; audio: unknown; bank: boolean; seen: boolean }[]>`
-    select q.id, q.type, q.payload, q.audio, (q.bank_grade is not null) as bank,
+    select q.id, q.type, q.payload, q.audio, (q.lesson_id is null and q.bank_grade is null) as bank,
       exists(select 1 from wp_attempts a where a.question_id = q.id and a.student_id = ${studentId}) as seen
     from wp_questions q
-    where q.skill = ${skill} and q.deleted_at is null and q.type <> 'watch_answer'
-      and (q.bank_grade = ${grade} or q.id = any(${[...openClassQuestionIds]}::uuid[]))
+    where q.code = ${code} and q.deleted_at is null and q.type <> 'watch_answer'
+      and ((${bankOpen} and q.lesson_id is null and q.bank_grade is null) or q.id = any(${[...openClassQuestionIds]}::uuid[]))
     order by q.position, q.id`;
   const rank = (r: { id: string; bank: boolean; seen: boolean }) => (missed.has(r.id) ? 0 : r.bank ? (r.seen ? 2 : 1) : 3);
   const out: LessonQuestion[] = [];
   for (const r of [...rows].sort((a, b) => rank(a) - rank(b))) {
-    try { out.push({ id: r.id, question: parseQuestion(r.type, r.payload), audio: audioMap(r.audio), skill, forYou: r.bank }); }
+    try { out.push({ id: r.id, question: parseQuestion(r.type, r.payload), audio: audioMap(r.audio), skill: code, forYou: r.bank }); }
     catch { continue; }
     if (out.length >= 5) break;
   }

@@ -1,0 +1,1021 @@
+{
+  "code": "1.8",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "I see teacher.",
+        "I see a teacher.",
+        "I see an teacher."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Nova has an egg.",
+        "Nova has a egg.",
+        "Nova has egg."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Otto is eating a apple.",
+        "Otto is eating apple.",
+        "Otto is eating an apple."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I have",
+      "after": "pencil.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There is",
+      "after": "ant on my leg.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My dog is",
+      "after": "doctor.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "see",
+        "a",
+        "elephant."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "has",
+        "dog."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a dog.",
+        "an dog.",
+        "two dog."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "I",
+        "see",
+        "an",
+        "owl",
+        "in",
+        "the",
+        "trees."
+      ],
+      "distractors": [
+        "a"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the words: a or an?",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "ball",
+          "group": 0
+        },
+        {
+          "text": "ant",
+          "group": 1
+        },
+        {
+          "text": "hat",
+          "group": 0
+        },
+        {
+          "text": "owl",
+          "group": 1
+        },
+        {
+          "text": "cup",
+          "group": 0
+        },
+        {
+          "text": "egg",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"an\". Which one does not?",
+      "words": [
+        "arm",
+        "ear",
+        "toe",
+        "eye"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "Otto found a ant in his bag.",
+        "Otto found an ant in his bag.",
+        "Otto found ant in his bag."
+      ],
+      "answer": 1,
+      "picture": "ant"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Milo has a old bike.",
+        "Milo has old bike.",
+        "Milo has an old bike."
+      ],
+      "answer": 2,
+      "picture": "bicycle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Mom gave me a big apple.",
+        "Mom gave me an big apple.",
+        "Mom gave me big apple."
+      ],
+      "answer": 0,
+      "picture": "red-apple"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My dog drives",
+      "after": "red car.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "This is",
+      "after": "easy game.",
+      "choices": [
+        "two",
+        "a",
+        "an"
+      ],
+      "answer": 2,
+      "picture": "game-die"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "ate",
+        "a",
+        "apple."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "two",
+        "an",
+        "many"
+      ],
+      "answer": 1,
+      "picture": "red-apple"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "wants",
+        "a",
+        "orange."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 0,
+      "picture": "tangerine"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "has",
+        "umbrella."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a umbrella.",
+        "an umbrella.",
+        "two umbrella."
+      ],
+      "answer": 1,
+      "picture": "umbrella"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "I",
+        "ate",
+        "an",
+        "apple",
+        "for",
+        "lunch."
+      ],
+      "distractors": [
+        "a"
+      ],
+      "picture": "red-apple"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "Otto",
+        "drew",
+        "an",
+        "elephant",
+        "today."
+      ],
+      "distractors": [
+        "a"
+      ],
+      "picture": "elephant"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Put each word in its box.",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "egg",
+          "group": 1
+        },
+        {
+          "text": "banana",
+          "group": 0
+        },
+        {
+          "text": "igloo",
+          "group": 1
+        },
+        {
+          "text": "cup",
+          "group": 0
+        },
+        {
+          "text": "uncle",
+          "group": 1
+        },
+        {
+          "text": "horse",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Pip found a egg in the garden.",
+      "right": false,
+      "picture": "egg"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "octopus",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "This is a octopus.",
+        "This is an octopus."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"an\". Which one does not?",
+      "words": [
+        "eye",
+        "arm",
+        "kite",
+        "ear"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "We played with boring computer.",
+        "We played with an boring computer.",
+        "We played with a boring computer."
+      ],
+      "answer": 2,
+      "picture": "laptop"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova is reading",
+      "after": "book about frogs.",
+      "choices": [
+        "an",
+        "a",
+        "many"
+      ],
+      "answer": 1,
+      "picture": "frog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "spilled",
+        "cup",
+        "of",
+        "milk."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a cup",
+        "an cup",
+        "two cup"
+      ],
+      "answer": 0,
+      "picture": "glass-of-milk"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "sat",
+        "on",
+        "chair."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "an chair.",
+        "a chair.",
+        "two chair."
+      ],
+      "answer": 1,
+      "picture": "chair"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "We",
+        "played",
+        "with",
+        "a",
+        "new",
+        "computer."
+      ],
+      "distractors": [
+        "an"
+      ],
+      "picture": "laptop"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "an old hat",
+          "group": 0
+        },
+        {
+          "text": "a uncle",
+          "group": 1
+        },
+        {
+          "text": "the sky",
+          "group": 0
+        },
+        {
+          "text": "an bus",
+          "group": 1
+        },
+        {
+          "text": "a big egg",
+          "group": 0
+        },
+        {
+          "text": "a ugly bug",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Blobby has an big hat.",
+      "right": false,
+      "picture": "top-hat"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one has a mistake?",
+      "words": [
+        "the park",
+        "an ant",
+        "a bird",
+        "a owl"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "I need a pencil and an eraser.",
+        "I need an pencil and a eraser.",
+        "I need a pencil and a eraser."
+      ],
+      "answer": 0,
+      "picture": "pencil"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My cat is",
+      "after": "artist.",
+      "choices": [
+        "a",
+        "an"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "saw",
+        "a",
+        "eagle",
+        "and",
+        "a",
+        "fox."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "two",
+        "an",
+        "many"
+      ],
+      "answer": 1,
+      "picture": "eagle"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Ruby",
+        "has",
+        "an",
+        "old",
+        "umbrella."
+      ],
+      "distractors": [
+        "a"
+      ],
+      "picture": "umbrella"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "kite",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "This is an kite.",
+        "This is kite.",
+        "This is a kite."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Finn has an orange umbrella.",
+        "Finn has a orange umbrella.",
+        "Finn has orange umbrella."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo saw",
+      "after": "elephant at the zoo.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby drew",
+      "after": "big tree on her paper.",
+      "choices": [
+        "a",
+        "an",
+        "much"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "spilled",
+        "cup",
+        "of",
+        "milk."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a cup",
+        "an cup",
+        "much cup"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "is",
+        "reading",
+        "an",
+        "funny",
+        "book."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "a",
+        "two",
+        "many"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Finn",
+        "found",
+        "an",
+        "egg",
+        "in",
+        "his",
+        "boots."
+      ],
+      "distractors": [
+        "a"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does the word go with a or an?",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "insect",
+          "group": 1
+        },
+        {
+          "text": "cake",
+          "group": 0
+        },
+        {
+          "text": "igloo",
+          "group": 1
+        },
+        {
+          "text": "horse",
+          "group": 0
+        },
+        {
+          "text": "octopus",
+          "group": 1
+        },
+        {
+          "text": "lemon",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "an old hat",
+        "a red apple",
+        "an blue kite",
+        "an empty box"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "I",
+        "saw",
+        "man",
+        "in",
+        "a",
+        "long",
+        "black",
+        "coat."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a man",
+        "mans",
+        "man's"
+      ],
+      "answer": 0,
+      "picture": "coat"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "elephant",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "At the zoo, Finn saw a elephant.",
+        "At the zoo, Finn saw elephant.",
+        "At the zoo, Finn saw an elephant."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "There is man at the door of the library.",
+        "There is an man at the door of the library.",
+        "There is a man at the door of the library."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Theo put an apple and a banana in his bag.",
+        "Theo put a apple and a banana in his bag.",
+        "Theo put an apple and an banana in his bag."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Ruby saw",
+      "after": "huge octopus in the tree outside her window.",
+      "choices": [
+        "a",
+        "an"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There is",
+      "after": "umbrella next to the door.",
+      "choices": [
+        "an",
+        "a",
+        "two"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "There",
+        "is",
+        "man",
+        "in",
+        "the",
+        "hall,",
+        "and",
+        "he",
+        "is",
+        "looking",
+        "for",
+        "the",
+        "office."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a man",
+        "an man",
+        "men"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "There",
+        "is",
+        "an",
+        "owl",
+        "in",
+        "the",
+        "leaves."
+      ],
+      "distractors": [
+        "a"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "I ate an orange.",
+          "group": 0
+        },
+        {
+          "text": "She has a umbrella.",
+          "group": 1
+        },
+        {
+          "text": "We go to the library.",
+          "group": 0
+        },
+        {
+          "text": "There is cat on the bed.",
+          "group": 1
+        },
+        {
+          "text": "He read a book about ghosts.",
+          "group": 0
+        },
+        {
+          "text": "Theo wants an new bike.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Grandpa gave me an old map of the island.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Ruby ate a apple and an orange.",
+        "Ruby ate an apple and a orange.",
+        "Ruby ate an apple and an orange.",
+        "Ruby ate apple and an orange."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Otto waited for a hour at the bus stop.",
+        "Otto waited for hour at the bus stop.",
+        "Otto waited for an hour at the bus stop."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Finn had",
+      "after": "idea for the art project.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Pip wore",
+      "after": "uniform to the soccer game.",
+      "choices": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Suddenly,",
+        "window",
+        "broke",
+        "with",
+        "a",
+        "loud",
+        "crash."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "an window",
+        "a window",
+        "window's"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "An",
+        "owl",
+        "sat",
+        "on",
+        "a",
+        "high",
+        "branch."
+      ],
+      "distractors": [
+        "A",
+        "an"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "a or an?",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "umbrella",
+          "group": 1
+        },
+        {
+          "text": "uniform",
+          "group": 0
+        },
+        {
+          "text": "hour",
+          "group": 1
+        },
+        {
+          "text": "horse",
+          "group": 0
+        },
+        {
+          "text": "egg",
+          "group": 1
+        },
+        {
+          "text": "unicorn",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these go with \"an\". Which one does not?",
+      "words": [
+        "honest girl",
+        "empty box",
+        "useful map",
+        "old shoe"
+      ],
+      "answer": 2
+    }
+  ]
+}

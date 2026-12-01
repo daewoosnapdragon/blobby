@@ -48,7 +48,7 @@ export type QuestionPlayerProps = {
   /** the FIRST try at each step only; later tries are practice and not reported */
   onAnswer: (q: AnsweredQuestion, correct: boolean) => void;
   /** after Next on the last step */
-  onFinish: (tally: Tally) => void;
+  onFinish: (tally: Tally, extra?: { fixed: number }) => void;
   blobColor: BlobColor;
   /** seasonal hat for the kid's own blob (Seoul date, from the server) */
   hat?: Hat | null;
@@ -65,6 +65,10 @@ export type QuestionPlayerProps = {
   closeLabel?: string;
   /** no top bar: the teacher's editor preview shows just the question */
   bare?: boolean;
+  /** a night: first-try misses come back after the last question (no onAnswer, no stars) */
+  comeback?: boolean;
+  /** a small visible line under the top bar (a night's target); the comeback round shows "Try again: N left" there */
+  caption?: string;
 };
 
 /** A video step (watch_answer's first step) or one answerable question. */
@@ -167,7 +171,7 @@ function Body({ q, status, onAnswer, onFound }: { q: NonWatchQuestion; status: S
  * free practice (Task 12) and watch-and-answer (Task 14).
  */
 export function QuestionPlayer({
-  questions, onAnswer, onFinish, blobColor, hat = null, stars, autoRead = false, answerStars = 0, bonusStars = 0, closeHref = '/', closeLabel = 'Close lesson', bare = false,
+  questions, onAnswer, onFinish, blobColor, hat = null, stars, autoRead = false, answerStars = 0, bonusStars = 0, closeHref = '/', closeLabel = 'Close lesson', bare = false, comeback = false, caption,
 }: QuestionPlayerProps) {
   const nudge = useNudge();
   const steps = useMemo(
@@ -186,6 +190,14 @@ export function QuestionPlayer({
     [questions],
   );
   const [index, setIndex] = useState(0);
+  // 'main': the questions; 'intro': the "try these again" card; 'comeback': replaying the queue (replayIdx is the step)
+  const [phase, setPhase] = useState<'main' | 'intro' | 'comeback'>('main');
+  const [replayIdx, setReplayIdx] = useState(0);
+  // bumped on every advance, so a replayed question remounts fresh
+  const [pos, setPos] = useState(0);
+  const queue = useRef<number[]>([]);
+  const replayTotal = useRef(0);
+  const cleared = useRef(new Set<number>());
   const [status, setStatus] = useState<Status>('idle');
   const [firstTry, setFirstTry] = useState(true);
   const [rightFirst, setRightFirst] = useState(false);
@@ -205,10 +217,11 @@ export function QuestionPlayer({
   // Set when the focused button is about to unmount (Try again, Next): focus goes to the prompt so it's read out.
   const focusAsk = useRef(false);
 
-  const step = steps[Math.min(index, steps.length - 1)];
+  const replay = phase === 'comeback';
+  const step = steps[replay ? replayIdx : Math.min(index, steps.length - 1)];
   // the editor preview is just the question: no bonus, no tally
-  const bonus = !bare && !!step?.bonus;
-  const noteStars = bonus ? bonusStars : answerStars;
+  const bonus = !bare && !replay && !!step?.bonus;
+  const noteStars = replay ? 0 : bonus ? bonusStars : answerStars;
 
   useEffect(() => {
     if (status !== 'idle') actionRef.current?.focus({ preventScroll: true });
@@ -216,7 +229,7 @@ export function QuestionPlayer({
       focusAsk.current = false;
       askRef.current?.focus({ preventScroll: true });
     }
-  }, [status, index]);
+  }, [status, pos, phase]);
 
   // A first-try right answer with a star on it: the star flies from the card to the counter (transform only;
   // skipped under reduced motion, where the note and the counter say it).
@@ -248,17 +261,39 @@ export function QuestionPlayer({
       anim.finished.then(() => anim?.cancel()).catch(() => {});
     }, 260);
     return () => { clearTimeout(t); anim?.cancel(); };
-  }, [flies, index]);
+  }, [flies, pos]);
 
   if (!step) return null;
+  if (phase === 'intro') {
+    const n = queue.current.length;
+    return (
+      <div className={s.screen}>
+        {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={0} total={n} stars={stars} label={`Try again: ${n} left`} caption={`Try again: ${n} left`} />}
+        <div className={s.main}>
+          <section className={s.qCard} aria-labelledby="comeback-title" style={{ alignItems: 'center', textAlign: 'center' }}>
+            <div className={s.qBlob}>
+              <Blob color={blobColor} mood="idle" size="var(--q-blob, 136px)" hat={hat} accessory={nudge === 'bedtime' ? 'pajamas' : null} />
+            </div>
+            <h2 id="comeback-title" className={s.ask} tabIndex={-1} ref={(el) => el?.focus({ preventScroll: true })}>Let&apos;s try these again</h2>
+          </section>
+          <div className={s.spacer} />
+          <PillButton onClick={startComeback}>Let&apos;s go</PillButton>
+        </div>
+      </div>
+    );
+  }
   // Progress counts the questions only; the video step sits before the first one.
   const qSteps = steps.filter((x) => x.question);
   const done = steps.slice(0, index).filter((x) => x.question).length;
+  const left = queue.current.length + 1;
+  const barProps = replay
+    ? { current: replayTotal.current - left, total: replayTotal.current, label: `Try again: ${left} left`, caption: `Try again: ${left} left` }
+    : { current: done + 1, total: qSteps.length, label: undefined, caption };
   if (!step.question) {
     return (
       <div className={s.screen}>
         {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={done} total={qSteps.length} stars={stars}
-          label={`Watch the video, then ${qSteps.length} ${qSteps.length === 1 ? 'question' : 'questions'}`} />}
+          label={`Watch the video, then ${qSteps.length} ${qSteps.length === 1 ? 'question' : 'questions'}`} caption={caption} />}
         <div className={s.main}>
           <WatchAnswer key={step.key} youtubeId={step.video} onDone={next} />
         </div>
@@ -270,7 +305,7 @@ export function QuestionPlayer({
   function answer(correct: boolean) {
     if (status !== 'idle') return;
     if (firstTry) {
-      onAnswer({ id: step.id, question: q }, correct);
+      if (!replay) onAnswer({ id: step.id, question: q }, correct);
       setRightFirst(correct);
       setFirstTry(false);
     }
@@ -287,19 +322,48 @@ export function QuestionPlayer({
     setReaction((r) => ({ kind: reactionFor(correct, now), n: (r?.n ?? 0) + 1 }));
   }
 
-  function next() {
-    if (step.question && !bare) tally.current = addToTally(tally.current, step.question);
-    if (index + 1 >= steps.length) {
-      onFinish(bare ? {} : tally.current);
-      return;
-    }
+  function reset() {
     focusAsk.current = true;
-    setIndex(index + 1);
+    setPos((p) => p + 1);
     setStatus('idle');
     setFirstTry(true);
     setRightFirst(false);
     setReaction(null);
     setFound(false);
+  }
+
+  function startComeback() {
+    replayTotal.current = queue.current.length;
+    setReplayIdx(queue.current.shift() as number);
+    setPhase('comeback');
+    reset();
+  }
+
+  function next() {
+    if (replay) {
+      if (rightFirst) cleared.current.add(replayIdx);
+      else queue.current.push(replayIdx);
+      if (queue.current.length === 0) {
+        onFinish(tally.current, { fixed: cleared.current.size });
+        return;
+      }
+      setReplayIdx(queue.current.shift() as number);
+      reset();
+      return;
+    }
+    if (step.question && !bare) tally.current = addToTally(tally.current, step.question);
+    if (comeback && step.question && !rightFirst && !queue.current.includes(index)) queue.current.push(index);
+    if (index + 1 >= steps.length) {
+      if (comeback && queue.current.length > 0) {
+        setPhase('intro');
+        return;
+      }
+      if (comeback) onFinish(tally.current, { fixed: 0 });
+      else onFinish(bare ? {} : tally.current);
+      return;
+    }
+    setIndex(index + 1);
+    reset();
   }
 
   const mood: Mood = status === 'right' ? 'happy' : status === 'wrong' ? 'oops' : 'idle';
@@ -310,7 +374,7 @@ export function QuestionPlayer({
 
   return (
     <div className={s.screen}>
-      {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={done + 1} total={qSteps.length} stars={stars} />}
+      {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={barProps.current} total={barProps.total} stars={stars} label={barProps.label} caption={barProps.caption} />}
 
       {/* phone: fills the screen, feedback at the bottom (D-Question). Wider: a centered column, feedback right under the answers. */}
       <div className={s.main}>
@@ -339,14 +403,14 @@ export function QuestionPlayer({
               </div>
               {/* No audio made for this question (read-aloud is off for now): no button, rather than one that only says "Try again". */}
               {aloud.all.some((t) => step.audio?.[t]) ? (
-                <HearIt key={step.key + index} texts={aloud.all} audio={step.audio ?? {}} autoPlay={autoRead} autoPlayTexts={aloud.auto} />
+                <HearIt key={step.key + pos} texts={aloud.all} audio={step.audio ?? {}} autoPlay={autoRead} autoPlayTexts={aloud.auto} />
               ) : null}
             </div>
           </div>
         </section>
 
         {/* A soft pop on every answer tap (words, tiles, choices). Hear it sits outside this box, so read-aloud is never popped over. */}
-        <div key={step.key + index} className={s.body} onClickCapture={popOnTap}>
+        <div key={step.key + pos} className={s.body} onClickCapture={popOnTap}>
           <Body q={q} status={status} onAnswer={answer} onFound={setFound} />
         </div>
 

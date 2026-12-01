@@ -18,6 +18,8 @@
 .weekCardBody { position: relative; min-height: 236px; padding: 22px 20px 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; pointer-events: none; }
 .tagYellow { background: var(--yellow-soft); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700; }
 .skill { margin: 0; max-width: 220px; font-size: 30px; font-weight: 800; line-height: 1.15; }
+/* A night's target ("3.1 · I can …") is longer than a plan skill: a step smaller, a little wider. */
+.target { max-width: 230px; font-size: 21px; line-height: 1.25; overflow-wrap: anywhere; }
 .line { margin: 0; max-width: 180px; font-size: 15px; font-weight: 500; line-height: 1.4; color: #4F4A45; }
 .dots { display: flex; gap: 6px; }
 .dot, .dotDone { width: 26px; height: 8px; border-radius: 999px; background: #E9E2D9; }
@@ -44,6 +46,8 @@ a.weekTile:active { transform: scale(0.97); }
 .weekLabel, .weekLabelStrong { padding: 0 2px; font-size: 12px; font-weight: 500; color: var(--muted); }
 .weekLabelStrong { font-weight: 700; color: var(--ink); }
 .locked .weekLabel { color: inherit; }
+/* Night tiles: just the tile and its label, a little narrower so more of the 5 show at 390px */
+.nightTile { width: 96px; }
 .weekName { padding: 0 2px; font-size: 15px; font-weight: 700; line-height: 1.25; }
 
 /* Free practice */
@@ -81,6 +85,7 @@ a.weekTile:active { transform: scale(0.97); }
   .cardSparkle { right: 44px; top: 36px; width: 34px; height: 34px; }
   .tagYellow { font-size: 15px; padding: 5px 14px; }
   .skill { max-width: 360px; font-size: 42px; }
+  .target { max-width: 420px; font-size: 30px; }
   .line { max-width: 380px; font-size: 19px; }
   .dot, .dotDone { width: 36px; height: 10px; }
   .dots { gap: 8px; }
@@ -110,8 +115,13 @@ a.weekTile:active { transform: scale(0.97); }
   .weekCard { --hero-blob: 330px; min-height: 460px; display: flex; flex-direction: column; }
   .weekCardBody { flex-grow: 1; min-height: 0; padding: 34px 36px 34px; }
   .skill { font-size: 46px; }
+  .target { font-size: 32px; }
   .side { gap: 24px; }
   .rail { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
   .tile { height: 104px; }
   .free { margin-top: auto; }
 }
+
+/* The star pill opens My stars; the link keeps a 48px touch target around the pill. */
+.starLink { display: flex; align-items: center; min-height: 48px; flex-shrink: 0; border-radius: 999px; color: var(--ink); text-decoration: none; transition: transform 160ms var(--ease-out); }
+.starLink:active { transform: scale(0.97); }

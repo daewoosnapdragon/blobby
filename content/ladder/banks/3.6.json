@@ -1,0 +1,267 @@
+{
+  "code": "3.6",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Milo is in front of the door.",
+        "Milo is front of the door.",
+        "Milo is in front the door."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo sits next",
+      "after": "Nova.",
+      "choices": [
+        "to",
+        "at",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "ball",
+        "is",
+        "front",
+        "of",
+        "the",
+        "box."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "in front",
+        "on front",
+        "at front"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "The cat is under of the table.",
+        "The cat is under the table.",
+        "The cat is under table."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The ball is next the bed.",
+        "The ball is next to the bed.",
+        "The ball is next of the bed."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "My pencil is in the box.",
+        "My pencil is in of the box.",
+        "My pencil is of the box."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I wear a hat",
+      "after": "my head.",
+      "choices": [
+        "on",
+        "in",
+        "under"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The floor is",
+      "after": "my feet.",
+      "choices": [
+        "on",
+        "in",
+        "under"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The milk is",
+      "after": "the cup.",
+      "choices": [
+        "on",
+        "in",
+        "under"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "dog",
+        "is",
+        "next",
+        "the",
+        "door."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "next to",
+        "next of",
+        "next at"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "plane",
+        "is",
+        "on",
+        "the",
+        "sky."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "in",
+        "at",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "shoes",
+        "are",
+        "under",
+        "the",
+        "bed."
+      ],
+      "distractors": [
+        "of"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "in the box",
+          "group": 0
+        },
+        {
+          "text": "on the desk",
+          "group": 0
+        },
+        {
+          "text": "next to the bed",
+          "group": 0
+        },
+        {
+          "text": "next the bed",
+          "group": 1
+        },
+        {
+          "text": "under of the chair",
+          "group": 1
+        },
+        {
+          "text": "in front the door",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The bird is on the roof.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The book is in table.",
+        "The book is on the table.",
+        "The book is at table."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The goldfish swims",
+      "after": "its bowl.",
+      "choices": [
+        "in",
+        "at",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "put",
+        "his",
+        "cup",
+        "in",
+        "the",
+        "table."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "on",
+        "to",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Please put the cups",
+      "after": "the table.",
+      "choices": [
+        "on",
+        "in",
+        "to"
+      ],
+      "answer": 0
+    }
+  ]
+}

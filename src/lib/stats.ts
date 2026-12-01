@@ -6,7 +6,11 @@ export interface StatAttempt { studentId: string; questionId: string; lessonId: 
 
 export interface ClassStatsInput {
   students: StatStudent[];
+  /** every star event (the total) */
   starEvents: { studentId: string; amount: number }[];
+  /** stars by kid in this Seoul week and in the one before */
+  weekStars: Map<string, number>;
+  lastWeekStars: Map<string, number>;
   practiceDays: { studentId: string; day: string; seconds: number }[];
   completions: { studentId: string; lessonId: string }[];
   lessons: StatLesson[];
@@ -17,6 +21,11 @@ export interface StudentStats {
   studentId: string;
   displayName: string;
   blobColor: string | null;
+  /** this Seoul week */
+  weekStars: number;
+  /** last Seoul week: the number Kyla enters in Pokémon Classroom on Monday */
+  lastWeekStars: number;
+  /** all time */
   stars: number;
   daysPracticed: number;
   secondsPracticed: number;
@@ -46,6 +55,8 @@ export function computeClassStats(input: ClassStatsInput): StudentStats[] {
       studentId: s.id,
       displayName: s.displayName,
       blobColor: s.blobColor,
+      weekStars: input.weekStars.get(s.id) ?? 0,
+      lastWeekStars: input.lastWeekStars.get(s.id) ?? 0,
       stars,
       daysPracticed: new Set(days.map((d) => d.day)).size,
       secondsPracticed: days.reduce((n, d) => n + d.seconds, 0),

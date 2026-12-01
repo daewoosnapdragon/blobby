@@ -2,7 +2,7 @@
 import { z } from 'zod';
 import type postgres from 'postgres';
 import { parseQuestion, type Question } from './questions/schema';
-import { isSkillKey, type SkillKey } from './skills';
+import { isLegacySkill } from './legacySkills';
 
 const dateStr = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD').refine(
   (s) => { const d = new Date(`${s}T00:00:00Z`); return !isNaN(+d) && d.toISOString().startsWith(s); },
@@ -23,8 +23,8 @@ const fileSchema = z.object({
 export interface ContentFile {
   plan: { title: string; kind: 'test' | 'winter' | 'homework' };
   assignTo: { grade: number };
-  /** skills[i] is questions[i]'s skill key (src/lib/skills.ts), or null */
-  weeks: { skill: string; opensOn: string; lessons: { title: string; questions: Question[]; skills: (SkillKey | null)[] }[] }[];
+  /** skills[i] is questions[i]'s old skill key (src/lib/legacySkills.ts), or null */
+  weeks: { skill: string; opensOn: string; lessons: { title: string; questions: Question[]; skills: (string | null)[] }[] }[];
 }
 
 /** Validates the whole file; the error names week, lesson and 1-based question position. */
@@ -51,7 +51,7 @@ export function parseContent(raw: unknown): ContentFile {
         skills: l.questions.map((raw, qi) => {
           const skill = raw && typeof raw === 'object' ? (raw as { skill?: unknown }).skill : undefined;
           if (skill === undefined || skill === null) return null;
-          if (!isSkillKey(skill)) throw new Error(`week ${wi + 1}, lesson ${li + 1}, question ${qi + 1}: unknown skill ${JSON.stringify(skill)}`);
+          if (!isLegacySkill(skill)) throw new Error(`week ${wi + 1}, lesson ${li + 1}, question ${qi + 1}: unknown skill ${JSON.stringify(skill)}`);
           return skill;
         }),
         questions: l.questions.map((raw, qi) => {

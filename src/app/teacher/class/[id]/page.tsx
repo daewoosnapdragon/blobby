@@ -2,7 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { requireTeacherUser } from '@/lib/supabase/server';
 import { classStats } from '@/lib/db/teacher';
-import { signOut, tryAsStudent, resetPracticeStudentAction } from '../../actions';
+import { currentTarget, targetHistory } from '@/lib/db/targets';
+import { signOut, tryAsStudent, resetPracticeStudentAction, moveOnAction, setTargetAction } from '../../actions';
+import { TargetCard } from './TargetCard';
 import { ClassListView, TeacherShell } from '../../views';
 
 export const dynamic = 'force-dynamic';
@@ -14,10 +16,12 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const { sort, reset } = await searchParams;
   const view = await classStats(id);
   if (!view) notFound();
+  const [target, history] = await Promise.all([currentTarget(id), targetHistory(id)]);
   return (
     <TeacherShell signOut={signOut} who={me.name ?? me.email}>
       <ClassListView classId={id} className={view.className} classCode={view.classCode} rows={view.rows} sort={sort === 'stars' ? 'stars' : 'name'}
-        tryAction={tryAsStudent} resetAction={resetPracticeStudentAction} reset={reset === '1'} />
+        tryAction={tryAsStudent} resetAction={resetPracticeStudentAction} reset={reset === '1'}
+        targetCard={<TargetCard classId={id} code={target?.code ?? null} weeks={target?.weeks ?? null} history={history} moveOnAction={moveOnAction} setTargetAction={setTargetAction} />} />
     </TeacherShell>
   );
 }

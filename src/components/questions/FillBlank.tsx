@@ -14,14 +14,16 @@ export function FillBlank({ q, status, onAnswer }: QProps<'fill_blank'>) {
     onAnswer(checkAnswer(q, { choice: i }));
   }
   const filled = locked && picked !== null ? q.choices[picked] : null;
+  const before = q.before.trim();
+  const after = q.after.trim();
   return (
     <div className={s.stack}>
       <p className={s.sentence}>
-        {q.before.trim() ? <>{q.before.trim()} </> : null}
+        {before ? <>{before}{/[“‘([]$/.test(before) ? '' : ' '}</> : null}
         <span className={s.blank} data-mark={filled ? status : undefined}>
           {filled ?? <span className="sr-only">blank</span>}
         </span>
-        {q.after.trim() ? <> {q.after.trim()}</> : null}
+        {after ? <>{/^[.,?!;:”’)\]]/.test(after) ? '' : ' '}{after}</> : null}
       </p>
       <div className={s.chips}>
         {q.choices.map((c, i) => (

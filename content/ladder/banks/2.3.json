@@ -1,0 +1,998 @@
+{
+  "code": "2.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The apples is red.",
+        "The apples are red.",
+        "The apples am red."
+      ],
+      "answer": 1,
+      "picture": "red-apple"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We",
+      "after": "at school.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "school"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "elephants",
+        "is",
+        "on",
+        "the",
+        "bed."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "elephant"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "My",
+        "books",
+        "are",
+        "on",
+        "the",
+        "desk."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "books"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"are\". Which one does not?",
+      "words": [
+        "the boys",
+        "Dad and I",
+        "my dog",
+        "two birds"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Otto and Theo are brothers. Pick the right sentence.",
+      "choices": [
+        "He are tall.",
+        "They is tall.",
+        "They are tall."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Two children is in the park.",
+        "Two children in the park.",
+        "Two children are in the park."
+      ],
+      "answer": 2,
+      "picture": "child"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The pigs",
+      "after": "at school.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "pig"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo and Finn are my friends.",
+      "after": "are seven.",
+      "choices": [
+        "He",
+        "They",
+        "It"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Mom",
+        "and",
+        "I",
+        "is",
+        "in",
+        "the",
+        "kitchen."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "cooking"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Three",
+        "girls",
+        "is",
+        "at",
+        "school."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "school"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "is",
+        "good",
+        "friends."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "children",
+        "are",
+        "in",
+        "the",
+        "garden."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "house-with-garden"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Where does each one go?",
+      "groups": [
+        "is",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "he",
+          "group": 0
+        },
+        {
+          "text": "they",
+          "group": 1
+        },
+        {
+          "text": "Ruby",
+          "group": 0
+        },
+        {
+          "text": "my mom and dad",
+          "group": 1
+        },
+        {
+          "text": "the dogs",
+          "group": 1
+        },
+        {
+          "text": "it",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Dad and Grandpa is at home.",
+      "right": false,
+      "picture": "house"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each one to he, she, we or they.",
+      "pairs": [
+        {
+          "left": "the boy",
+          "right": "he"
+        },
+        {
+          "left": "Grandma",
+          "right": "she"
+        },
+        {
+          "left": "Nova and I",
+          "right": "we"
+        },
+        {
+          "left": "Mom and Dad",
+          "right": "they"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby and Nova are sisters.",
+      "after": "are drawing.",
+      "choices": [
+        "She",
+        "They",
+        "He"
+      ],
+      "answer": 1,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "They",
+        "is",
+        "my",
+        "dogs."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Two children is at the door.",
+        "Two children am at the door.",
+        "Two children are at the door."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "They",
+      "after": "in the car.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby and Milo",
+      "after": "hungry.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Three",
+        "bears",
+        "is",
+        "in",
+        "the",
+        "bath."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The kids is happy.",
+        "The kids are happy.",
+        "The kids am happy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova and Otto",
+      "after": "in my class.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "shoes",
+        "is",
+        "full",
+        "of",
+        "popcorn."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which word goes with each one: is or are?",
+      "groups": [
+        "is",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "the cat",
+          "group": 0
+        },
+        {
+          "text": "my friends",
+          "group": 1
+        },
+        {
+          "text": "Nova",
+          "group": 0
+        },
+        {
+          "text": "the books",
+          "group": 1
+        },
+        {
+          "text": "Theo and Finn",
+          "group": 1
+        },
+        {
+          "text": "my mom",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "I is in the library, and my friends are outside.",
+        "I am in the library, and my friends is outside.",
+        "I am in the library, and my friends are outside."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "library",
+        "is",
+        "open",
+        "today,",
+        "and",
+        "the",
+        "books",
+        "is",
+        "on",
+        "the",
+        "new",
+        "shelves."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"is\". Which one does not?",
+      "words": [
+        "my big sister",
+        "Theo",
+        "Finn and Zara",
+        "the teacher"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"is\". Which one does not?",
+      "words": [
+        "Pip",
+        "the sun",
+        "two cats",
+        "Dad"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "We",
+        "are",
+        "friends."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "two",
+        "cousins",
+        "is",
+        "from",
+        "Canada."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be are.",
+      "words": [
+        "The",
+        "goats",
+        "is",
+        "in",
+        "the",
+        "pool.",
+        "They",
+        "is",
+        "cold."
+      ],
+      "answers": [
+        2,
+        7
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "We or they? Sort them.",
+      "groups": [
+        "we",
+        "they"
+      ],
+      "items": [
+        {
+          "text": "Nova and I",
+          "group": 0
+        },
+        {
+          "text": "Theo and Finn",
+          "group": 1
+        },
+        {
+          "text": "my dad and I",
+          "group": 0
+        },
+        {
+          "text": "the ducks",
+          "group": 1
+        },
+        {
+          "text": "my sister and I",
+          "group": 0
+        },
+        {
+          "text": "the teachers",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My aunt and uncle are from Mexico.",
+      "after": "are both pilots.",
+      "choices": [
+        "We",
+        "She",
+        "They"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Theo and I are on a team.",
+      "after": "are teammates.",
+      "choices": [
+        "He",
+        "It",
+        "We"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the right sentence.",
+      "choices": [
+        "The frogs is green.",
+        "The frogs are green.",
+        "The frogs am green."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the tiles in order.",
+      "tiles": [
+        "The",
+        "giraffes",
+        "are",
+        "very",
+        "tall."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "and",
+        "I",
+        "is",
+        "twins."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "The bananas are ripe.",
+        "My grandparents are wise.",
+        "The penguins is hungry.",
+        "Ruby and Zara are cousins."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Which words should be are? Tap them all.",
+      "words": [
+        "The",
+        "pizza",
+        "is",
+        "hot.",
+        "The",
+        "drinks",
+        "is",
+        "cold.",
+        "The",
+        "cookies",
+        "is",
+        "warm."
+      ],
+      "answers": [
+        6,
+        10
+      ],
+      "picture": "pizza"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "sentence": "The koalas are sleepy after lunch.",
+      "right": true
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "They",
+        "are",
+        "my",
+        "cousins."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is or are? Sort them.",
+      "groups": [
+        "is",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "the astronaut",
+          "group": 0
+        },
+        {
+          "text": "the astronauts",
+          "group": 1
+        },
+        {
+          "text": "my uncle",
+          "group": 0
+        },
+        {
+          "text": "my aunt and uncle",
+          "group": 1
+        },
+        {
+          "text": "Blobby",
+          "group": 0
+        },
+        {
+          "text": "the volcanoes",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The dinosaurs",
+      "after": "in my backpack.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "backpack"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Both",
+        "my",
+        "grandparents",
+        "is",
+        "very",
+        "generous."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "people-holding-hands",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "They is friends.",
+        "They are friends.",
+        "He is friends."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "bananas",
+        "are",
+        "on",
+        "the",
+        "ceiling."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "They",
+        "is",
+        "my",
+        "neighbors",
+        "from",
+        "Peru."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Nova and Zara are sisters. Which sentence comes next?",
+      "choices": [
+        "They are ballet dancers.",
+        "She are ballet dancers.",
+        "They is ballet dancers."
+      ],
+      "answer": 0,
+      "picture": "ballet-shoes"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that should be are.",
+      "words": [
+        "Finn",
+        "and",
+        "Otto",
+        "is",
+        "at",
+        "the",
+        "aquarium.",
+        "The",
+        "sharks",
+        "is",
+        "enormous."
+      ],
+      "answers": [
+        3,
+        9
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "neighbors",
+        "are",
+        "from",
+        "Brazil."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "We are hungry.",
+          "group": 0
+        },
+        {
+          "text": "They are kind.",
+          "group": 0
+        },
+        {
+          "text": "The hedgehogs are prickly.",
+          "group": 0
+        },
+        {
+          "text": "We is sleepy.",
+          "group": 1
+        },
+        {
+          "text": "They am cold.",
+          "group": 1
+        },
+        {
+          "text": "The raccoons is sneaky.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The scientists",
+      "after": "excited about the rocket.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1,
+      "picture": "rocket"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these go with \"they\". Which one does not?",
+      "words": [
+        "the firefighters",
+        "Milo and Zara",
+        "the zookeeper",
+        "the twins"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "sentence": "The astronauts is ready for the launch.",
+      "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "We",
+        "are",
+        "at",
+        "the",
+        "beach."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Ten",
+        "robots",
+        "is",
+        "in",
+        "my",
+        "closet.",
+        "They",
+        "are",
+        "very",
+        "polite."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each start to its end.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am thirsty."
+        },
+        {
+          "left": "The bee",
+          "right": "is tiny."
+        },
+        {
+          "left": "The bees",
+          "right": "are busy."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "My shoes and socks are muddy.",
+        "My shoes and socks is muddy.",
+        "My shoes and socks am muddy."
+      ],
+      "answer": 0
+    }
+  ]
+}

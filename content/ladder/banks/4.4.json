@@ -1,0 +1,1054 @@
+{
+  "code": "4.4",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "There was four adult and five kids.",
+        "There were four adults and five kids.",
+        "There were four adult and five kids."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, Nova and Milo",
+      "after": "at the park.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 1,
+      "picture": "playground-slide"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "and",
+        "Otto",
+        "was",
+        "at",
+        "the",
+        "beach",
+        "yesterday."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "cookies",
+        "were",
+        "on",
+        "the",
+        "table."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "cookie"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were?",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "I",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        },
+        {
+          "text": "Nova",
+          "group": 0
+        },
+        {
+          "text": "the dogs",
+          "group": 1
+        },
+        {
+          "text": "my cat",
+          "group": 0
+        },
+        {
+          "text": "Finn and Otto",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last night, the moon were very big.",
+      "right": false,
+      "picture": "crescent-moon"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"were\". Which one does not?",
+      "words": [
+        "my friends",
+        "the balloons",
+        "the teacher",
+        "Ruby and Zara"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last night, there",
+      "after": "a big storm.",
+      "choices": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer": 1,
+      "picture": "cloud-with-lightning-and-rain"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Grandma was at the beach yesterday.",
+      "right": true,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "There were four adults in the room.",
+        "There was four adults in the room.",
+        "There were four adult in the room."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, the dogs",
+      "after": "very loud.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "night,",
+        "Theo",
+        "were",
+        "sick."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "was",
+        "are",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "birds",
+        "were",
+        "in",
+        "the",
+        "tree."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "Right now, I",
+          "right": "am at the park."
+        },
+        {
+          "left": "Right now, we",
+          "right": "are at the park."
+        },
+        {
+          "left": "Yesterday, Grandpa",
+          "right": "was at the park."
+        },
+        {
+          "left": "Yesterday, the ducks",
+          "right": "were at the park."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The poor teacher were tired after the long day.",
+        "The poor teacher was tired after the long day.",
+        "The poor teachers was tired after the long day."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "The students and the librarian were in the hall.",
+        "The students and the librarian was in the hall.",
+        "The students and the librarian is in the hall."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova and I",
+      "after": "late for the bus yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last night, the stars",
+      "after": "very bright.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Otto",
+        "and",
+        "Milo",
+        "was",
+        "in",
+        "the",
+        "library",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "were",
+        "is",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "My",
+        "friends",
+        "were",
+        "in",
+        "the",
+        "garden."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "You are my best friend.",
+          "group": 0
+        },
+        {
+          "text": "The kids was happy.",
+          "group": 1
+        },
+        {
+          "text": "I am ready for the test.",
+          "group": 0
+        },
+        {
+          "text": "She are in my class.",
+          "group": 1
+        },
+        {
+          "text": "We were at the park.",
+          "group": 0
+        },
+        {
+          "text": "The book were on the floor.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Ruby and her cousin were at the pool yesterday.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Ruby and Milo was late for class.",
+        "Ruby and Milo were late for class.",
+        "Ruby and Milo be late for class."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "His students is very quiet during the test.",
+        "His students was very quiet during the test.",
+        "His students were very quiet during the test."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Finn and his little sister",
+      "after": "at the beach all day.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Zara, you",
+      "after": "so brave at the doctor's office yesterday!",
+      "choices": [
+        "were",
+        "was",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "and",
+        "Theo",
+        "was",
+        "on",
+        "the",
+        "same",
+        "team."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "turtle",
+        "were",
+        "happy",
+        "to",
+        "see",
+        "us."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Nova",
+        "and",
+        "her",
+        "friends",
+        "were",
+        "at",
+        "school."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "was or were?",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the teacher",
+          "group": 0
+        },
+        {
+          "text": "the teachers",
+          "group": 1
+        },
+        {
+          "text": "Finn and I",
+          "group": 1
+        },
+        {
+          "text": "my best friend",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        },
+        {
+          "text": "the people",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "pancakes",
+        "were",
+        "too",
+        "salty."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "pancakes"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Three",
+        "hungry",
+        "raccoons",
+        "was",
+        "in",
+        "our",
+        "garbage",
+        "cans",
+        "last",
+        "night."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "raccoon"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every was that should be were.",
+      "words": [
+        "Yesterday",
+        "the",
+        "shops",
+        "was",
+        "closed,",
+        "the",
+        "streets",
+        "was",
+        "empty,",
+        "and",
+        "the",
+        "town",
+        "was",
+        "quiet."
+      ],
+      "answers": [
+        3,
+        7
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them: was or were?",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the moon",
+          "group": 0
+        },
+        {
+          "text": "my grandparents",
+          "group": 1
+        },
+        {
+          "text": "you",
+          "group": 1
+        },
+        {
+          "text": "a tiny ladybug",
+          "group": 0
+        },
+        {
+          "text": "the twins",
+          "group": 1
+        },
+        {
+          "text": "I",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to its past.",
+      "pairs": [
+        {
+          "left": "The soup is hot.",
+          "right": "The soup was hot."
+        },
+        {
+          "left": "The plates are hot.",
+          "right": "The plates were hot."
+        },
+        {
+          "left": "I am hot.",
+          "right": "I was hot."
+        }
+      ],
+      "picture": "steaming-bowl"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Grandpa's old glasses",
+      "after": "on top of his head the whole time!",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 1,
+      "picture": "glasses"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The sandcastle was huge, and the waves were gentle.",
+        "The sandcastle were huge, and the waves were gentle.",
+        "The sandcastle was huge, and the waves was gentle."
+      ],
+      "answer": 0,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "There",
+        "were",
+        "twelve",
+        "candles",
+        "on",
+        "Theo's",
+        "cake."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "My new sneakers was too tight.",
+      "right": false,
+      "picture": "running-shoe"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "chocolate",
+        "cake",
+        "were",
+        "delicious."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"was\". Which one does not?",
+      "words": [
+        "the rainbow",
+        "my umbrella",
+        "the puddles",
+        "Grandma"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every were that should be was.",
+      "words": [
+        "Last",
+        "winter,",
+        "my",
+        "bedroom",
+        "were",
+        "chilly,",
+        "the",
+        "window",
+        "were",
+        "frosty,",
+        "but",
+        "the",
+        "blankets",
+        "were",
+        "thick",
+        "and",
+        "cozy."
+      ],
+      "answers": [
+        4,
+        8
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "ghost",
+        "stories",
+        "were",
+        "too",
+        "scary",
+        "for",
+        "Milo."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "ghost"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Right or not right? Sort the sentences.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The museum was closed on Monday.",
+          "group": 0
+        },
+        {
+          "text": "The dinosaur bones were enormous.",
+          "group": 0
+        },
+        {
+          "text": "You was so brave at the dentist.",
+          "group": 1
+        },
+        {
+          "text": "The fireworks was loud.",
+          "group": 1
+        },
+        {
+          "text": "I were late for the bus.",
+          "group": 1
+        },
+        {
+          "text": "My uncle was a famous chef.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Last summer, Grandma's tomatoes",
+      "after": "huge and juicy.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer": 0,
+      "picture": "tomato"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each beginning to its ending.",
+      "pairs": [
+        {
+          "left": "The moon",
+          "right": "was round and bright."
+        },
+        {
+          "left": "The stars",
+          "right": "were tiny dots of light."
+        },
+        {
+          "left": "The astronaut",
+          "right": "was inside the rocket."
+        },
+        {
+          "left": "The astronauts",
+          "right": "were ready for blastoff."
+        }
+      ],
+      "picture": "rocket"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "We",
+        "was",
+        "proud",
+        "of",
+        "ourselves",
+        "after",
+        "the",
+        "long",
+        "hike."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "were",
+        "am"
+      ],
+      "answer": 1,
+      "picture": "hiking-boot"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "snowman",
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The snowman was tall, and his eyes were two black stones.",
+        "The snowman were tall, and his eyes were two black stones.",
+        "The snowman was tall, and his eyes was two black stones."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby's",
+        "dance",
+        "moves",
+        "were",
+        "totally",
+        "ridiculous."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Nova's cousins were nervous before the spelling bee.",
+        "Nova's cousins was nervous before the spelling bee.",
+        "Nova's cousin were nervous before the spelling bee."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara and I",
+      "after": "the last two kids at the party.",
+      "choices": [
+        "was",
+        "am",
+        "were"
+      ],
+      "answer": 2,
+      "picture": "party-popper"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "huge",
+        "spider",
+        "were",
+        "in",
+        "the",
+        "bathtub",
+        "this",
+        "morning!"
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "spider"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the words that need to change to was.",
+      "words": [
+        "After",
+        "the",
+        "storm,",
+        "the",
+        "backyard",
+        "were",
+        "a",
+        "muddy",
+        "mess,",
+        "and",
+        "the",
+        "slide",
+        "were",
+        "slippery."
+      ],
+      "answers": [
+        5,
+        12
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort each one.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the boxes",
+          "group": 1
+        },
+        {
+          "text": "a fox",
+          "group": 0
+        },
+        {
+          "text": "Mom and Dad",
+          "group": 1
+        },
+        {
+          "text": "my favorite jeans",
+          "group": 1
+        },
+        {
+          "text": "the bus",
+          "group": 0
+        },
+        {
+          "text": "the strawberries",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "brand-new",
+        "sneakers",
+        "were",
+        "muddy",
+        "after",
+        "the",
+        "tournament."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "running-shoe"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The dragon's sneezes",
+      "after": "hot enough to toast marshmallows!",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 1,
+      "picture": "dragon"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "I was at home, but my parents were at the underground mall.",
+        "I were at home, but my parents was at the underground mall.",
+        "I was at home, but my parents was at the underground mall."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Both",
+        "kittens",
+        "was",
+        "asleep",
+        "in",
+        "a",
+        "basket",
+        "by",
+        "the",
+        "warm",
+        "fireplace."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "be",
+        "is",
+        "were"
+      ],
+      "answer": 2,
+      "picture": "cat"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "There were a strange noise in the attic last night.",
+      "right": false
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these sentences are right. Which one is not?",
+      "words": [
+        "The clowns were hilarious.",
+        "My shoelace was untied.",
+        "Those cupcakes was delicious.",
+        "The penguins were adorable."
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -31,6 +31,7 @@ migration early is safe, because the old code ignores the new columns. Each file
 - `0001_wp_init.sql`: all the tables, locked down.
 - `0002_preview_student.sql`: the practice student behind **Try it as a student**.
 - `0004_player_feel.sql`: must run before the player-feel code deploys, because `getLesson` selects `wp_review_picks.bonus_question_id` and `completeLesson` inserts star events with reason `lesson_bonus`.
+- `0005_ladder_homework.sql`: must run before the ladder homework code deploys, because kid and class pages read `wp_class_targets`, `wp_nights` and `wp_questions.code`. It only adds tables and columns and widens checks, so the old app keeps working after it. Load order (`supabase/content/README.md` has the steps): 1 migration 0005, 2 the six ladder bundles, 3 deploy the app, 4 the track mapping, 5 Make missing audio. The bundles go before the deploy because the old app ignores ladder bank rows (no lesson, no grade) and the new app needs them for the first night; the track mapping goes after, because the old app only knows the old skill names. Do steps 3 and 4 on a weekday morning, Korea time, while kids are at school.
 
 ## Region
 

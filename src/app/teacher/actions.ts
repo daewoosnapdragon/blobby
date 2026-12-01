@@ -2,13 +2,14 @@
 import { redirect, notFound } from 'next/navigation';
 import { cookies } from 'next/headers';
 import { revalidatePath } from 'next/cache';
-import { requireTeacher, teacherSupabase } from '@/lib/supabase/server';
+import { requireTeacher, requireTeacherUser, teacherSupabase } from '@/lib/supabase/server';
 import { isTeacherEmail } from '@/lib/teacherAuth';
 import { appOrigin } from '@/lib/teacherUrl';
 import { NotFoundError, landingPath } from '@/lib/db/kid';
 import { SESSION_COOKIE, signStudent, sessionCookieOptions } from '@/lib/session';
 import { studentDetail, setDisplayName, reissueLink, DISPLAY_NAME_MAX, practiceStudentFor, resetPracticeStudent, setStudentSkill } from '@/lib/db/teacher';
-import { isSkillKey } from '@/lib/skills';
+import { isCode } from '@/lib/ladder';
+import { moveOn, setTarget } from '@/lib/db/targets';
 import { UUID_RE } from '@/lib/uuid';
 import { passwordError, validateName, validatePassword } from '@/lib/teacherAccount';
 import { holdUntil } from '@/lib/evenTiming';
@@ -145,7 +146,7 @@ async function changeSkill(formData: FormData, change: 'add' | 'remove'): Promis
   const studentId = String(formData.get('studentId') ?? '');
   const skill = String(formData.get('skill') ?? '');
   if (!UUID_RE.test(studentId)) redirect('/teacher');
-  if (isSkillKey(skill)) {
+  if (isCode(skill)) {
     await setStudentSkill(studentId, skill, change);
     revalidatePath(`/teacher/student/${studentId}`);
   }
@@ -160,4 +161,23 @@ export async function addStudentSkill(formData: FormData): Promise<void> {
 /** Kyla removes a skill: it stays off, and practice never adds it back on its own. */
 export async function removeStudentSkill(formData: FormData): Promise<void> {
   await changeSkill(formData, 'remove');
+}
+
+/** Move the class one rung up. Compare-and-set on the code the teacher saw, so a double click advances once. */
+export async function moveOnAction(formData: FormData): Promise<void> {
+  await requireTeacherUser();
+  const classId = String(formData.get('classId') ?? '');
+  const fromCode = String(formData.get('fromCode') ?? '');
+  if (!UUID_RE.test(classId) || !isCode(fromCode)) redirect('/teacher');
+  await moveOn(classId, fromCode);
+  revalidatePath(`/teacher/class/${classId}`);
+}
+
+export async function setTargetAction(formData: FormData): Promise<void> {
+  await requireTeacherUser();
+  const classId = String(formData.get('classId') ?? '');
+  const code = String(formData.get('code') ?? '');
+  if (!UUID_RE.test(classId) || !isCode(code)) redirect('/teacher');
+  await setTarget(classId, code);
+  revalidatePath(`/teacher/class/${classId}`);
 }

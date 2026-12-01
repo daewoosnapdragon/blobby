@@ -10,6 +10,7 @@
 // positions, never re-inserts a position the teacher deleted, and changes nothing on a second run.
 import type { ContentFile } from './content';
 import type { BankFile } from './bank';
+import type { LadderBankFile } from './ladderBank';
 
 const q = (s: string) => `'${s.replace(/'/g, "''")}'`;
 const opt = (s: string | null) => (s === null ? 'null' : q(s));
@@ -199,6 +200,56 @@ export function bankToSql(b: BankFile, opts: SqlOptions<BankFile> = {}): string 
     out.push(`  where not exists (select 1 from wp_questions where bank_grade = ${b.grade} and skill = ${q(skill)} and position = ${position});`);
     out.push(`update wp_questions set type = ${q(type)}, payload = ${q(JSON.stringify(payload))}::jsonb where bank_grade = ${b.grade} and skill = ${q(skill)} and position = ${position}`);
     out.push(`  and (type <> ${q(type)} or payload <> ${q(JSON.stringify(payload))}::jsonb);`);
+  }
+  return out.join('\n');
+}
+
+const LADDER_ROW = 'lesson_id is null and bank_grade is null';
+
+/** PART 1 for a ladder bank file, by (code, position). */
+export function ladderBankLookSql(b: LadderBankFile, base?: LadderBankFile): string {
+  const baseAt = new Map((base?.questions ?? []).map((x) => [x.position, x.question]));
+  const rows = b.questions.map(({ position }) => {
+    const bq = baseAt.get(position);
+    let baseJson = 'null';
+    if (bq) { const { type: _t, ...payload } = bq; baseJson = q(JSON.stringify(payload)); }
+    return [String(position), baseJson];
+  });
+  return [
+    `-- Ladder bank ${b.code}: questions in the app that differ from ${base ? 'the file before this edit' : 'this file (no base file given, so every one is listed)'}`,
+    `select v.pos as question_position,`,
+    `       qq.payload::text as app_text, v.base::jsonb::text as file_text`,
+    `from ${valuesSource(['pos', 'base'], ['int', 'text'], rows)}`,
+    `join wp_questions qq on qq.lesson_id is null and qq.bank_grade is null and qq.code = ${q(b.code)} and qq.position = v.pos and qq.deleted_at is null`,
+    `where v.base is null or qq.payload <> v.base::jsonb`,
+    `order by v.pos;`,
+  ].join('\n');
+}
+
+/** PART 2 for a ladder bank file (no begin/commit): update by position, insert where no row (deleted or not) exists. */
+export function ladderBankApplySql(b: LadderBankFile): string {
+  const out = [`-- Ladder bank ${b.code}: ${b.questions.length} questions`];
+  for (const { position, stretch, question } of b.questions) {
+    const { type, ...payload } = question;
+    const at = `${LADDER_ROW} and code = ${q(b.code)} and position = ${position}`;
+    out.push(`update wp_questions set type = ${q(type)}, payload = ${json(payload)}, stretch = ${stretch}, updated_at = now()`);
+    out.push(`  where ${at} and deleted_at is null and (type <> ${q(type)} or payload <> ${json(payload)} or stretch <> ${stretch});`);
+    out.push(`insert into wp_questions (code, position, type, payload, stretch) select ${q(b.code)}, ${position}, ${q(type)}, ${json(payload)}, ${stretch}`);
+    out.push(`  where not exists (select 1 from wp_questions where ${at});`);
+  }
+  return out.join('\n');
+}
+
+export function ladderBankToSql(b: LadderBankFile, opts: SqlOptions<LadderBankFile> = {}): string {
+  if (opts.update) return updateSqlDocument([ladderBankLookSql(b, opts.base)], [ladderBankApplySql(b)]);
+  const out = [`-- Ladder bank ${b.code}: ${b.questions.length} questions`];
+  for (const { position, stretch, question } of b.questions) {
+    const { type, ...payload } = question;
+    const at = `${LADDER_ROW} and code = ${q(b.code)} and position = ${position}`;
+    out.push(`insert into wp_questions (code, position, type, payload, stretch) select ${q(b.code)}, ${position}, ${q(type)}, ${json(payload)}, ${stretch}`);
+    out.push(`  where not exists (select 1 from wp_questions where ${at});`);
+    out.push(`update wp_questions set type = ${q(type)}, payload = ${json(payload)}, stretch = ${stretch}, updated_at = now() where ${at} and deleted_at is null`);
+    out.push(`  and (type <> ${q(type)} or payload <> ${json(payload)} or stretch <> ${stretch});`);
   }
   return out.join('\n');
 }

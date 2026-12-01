@@ -1,13 +1,12 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
 import { Blob, type BlobColor } from '@/components/blob/Blob';
 import { PillButton } from '@/components/ui/PillButton';
 import { StarIcon, STAR_PATH } from '@/components/ui/icons';
 import { TopBar } from '@/components/questions/TopBar';
 import { Recap } from '@/components/ui/Recap';
+import { FLY, useStarFly } from '@/components/useStarFly';
 import type { Tally } from '@/lib/tally';
 import { TrickyToday } from './TrickyToday';
-import type { SkillKey } from '@/lib/skills';
 import styles from './lessonDone.module.css';
 
 export type DoneState =
@@ -19,8 +18,6 @@ export type DoneState =
       lessonStars: number; bonusStars: number;
     };
 
-const FLY = 5;
-
 /**
  * The short lesson-done moment. First time: "+10 stars" (plus "+2 bonus stars" when the bonus question paid), and
  * the stars fly to the counter (transform only, skipped under reduced motion). A redo: "Nice practice!" and no
@@ -29,52 +26,13 @@ const FLY = 5;
 export function LessonDone({ state, name, color, stars, onRetry, tricky = [], tally }: {
   state: DoneState; name: string; color: BlobColor; stars: number; onRetry: () => void;
   /** skills to practice again ("Tricky today"), shown once the lesson is saved */
-  tricky?: SkillKey[];
+  tricky?: string[];
   /** what the kid did this lesson (the recap tags) */
   tally?: Tally | null;
 }) {
-  const pill = useRef<HTMLDivElement>(null);
-  const source = useRef<HTMLSpanElement>(null);
-  const flyers = useRef<(SVGSVGElement | null)[]>([]);
-  const [landed, setLanded] = useState(false);
-
   const saved = state.kind === 'saved' ? state : null;
+  const { pill, source, flyers, landed } = useStarFly(saved, !!saved && saved.firstTime && saved.starsAfter !== saved.starsBefore);
   const shown = saved ? (landed ? saved.starsAfter : saved.starsBefore) : stars;
-
-  useEffect(() => {
-    if (!saved) return;
-    if (!saved.firstTime || saved.starsAfter === saved.starsBefore) return setLanded(true);
-    let reduce = false;
-    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch {}
-    const from = source.current?.getBoundingClientRect();
-    const to = pill.current?.querySelector('svg')?.getBoundingClientRect();
-    const els = flyers.current.filter((x): x is SVGSVGElement => !!x);
-    if (reduce || !from || !to || els.length === 0 || typeof els[0].animate !== 'function') return setLanded(true);
-
-    const dx = to.left + to.width / 2 - (from.left + from.width / 2);
-    const dy = to.top + to.height / 2 - (from.top + from.height / 2);
-    const anims = els.map((el, i) => {
-      el.style.left = `${from.left + from.width / 2 - 11}px`;
-      el.style.top = `${from.top + from.height / 2 - 11}px`;
-      // a little arc: each star drifts sideways before it heads for the counter
-      const side = (i - (FLY - 1) / 2) * 14;
-      return el.animate(
-        [
-          { transform: 'translate(0, 0) scale(0.6)', visibility: 'visible' },
-          { transform: `translate(${side}px, -28px) scale(1.1)`, offset: 0.3, visibility: 'visible' },
-          { transform: `translate(${dx}px, ${dy}px) scale(0.8)`, visibility: 'visible' },
-        ],
-        { duration: 700, delay: 350 + i * 70, easing: 'cubic-bezier(0.77, 0, 0.175, 1)', fill: 'both' },
-      );
-    });
-    let cancelled = false;
-    anims[anims.length - 1].finished.then(() => {
-      if (cancelled) return;
-      for (const a of anims) a.cancel();
-      setLanded(true);
-    }).catch(() => {});
-    return () => { cancelled = true; for (const a of anims) a.cancel(); };
-  }, [saved]);
 
   return (
     <div className={styles.screen}>

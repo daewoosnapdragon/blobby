@@ -165,6 +165,27 @@ describe('skills and the review bank', () => {
     expect(rows.map((r) => r.skill)).toEqual(['plurals', null, null]);
   });
 
+  it('ladderBankToSql adds ladder questions once, by code and position, and keeps deleted rows deleted', async () => {
+    const { ladderBankToSql } = await import('@/lib/contentSql');
+    const { parseLadderBank } = await import('@/lib/ladderBank');
+    const pick = { type: 'pick_one', prompt: 'Pick.', choices: ['went', 'goed'], answer: 0 };
+    const file = parseLadderBank({ code: '3.1', questions: [pick, { ...pick, prompt: 'Again.', stretch: true }, { ...pick, prompt: 'Third.' }] });
+    for (const text of [ladderBankToSql(file), ladderBankToSql(file, { update: true, base: file })]) {
+      await sql.unsafe(text);
+      await sql.unsafe(text);
+    }
+    const rows = await sql`select code, position, stretch, lesson_id, bank_grade from wp_questions where code = '3.1' order by position`;
+    expect(rows).toEqual([
+      { code: '3.1', position: 1, stretch: false, lesson_id: null, bank_grade: null },
+      { code: '3.1', position: 2, stretch: true, lesson_id: null, bank_grade: null },
+      { code: '3.1', position: 3, stretch: false, lesson_id: null, bank_grade: null },
+    ]);
+    await sql`update wp_questions set deleted_at = now() where code = '3.1' and position = 3`;
+    await sql.unsafe(ladderBankToSql(file, { update: true }));
+    expect((await sql`select 1 from wp_questions where code = '3.1'`).length).toBe(3);
+    expect((await sql`select 1 from wp_questions where code = '3.1' and deleted_at is null`).length).toBe(2);
+  });
+
   it('bankToSql adds bank questions once, by grade and skill', async () => {
     const { bankToSql } = await import('@/lib/contentSql');
     const { parseBank } = await import('@/lib/bank');

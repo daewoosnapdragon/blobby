@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { practicedDays, studentFromRequest } from '@/lib/db/kid';
+import { practicedDays, studentFromRequest, totalStarsFor } from '@/lib/db/kid';
 import { seoulDate } from '@/lib/dates';
 import { stampFor, stampSrc } from '@/lib/stamps';
 import { canGoNext, dayLabel, monthGrid, monthOf, monthTitle, pickMonth, shiftMonth } from '@/lib/calendar';
-import { ArrowIcon } from '@/components/ui/icons';
+import { ArrowIcon, StarIcon } from '@/components/ui/icons';
+import { earnedLine } from '../stars/StarsView';
 import styles from './stamps.module.css';
 
 export const dynamic = 'force-dynamic';
@@ -25,7 +26,8 @@ export default async function Stamps({ searchParams }: { searchParams: Promise<{
   const today = seoulDate(new Date());
   const current = monthOf(today);
   const month = pickMonth((await searchParams).month, current);
-  const practiced = new Set(await practicedDays(student.id, month));
+  const [days, total] = await Promise.all([practicedDays(student.id, month), totalStarsFor(student.id)]);
+  const practiced = new Set(days);
   const next = canGoNext(month, current);
   const href = (m: string) => (m === current ? '/stamps' : `/stamps?month=${m}`);
 
@@ -72,6 +74,12 @@ export default async function Stamps({ searchParams }: { searchParams: Promise<{
           })}
         </ul>
       </section>
+
+      <Link href="/stars" className={styles.total}>
+        <span className={styles.totalIcon}><StarIcon size={24} /></span>
+        <span className={styles.totalText} data-testid="total-line">{earnedLine(total)}</span>
+        <span className={styles.totalArrow}><ArrowIcon size={16} /></span>
+      </Link>
     </main>
   );
 }

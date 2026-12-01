@@ -1,0 +1,595 @@
+{
+  "code": "4.7",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "I see one children.",
+        "I see one child.",
+        "I see one childs."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Many",
+      "after": "are at the park.",
+      "choices": [
+        "people",
+        "peoples",
+        "person"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "child",
+        "are",
+        "in",
+        "the",
+        "pool."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "children",
+        "childs",
+        "childrens"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the words.",
+      "groups": [
+        "one",
+        "more than one"
+      ],
+      "items": [
+        {
+          "text": "dog",
+          "group": 0
+        },
+        {
+          "text": "dogs",
+          "group": 1
+        },
+        {
+          "text": "child",
+          "group": 0
+        },
+        {
+          "text": "children",
+          "group": 1
+        },
+        {
+          "text": "box",
+          "group": 0
+        },
+        {
+          "text": "boxes",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that means more than one.",
+      "words": [
+        "cat",
+        "ducks",
+        "bus",
+        "feet",
+        "cup",
+        "socks"
+      ],
+      "answers": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "There is three mice in the barn.",
+        "There are three mouses in the barn.",
+        "There are three mice in the barn."
+      ],
+      "answer": 2,
+      "picture": "mouse"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The",
+      "after": "are playing tag.",
+      "choices": [
+        "child",
+        "children",
+        "childs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My",
+      "after": "are cold.",
+      "choices": [
+        "foot",
+        "foots",
+        "feet"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "lost",
+        "two",
+        "tooths."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "teeth.",
+        "toothes.",
+        "tooth."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "children",
+        "are",
+        "eating",
+        "lunch."
+      ],
+      "distractors": [
+        "childs",
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "One, or more than one?",
+      "groups": [
+        "one",
+        "more than one"
+      ],
+      "items": [
+        {
+          "text": "cat",
+          "group": 0
+        },
+        {
+          "text": "cats",
+          "group": 1
+        },
+        {
+          "text": "foot",
+          "group": 0
+        },
+        {
+          "text": "feet",
+          "group": 1
+        },
+        {
+          "text": "child",
+          "group": 0
+        },
+        {
+          "text": "people",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to the word for more than one.",
+      "pairs": [
+        {
+          "left": "mouse",
+          "right": "mice"
+        },
+        {
+          "left": "man",
+          "right": "men"
+        },
+        {
+          "left": "fox",
+          "right": "foxes"
+        },
+        {
+          "left": "baby",
+          "right": "babies"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The children saw two mice under the shelf.",
+        "The childs saw two mice under the shelf.",
+        "The children saw two mouses under the shelf."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto washed his hands and brushed his",
+      "after": "before bed.",
+      "choices": [
+        "teeth",
+        "tooth",
+        "toothes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Three",
+      "after": "were waiting at the bus stop.",
+      "choices": [
+        "women",
+        "womans",
+        "woman"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "My",
+        "feet",
+        "were",
+        "wet",
+        "after",
+        "the",
+        "rain."
+      ],
+      "distractors": [
+        "foots"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "I have three pencils.",
+          "group": 0
+        },
+        {
+          "text": "Two mouses ran away.",
+          "group": 1
+        },
+        {
+          "text": "The babies are sleeping.",
+          "group": 0
+        },
+        {
+          "text": "Each chairs is blue.",
+          "group": 1
+        },
+        {
+          "text": "We saw five sheep.",
+          "group": 0
+        },
+        {
+          "text": "My foots are cold.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to the word for more than one.",
+      "pairs": [
+        {
+          "left": "brush",
+          "right": "brushes"
+        },
+        {
+          "left": "goose",
+          "right": "geese"
+        },
+        {
+          "left": "berry",
+          "right": "berries"
+        },
+        {
+          "left": "bench",
+          "right": "benches"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The childrens looked at the mice in the cage.",
+        "The children looked at the mouses in the cage.",
+        "The children looked at the mice in the cage.",
+        "The childs looked at the mice in the cage."
+      ],
+      "answer": 2,
+      "picture": "mouse"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "After the long walk, my",
+      "after": "hurt, so I sat down.",
+      "choices": [
+        "foots",
+        "feet",
+        "feets"
+      ],
+      "answer": 1,
+      "picture": "foot"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "little",
+        "mouses",
+        "ran",
+        "under",
+        "the",
+        "table",
+        "and",
+        "ate",
+        "the",
+        "cheese."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "mouse",
+        "mice",
+        "mices"
+      ],
+      "answer": 1,
+      "picture": "cheese-wedge"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "Every",
+        "child",
+        "has",
+        "two",
+        "feet",
+        "and",
+        "ten",
+        "toes."
+      ],
+      "distractors": [
+        "children",
+        "foots"
+      ],
+      "picture": "footprints"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Put each word in its box.",
+      "groups": [
+        "One",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "mouse",
+          "group": 0
+        },
+        {
+          "text": "teeth",
+          "group": 1
+        },
+        {
+          "text": "people",
+          "group": 1
+        },
+        {
+          "text": "foot",
+          "group": 0
+        },
+        {
+          "text": "child",
+          "group": 0
+        },
+        {
+          "text": "mice",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "goose",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "There are three gooses in the pond.",
+        "There are three geese in the pond.",
+        "There are three geeses in the pond."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that means more than one.",
+      "words": [
+        "wolves",
+        "bus",
+        "dishes",
+        "leaf",
+        "women",
+        "glass"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "persons",
+        "is",
+        "our",
+        "new",
+        "art",
+        "teacher."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "peoples",
+        "person",
+        "persones"
+      ],
+      "answer": 1,
+      "picture": "teacher"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "The childrens were playing in the snow.",
+        "The childs were playing in the snow.",
+        "The children were playing in the snow.",
+        "The child were playing in the snow."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto brushed his",
+      "after": "after lunch.",
+      "choices": [
+        "tooths",
+        "teeth",
+        "teeths"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "persons",
+        "is",
+        "my",
+        "new",
+        "teacher."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "person",
+        "people",
+        "persons'"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the words.",
+      "groups": [
+        "One",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "mouse",
+          "group": 0
+        },
+        {
+          "text": "mice",
+          "group": 1
+        },
+        {
+          "text": "foot",
+          "group": 0
+        },
+        {
+          "text": "feet",
+          "group": 1
+        },
+        {
+          "text": "person",
+          "group": 0
+        },
+        {
+          "text": "people",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to the word for more than one.",
+      "pairs": [
+        {
+          "left": "wolf",
+          "right": "wolves"
+        },
+        {
+          "left": "wife",
+          "right": "wives"
+        },
+        {
+          "left": "leaf",
+          "right": "leaves"
+        },
+        {
+          "left": "loaf",
+          "right": "loaves"
+        }
+      ]
+    }
+  ]
+}

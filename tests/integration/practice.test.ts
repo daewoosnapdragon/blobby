@@ -159,15 +159,15 @@ describe('practice bonus', () => {
 
   beforeAll(async () => {
     for (const [i, qid] of extra.entries()) {
-      await sql`insert into wp_questions (id, lesson_id, position, type, payload, skill)
-        values (${qid}, ${L.open}, ${20 + i}, 'pick_one', ${sql.json(pick(`bonus${i}`) as never)}, 'adverbs')`;
+      await sql`insert into wp_questions (id, lesson_id, position, type, payload, code)
+        values (${qid}, ${L.open}, ${20 + i}, 'pick_one', ${sql.json(pick(`bonus${i}`) as never)}, '5.7')`;
     }
   });
 
   it('flags practice bonuses by the day hash, the same way for the set and for skill practice', async () => {
     const { getPracticeSet, getSkillPractice } = await import('@/lib/db/kid');
     const set = await getPracticeSet(LEO, NOW, 8, () => 0.5);
-    const skill = await getSkillPractice(LEO, 'adverbs', NOW);
+    const skill = await getSkillPractice(LEO, '5.7', NOW);
     expect(set.length).toBeGreaterThan(0);
     expect(skill.length).toBeGreaterThan(0);
     for (const q of [...set, ...skill]) expect(!!q.bonus).toBe(isPracticeBonus(LEO, today, q.id));

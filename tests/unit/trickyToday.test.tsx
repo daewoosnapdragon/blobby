@@ -10,28 +10,30 @@ vi.mock('@/components/usePracticePing', async (orig) => ({ ...(await orig<typeof
 vi.mock('next/link', () => ({ default: ({ children, href, ...p }: { children: React.ReactNode; href: string }) => <a href={href} {...p}>{children}</a> }));
 
 describe('trickyToday', () => {
-  it('lists skills missed 2 or more times, most missed first, at most 2', () => {
+  it('lists codes missed 2 or more times, most missed first, at most 2', () => {
     const answers = [
-      { skill: 'articles', right: false }, { skill: 'articles', right: false }, { skill: 'articles', right: false },
-      { skill: 'past-tense', right: false }, { skill: 'past-tense', right: false },
-      { skill: 'plurals', right: false }, { skill: 'plurals', right: false },
-      { skill: 'be', right: false }, { skill: 'be', right: true },
+      { skill: '5.3', right: false }, { skill: '5.3', right: false }, { skill: '5.3', right: false },
+      { skill: '4.2', right: false }, { skill: '4.2', right: false },
+      { skill: '3.1', right: false }, { skill: '3.1', right: false },
+      { skill: '2.2', right: false }, { skill: '2.2', right: true },
       { skill: null, right: false }, { skill: null, right: false },
     ];
-    expect(trickyToday(answers)).toEqual(['articles', 'past-tense']);
+    expect(trickyToday(answers)).toEqual(['5.3', '4.2']);
   });
-  it('ignores unknown skills and gives nothing for a good lesson', () => {
-    expect(trickyToday([{ skill: 'magic', right: false }, { skill: 'magic', right: false }])).toEqual([]);
-    expect(trickyToday([{ skill: 'be', right: true }])).toEqual([]);
+  it('ignores old skill keys and unknown codes, and gives nothing for a good lesson', () => {
+    expect(trickyToday([{ skill: 'past-tense', right: false }, { skill: 'past-tense', right: false }])).toEqual([]);
+    expect(trickyToday([{ skill: '3.0', right: false }, { skill: '3.0', right: false }])).toEqual([]);
+    expect(trickyToday([{ skill: '2.2', right: true }])).toEqual([]);
   });
 });
 
 describe('TrickyToday card', () => {
-  it('names each tricky skill in kid words, with Practice again', () => {
-    render(<TrickyToday skills={['past-tense']} />);
+  it('names each tricky code with its kid label, with Practice again', () => {
+    render(<TrickyToday skills={['3.1']} />);
     expect(screen.getByText('Tricky today')).toBeInTheDocument();
-    expect(screen.getByText('past tense (played, walked)')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Practice again: past tense (played, walked)' })).toHaveAttribute('href', '/practice?skill=past-tense');
+    expect(screen.getByText('3.1 · I can tell one from more than one (singular / plural).')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Practice again: 3.1 · I can tell one from more than one (singular / plural).' }))
+      .toHaveAttribute('href', '/practice?skill=3.1');
   });
   it('cheers when nothing was tricky, with no scores', () => {
     const { container } = render(<TrickyToday skills={[]} />);

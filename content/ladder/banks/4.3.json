@@ -1,0 +1,1477 @@
+{
+  "code": "4.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Yesterday, I go to the zoo.",
+        "Yesterday, I went to the zoo.",
+        "Yesterday, I goed to the zoo."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Yesterday, I see a big dog.",
+        "Yesterday, I saw a big dog.",
+        "Yesterday, I seed a big dog."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, Pip",
+      "after": "to the store.",
+      "choices": [
+        "went",
+        "goes",
+        "go"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, Otto",
+      "after": "yes.",
+      "choices": [
+        "said",
+        "says",
+        "say"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Yesterday,",
+        "Theo",
+        "see",
+        "a",
+        "rainbow."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "saw",
+        "seed",
+        "sees"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them out.",
+      "groups": [
+        "now",
+        "in the past"
+      ],
+      "items": [
+        {
+          "text": "play",
+          "group": 0
+        },
+        {
+          "text": "played",
+          "group": 1
+        },
+        {
+          "text": "go",
+          "group": 0
+        },
+        {
+          "text": "went",
+          "group": 1
+        },
+        {
+          "text": "see",
+          "group": 0
+        },
+        {
+          "text": "saw",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its past tense.",
+      "pairs": [
+        {
+          "left": "sit",
+          "right": "sat"
+        },
+        {
+          "left": "sing",
+          "right": "sang"
+        },
+        {
+          "left": "swim",
+          "right": "swam"
+        },
+        {
+          "left": "eat",
+          "right": "ate"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Last night, Otto eat pizza.",
+        "Last night, Otto eated pizza.",
+        "Last night, Otto ate pizza."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Last summer, we went to the beach.",
+        "Last summer, we go to the beach.",
+        "Last summer, we goed to the beach."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, my grandma",
+      "after": "to my house.",
+      "choices": [
+        "came",
+        "come",
+        "comed"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Yesterday,",
+        "Milo",
+        "found",
+        "a",
+        "cookie",
+        "and",
+        "eat",
+        "it."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "ate",
+        "eats",
+        "eating"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "boy",
+        "picked",
+        "up",
+        "the",
+        "pillow",
+        "and",
+        "throw",
+        "it."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "threw",
+        "throws",
+        "throwing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Now, or in the past?",
+      "groups": [
+        "now",
+        "in the past"
+      ],
+      "items": [
+        {
+          "text": "run",
+          "group": 0
+        },
+        {
+          "text": "ran",
+          "group": 1
+        },
+        {
+          "text": "fix",
+          "group": 0
+        },
+        {
+          "text": "fixed",
+          "group": 1
+        },
+        {
+          "text": "see",
+          "group": 0
+        },
+        {
+          "text": "saw",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these can finish \"Yesterday, I ...\". Which one cannot?",
+      "words": [
+        "jumped high",
+        "sang a song",
+        "swim fast",
+        "baked a cake"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Finn took his book and sat by the window.",
+        "Finn taked his book and sat by the window.",
+        "Finn took his book and sitted by the window."
+      ],
+      "answer": 0,
+      "picture": "window"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Last week Nova readed a book about a ghost and told her brother the whole story.",
+        "Last week Nova read a book about a ghost and telled her brother the whole story.",
+        "Last week Nova read a book about a ghost and told her brother the whole story."
+      ],
+      "answer": 2,
+      "picture": "ghost"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "We heared a noise, so we ran outside.",
+        "We heard a noise, so we ran outside.",
+        "We heard a noise, so we run outside."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The movie",
+      "after": "at six, and we ate popcorn the whole time.",
+      "choices": [
+        "began",
+        "begun",
+        "beginned"
+      ],
+      "answer": 0,
+      "picture": "popcorn"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto looked everywhere, and at last he",
+      "after": "his lost key under the mat.",
+      "choices": [
+        "finded",
+        "found",
+        "find"
+      ],
+      "answer": 1,
+      "picture": "key"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Grandma threw a pancake, and Grandpa",
+      "after": "it with his hat.",
+      "choices": [
+        "catched",
+        "catch",
+        "caught"
+      ],
+      "answer": 2,
+      "picture": "pancakes"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "old",
+        "library",
+        "become",
+        "very",
+        "quiet",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "became",
+        "becomed",
+        "becomes"
+      ],
+      "answer": 0,
+      "picture": "books"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "find",
+        "a",
+        "note",
+        "inside",
+        "the",
+        "book",
+        "she",
+        "borrowed."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "finded",
+        "found",
+        "finding"
+      ],
+      "answer": 1,
+      "picture": "memo"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "When",
+        "the",
+        "bell",
+        "rang,",
+        "he",
+        "run",
+        "to",
+        "the",
+        "door."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "ran",
+        "runned",
+        "running"
+      ],
+      "answer": 0,
+      "picture": "bell"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "children",
+        "saw",
+        "a",
+        "ghost",
+        "and",
+        "ran",
+        "away."
+      ],
+      "distractors": [
+        "seen",
+        "runned"
+      ],
+      "picture": "ghost"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "Theo",
+        "thought",
+        "the",
+        "test",
+        "was",
+        "easy."
+      ],
+      "distractors": [
+        "thinked"
+      ],
+      "picture": "memo"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the verbs.",
+      "groups": [
+        "-ed",
+        "Irregular"
+      ],
+      "items": [
+        {
+          "text": "knew",
+          "group": 1
+        },
+        {
+          "text": "wanted",
+          "group": 0
+        },
+        {
+          "text": "came",
+          "group": 1
+        },
+        {
+          "text": "carried",
+          "group": 0
+        },
+        {
+          "text": "told",
+          "group": 1
+        },
+        {
+          "text": "listened",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "fly",
+          "right": "flew"
+        },
+        {
+          "left": "sing",
+          "right": "sang"
+        },
+        {
+          "left": "sleep",
+          "right": "slept"
+        },
+        {
+          "left": "give",
+          "right": "gave"
+        },
+        {
+          "left": "win",
+          "right": "won"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last summer, Grandpa taught me how to ride a bike.",
+      "right": true,
+      "picture": "bicycle"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right past tense verbs. Which one is not?",
+      "words": [
+        "maked",
+        "drove",
+        "painted",
+        "wrote"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It was dark in the hall. Nova turned on her flashlight and",
+      "after": "a small white cat.",
+      "choices": [
+        "sees",
+        "saw",
+        "seen"
+      ],
+      "answer": 1,
+      "picture": "flashlight"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Recess",
+        "was",
+        "over.",
+        "The",
+        "bell",
+        "rang,",
+        "and",
+        "everyone",
+        "go",
+        "back",
+        "inside."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "went",
+        "goed",
+        "goes"
+      ],
+      "answer": 0,
+      "picture": "bell"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Past or present? Sort the verbs.",
+      "groups": [
+        "Past",
+        "Present"
+      ],
+      "items": [
+        {
+          "text": "caught",
+          "group": 0
+        },
+        {
+          "text": "thinks",
+          "group": 1
+        },
+        {
+          "text": "said",
+          "group": 0
+        },
+        {
+          "text": "begins",
+          "group": 1
+        },
+        {
+          "text": "knew",
+          "group": 0
+        },
+        {
+          "text": "comes",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "bring",
+          "right": "brought"
+        },
+        {
+          "left": "buy",
+          "right": "bought"
+        },
+        {
+          "left": "drink",
+          "right": "drank"
+        },
+        {
+          "left": "forget",
+          "right": "forgot"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "The librarian nutice that Nova took two books.",
+        "The librarian noticed that Nova took two books.",
+        "The librarian noticed that Nova taked two books."
+      ],
+      "answer": 1,
+      "picture": "books"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo",
+      "after": "the whole book in one day, and then he told me the ending.",
+      "choices": [
+        "reads",
+        "readed",
+        "read"
+      ],
+      "answer": 2,
+      "picture": "closed-book"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "sitted",
+        "on",
+        "the",
+        "floor",
+        "and",
+        "listened",
+        "to",
+        "a",
+        "ghost",
+        "story."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "sit",
+        "sat",
+        "sits"
+      ],
+      "answer": 1,
+      "picture": "ghost"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "opened",
+        "his",
+        "bag",
+        "and",
+        "taked",
+        "out",
+        "a",
+        "flashlight."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "takes",
+        "taken",
+        "took"
+      ],
+      "answer": 2,
+      "picture": "flashlight"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "She",
+        "caught",
+        "a",
+        "fish",
+        "and",
+        "gave",
+        "it",
+        "to",
+        "Otto."
+      ],
+      "distractors": [
+        "catched"
+      ],
+      "picture": "fish"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "keep",
+          "right": "kept"
+        },
+        {
+          "left": "speak",
+          "right": "spoke"
+        },
+        {
+          "left": "wake",
+          "right": "woke"
+        },
+        {
+          "left": "hide",
+          "right": "hid"
+        },
+        {
+          "left": "lose",
+          "right": "lost"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Nova find a map and took it to the teacher.",
+        "Nova found a map and taked it to the teacher.",
+        "Nova found a map and took it to the teacher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "When Otto saw the ghost, he called his dad.",
+        "When Otto see the ghost, he called his dad.",
+        "When Otto saw the ghost, he call his dad."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "After lunch, the whole class",
+      "after": "on the orange mat and listened to a story.",
+      "choices": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last year, Pip",
+      "after": "the best reader in our class.",
+      "choices": [
+        "became",
+        "becomed",
+        "become"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The movie",
+      "after": "at six, so we hurried to get our seats.",
+      "choices": [
+        "began",
+        "beginned",
+        "begin"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "readed",
+        "the",
+        "whole",
+        "book",
+        "and",
+        "then",
+        "came",
+        "to",
+        "the",
+        "library",
+        "for",
+        "another",
+        "one."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "ghost",
+        "took",
+        "my",
+        "hat",
+        "and",
+        "ran."
+      ],
+      "distractors": [
+        "taked"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "We came home late.",
+          "group": 0
+        },
+        {
+          "text": "She sitted on the rug.",
+          "group": 1
+        },
+        {
+          "text": "He taked my pencil.",
+          "group": 1
+        },
+        {
+          "text": "The bell rang at noon.",
+          "group": 0
+        },
+        {
+          "text": "I readed a funny book.",
+          "group": 1
+        },
+        {
+          "text": "They began to sing.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "plan",
+          "right": "planned"
+        },
+        {
+          "left": "plant",
+          "right": "planted"
+        },
+        {
+          "left": "ride",
+          "right": "rode"
+        },
+        {
+          "left": "drive",
+          "right": "drove"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Finn throw the ball, and his dog caught it.",
+        "Finn threw the ball, and his dog catched it.",
+        "Finn threw the ball, and his dog caught it.",
+        "Finn threwed the ball, and his dog caught it."
+      ],
+      "answer": 2,
+      "picture": "dog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "Ruby drank a glass of milk and felt better.",
+        "Ruby drinked a glass of milk and felt better.",
+        "Ruby drank a glass of milk and feeled better."
+      ],
+      "answer": 0,
+      "picture": "glass-of-milk"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Over the years, the little seed becomed a tall tree.",
+        "Over the years, the little seed became a tall tree.",
+        "Over the years, the little seed become a tall tree.",
+        "Over the years, the little seed becamed a tall tree."
+      ],
+      "answer": 1,
+      "picture": "seedling"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo",
+      "after": "his little sister's hand as they crossed the street.",
+      "choices": [
+        "holded",
+        "held",
+        "hold"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Grandpa",
+      "after": "a bed for the elephant, and we painted it blue.",
+      "choices": [
+        "builded",
+        "build",
+        "built"
+      ],
+      "answer": 2,
+      "picture": "elephant"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo",
+      "after": "the blue shirt because it was his favorite color.",
+      "choices": [
+        "chose",
+        "choosed",
+        "chosen"
+      ],
+      "answer": 0,
+      "picture": "t-shirt"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "brang",
+        "cookies",
+        "to",
+        "school",
+        "and",
+        "shared",
+        "them",
+        "with",
+        "everyone."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "bringed",
+        "brought",
+        "brung"
+      ],
+      "answer": 1,
+      "picture": "cookie"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "slipped",
+        "on",
+        "the",
+        "ice",
+        "and",
+        "fall",
+        "down."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "fell",
+        "falled",
+        "fallen"
+      ],
+      "answer": 0,
+      "picture": "ice"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "leaved",
+        "her",
+        "bag",
+        "on",
+        "the",
+        "bus,",
+        "so",
+        "she",
+        "ran",
+        "back",
+        "to",
+        "get",
+        "it."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "lefted",
+        "leaving",
+        "left"
+      ],
+      "answer": 2,
+      "picture": "bus"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Finn",
+        "kept",
+        "the",
+        "secret",
+        "and",
+        "never",
+        "told",
+        "anyone."
+      ],
+      "distractors": [
+        "keeped"
+      ],
+      "picture": "zipper-mouth-face"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "I",
+        "felt",
+        "cold,",
+        "so",
+        "Dad",
+        "brought",
+        "me",
+        "a",
+        "blanket."
+      ],
+      "distractors": [
+        "bringed"
+      ],
+      "picture": "cold-face"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the past tense verbs.",
+      "groups": [
+        "Regular (-ed)",
+        "Irregular"
+      ],
+      "items": [
+        {
+          "text": "carried",
+          "group": 0
+        },
+        {
+          "text": "meant",
+          "group": 1
+        },
+        {
+          "text": "caught",
+          "group": 1
+        },
+        {
+          "text": "stopped",
+          "group": 0
+        },
+        {
+          "text": "built",
+          "group": 1
+        },
+        {
+          "text": "decided",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Yesterday, Zara wrote a song and sang it for Grandpa.",
+      "right": true,
+      "picture": "musical-notes"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "wear",
+          "right": "wore"
+        },
+        {
+          "left": "freeze",
+          "right": "froze"
+        },
+        {
+          "left": "shake",
+          "right": "shook"
+        },
+        {
+          "left": "lend",
+          "right": "lent"
+        },
+        {
+          "left": "blow",
+          "right": "blew"
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right past tense verbs. Which one is not?",
+      "words": [
+        "spoke",
+        "swimmed",
+        "grew",
+        "hugged"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The race started. Nova",
+      "after": "as fast as she could and won first place.",
+      "choices": [
+        "run",
+        "runs",
+        "ran"
+      ],
+      "answer": 2,
+      "picture": "1st-place-medal"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "was",
+        "thirsty",
+        "after",
+        "the",
+        "game.",
+        "He",
+        "drink",
+        "two",
+        "glasses",
+        "of",
+        "water."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "drinked",
+        "drank",
+        "drunk"
+      ],
+      "answer": 1,
+      "picture": "cup-with-straw"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "heard",
+        "a",
+        "noise.",
+        "She",
+        "looked",
+        "under",
+        "the",
+        "bed",
+        "and",
+        "sees",
+        "a",
+        "tiny",
+        "mouse."
+      ],
+      "wrongIndex": 10,
+      "fixes": [
+        "saw",
+        "seen",
+        "seed"
+      ],
+      "answer": 0,
+      "picture": "mouse"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto's",
+        "kite",
+        "flew",
+        "high.",
+        "Then",
+        "the",
+        "string",
+        "broke,",
+        "and",
+        "the",
+        "kite",
+        "fall",
+        "into",
+        "a",
+        "tree."
+      ],
+      "wrongIndex": 11,
+      "fixes": [
+        "fallen",
+        "falls",
+        "fell"
+      ],
+      "answer": 2,
+      "picture": "kite"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "bell",
+        "rang,",
+        "and",
+        "the",
+        "penguins",
+        "ran",
+        "outside."
+      ],
+      "distractors": [
+        "run"
+      ],
+      "picture": "penguin"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each one to its past tense.",
+      "pairs": [
+        {
+          "left": "stand up",
+          "right": "stood up"
+        },
+        {
+          "left": "get up",
+          "right": "got up"
+        },
+        {
+          "left": "give up",
+          "right": "gave up"
+        },
+        {
+          "left": "wake up",
+          "right": "woke up"
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these can finish \"Yesterday morning, I ...\". Which one cannot?",
+      "words": [
+        "fed the fish",
+        "ate some toast",
+        "packed my bag",
+        "catch the bus"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which mini-story stays in the past?",
+      "choices": [
+        "Dad looked at my picture and say it was beautiful.",
+        "Dad looks at my picture and said it was beautiful.",
+        "Dad looked at my picture and said it was beautiful.",
+        "Dad looked at my picture and says it was beautiful."
+      ],
+      "answer": 2,
+      "picture": "framed-picture"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara",
+      "after": "the pizza high, and it landed on the roof.",
+      "choices": [
+        "throw",
+        "threw",
+        "throwed",
+        "thrown"
+      ],
+      "answer": 1,
+      "picture": "pizza"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Nova",
+        "caught",
+        "a",
+        "cold,",
+        "so",
+        "she",
+        "stayed",
+        "home."
+      ],
+      "distractors": [
+        "catched"
+      ],
+      "picture": "face-with-thermometer"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last week, Ruby lost a tooth and put it under her pillow.",
+      "right": true,
+      "picture": "tooth"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Yesterday, Finn drink all the orange juice.",
+        "Yesterday, Finn drinked all the orange juice.",
+        "Yesterday, Finn drank all the orange juice.",
+        "Yesterday, Finn drunk all the orange juice."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Finn ran to the window and look outside.",
+        "Finn run to the window and looked outside.",
+        "Finn runned to the window and looked outside.",
+        "Finn ran to the window and looked outside."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo",
+      "after": "the pancake over the fence, and it landed in a garden.",
+      "choices": [
+        "throw",
+        "threw",
+        "throwed"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara slipped on the ice and",
+      "after": "down.",
+      "choices": [
+        "fell",
+        "fall",
+        "falled"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last night, after dinner, Otto",
+      "after": "back to his room to finish his homework.",
+      "choices": [
+        "go",
+        "goed",
+        "went"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "week,",
+        "Ruby",
+        "find",
+        "a",
+        "tiny",
+        "frog",
+        "in",
+        "the",
+        "garden."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "found",
+        "finded",
+        "finds"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "dog",
+        "ate",
+        "my",
+        "sandwich",
+        "and",
+        "ran",
+        "away."
+      ],
+      "distractors": [
+        "eated",
+        "run"
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right past tense verbs. Which one is not?",
+      "words": [
+        "bought",
+        "teached",
+        "swept",
+        "hurried"
+      ],
+      "answer": 1
+    }
+  ]
+}

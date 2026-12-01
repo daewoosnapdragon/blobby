@@ -1,0 +1,1102 @@
+{
+  "code": "6.4",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Nova is happy because her dog is home.",
+        "Nova is happy. Because her dog is home.",
+        "Because her dog is home."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "I wear a coat. When it is cold.",
+        "I wear a coat when it is cold.",
+        "When it is cold."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "When the bell rang. We went outside.",
+        "The bell rang. When we went outside.",
+        "When the bell rang, we went outside."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip wore mittens",
+      "after": "it was cold.",
+      "choices": [
+        "because",
+        "because of",
+        "or"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo was sleeping",
+      "after": "the phone rang.",
+      "choices": [
+        "because",
+        "when",
+        "so"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It was dark",
+      "after": "we got home.",
+      "choices": [
+        "because",
+        "than",
+        "when"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "is",
+        "happy",
+        "Because",
+        "it",
+        "is",
+        "his",
+        "birthday."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "because",
+        "so",
+        "because."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "wear",
+        "sunglasses",
+        "or",
+        "it",
+        "is",
+        "sunny."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "when",
+        "than",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Finn",
+        "is",
+        "happy",
+        "because",
+        "it",
+        "is",
+        "Friday."
+      ],
+      "distractors": [
+        "Because"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it a full sentence?",
+      "groups": [
+        "full sentence",
+        "not a full sentence"
+      ],
+      "items": [
+        {
+          "text": "Because it was hot.",
+          "group": 1
+        },
+        {
+          "text": "I ran because I was late.",
+          "group": 0
+        },
+        {
+          "text": "When we got home.",
+          "group": 1
+        },
+        {
+          "text": "We sang when Mom came home.",
+          "group": 0
+        },
+        {
+          "text": "Because the dog barked.",
+          "group": 1
+        },
+        {
+          "text": "We cheered when Finn won.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Zara was sad because her kite broke.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Because the bus was late. We missed the show.",
+        "Because the bus was late we missed the show.",
+        "Because the bus was late, we missed the show.",
+        "Because, the bus was late we missed the show."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "the phone rang, Zara answered it.",
+      "choices": [
+        "Then",
+        "When",
+        "So"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "we ran inside.",
+      "choices": [
+        "When it started to rain",
+        "When it started to rain.",
+        "When it started to rain,"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Finn",
+        "stayed",
+        "inside",
+        "because",
+        "the",
+        "heavy",
+        "rain."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "when",
+        "so",
+        "because of"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Because",
+        "it",
+        "was",
+        "raining,",
+        "the",
+        "children",
+        "stayed",
+        "inside."
+      ],
+      "distractors": [
+        "raining"
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this a complete sentence?",
+      "sentence": "Because the train was two hours late.",
+      "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "We",
+        "played",
+        "board",
+        "games",
+        "because",
+        "it",
+        "was",
+        "raining."
+      ],
+      "distractors": [
+        "Because"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Full sentence or not? Sort them.",
+      "groups": [
+        "full sentence",
+        "not a full sentence"
+      ],
+      "items": [
+        {
+          "text": "Because the snow was deep.",
+          "group": 1
+        },
+        {
+          "text": "We built a snowman because the snow was deep.",
+          "group": 0
+        },
+        {
+          "text": "When the movie ended.",
+          "group": 1
+        },
+        {
+          "text": "Theo yawned when the movie ended.",
+          "group": 0
+        },
+        {
+          "text": "If you need help.",
+          "group": 1
+        },
+        {
+          "text": "Ask me if you need help.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "wore",
+        "her",
+        "boots",
+        "because,",
+        "the",
+        "path",
+        "was",
+        "muddy."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "because",
+        "because.",
+        "Because"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the word that joins the two parts.",
+      "words": [
+        "Zara",
+        "drank",
+        "a",
+        "big",
+        "glass",
+        "of",
+        "water",
+        "because",
+        "she",
+        "was",
+        "thirsty."
+      ],
+      "answers": [
+        7
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara put on sunscreen",
+      "after": "the sun was very strong.",
+      "choices": [
+        "so",
+        "because",
+        "than"
+      ],
+      "answer": 1,
+      "picture": "sun"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each start to its ending.",
+      "pairs": [
+        {
+          "left": "Theo put on a bandage",
+          "right": "because he scraped his knee."
+        },
+        {
+          "left": "The baby cries",
+          "right": "when she is hungry."
+        },
+        {
+          "left": "You can borrow my pencil",
+          "right": "if you lose yours."
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "hikers",
+        "went",
+        "home",
+        "because",
+        "thick",
+        "fog",
+        "rolled",
+        "over",
+        "the",
+        "mountain."
+      ],
+      "distractors": [
+        "because,"
+      ],
+      "picture": "fog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The streets were flooded. Because it rained all night.",
+        "The streets were flooded because it rained all night.",
+        "The streets were flooded. Because, it rained all night.",
+        "The streets were flooded because, it rained all night."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Finn",
+        "stayed",
+        "home",
+        "because of",
+        "he",
+        "had",
+        "a",
+        "high",
+        "fever."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "because",
+        "because of a",
+        "so"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which word fits: because or if? Sort them.",
+      "groups": [
+        "because",
+        "if"
+      ],
+      "items": [
+        {
+          "text": "Milo is smiling ___ he won the spelling bee.",
+          "group": 0
+        },
+        {
+          "text": "You will get wet ___ you forget your umbrella.",
+          "group": 1
+        },
+        {
+          "text": "The road is closed ___ a tree fell on it.",
+          "group": 0
+        },
+        {
+          "text": "Call me ___ you need a ride home.",
+          "group": 1
+        },
+        {
+          "text": "The floor is slippery ___ Otto spilled his juice.",
+          "group": 0
+        },
+        {
+          "text": "We can play chess ___ you finish your homework early.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word in the part that tells when.",
+      "words": [
+        "The",
+        "whole",
+        "audience",
+        "gasped",
+        "when",
+        "the",
+        "magician",
+        "vanished",
+        "in",
+        "a",
+        "cloud",
+        "of",
+        "smoke."
+      ],
+      "answers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "dog",
+        "barks",
+        "when",
+        "someone",
+        "knocks",
+        "on",
+        "the",
+        "door."
+      ],
+      "distractors": [
+        "When"
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The lights went out",
+      "after": "we were eating dinner.",
+      "choices": [
+        "because",
+        "when",
+        "if"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this a full sentence?",
+      "sentence": "Because Blobby ate all the moon cheese.",
+      "right": false,
+      "picture": "cheese-wedge"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "wears",
+        "a",
+        "helmet",
+        "than",
+        "he",
+        "rides",
+        "his",
+        "bike."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "when",
+        "so",
+        "of"
+      ],
+      "answer": 0,
+      "picture": "bicycle"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each joining word to its job.",
+      "pairs": [
+        {
+          "left": "because",
+          "right": "tells why"
+        },
+        {
+          "left": "when",
+          "right": "tells the time"
+        },
+        {
+          "left": "if",
+          "right": "tells what has to happen first"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Join the two sentences: I was cold. I put on a sweater.",
+      "choices": [
+        "I was cold because I put on a sweater.",
+        "I put on a sweater because I was cold.",
+        "I put on a sweater. Because I was cold."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Blobby",
+        "turns",
+        "bright",
+        "green",
+        "when",
+        "he",
+        "eats",
+        "too",
+        "many",
+        "pickles."
+      ],
+      "distractors": [
+        "eat"
+      ],
+      "picture": "pickle"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which word fits: because or when? Sort them.",
+      "groups": [
+        "because",
+        "when"
+      ],
+      "items": [
+        {
+          "text": "Finn is tired today ___ he went to bed late.",
+          "group": 0
+        },
+        {
+          "text": "Nova was sleeping ___ the alarm rang.",
+          "group": 1
+        },
+        {
+          "text": "Theo's shirt is wet ___ he spilled his water.",
+          "group": 0
+        },
+        {
+          "text": "Grandma was baking bread ___ the doorbell rang.",
+          "group": 1
+        },
+        {
+          "text": "The garden is green ___ it rained all week.",
+          "group": 0
+        },
+        {
+          "text": "Milo was singing ___ the bus arrived.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "baby",
+        "birds",
+        "chirp",
+        "loudly",
+        "Because",
+        "they",
+        "want",
+        "worms."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "because",
+        "Because,",
+        "so"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every joining word: because, when, or if.",
+      "words": [
+        "Ruby",
+        "smiles",
+        "when",
+        "it",
+        "snows",
+        "because",
+        "she",
+        "loves",
+        "sledding."
+      ],
+      "answers": [
+        2,
+        5
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "You may borrow my telescope",
+      "after": "you promise to be careful with it.",
+      "choices": [
+        "so",
+        "than",
+        "if"
+      ],
+      "answer": 2,
+      "picture": "telescope"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "The",
+        "plants",
+        "will",
+        "die",
+        "if",
+        "nobody",
+        "waters",
+        "them."
+      ],
+      "distractors": [
+        "water"
+      ],
+      "picture": "potted-plant"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each start to its ending.",
+      "pairs": [
+        {
+          "left": "The firefighters rushed outside",
+          "right": "when the alarm rang."
+        },
+        {
+          "left": "The library charges you a fine",
+          "right": "if you return a book late."
+        },
+        {
+          "left": "The tomato plants grew tall",
+          "right": "because Grandpa watered them every day."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "We will build a snow fort if it will snow tomorrow.",
+        "We will build a snow fort. If it snows tomorrow.",
+        "We will build a snow fort if it snowed tomorrow.",
+        "We will build a snow fort if it snows tomorrow."
+      ],
+      "answer": 3,
+      "picture": "cloud-with-snow"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it joined the right way? Sort them.",
+      "groups": [
+        "joined the right way",
+        "needs fixing"
+      ],
+      "items": [
+        {
+          "text": "I ate lunch because I was hungry.",
+          "group": 0
+        },
+        {
+          "text": "I ate lunch. Because, I was hungry.",
+          "group": 1
+        },
+        {
+          "text": "We laughed when the clown fell.",
+          "group": 0
+        },
+        {
+          "text": "We clapped. Because the show was great.",
+          "group": 1
+        },
+        {
+          "text": "Take a coat if it is cold.",
+          "group": 0
+        },
+        {
+          "text": "Nova smiled because, she won.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Grandpa",
+        "reads",
+        "the",
+        "newspaper",
+        "because",
+        "the",
+        "sun",
+        "comes",
+        "up."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "when",
+        "so",
+        "than"
+      ],
+      "answer": 0,
+      "picture": "newspaper"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build it!",
+      "tiles": [
+        "Theo",
+        "covered",
+        "his",
+        "ears",
+        "when",
+        "fireworks",
+        "exploded",
+        "above",
+        "his",
+        "house."
+      ],
+      "distractors": [
+        "When"
+      ],
+      "picture": "fireworks"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word in the part that tells why.",
+      "words": [
+        "The",
+        "ancient",
+        "bridge",
+        "collapsed",
+        "because",
+        "heavy",
+        "trucks",
+        "crossed",
+        "it",
+        "every",
+        "day."
+      ],
+      "answers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The astronauts floated around the cabin",
+      "after": "they were weightless.",
+      "choices": [
+        "because",
+        "so",
+        "or"
+      ],
+      "answer": 0,
+      "picture": "astronaut"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each start to its ending.",
+      "pairs": [
+        {
+          "left": "The scientists left the volcano quickly",
+          "right": "because the ground began to shake."
+        },
+        {
+          "left": "Your plant will grow faster",
+          "right": "if you give it more sunlight."
+        },
+        {
+          "left": "Zara always hums",
+          "right": "when she paints."
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one is NOT a full sentence?",
+      "words": [
+        "I laughed because Finn sneezed.",
+        "We sang when Zara arrived.",
+        "If it snows tomorrow.",
+        "Ruby waves when she sees us."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Finn",
+        "feels",
+        "grumpy",
+        "if",
+        "he",
+        "skips",
+        "breakfast."
+      ],
+      "distractors": [
+        "skip"
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova feeds her cat",
+      "after": "it meows at the door.",
+      "choices": [
+        "so",
+        "when",
+        "than"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each start to its ending.",
+      "pairs": [
+        {
+          "left": "Blobby was soaking wet",
+          "right": "because he fell in the pool."
+        },
+        {
+          "left": "The aliens will turn purple",
+          "right": "if they eat too many grapes."
+        },
+        {
+          "left": "Blobby's sister always giggles",
+          "right": "when you tickle her toes."
+        }
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "What does each part tell? Sort them.",
+      "groups": [
+        "tells why",
+        "tells when",
+        "tells what has to happen first"
+      ],
+      "items": [
+        {
+          "text": "because the oven was too hot",
+          "group": 0
+        },
+        {
+          "text": "when the moon rose",
+          "group": 1
+        },
+        {
+          "text": "if the river floods",
+          "group": 2
+        },
+        {
+          "text": "because Theo forgot the map",
+          "group": 0
+        },
+        {
+          "text": "when the concert started",
+          "group": 1
+        },
+        {
+          "text": "if you feel dizzy",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Blobby",
+        "hides",
+        "under",
+        "the",
+        "table",
+        "if,",
+        "it",
+        "thunders."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "if",
+        "if.",
+        "when,"
+      ],
+      "answer": 0,
+      "picture": "cloud-with-lightning"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is a full sentence?",
+      "choices": [
+        "Because the bus was late.",
+        "Theo cried when the show ended.",
+        "When the show ended."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word in the if part.",
+      "words": [
+        "Blobby",
+        "will",
+        "sneeze",
+        "glitter",
+        "if",
+        "you",
+        "tickle",
+        "his",
+        "nose."
+      ],
+      "answers": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo went to the",
+      "after": "his head hurt.",
+      "choices": [
+        "nurse because",
+        "nurse. Because,",
+        "nurse because,"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "whole",
+        "crowd",
+        "cheered",
+        "because",
+        "Zara",
+        "scored",
+        "the",
+        "winning",
+        "goal."
+      ],
+      "distractors": [
+        "Because"
+      ],
+      "picture": "goal-net"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "sentence": "I like winter because I can watch ducks on the semi-frozen lake.",
+      "right": true,
+      "picture": "duck"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "Milo opens his umbrella. When it rains.",
+        "Milo opens his umbrella when it rains.",
+        "Milo opens his umbrella when, it rains."
+      ],
+      "answer": 1,
+      "picture": "umbrella-with-rain-drops"
+    }
+  ]
+}

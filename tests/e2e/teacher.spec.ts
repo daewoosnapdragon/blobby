@@ -1,7 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { CLASS, STUDENTS, PLAN } from './fixtures/seed';
 
-// The e2e server has no Supabase or TEACHER_EMAILS configured, so teacher auth must fail closed.
+// No teacher session here (the e2e auth stand-in in fixtures/fakeAuth.ts isn't running and no email below is on
+// TEACHER_EMAILS), so teacher auth must fail closed.
 test.describe('teacher side fails closed without a teacher session', () => {
   for (const path of ['/teacher', `/teacher/class/${CLASS.id}`, `/teacher/student/${STUDENTS.mina.id}`,
     '/teacher/plans', `/teacher/editor/${PLAN.lessons.one.id}`, '/teacher/editor/preview', '/teacher/account']) {

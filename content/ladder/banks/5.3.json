@@ -1,0 +1,1046 @@
+{
+  "code": "5.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "I gave it to teacher.",
+        "I gave it to the teacher.",
+        "I gave it to an teacher."
+      ],
+      "answer": 1,
+      "picture": "teacher"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "The sky is blue today.",
+        "Sky is blue today.",
+        "A sky is blue today."
+      ],
+      "answer": 0,
+      "picture": "cloud"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I have a dog.",
+      "after": "dog is brown.",
+      "choices": [
+        "An",
+        "The",
+        "Two"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "At night, we can see",
+      "after": "moon.",
+      "choices": [
+        "the",
+        "an",
+        "many"
+      ],
+      "answer": 0,
+      "picture": "crescent-moon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "is",
+        "eating",
+        "a",
+        "banana",
+        "in",
+        "bathtub."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "two bathtub.",
+        "an bathtub.",
+        "the bathtub."
+      ],
+      "answer": 2,
+      "picture": "bathtub"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "sun",
+        "is",
+        "very",
+        "hot",
+        "today."
+      ],
+      "distractors": [
+        "A"
+      ],
+      "picture": "sun"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "rainbow",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Look at the rainbow!",
+        "Look at an rainbow!",
+        "Look at rainbow!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Nova gave the book to teacher.",
+        "Nova gave the book to an teacher.",
+        "Nova gave the book to the teacher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "We looked at moon last night.",
+        "We looked at the moon last night.",
+        "We looked at a moon last night."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo has a cat.",
+      "after": "cat is very soft.",
+      "choices": [
+        "The",
+        "An",
+        "Many"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "There is man at the door.",
+        "There is a man at the door.",
+        "There is a man at door."
+      ],
+      "answer": 1,
+      "picture": "door"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Every Friday, Ruby goes to",
+      "after": "to get new books.",
+      "choices": [
+        "library",
+        "the library",
+        "librarys"
+      ],
+      "answer": 1,
+      "picture": "books"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto found a little box under his bed.",
+      "after": "box was full of old coins.",
+      "choices": [
+        "A",
+        "The"
+      ],
+      "answer": 1,
+      "picture": "coin"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "On Friday, we go to library after lunch.",
+        "On Friday, we go to the library after lunch.",
+        "On Friday, we go to an library after lunch."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Every day after school, Finn plays",
+      "after": "with his friends.",
+      "choices": [
+        "soccer",
+        "a soccer",
+        "an soccer"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "and",
+        "Milo",
+        "went",
+        "to",
+        "they",
+        "library",
+        "to",
+        "find",
+        "a",
+        "ghost",
+        "book."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "the",
+        "them",
+        "an"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "There was boy in the garden.",
+        "There was a boy in the garden.",
+        "There was an boy in the garden.",
+        "There was a boy in garden."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "At night, we looked up at",
+      "after": "moon.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "An",
+        "octopus",
+        "has",
+        "eight",
+        "long",
+        "arms."
+      ],
+      "distractors": [
+        "A"
+      ],
+      "picture": "octopus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "saw",
+        "a",
+        "owl",
+        "in",
+        "the",
+        "barn,",
+        "and",
+        "the",
+        "owl",
+        "blinked",
+        "twice."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "two",
+        "an",
+        "many"
+      ],
+      "answer": 1,
+      "picture": "owl"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "A or an? Sort them.",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "ostrich",
+          "group": 1
+        },
+        {
+          "text": "pumpkin",
+          "group": 0
+        },
+        {
+          "text": "igloo",
+          "group": 1
+        },
+        {
+          "text": "volcano",
+          "group": 0
+        },
+        {
+          "text": "eggplant",
+          "group": 1
+        },
+        {
+          "text": "rocket",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Wow! What",
+      "after": "enormous sandwich, Blobby!",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": 1,
+      "picture": "sandwich"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Which word fits each one: a, an, or the?",
+      "pairs": [
+        {
+          "left": "I ate ___ apple.",
+          "right": "an"
+        },
+        {
+          "left": "I ate ___ pear.",
+          "right": "a"
+        },
+        {
+          "left": "Look at ___ moon!",
+          "right": "the"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every a that should be an.",
+      "words": [
+        "On",
+        "our",
+        "trip",
+        "we",
+        "saw",
+        "a",
+        "eagle,",
+        "a",
+        "unicorn",
+        "statue,",
+        "a",
+        "old",
+        "castle,",
+        "and",
+        "a",
+        "hedgehog."
+      ],
+      "answers": [
+        5,
+        10
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "I found a shell. The shell was pink.",
+        "I found an shell. The shell was pink.",
+        "I found shell. The shell was pink.",
+        "I found a shell. Shell was pink."
+      ],
+      "answer": 0,
+      "picture": "spiral-shell"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Otto",
+        "found",
+        "an",
+        "old",
+        "map",
+        "under",
+        "the",
+        "stairs."
+      ],
+      "distractors": [
+        "a"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "I",
+        "opened",
+        "a",
+        "box.",
+        "Inside",
+        "a",
+        "box",
+        "was",
+        "an",
+        "old",
+        "submarine."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "the",
+        "an",
+        "two"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "My uncle is a astronaut.",
+      "right": false
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "A or an? Listen to the first sound.",
+      "groups": [
+        "a",
+        "an"
+      ],
+      "items": [
+        {
+          "text": "hour",
+          "group": 1
+        },
+        {
+          "text": "unicorn",
+          "group": 0
+        },
+        {
+          "text": "umbrella",
+          "group": 1
+        },
+        {
+          "text": "honest answer",
+          "group": 1
+        },
+        {
+          "text": "uniform",
+          "group": 0
+        },
+        {
+          "text": "island",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Our flight to Jeju was",
+      "after": "hour late.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": 1,
+      "picture": "airplane"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "unicorn",
+      "prompt": "Look at the picture. Which one is right?",
+      "choices": [
+        "It is a unicorn.",
+        "It is an unicorn.",
+        "It is unicorn."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "An",
+        "elephant",
+        "has",
+        "a",
+        "long",
+        "trunk."
+      ],
+      "distractors": [
+        "A"
+      ],
+      "picture": "elephant"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "has",
+        "a",
+        "umbrella,",
+        "and",
+        "the",
+        "umbrella",
+        "has",
+        "yellow",
+        "ducks",
+        "on",
+        "it."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 0,
+      "picture": "closed-umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every article (a, an, the).",
+      "words": [
+        "An",
+        "ant",
+        "carried",
+        "a",
+        "crumb",
+        "across",
+        "the",
+        "kitchen",
+        "floor."
+      ],
+      "answers": [
+        0,
+        3,
+        6
+      ],
+      "picture": "ant"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The Earth goes around the sun once a year.",
+        "The Earth goes around a sun once a year.",
+        "The Earth goes around the sun once the year."
+      ],
+      "answer": 0,
+      "picture": "globe-showing-asia-australia"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to the one that comes next.",
+      "pairs": [
+        {
+          "left": "Pip found a bone.",
+          "right": "The bone was under the sofa."
+        },
+        {
+          "left": "Pip found an egg.",
+          "right": "The egg was in the grass."
+        },
+        {
+          "left": "Pip found a sock.",
+          "right": "The sock was very smelly."
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Once",
+        "upon",
+        "a",
+        "time,",
+        "an",
+        "ogre",
+        "lived",
+        "in",
+        "an",
+        "enormous",
+        "cave."
+      ],
+      "picture": "ogre"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "movie",
+        "lasted",
+        "a",
+        "hour,",
+        "and",
+        "that",
+        "hour",
+        "felt",
+        "like",
+        "forever."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "two",
+        "many",
+        "an"
+      ],
+      "answer": 2,
+      "picture": "clapper-board"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Right or not right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "My mom is a nurse.",
+          "group": 0
+        },
+        {
+          "text": "I have an idea.",
+          "group": 0
+        },
+        {
+          "text": "Look at a sky!",
+          "group": 1
+        },
+        {
+          "text": "She ate a orange.",
+          "group": 1
+        },
+        {
+          "text": "The ocean is deep.",
+          "group": 0
+        },
+        {
+          "text": "He is an pilot.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby has one pet, a fluffy hamster.",
+      "after": "hamster sleeps in a teacup.",
+      "choices": [
+        "A",
+        "The",
+        "An"
+      ],
+      "answer": 1,
+      "picture": "hamster"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with an. Which one does not?",
+      "words": [
+        "insect",
+        "orange",
+        "rabbit",
+        "ice cube"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Zara",
+        "read",
+        "an",
+        "exciting",
+        "book",
+        "about",
+        "the",
+        "pyramids."
+      ],
+      "picture": "books"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Look!",
+        "There",
+        "is",
+        "an",
+        "rabbit",
+        "in",
+        "the",
+        "garden,",
+        "and",
+        "the",
+        "rabbit",
+        "is",
+        "eating",
+        "carrots."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "a",
+        "two",
+        "many"
+      ],
+      "answer": 0,
+      "picture": "rabbit"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap only the articles.",
+      "words": [
+        "One",
+        "tourist",
+        "stayed",
+        "behind,",
+        "but",
+        "another",
+        "tourist",
+        "and",
+        "an",
+        "eager",
+        "guide",
+        "climbed",
+        "a",
+        "volcano."
+      ],
+      "answers": [
+        8,
+        12
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "My aunt is an engineer.",
+        "My aunt is a engineer.",
+        "My aunt is engineer."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to the missing word.",
+      "pairs": [
+        {
+          "left": "Nova ate ___ ice cream cone.",
+          "right": "an"
+        },
+        {
+          "left": "Otto made ___ useful tool.",
+          "right": "a"
+        },
+        {
+          "left": "We swam in ___ Pacific Ocean.",
+          "right": "the"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "Ruby gave an honest answer.",
+      "right": true
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Our classroom is on",
+      "after": "third floor.",
+      "choices": [
+        "a",
+        "the",
+        "an"
+      ],
+      "answer": 1,
+      "picture": "school"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby",
+        "ate",
+        "an",
+        "entire",
+        "pizza",
+        "in",
+        "Grandma's",
+        "bathtub."
+      ],
+      "distractors": [
+        "a"
+      ],
+      "picture": "pizza"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "found",
+        "a",
+        "puppy",
+        "in",
+        "the",
+        "rain.",
+        "A",
+        "puppy",
+        "had",
+        "muddy",
+        "paws."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "An",
+        "The",
+        "Two"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which word goes in the blank? Sort them.",
+      "groups": [
+        "a",
+        "an",
+        "(no word)"
+      ],
+      "items": [
+        {
+          "text": "I play ___ soccer.",
+          "group": 2
+        },
+        {
+          "text": "I want ___ apple.",
+          "group": 1
+        },
+        {
+          "text": "She is ___ doctor.",
+          "group": 0
+        },
+        {
+          "text": "We eat ___ lunch at noon.",
+          "group": 2
+        },
+        {
+          "text": "He has ___ idea.",
+          "group": 1
+        },
+        {
+          "text": "It is ___ sunny day.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "sun",
+      "prompt": "Look at the picture. Which one is right?",
+      "choices": [
+        "The sun is shining.",
+        "A sun is shining.",
+        "Sun is shining."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Blobby wore a uniform and an orange hat.",
+        "Blobby wore an uniform and an orange hat.",
+        "Blobby wore a uniform and a orange hat."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "giraffe",
+        "ate",
+        "leaves",
+        "from",
+        "an",
+        "acacia",
+        "tree."
+      ],
+      "distractors": [
+        "a"
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "At",
+        "night,",
+        "Otto",
+        "looked",
+        "at",
+        "moon",
+        "through",
+        "his",
+        "telescope."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "the moon",
+        "an moon",
+        "a moons"
+      ],
+      "answer": 0,
+      "picture": "telescope"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that goes with an.",
+      "words": [
+        "apple",
+        "banana",
+        "igloo",
+        "kite",
+        "umbrella",
+        "egg"
+      ],
+      "answers": [
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "an island",
+        "a unicycle",
+        "an useful map",
+        "an onion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo wants to be",
+      "after": "astronaut.",
+      "choices": [
+        "an",
+        "a",
+        "some"
+      ],
+      "answer": 0,
+      "picture": "astronaut"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "The sun is hot, and the moon has subzero nights.",
+        "A sun is hot, and the moon has subzero nights.",
+        "The sun is hot, and a moon has subzero nights."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Fill each gap: a, an, or the?",
+      "pairs": [
+        {
+          "left": "A bird flew across ___ sky.",
+          "right": "the"
+        },
+        {
+          "left": "Theo spotted ___ eagle.",
+          "right": "an"
+        },
+        {
+          "left": "Zara spotted ___ vulture.",
+          "right": "a"
+        }
+      ]
+    }
+  ]
+}

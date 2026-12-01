@@ -1,0 +1,1040 @@
+{
+  "code": "2.2",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The dog are big.",
+        "The dog am big.",
+        "The dog is big."
+      ],
+      "answer": 2,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My cat",
+      "after": "black.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "picture": "black-cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "ball",
+        "are",
+        "red."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "am",
+        "is",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "dad",
+        "am",
+        "tall."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "man"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "sun",
+        "is",
+        "hot."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "sun"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The frog are green.",
+      "right": false,
+      "picture": "frog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The boy are tall.",
+        "The boy is tall.",
+        "The boy tall."
+      ],
+      "answer": 1,
+      "picture": "boy"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova is my sister.",
+      "after": "is five.",
+      "choices": [
+        "She",
+        "They",
+        "We"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "She",
+        "is",
+        "my",
+        "best",
+        "friend."
+      ],
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The boy are happy.",
+        "The boy is happy.",
+        "The boy am happy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "He are my brother.",
+        "He is my brother.",
+        "He am my brother."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "are",
+        "in",
+        "my",
+        "class."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "It",
+        "is",
+        "a",
+        "big",
+        "box."
+      ],
+      "distractors": [
+        "are",
+        "am"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "One cat are on the bed.",
+        "One cat were on the bed.",
+        "One cat is on the bed."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My brother",
+      "after": "scared of the dark, but I am not.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "This is Ruby.",
+      "after": "is my sister.",
+      "choices": [
+        "He",
+        "It",
+        "She"
+      ],
+      "answer": 2,
+      "picture": "girl"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "He",
+        "is",
+        "a",
+        "firefighter."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "man-firefighter"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "He or she? Sort them.",
+      "groups": [
+        "he",
+        "she"
+      ],
+      "items": [
+        {
+          "text": "my brother",
+          "group": 0
+        },
+        {
+          "text": "my uncle",
+          "group": 0
+        },
+        {
+          "text": "the girl",
+          "group": 1
+        },
+        {
+          "text": "my grandma",
+          "group": 1
+        },
+        {
+          "text": "my mom",
+          "group": 1
+        },
+        {
+          "text": "the boy",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "She am my aunt.",
+        "She are my aunt.",
+        "She is my aunt."
+      ],
+      "answer": 2,
+      "picture": "woman"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be is.",
+      "words": [
+        "My",
+        "dad",
+        "are",
+        "tall.",
+        "He",
+        "am",
+        "funny."
+      ],
+      "answers": [
+        2,
+        5
+      ],
+      "picture": "man"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "grandma",
+        "is",
+        "seventy.",
+        "He",
+        "is",
+        "a",
+        "kind",
+        "lady."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "We",
+        "She",
+        "It"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each one to the right word.",
+      "pairs": [
+        {
+          "left": "my mom",
+          "right": "she"
+        },
+        {
+          "left": "my dad",
+          "right": "he"
+        },
+        {
+          "left": "my bike",
+          "right": "it"
+        }
+      ],
+      "picture": "bicycle"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "woman-teacher",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "She are a teacher.",
+        "She is a teacher.",
+        "He is a teacher."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the tiles in order.",
+      "tiles": [
+        "It",
+        "is",
+        "a",
+        "magnificent",
+        "castle."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "castle"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Look at the hot-air balloon.",
+      "after": "is enormous.",
+      "choices": [
+        "He",
+        "It",
+        "She"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three are right. Which one is not?",
+      "words": [
+        "She is hungry.",
+        "It are windy.",
+        "He is cold.",
+        "He is sleepy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "He, she, or it? Sort them.",
+      "groups": [
+        "he",
+        "she",
+        "it"
+      ],
+      "items": [
+        {
+          "text": "a pencil",
+          "group": 2
+        },
+        {
+          "text": "the woman",
+          "group": 1
+        },
+        {
+          "text": "my dad",
+          "group": 0
+        },
+        {
+          "text": "the moon",
+          "group": 2
+        },
+        {
+          "text": "my sister",
+          "group": 1
+        },
+        {
+          "text": "the man",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "pizza",
+        "is",
+        "hot."
+      ],
+      "distractors": [
+        "am"
+      ],
+      "picture": "pizza"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "This",
+        "telescope",
+        "are",
+        "expensive."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "am",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "telescope"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Nova is my sister. Which one comes next?",
+      "choices": [
+        "She is funny.",
+        "It is funny.",
+        "He is funny."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be she.",
+      "words": [
+        "Nova",
+        "is",
+        "my",
+        "sister.",
+        "He",
+        "is",
+        "nine.",
+        "He",
+        "is",
+        "clever."
+      ],
+      "answers": [
+        4,
+        7
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Otto is my uncle.",
+      "after": "is a talented magician.",
+      "choices": [
+        "She",
+        "He",
+        "It"
+      ],
+      "answer": 1,
+      "picture": "magic-wand"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "My",
+        "dog",
+        "is",
+        "a",
+        "chef."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each one to a sentence about it.",
+      "pairs": [
+        {
+          "left": "the queen",
+          "right": "She is elegant."
+        },
+        {
+          "left": "the king",
+          "right": "He is generous."
+        },
+        {
+          "left": "the castle",
+          "right": "It is ancient."
+        }
+      ],
+      "picture": "crown"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the right sentence.",
+      "choices": [
+        "It are a gentle elephant.",
+        "It am a gentle elephant.",
+        "It is a gentle elephant."
+      ],
+      "answer": 2,
+      "picture": "elephant"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "He",
+        "am",
+        "my",
+        "uncle."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "be",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "He are sad.",
+          "group": 1
+        },
+        {
+          "text": "He is tall.",
+          "group": 0
+        },
+        {
+          "text": "She am sick.",
+          "group": 1
+        },
+        {
+          "text": "She is busy.",
+          "group": 0
+        },
+        {
+          "text": "It are wet.",
+          "group": 1
+        },
+        {
+          "text": "It is cold.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "grandma",
+        "is",
+        "an",
+        "excellent",
+        "baker."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "bread"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that should be is.",
+      "words": [
+        "The",
+        "octopus",
+        "are",
+        "clever.",
+        "It",
+        "am",
+        "very",
+        "sneaky."
+      ],
+      "answers": [
+        2,
+        5
+      ],
+      "picture": "octopus"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My aunt is a scientist.",
+      "after": "is curious about everything.",
+      "choices": [
+        "She",
+        "He",
+        "It"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "man-pilot",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "She is a pilot.",
+        "He am a pilot.",
+        "He is a pilot."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "little",
+        "brother",
+        "is",
+        "three.",
+        "She",
+        "is",
+        "a",
+        "funny",
+        "boy."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "He",
+        "They",
+        "It"
+      ],
+      "answer": 0,
+      "picture": "boy"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "He, she, or it? Sort them.",
+      "groups": [
+        "he",
+        "she",
+        "it"
+      ],
+      "items": [
+        {
+          "text": "my nephew",
+          "group": 0
+        },
+        {
+          "text": "my niece",
+          "group": 1
+        },
+        {
+          "text": "a volcano",
+          "group": 2
+        },
+        {
+          "text": "the empress",
+          "group": 1
+        },
+        {
+          "text": "the emperor",
+          "group": 0
+        },
+        {
+          "text": "the submarine",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "This is my brother Milo. Which sentence is about him?",
+      "choices": [
+        "He are an amazing skateboarder.",
+        "She is an amazing skateboarder.",
+        "He is an amazing skateboarder."
+      ],
+      "answer": 2,
+      "picture": "skateboard"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "She",
+        "is",
+        "my",
+        "sister."
+      ],
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that should be he.",
+      "words": [
+        "Theo",
+        "is",
+        "my",
+        "big",
+        "brother.",
+        "She",
+        "is",
+        "a",
+        "talented",
+        "drummer.",
+        "She",
+        "is",
+        "also",
+        "a",
+        "chess",
+        "champion."
+      ],
+      "answers": [
+        5,
+        10
+      ],
+      "picture": "drum"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The giraffe",
+      "after": "a great dancer.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "picture": "giraffe"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to the next one.",
+      "pairs": [
+        {
+          "left": "My sister is a mermaid.",
+          "right": "She is a fast swimmer."
+        },
+        {
+          "left": "My grandpa is a vampire.",
+          "right": "He is awake all night."
+        },
+        {
+          "left": "My sandwich is a spaceship.",
+          "right": "It is ready to fly."
+        }
+      ],
+      "picture": "mermaid"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "hippo",
+        "are",
+        "enormous.",
+        "It",
+        "is",
+        "very",
+        "hungry."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "is",
+        "be",
+        "am"
+      ],
+      "answer": 0,
+      "picture": "hippopotamus"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence. Use the right word.",
+      "tiles": [
+        "Zara",
+        "is",
+        "a",
+        "brilliant",
+        "photographer."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "camera"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The moon is a big cookie.",
+        "The moon are a big cookie.",
+        "The moon am a big cookie."
+      ],
+      "answer": 0,
+      "picture": "full-moon"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The library am silent.",
+          "group": 1
+        },
+        {
+          "text": "The volcano is active again.",
+          "group": 0
+        },
+        {
+          "text": "She is a fearless climber.",
+          "group": 0
+        },
+        {
+          "text": "My cousin is a marvelous artist.",
+          "group": 0
+        },
+        {
+          "text": "It are a dangerous jungle.",
+          "group": 1
+        },
+        {
+          "text": "Milo are a speedy swimmer.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "woman-scientist",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "He is a brilliant scientist.",
+        "She are a brilliant scientist.",
+        "She is a brilliant scientist."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "umbrella",
+        "is",
+        "broken.",
+        "He",
+        "is",
+        "full",
+        "of",
+        "holes."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "It",
+        "She",
+        "They"
+      ],
+      "answer": 0,
+      "picture": "umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be it.",
+      "words": [
+        "My",
+        "pencil",
+        "is",
+        "new.",
+        "He",
+        "is",
+        "yellow.",
+        "He",
+        "is",
+        "very",
+        "sharp."
+      ],
+      "answers": [
+        4,
+        7
+      ],
+      "picture": "pencil"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Theo",
+        "is",
+        "a",
+        "fantastic",
+        "storyteller."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "open-book"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three are right. Which one is not?",
+      "words": [
+        "She is a champion swimmer.",
+        "My uncle is a clever mechanic.",
+        "My grandma are an amazing gardener.",
+        "The tiger is ferocious."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Who is each sentence about? Match them.",
+      "pairs": [
+        {
+          "left": "He is tall.",
+          "right": "my uncle"
+        },
+        {
+          "left": "She is tall.",
+          "right": "my aunt"
+        },
+        {
+          "left": "It is tall.",
+          "right": "the tower"
+        }
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the silly sentences.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The cloud am a pillow.",
+          "group": 1
+        },
+        {
+          "text": "My hat is a sandwich.",
+          "group": 0
+        },
+        {
+          "text": "The pig is a ballerina.",
+          "group": 0
+        },
+        {
+          "text": "Blobby are a jelly.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "My great-grandma is ninety years old.",
+      "right": true,
+      "picture": "old-woman"
+    }
+  ]
+}

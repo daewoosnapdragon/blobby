@@ -1,0 +1,77 @@
+{
+  "code": "7.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "From the top of the hill, we can saw the whole town.",
+        "From the top of the hill, we could saw the whole town.",
+        "From the top of the hill, we could seen the whole town.",
+        "From the top of the hill, we could see the whole town."
+      ],
+      "answer": 3,
+      "picture": "cityscape"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It was very dark in the cave. We",
+      "after": "anything at all.",
+      "choices": [
+        "couldn't see",
+        "can't saw",
+        "couldn't saw"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "It",
+        "was",
+        "cloudy,",
+        "so",
+        "Milo",
+        "could",
+        "not",
+        "see",
+        "the",
+        "moon."
+      ],
+      "distractors": [
+        "saw",
+        "can"
+      ],
+      "picture": "crescent-moon"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last night, the wind was so strong that we",
+      "after": "the trees shaking.",
+      "choices": [
+        "could hear",
+        "can heard",
+        "could heard"
+      ],
+      "answer": 0,
+      "picture": "wind-face"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Nova climbed the hill, and she could see the whole town.",
+        "Nova climbed the hill, and she can saw the whole town.",
+        "Nova climbed the hill, and she could saw the whole town.",
+        "Nova climbed the hill, and she could seen the whole town."
+      ],
+      "answer": 0
+    }
+  ]
+}

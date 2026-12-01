@@ -1,0 +1,141 @@
+{
+  "code": "7.7",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The kids in my class",
+      "after": "excited about the field trip.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The box of tiny elephants",
+      "after": "very heavy.",
+      "choices": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Every student in the room",
+      "after": "a library card.",
+      "choices": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "girls",
+        "in",
+        "the",
+        "back",
+        "row",
+        "was",
+        "laughing",
+        "at",
+        "a",
+        "funny",
+        "joke."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "children",
+        "in",
+        "the",
+        "library",
+        "were",
+        "happy."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"was late\". Which one does not?",
+      "words": [
+        "the coach",
+        "the man with three cats",
+        "Grandma",
+        "Milo and Zara"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The dogs in the yard were barking loudly.",
+        "The dogs in the yard was barking loudly.",
+        "The dogs in the yard is barking loudly."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The books on the top shelf",
+      "after": "very old and dusty.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "Right now, the dog with the spots",
+          "right": "is very sleepy."
+        },
+        {
+          "left": "Right now, the puppies in the box",
+          "right": "are very sleepy."
+        },
+        {
+          "left": "Last night, the boy with two cats",
+          "right": "was very sleepy."
+        },
+        {
+          "left": "Last night, Zara and Grandpa",
+          "right": "were very sleepy."
+        }
+      ]
+    }
+  ]
+}

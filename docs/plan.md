@@ -20,6 +20,10 @@
 
 **Spec:** `docs/design.md`, a copy of the Office project doc `claude/winter-practice-app-design.md`. Read it with this plan.
 
+**Later:** weekly ladder homework (class targets, 5 nights a week, weekly stars) replaced the plan-based weeks for
+classes with a target. See `docs/superpowers/plans/2026-12-01-ladder-homework-phase1.md` (Phase 1), and
+`docs/mondays.md` for Kyla's Monday routine.
+
 ## Global Constraints
 
 **Database**

@@ -1,0 +1,1135 @@
+{
+  "code": "6.5",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Ruby put on her coat. Before she went outside.",
+        "Before she went outside. Ruby put on her coat.",
+        "Before she went outside Ruby put on her coat.",
+        "Ruby put on her coat before she went outside."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby brushed her teeth",
+      "after": "she went to bed.",
+      "choices": [
+        "because of",
+        "then",
+        "before"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "After",
+        "the",
+        "game",
+        "ended",
+        "we",
+        "ate",
+        "pizza."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "ended.",
+        "ended,",
+        "ending"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "After",
+        "the",
+        "rain",
+        "stops,",
+        "we",
+        "jump",
+        "in",
+        "every",
+        "puddle."
+      ],
+      "distractors": [
+        "stops"
+      ],
+      "picture": "droplet"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Before",
+        "the",
+        "movie",
+        "started",
+        "we",
+        "bought",
+        "a",
+        "huge",
+        "bucket",
+        "of",
+        "popcorn."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "started,",
+        "started.",
+        "starting"
+      ],
+      "answer": 0,
+      "picture": "popcorn"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it need a comma? Sort the sentences.",
+      "groups": [
+        "Needs a comma",
+        "No comma needed"
+      ],
+      "items": [
+        {
+          "text": "After the storm passed we checked the garden.",
+          "group": 0
+        },
+        {
+          "text": "We checked the garden after the storm passed.",
+          "group": 1
+        },
+        {
+          "text": "Before Grandma arrived we cleaned the kitchen.",
+          "group": 0
+        },
+        {
+          "text": "We cleaned the kitchen before Grandma arrived.",
+          "group": 1
+        }
+      ],
+      "picture": "cloud-with-lightning"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "After the fireworks ended we walked home under the stars.",
+        "After the fireworks ended, we walked home under the stars.",
+        "After the fireworks, ended we walked home under the stars.",
+        "After the fireworks ended. We walked home under the stars."
+      ],
+      "answer": 1,
+      "picture": "fireworks"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a comma after it.",
+      "words": [
+        "Before",
+        "the",
+        "sun",
+        "rose",
+        "we",
+        "packed",
+        "the",
+        "car.",
+        "After",
+        "we",
+        "drove",
+        "for",
+        "three",
+        "hours",
+        "I",
+        "spotted",
+        "the",
+        "ocean."
+      ],
+      "answers": [
+        3,
+        13
+      ],
+      "picture": "sunrise"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each before part to the rest of its sentence.",
+      "pairs": [
+        {
+          "left": "Before Grandpa planted the seeds,",
+          "right": "he dug small holes in the soil."
+        },
+        {
+          "left": "Before my sister went to sleep,",
+          "right": "she read a chapter of her book."
+        },
+        {
+          "left": "Before we left for the party,",
+          "right": "we wrapped the present."
+        }
+      ],
+      "picture": "seedling"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "we gave Pip a bath.",
+      "choices": [
+        "After we came home,",
+        "After we came home",
+        "After we came home."
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Finn fed the goldfish before he left for school.",
+      "right": true,
+      "picture": "fish"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "After",
+        "the",
+        "bell",
+        "rang.",
+        "Theo",
+        "grabbed",
+        "his",
+        "backpack."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "ringing",
+        "rang,",
+        "rang!"
+      ],
+      "answer": 1,
+      "picture": "bell"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Before",
+        "you",
+        "cross",
+        "the",
+        "street,",
+        "look",
+        "both",
+        "ways."
+      ],
+      "distractors": [
+        "street."
+      ],
+      "picture": "vertical-traffic-light"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these need a comma. Which one does not?",
+      "words": [
+        "Before the show started we found our seats.",
+        "After Nova scored a goal she did a cartwheel.",
+        "We cheered after Zara crossed the finish line.",
+        "After the snow melted I found my lost mitten."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "Before Ruby blew out the candles she made a wish.",
+        "Before Ruby blew out, the candles she made a wish.",
+        "Before Ruby blew out the candles, she made a wish."
+      ],
+      "answer": 2,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the after part.",
+      "words": [
+        "After",
+        "the",
+        "leaves",
+        "fell,",
+        "Zara",
+        "raked",
+        "them",
+        "into",
+        "a",
+        "huge",
+        "pile."
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "picture": "fallen-leaf"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "After",
+        "the",
+        "magician",
+        "pulled",
+        "a",
+        "rabbit",
+        "out",
+        "of",
+        "his",
+        "hat",
+        "we",
+        "gasped",
+        "in",
+        "amazement."
+      ],
+      "wrongIndex": 9,
+      "fixes": [
+        "hats",
+        "hat.",
+        "hat,"
+      ],
+      "answer": 2,
+      "picture": "rabbit"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences: right, or does it need a fix?",
+      "groups": [
+        "Punctuated right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "After the volcano erupted, ash covered the village.",
+          "group": 0
+        },
+        {
+          "text": "After the eruption ended they returned to the village.",
+          "group": 1
+        },
+        {
+          "text": "The villagers escaped before the lava reached their homes.",
+          "group": 0
+        },
+        {
+          "text": "Before the scientists left. They measured the hot lava.",
+          "group": 1
+        }
+      ],
+      "picture": "volcano"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Before the hikers reached the top of the",
+      "after": "they rested by a waterfall.",
+      "choices": [
+        "mountain.",
+        "mountain,",
+        "mountain"
+      ],
+      "answer": 1,
+      "picture": "mountain"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to the same sentence with its parts swapped.",
+      "pairs": [
+        {
+          "left": "After the bell rang, we lined up.",
+          "right": "We lined up after the bell rang."
+        },
+        {
+          "left": "Before the rain started, we went home.",
+          "right": "We went home before the rain started."
+        },
+        {
+          "left": "After lunch ended, we played tag.",
+          "right": "We played tag after lunch ended."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Where does the comma go? Pick the right sentence.",
+      "choices": [
+        "After Otto, finished his homework he built a robot.",
+        "After Otto finished, his homework he built a robot.",
+        "After Otto finished his homework, he built a robot."
+      ],
+      "answer": 2,
+      "picture": "robot"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "After",
+        "Blobby",
+        "swallows",
+        "a",
+        "whole",
+        "watermelon,",
+        "we",
+        "roll",
+        "him",
+        "home."
+      ],
+      "distractors": [
+        "watermelon"
+      ],
+      "picture": "watermelon"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a comma after it.",
+      "words": [
+        "We",
+        "waited",
+        "inside",
+        "before",
+        "the",
+        "storm",
+        "hit.",
+        "After",
+        "the",
+        "thunder",
+        "stopped",
+        "we",
+        "ran",
+        "to",
+        "the",
+        "car."
+      ],
+      "answers": [
+        10
+      ],
+      "picture": "cloud-with-lightning-and-rain"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "After Zara finished the puzzle she showed it to Dad.",
+      "right": false,
+      "picture": "puzzle-piece"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Before",
+        "Nova",
+        "went",
+        "to",
+        "bed",
+        "she",
+        "set",
+        "her",
+        "alarm",
+        "clock."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "bed,",
+        "beds",
+        "bed."
+      ],
+      "answer": 0,
+      "picture": "alarm-clock"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Grandpa",
+        "checks",
+        "the",
+        "map",
+        "before",
+        "we",
+        "start",
+        "the",
+        "hike."
+      ],
+      "picture": "world-map"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each first part to the rest of its sentence.",
+      "pairs": [
+        {
+          "left": "Before my brother entered the haunted house,",
+          "right": "he took a deep breath."
+        },
+        {
+          "left": "After the scientists examined the fossil,",
+          "right": "they announced an amazing discovery."
+        },
+        {
+          "left": "After Grandma finished her painting,",
+          "right": "she hung it above the fireplace."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right with no comma?",
+      "choices": [
+        "Before the concert began Zara tuned her violin.",
+        "Zara rehearsed her violin solo before the concert began.",
+        "After the concert ended Zara bowed to the audience."
+      ],
+      "answer": 1,
+      "picture": "violin"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Before",
+        "the",
+        "chef",
+        "chopped",
+        "the",
+        "onions",
+        "he",
+        "sharpened",
+        "his",
+        "enormous",
+        "knife."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "onions.",
+        "onions,",
+        "onion"
+      ],
+      "answer": 1,
+      "picture": "onion"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "After",
+        "the",
+        "snowman",
+        "melts,",
+        "we",
+        "find",
+        "the",
+        "carrot",
+        "nose."
+      ],
+      "distractors": [
+        "melts"
+      ],
+      "picture": "snowman"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Blobby put on his helmet",
+      "after": "he rode a giant snail to school.",
+      "choices": [
+        "before",
+        "before,",
+        "Before"
+      ],
+      "answer": 0,
+      "picture": "snail"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "Before the guests arrived, Dad decorated the cake with fresh strawberries and whipped cream.",
+      "right": true,
+      "picture": "strawberry"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is the comma in the right place? Sort the sentences.",
+      "groups": [
+        "Comma in the right place",
+        "Comma needs to move"
+      ],
+      "items": [
+        {
+          "text": "After the owls woke up, they hunted for mice.",
+          "group": 0
+        },
+        {
+          "text": "After the owls, woke up they hunted for mice.",
+          "group": 1
+        },
+        {
+          "text": "Before the sun rose, the owls flew home.",
+          "group": 0
+        },
+        {
+          "text": "Before the sun, rose the owls flew home.",
+          "group": 1
+        }
+      ],
+      "picture": "owl"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is written correctly?",
+      "choices": [
+        "After we fed the ducks.",
+        "After we fed the ducks, we walked home.",
+        "After we fed the ducks we walked home.",
+        "After we fed, the ducks we walked home."
+      ],
+      "answer": 1,
+      "picture": "duck"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "After",
+        "the",
+        "thunderstorm",
+        "knocked",
+        "out",
+        "the",
+        "power",
+        "we",
+        "lit",
+        "candles",
+        "and",
+        "told",
+        "spooky",
+        "stories."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "power,",
+        "power.",
+        "powers"
+      ],
+      "answer": 0,
+      "picture": "candle"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the before part.",
+      "words": [
+        "Blobby",
+        "put",
+        "on",
+        "sunscreen",
+        "before",
+        "he",
+        "went",
+        "swimming",
+        "in",
+        "a",
+        "bowl",
+        "of",
+        "soup."
+      ],
+      "answers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "picture": "steaming-bowl"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Before",
+        "our",
+        "bus",
+        "pulls",
+        "away,",
+        "we",
+        "buckle",
+        "our",
+        "seatbelts."
+      ],
+      "distractors": [
+        "away"
+      ],
+      "picture": "bus"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are punctuated correctly. Which one is not?",
+      "words": [
+        "After the parade ended, we bought ice cream.",
+        "We bought ice cream after the parade ended.",
+        "Before the parade began, we found a shady spot.",
+        "After the clowns waved goodbye we walked home."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "After the spider finished its web it waited patiently for a fly.",
+        "After the spider finished its web, it waited patiently for a fly.",
+        "After the spider finished, its web it waited patiently for a fly.",
+        "After the spider finished its web. It waited patiently for a fly."
+      ],
+      "answer": 1,
+      "picture": "spider-web"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Where does the comma go? Match each sentence to the word just before its comma.",
+      "pairs": [
+        {
+          "left": "After the puppy chewed my shoe we bought it a toy.",
+          "right": "shoe"
+        },
+        {
+          "left": "Before Theo jumped into the lake he took off his socks.",
+          "right": "lake"
+        },
+        {
+          "left": "After the bread cooled we sliced it.",
+          "right": "cooled"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "the campers told stories around the fire.",
+      "choices": [
+        "After the sun went down",
+        "After the sun went down,",
+        "After the sun, went down"
+      ],
+      "answer": 1,
+      "picture": "camping"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Before Blobby went to bed he brushed all twenty of his teeth.",
+      "right": false,
+      "picture": "tooth"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "packed",
+        "her",
+        "suitcase",
+        "before",
+        "the",
+        "taxi,",
+        "arrived."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "taxi.",
+        "taxis,",
+        "taxi"
+      ],
+      "answer": 2,
+      "picture": "taxi"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "After",
+        "Dad",
+        "lights",
+        "the",
+        "candles,",
+        "we",
+        "sing",
+        "a",
+        "song."
+      ],
+      "distractors": [
+        "candles"
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a comma after it.",
+      "words": [
+        "After",
+        "the",
+        "tide",
+        "went",
+        "out",
+        "we",
+        "searched",
+        "for",
+        "crabs.",
+        "We",
+        "found",
+        "three",
+        "crabs",
+        "before",
+        "the",
+        "waves",
+        "returned.",
+        "Before",
+        "we",
+        "went",
+        "home",
+        "Zara",
+        "let",
+        "them",
+        "go."
+      ],
+      "answers": [
+        4,
+        20
+      ],
+      "picture": "crab"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Does it need a comma? Sort the sentences.",
+      "groups": [
+        "Needs a comma",
+        "No comma needed"
+      ],
+      "items": [
+        {
+          "text": "After the archaeologists brushed away the sand they uncovered a golden mask.",
+          "group": 0
+        },
+        {
+          "text": "The museum displayed the mask after experts cleaned it.",
+          "group": 1
+        },
+        {
+          "text": "Before the museum opened its doors the guards checked every room.",
+          "group": 0
+        },
+        {
+          "text": "Visitors lined up outside before the museum opened.",
+          "group": 1
+        },
+        {
+          "text": "After the tour ended we visited the gift shop.",
+          "group": 0
+        }
+      ],
+      "picture": "classical-building"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "We packed our snacks before we started the long hike. Which sentence means the same and is punctuated right?",
+      "choices": [
+        "Before we packed our snacks, we started the long hike.",
+        "Before we started the long hike we packed our snacks.",
+        "Before we started the long hike, we packed our snacks."
+      ],
+      "answer": 2,
+      "picture": "hiking-boot"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "After",
+        "Pip",
+        "ate",
+        "my",
+        "homework",
+        "the",
+        "teacher",
+        "gave",
+        "me",
+        "a",
+        "funny",
+        "look."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "homework.",
+        "homework,",
+        "homeworks"
+      ],
+      "answer": 1,
+      "picture": "dog-face"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "After",
+        "a",
+        "caterpillar",
+        "forms",
+        "a",
+        "chrysalis,",
+        "we",
+        "wait",
+        "for",
+        "two",
+        "weeks."
+      ],
+      "distractors": [
+        "chrysalis"
+      ],
+      "picture": "butterfly"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "After the firefighters put out the",
+      "after": "they rolled up their long hoses.",
+      "choices": [
+        "blaze",
+        "blaze.",
+        "blaze,"
+      ],
+      "answer": 2,
+      "picture": "fire-engine"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "We wiped our muddy boots before we went inside.",
+      "right": true
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to the same sentence with its parts swapped.",
+      "pairs": [
+        {
+          "left": "After the referee blew the whistle, the players shook hands.",
+          "right": "The players shook hands after the referee blew the whistle."
+        },
+        {
+          "left": "Before the pilot took off, she checked the weather.",
+          "right": "The pilot checked the weather before she took off."
+        },
+        {
+          "left": "After the eagle caught a fish, it flew back to its nest.",
+          "right": "The eagle flew back to its nest after it caught a fish."
+        }
+      ],
+      "picture": "eagle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "After the alien landed in our backyard it asked for a sandwich.",
+        "After the alien landed in our backyard, it asked for a sandwich.",
+        "After the alien, landed in our backyard it asked for a sandwich."
+      ],
+      "answer": 1,
+      "picture": "alien"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a comma after it.",
+      "words": [
+        "After",
+        "school",
+        "ended",
+        "Ruby",
+        "walked",
+        "home.",
+        "She",
+        "ate",
+        "a",
+        "snack",
+        "after",
+        "she",
+        "finished",
+        "her",
+        "homework."
+      ],
+      "answers": [
+        2
+      ],
+      "picture": "school"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Before",
+        "I",
+        "left",
+        "for",
+        "school.",
+        "I",
+        "fed",
+        "the",
+        "cat."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "school?",
+        "schools",
+        "school,"
+      ],
+      "answer": 2,
+      "picture": "cat"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Before",
+        "we",
+        "ate",
+        "dinner,",
+        "Dad",
+        "encouraged",
+        "us",
+        "to",
+        "wash",
+        "the",
+        "vegetables."
+      ],
+      "distractors": [
+        "dinner"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "Before you enlarge the photo ask your teacher.",
+        "Before you enlarge, the photo ask your teacher.",
+        "Before you enlarge the photo. Ask your teacher.",
+        "Before you enlarge the photo, ask your teacher."
+      ],
+      "answer": 3,
+      "picture": "camera"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences: is a comma missing?",
+      "groups": [
+        "Missing a comma",
+        "Correct"
+      ],
+      "items": [
+        {
+          "text": "The knight tiptoed past the cave before the dragon woke up.",
+          "group": 1
+        },
+        {
+          "text": "After the knight escaped he told the king about the dragon.",
+          "group": 0
+        },
+        {
+          "text": "After the dragon yawned, smoke filled the cave.",
+          "group": 1
+        },
+        {
+          "text": "Before the sun set he reached the castle.",
+          "group": 0
+        }
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "our teacher explained the rules.",
+      "choices": [
+        "Before the fire drill started",
+        "The fire drill started,",
+        "Before the fire drill started,"
+      ],
+      "answer": 2,
+      "picture": "fire-extinguisher"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "After the wind picked up, Blobby floated away like a kite.",
+        "After the wind picked up Blobby floated away like a kite.",
+        "After the wind, picked up Blobby floated away like a kite."
+      ],
+      "answer": 0,
+      "picture": "kite"
+    }
+  ]
+}

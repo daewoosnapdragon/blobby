@@ -15,7 +15,7 @@ vi.mock('@/lib/kidApi', async (orig) => ({
   postWithRetry: vi.fn((url: string) => {
     calls.push(url);
     if (url === '/api/attempt') return new Promise((r) => { resolveAttempt = r; });
-    return Promise.resolve({ status: 200, data: { starsAwarded: 12, weekDone: false, lessonStars: 10, bonusStars: 2, totalStars: 12, studentId: KID } });
+    return Promise.resolve({ status: 200, data: { starsAwarded: 12, weekDone: false, lessonStars: 10, bonusStars: 2, weekStars: 12, studentId: KID } });
   }),
 }));
 
@@ -63,7 +63,7 @@ describe('PracticeDone', () => {
 describe('LessonScreen', () => {
   const data: LessonData = {
     student: { id: KID, displayName: 'Mina', blobColor: 'mint', grade: 3 },
-    totalStars: 0,
+    weekStars: 0,
     lesson: { id: '00000000-0000-4000-8000-0000000000l1', title: 'L1', position: 1 },
     week: { id: '00000000-0000-4000-8000-0000000000w1', number: 1, skill: 'be', lessonCount: 2, done: false },
     lessonDone: false,
