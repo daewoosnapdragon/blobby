@@ -7,7 +7,6 @@ import { TopBar } from '@/components/questions/TopBar';
 import { Recap } from '@/components/ui/Recap';
 import type { Tally } from '@/lib/tally';
 import { TrickyToday } from './TrickyToday';
-import type { SkillKey } from '@/lib/skills';
 import styles from './lessonDone.module.css';
 
 export type DoneState =
@@ -29,7 +28,7 @@ const FLY = 5;
 export function LessonDone({ state, name, color, stars, onRetry, tricky = [], tally }: {
   state: DoneState; name: string; color: BlobColor; stars: number; onRetry: () => void;
   /** skills to practice again ("Tricky today"), shown once the lesson is saved */
-  tricky?: SkillKey[];
+  tricky?: string[];
   /** what the kid did this lesson (the recap tags) */
   tally?: Tally | null;
 }) {

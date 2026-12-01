@@ -8,7 +8,7 @@ import { appOrigin } from '@/lib/teacherUrl';
 import { NotFoundError, landingPath } from '@/lib/db/kid';
 import { SESSION_COOKIE, signStudent, sessionCookieOptions } from '@/lib/session';
 import { studentDetail, setDisplayName, reissueLink, DISPLAY_NAME_MAX, practiceStudentFor, resetPracticeStudent, setStudentSkill } from '@/lib/db/teacher';
-import { isSkillKey } from '@/lib/skills';
+import { isCode } from '@/lib/ladder';
 import { UUID_RE } from '@/lib/uuid';
 import { passwordError, validateName, validatePassword } from '@/lib/teacherAccount';
 import { holdUntil } from '@/lib/evenTiming';
@@ -145,7 +145,7 @@ async function changeSkill(formData: FormData, change: 'add' | 'remove'): Promis
   const studentId = String(formData.get('studentId') ?? '');
   const skill = String(formData.get('skill') ?? '');
   if (!UUID_RE.test(studentId)) redirect('/teacher');
-  if (isSkillKey(skill)) {
+  if (isCode(skill)) {
     await setStudentSkill(studentId, skill, change);
     revalidatePath(`/teacher/student/${studentId}`);
   }

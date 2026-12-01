@@ -207,20 +207,22 @@ describe('review skill actions', () => {
   const KID = '00000000-0000-4000-8000-000000000001';
   beforeEach(() => { teacherDb.setStudentSkill.mockReset().mockResolvedValue(undefined); });
 
-  it('adds and removes a skill, then returns to the student page', async () => {
-    await expect(addStudentSkill(form({ studentId: KID, skill: 'past-tense' }))).rejects.toThrow(`REDIRECT:/teacher/student/${KID}#review-skills`);
-    expect(teacherDb.setStudentSkill).toHaveBeenCalledWith(KID, 'past-tense', 'add');
-    await expect(removeStudentSkill(form({ studentId: KID, skill: 'past-tense' }))).rejects.toThrow('REDIRECT');
-    expect(teacherDb.setStudentSkill).toHaveBeenLastCalledWith(KID, 'past-tense', 'remove');
+  it('adds and removes a ladder code, then returns to the student page', async () => {
+    await expect(addStudentSkill(form({ studentId: KID, skill: '4.2' }))).rejects.toThrow(`REDIRECT:/teacher/student/${KID}#review-skills`);
+    expect(teacherDb.setStudentSkill).toHaveBeenCalledWith(KID, '4.2', 'add');
+    await expect(removeStudentSkill(form({ studentId: KID, skill: '4.2' }))).rejects.toThrow('REDIRECT');
+    expect(teacherDb.setStudentSkill).toHaveBeenLastCalledWith(KID, '4.2', 'remove');
   });
-  it('ignores an unknown skill or student', async () => {
+  it('ignores an old skill key, an unknown code or student', async () => {
     await expect(addStudentSkill(form({ studentId: KID, skill: 'magic' }))).rejects.toThrow('REDIRECT');
-    await expect(addStudentSkill(form({ studentId: 'nope', skill: 'be' }))).rejects.toThrow('REDIRECT:/teacher');
+    await expect(addStudentSkill(form({ studentId: KID, skill: 'past-tense' }))).rejects.toThrow('REDIRECT');
+    await expect(addStudentSkill(form({ studentId: KID, skill: '3.0' }))).rejects.toThrow('REDIRECT');
+    await expect(addStudentSkill(form({ studentId: 'nope', skill: '2.2' }))).rejects.toThrow('REDIRECT:/teacher');
     expect(teacherDb.setStudentSkill).not.toHaveBeenCalled();
   });
   it('does nothing for someone who is not a teacher', async () => {
     server.requireTeacher.mockRejectedValue(new Error('REDIRECT:/teacher/login'));
-    await expect(addStudentSkill(form({ studentId: KID, skill: 'be' }))).rejects.toThrow('REDIRECT:/teacher/login');
+    await expect(addStudentSkill(form({ studentId: KID, skill: '2.2' }))).rejects.toThrow('REDIRECT:/teacher/login');
     expect(teacherDb.setStudentSkill).not.toHaveBeenCalled();
   });
 });

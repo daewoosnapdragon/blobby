@@ -4,7 +4,6 @@ import { cookies } from 'next/headers';
 import { sql } from './admin';
 import { bonusPick, countRun, forgetPicks, mixIn, reviewQuestions, skillPractice, storedBonus } from './track';
 import { isPracticeBonus, lessonBonusSeed } from '../bonus';
-import type { SkillKey } from '../skills';
 import { SESSION_COOKIE, verifyStudent } from '../session';
 import { UUID_RE } from '../uuid';
 import { isWeekOpen, seoulDate } from '../dates';
@@ -209,13 +208,16 @@ export async function recordAttempt(
     await lockStudent(tx, studentId);
     if (!UUID_RE.test(input.questionId)) throw new NotFoundError('question');
     // Soft-deleted questions still accept attempts: an in-progress lesson must be able to finish.
+    // A ladder bank question (no lesson, no grade) is answerable when its code is on the kid's review track.
     const [q] = await tx<{ plan_id: string | null; opens_on: string | null; preview: boolean; bank: boolean }[]>`
-      select w.plan_id, w.opens_on, ${previewOf(tx, studentId)} as preview, (qu.bank_grade is not null) as bank
+      select w.plan_id, w.opens_on, ${previewOf(tx, studentId)} as preview, (qu.lesson_id is null) as bank
       from wp_questions qu left join wp_lessons l on l.id = qu.lesson_id left join wp_weeks w on w.id = l.week_id
       where qu.id = ${input.questionId}
         and (w.plan_id in (${assignedTo(tx, studentId)})
-          or qu.bank_grade = (select c.grade from wp_students s join wp_classes c on c.id = s.class_id where s.id = ${studentId}))`;
-    // Review-bank questions belong to a grade, not a week: no week to be open.
+          or qu.bank_grade = (select c.grade from wp_students s join wp_classes c on c.id = s.class_id where s.id = ${studentId})
+          or (qu.lesson_id is null and qu.bank_grade is null
+            and exists (select 1 from wp_student_skills ss where ss.student_id = ${studentId} and ss.skill = qu.code)))`;
+    // Bank questions belong to a grade or a code, not a week: no week to be open.
     if (!q || (!q.bank && !weekIsOpen(q.opens_on, now, q.preview))) throw new NotFoundError('question');
     const runId = input.runId && UUID_RE.test(input.runId) ? input.runId : null;
 
@@ -416,7 +418,7 @@ export interface LessonQuestion {
   question: Question;
   /** spoken text -> audio URL (spec 5.7); only string URLs are kept */
   audio: Record<string, string>;
-  /** the question's skill key (src/lib/skills.ts), if tagged */
+  /** the question's ladder code (wp_questions.code, src/lib/ladder.ts), if it has one */
   skill?: string | null;
   /** a review-track question chosen for this kid ("Just for you") */
   forYou?: boolean;
@@ -455,8 +457,8 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
     sql<{ id: string; done: boolean }[]>`
       select l.id, exists(select 1 from wp_lesson_completions c where c.lesson_id = l.id and c.student_id = ${studentId}) as done
       from wp_lessons l where l.week_id = ${auth.week_id}`,
-    sql<{ id: string; type: string; payload: unknown; audio: unknown; skill: string | null }[]>`
-      select id, type, payload, audio, skill from wp_questions
+    sql<{ id: string; type: string; payload: unknown; audio: unknown; code: string | null }[]>`
+      select id, type, payload, audio, code from wp_questions
       where lesson_id = ${lessonId} and deleted_at is null order by position, id`,
     totalStarsFor(studentId),
   ]);
@@ -464,7 +466,7 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
   const questions: LessonQuestion[] = [];
   for (const q of qs) {
     try {
-      questions.push({ id: q.id, question: parseQuestion(q.type, q.payload), audio: audioMap(q.audio), skill: q.skill, forYou: false });
+      questions.push({ id: q.id, question: parseQuestion(q.type, q.payload), audio: audioMap(q.audio), skill: q.code, forYou: false });
     } catch {
       // A malformed question is skipped rather than breaking the whole lesson for the kid.
     }
@@ -472,7 +474,7 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
 
   const done = new Set(lessons.filter((l) => l.done).map((l) => l.id));
   // "Just for you": saved for this kid and lesson until it is finished (a redo after that may differ).
-  const review = await reviewQuestions(studentId, student.grade, lessonId, `${studentId}:${lessonId}:${done.has(lessonId) ? 1 : 0}`);
+  const review = await reviewQuestions(studentId, lessonId, `${studentId}:${lessonId}:${done.has(lessonId) ? 1 : 0}`);
   // The bonus is a class question (never a watch_answer), saved in the same row as the review picks (so after reviewQuestions).
   const bonusable = questions.filter((q) => q.question.type !== 'watch_answer').map((q) => q.id);
   const bonus = await bonusPick(studentId, lessonId, bonusable, lessonBonusSeed(studentId, lessonId, done.has(lessonId)));
@@ -602,11 +604,11 @@ export async function getPracticeStudent(studentId: string) {
   return { id: student.id, displayName: student.display_name, blobColor: student.blob_color, grade: student.grade, totalStars };
 }
 
-/** Practice again: up to 5 questions on one skill (the kid's missed ones first, then the review bank, then open class questions). */
-export async function getSkillPractice(studentId: string, skill: SkillKey, now: Date = new Date()): Promise<LessonQuestion[]> {
+/** Practice again: up to 5 questions on one ladder code (the kid's missed ones first, then the code's bank, then open class questions). */
+export async function getSkillPractice(studentId: string, code: string, now: Date = new Date()): Promise<LessonQuestion[]> {
   const student = await studentWithGrade(studentId);
   const [pool, missed] = await Promise.all([practicePool(studentId, now), getMissedIds(studentId)]);
   const day = seoulDate(now);
-  const set = await skillPractice(student.id, student.grade, skill, new Set(pool.map((q) => q.id)), missed);
+  const set = await skillPractice(student.id, code, new Set(pool.map((q) => q.id)), missed);
   return set.map((q) => ({ ...q, bonus: isPracticeBonus(studentId, day, q.id) }));
 }

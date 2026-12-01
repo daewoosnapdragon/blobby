@@ -1,10 +1,11 @@
-// Review-bank files: content/review-bank-g<N>.json = { "grade": N, "skills": { "<skill key>": [question, ...] } }.
+// Review-bank files: content/review-bank-g<N>.json = { "grade": N, "skills": { "<old skill key>": [question, ...] } }.
+// The keys are the old skill keys (src/lib/legacySkills.ts); ladder banks are a separate format.
 // Bank questions are wp_questions rows with bank_grade (no lesson); position counts within a skill from 1.
 import { z } from 'zod';
 import { parseQuestion, type NonWatchQuestion } from './questions/schema';
-import { isSkillKey, type SkillKey } from './skills';
+import { isLegacySkill } from './legacySkills';
 
-export interface BankQuestion { skill: SkillKey; position: number; question: NonWatchQuestion }
+export interface BankQuestion { skill: string; position: number; question: NonWatchQuestion }
 export interface BankFile { grade: number; questions: BankQuestion[] }
 
 const fileSchema = z.object({
@@ -17,7 +18,7 @@ export function parseBank(raw: unknown): BankFile {
   if (!shape.success) throw new Error(`Invalid bank file: ${shape.error.issues.map((i) => `${i.path.join('.') || '(root)'}: ${i.message}`).join('; ')}`);
   const questions: BankQuestion[] = [];
   for (const [skill, list] of Object.entries(shape.data.skills)) {
-    if (!isSkillKey(skill)) throw new Error(`Invalid bank file: unknown skill ${JSON.stringify(skill)}`);
+    if (!isLegacySkill(skill)) throw new Error(`Invalid bank file: unknown skill ${JSON.stringify(skill)}`);
     list.forEach((raw, i) => {
       const where = `${skill}, question ${i + 1}`;
       if (!raw || typeof raw !== 'object' || typeof (raw as { type?: unknown }).type !== 'string') throw new Error(`${where}: missing "type"`);

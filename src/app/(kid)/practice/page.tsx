@@ -1,6 +1,6 @@
 import { redirect } from 'next/navigation';
 import { getPracticeSet, getPracticeStudent, getSkillPractice, practiceAvailable, studentFromRequest } from '@/lib/db/kid';
-import { isSkillKey } from '@/lib/skills';
+import { isCode } from '@/lib/ladder';
 import { toBlobColor } from '@/lib/blobColors';
 import { ProblemScreen } from '@/components/ui/ProblemScreen';
 import { PillButton } from '@/components/ui/PillButton';
@@ -16,11 +16,11 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
   const student = await studentFromRequest();
   if (!student) redirect('/join');
   if (!student.blob_color) redirect('/pick');
-  // ?skill=<key>: "Practice again" from Tricky today, 5 questions on that one skill.
+  // ?skill=<ladder code>: "Practice again" from Tricky today, 5 questions on that one code.
   const skill = (await searchParams).skill;
   // Practice opens with the first week, for one skill too (the review bank alone doesn't open it).
   const [kid, open] = await Promise.all([getPracticeStudent(student.id), practiceAvailable(student.id)]);
-  const questions = !open ? [] : isSkillKey(skill) ? await getSkillPractice(student.id, skill) : await getPracticeSet(student.id);
+  const questions = !open ? [] : isCode(skill) ? await getSkillPractice(student.id, skill) : await getPracticeSet(student.id);
 
   if (questions.length === 0) {
     return (

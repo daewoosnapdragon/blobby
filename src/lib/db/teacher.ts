@@ -3,8 +3,8 @@ import { sql } from './admin';
 import { starEventsFor, NotFoundError } from './kid';
 import { makeLinkSecret } from '../roster';
 import { UUID_RE } from '../uuid';
-import type { WpStudent } from '../types';
-import { isSkillKey } from '../skills';
+import type { SkillSource, WpStudent } from '../types';
+import { isCode } from '../ladder';
 import { parseQuestion, type Question } from '../questions/schema';
 import { questionProblems } from '../questions/problems';
 import { spokenStrings } from '../spoken';
@@ -452,7 +452,8 @@ export async function resetPracticeStudent(classId: string): Promise<void> {
 // ---- Review tracks: a kid's review skills, as Kyla sees and changes them --------------------------
 
 export interface StudentSkillRow {
-  skill: string; source: 'pretest' | 'next_step' | 'auto' | 'teacher'; state: 'active' | 'mastered' | 'removed';
+  /** a ladder code (or an old skill key the mapping didn't cover) */
+  skill: string; source: SkillSource; state: 'active' | 'mastered' | 'removed';
   spacing: number; lessonsSince: number; removedByTeacher: boolean; addedAt: string; changedAt: string;
 }
 
@@ -467,10 +468,10 @@ export async function studentSkills(studentId: string): Promise<StudentSkillRow[
 
 /**
  * Kyla adds a skill (it becomes active, hers, and is never mastered away) or removes one (it stays removed: the
- * app never adds it back on its own). Unknown skills or students are ignored.
+ * app never adds it back on its own). Anything but a ladder code, and unknown students, are ignored.
  */
 export async function setStudentSkill(studentId: string, skill: string, change: 'add' | 'remove'): Promise<void> {
-  if (!UUID_RE.test(studentId) || !isSkillKey(skill)) return;
+  if (!UUID_RE.test(studentId) || !isCode(skill)) return;
   if (change === 'add') {
     await sql`
       insert into wp_student_skills (student_id, skill, source, state)
