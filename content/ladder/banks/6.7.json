@@ -1,0 +1,1086 @@
+{
+  "code": "6.7",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The soccer team",
+      "after": "practicing in the rain.",
+      "choices": [
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them: is or are?",
+      "groups": [
+        "is",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "the team",
+          "group": 0
+        },
+        {
+          "text": "the players",
+          "group": 1
+        },
+        {
+          "text": "my family",
+          "group": 0
+        },
+        {
+          "text": "my cousins",
+          "group": 1
+        },
+        {
+          "text": "the flock",
+          "group": 0
+        },
+        {
+          "text": "the birds",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "choir",
+        "sings",
+        "every",
+        "Sunday."
+      ],
+      "distractors": [
+        "sing"
+      ],
+      "picture": "musical-notes"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "herd",
+        "eat",
+        "grass",
+        "all",
+        "day."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "eating",
+        "eats",
+        "eaten"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The class are going on a field trip.",
+        "The class is going on a field trip.",
+        "The class am going on a field trip."
+      ],
+      "answer": 1,
+      "picture": "bus"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every collective noun.",
+      "words": [
+        "The",
+        "band",
+        "played",
+        "a",
+        "song,",
+        "and",
+        "the",
+        "crowd",
+        "danced."
+      ],
+      "answers": [
+        1,
+        7
+      ],
+      "picture": "guitar"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each subject to the right ending.",
+      "pairs": [
+        {
+          "left": "The orchestra",
+          "right": "plays a song."
+        },
+        {
+          "left": "The musicians",
+          "right": "play a song."
+        },
+        {
+          "left": "The flock",
+          "right": "flies south."
+        },
+        {
+          "left": "The geese",
+          "right": "fly south."
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The crowd are cheering for the runners.",
+      "right": false
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "crowd",
+        "are",
+        "waiting",
+        "outside",
+        "Blobby's",
+        "bakery."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "cupcake"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "orchestra",
+        "rehearses",
+        "for",
+        "three",
+        "hours",
+        "every",
+        "Saturday."
+      ],
+      "distractors": [
+        "rehearse"
+      ],
+      "picture": "violin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"is\". Which one does not?",
+      "words": [
+        "the team",
+        "the class",
+        "the students",
+        "my family"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "My family is going camping this weekend.",
+        "My family are going camping this weekend.",
+        "My family am going camping this weekend."
+      ],
+      "answer": 0,
+      "picture": "family"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every verb that should end in -s.",
+      "words": [
+        "The",
+        "class",
+        "water",
+        "the",
+        "vegetable",
+        "garden,",
+        "and",
+        "the",
+        "soccer",
+        "team",
+        "practice",
+        "on",
+        "the",
+        "field",
+        "every",
+        "afternoon."
+      ],
+      "answers": [
+        2,
+        10
+      ],
+      "picture": "seedling"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The swarm",
+      "after": "around the flowers.",
+      "choices": [
+        "buzz",
+        "buzzing",
+        "buzzes"
+      ],
+      "answer": 2,
+      "picture": "blossom"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "That",
+        "orchestra",
+        "have",
+        "forty",
+        "musicians",
+        "and",
+        "a",
+        "famous",
+        "conductor."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "has",
+        "having",
+        "haves"
+      ],
+      "answer": 0,
+      "picture": "musical-score"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort them: is or are?",
+      "groups": [
+        "is",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "the audience",
+          "group": 0
+        },
+        {
+          "text": "the spectators",
+          "group": 1
+        },
+        {
+          "text": "the committee",
+          "group": 0
+        },
+        {
+          "text": "the volunteers",
+          "group": 1
+        },
+        {
+          "text": "the band",
+          "group": 0
+        },
+        {
+          "text": "the orchestra",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each collective noun to its animals.",
+      "pairs": [
+        {
+          "left": "a pack",
+          "right": "of wolves"
+        },
+        {
+          "left": "a swarm",
+          "right": "of bees"
+        },
+        {
+          "left": "a school",
+          "right": "of fish"
+        },
+        {
+          "left": "a pride",
+          "right": "of lions"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The committee are choosing the winner of the art contest.",
+        "The committee is choose the winner of the art contest.",
+        "The committee is choosing the winner of the art contest."
+      ],
+      "answer": 2,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "My",
+        "family",
+        "has",
+        "a",
+        "noisy",
+        "parrot."
+      ],
+      "distractors": [
+        "have"
+      ],
+      "picture": "parrot"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Our class has a pet turtle.",
+      "right": true,
+      "picture": "turtle"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "flock",
+        "fly",
+        "over",
+        "the",
+        "lake",
+        "every",
+        "evening."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "flown",
+        "flies",
+        "flying"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every collective noun.",
+      "words": [
+        "The",
+        "audience",
+        "cheered",
+        "when",
+        "the",
+        "choir",
+        "finished,",
+        "and",
+        "the",
+        "whole",
+        "family",
+        "hugged",
+        "Grandma."
+      ],
+      "answers": [
+        1,
+        5,
+        10
+      ],
+      "picture": "clapping-hands"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Blobby's band are playing a song for the sharks.",
+        "Blobby's band is playing a song for the sharks.",
+        "Blobby's band be playing a song for the sharks."
+      ],
+      "answer": 1,
+      "picture": "saxophone"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The enormous herd",
+      "after": "across the dusty plain to find water.",
+      "choices": [
+        "travels",
+        "travel",
+        "traveling"
+      ],
+      "answer": 0,
+      "picture": "desert"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "whole",
+        "class",
+        "is",
+        "wearing",
+        "pajamas",
+        "today."
+      ],
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each subject to the right ending.",
+      "pairs": [
+        {
+          "left": "The family",
+          "right": "is eating dinner."
+        },
+        {
+          "left": "The children",
+          "right": "are eating dinner."
+        },
+        {
+          "left": "The herd",
+          "right": "drinks from the river."
+        },
+        {
+          "left": "The zebras",
+          "right": "drink from the river."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "That",
+        "band",
+        "practice",
+        "in",
+        "Theo's",
+        "garage."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "practicing",
+        "practices",
+        "to practice"
+      ],
+      "answer": 1,
+      "picture": "drum"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which word fits? The audience ___ at the dancing hippo.",
+      "choices": [
+        "laugh",
+        "laughs",
+        "laughing"
+      ],
+      "answer": 1,
+      "picture": "hippopotamus"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every are that should be is.",
+      "words": [
+        "The",
+        "players",
+        "are",
+        "tired,",
+        "but",
+        "the",
+        "team",
+        "are",
+        "proud.",
+        "The",
+        "fans",
+        "are",
+        "happy,",
+        "and",
+        "the",
+        "crowd",
+        "are",
+        "noisy."
+      ],
+      "answers": [
+        7,
+        16
+      ],
+      "picture": "trophy"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Collective noun or not? Sort the words.",
+      "groups": [
+        "Collective noun",
+        "Not a collective noun"
+      ],
+      "items": [
+        {
+          "text": "flock",
+          "group": 0
+        },
+        {
+          "text": "sheep",
+          "group": 1
+        },
+        {
+          "text": "herd",
+          "group": 0
+        },
+        {
+          "text": "cows",
+          "group": 1
+        },
+        {
+          "text": "choir",
+          "group": 0
+        },
+        {
+          "text": "singers",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "hockey",
+        "team",
+        "was",
+        "tired",
+        "after",
+        "the",
+        "match."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "ice-hockey"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Our family",
+      "after": "pancakes every Sunday morning.",
+      "choices": [
+        "make",
+        "makes",
+        "making"
+      ],
+      "answer": 1,
+      "picture": "pancakes"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "The basketball team practice twice a week in the school gym.",
+      "right": false,
+      "picture": "basketball"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "This",
+        "swarm",
+        "build",
+        "a",
+        "new",
+        "hive",
+        "every",
+        "spring."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "building",
+        "builded",
+        "builds"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "Our team have a shiny new trophy.",
+        "Our team has a shiny new trophy.",
+        "Our team having a shiny new trophy."
+      ],
+      "answer": 1,
+      "picture": "trophy"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each subject to the right ending.",
+      "pairs": [
+        {
+          "left": "The audience",
+          "right": "applauds politely."
+        },
+        {
+          "left": "The visitors",
+          "right": "applaud politely."
+        },
+        {
+          "left": "The colony",
+          "right": "lives underground."
+        },
+        {
+          "left": "The ants",
+          "right": "live underground."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence uses the right verbs?",
+      "choices": [
+        "The class are excited because the team have a big game today.",
+        "The class is excited because the team have a big game today.",
+        "The class is excited because the team has a big game today.",
+        "The class are excited because the team has a big game today."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"has\". Which one does not?",
+      "words": [
+        "the band",
+        "the crowd",
+        "the dancers",
+        "my family"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Grandpa's",
+        "choir",
+        "performs",
+        "at",
+        "the",
+        "concert",
+        "hall",
+        "every",
+        "winter."
+      ],
+      "distractors": [
+        "perform"
+      ],
+      "picture": "microphone"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that names one whole group.",
+      "words": [
+        "My",
+        "family",
+        "has",
+        "a",
+        "dog,",
+        "and",
+        "my",
+        "team",
+        "practices",
+        "on",
+        "Saturday."
+      ],
+      "answers": [
+        1,
+        7
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "new",
+        "family",
+        "are",
+        "moving",
+        "into",
+        "the",
+        "house",
+        "next",
+        "door."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "house"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A huge crowd",
+      "after": "watching Blobby juggle twelve flaming marshmallows.",
+      "choices": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The flock is resting in the tall grass.",
+      "right": true
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the sentences: right, or does it need a fix?",
+      "groups": [
+        "Right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "The audience waits quietly for the show.",
+          "group": 0
+        },
+        {
+          "text": "The choir sing beautifully.",
+          "group": 1
+        },
+        {
+          "text": "Our class collects cans for the recycling drive.",
+          "group": 0
+        },
+        {
+          "text": "The basketball team were nervous before the final.",
+          "group": 1
+        },
+        {
+          "text": "My family visits my grandparents every summer.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "crew",
+        "scrubs",
+        "the",
+        "deck",
+        "before",
+        "breakfast."
+      ],
+      "distractors": [
+        "scrub"
+      ],
+      "picture": "ship"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which word fits? The team ___ a new coach.",
+      "choices": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "That",
+        "pack",
+        "wear",
+        "tiny",
+        "party",
+        "hats",
+        "on",
+        "Sundays."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "wears",
+        "wearing",
+        "worn"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every verb that should end in -s.",
+      "words": [
+        "The",
+        "crowd",
+        "roar",
+        "when",
+        "the",
+        "band",
+        "start",
+        "the",
+        "last",
+        "song."
+      ],
+      "answers": [
+        2,
+        6
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The herd protect the baby elephant from the hungry lions.",
+        "The herd protecting the baby elephant from the hungry lions.",
+        "The herd protects the baby elephant from the hungry lions."
+      ],
+      "answer": 2,
+      "picture": "elephant"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence to the word that fills the blank.",
+      "pairs": [
+        {
+          "left": "Our class ___ on the third floor now.",
+          "right": "is"
+        },
+        {
+          "left": "The students ___ on the third floor now.",
+          "right": "are"
+        },
+        {
+          "left": "Yesterday the team ___ late for practice.",
+          "right": "was"
+        },
+        {
+          "left": "Yesterday the players ___ late for practice.",
+          "right": "were"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The band",
+      "after": "a song about friendship.",
+      "choices": [
+        "sing",
+        "sings",
+        "singing"
+      ],
+      "answer": 1,
+      "picture": "guitar"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are collective nouns. Which one is not?",
+      "words": [
+        "orchestra",
+        "committee",
+        "musician",
+        "audience"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "class",
+        "is",
+        "ready",
+        "for",
+        "recess."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "school"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Our neighborhood soccer club has more than fifty members.",
+      "right": true
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "That",
+        "family",
+        "eat",
+        "dinner",
+        "together",
+        "every",
+        "night."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "eating",
+        "eats",
+        "eaten"
+      ],
+      "answer": 1,
+      "picture": "fork-and-knife-with-plate"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is written correctly?",
+      "choices": [
+        "Our class have a garden. The class water it every day and make compost.",
+        "Our class has a garden. The class water it every day and makes compost.",
+        "Our class has a garden. The class waters it every day and makes compost.",
+        "Our class has a garden. The class waters it every day and make compost."
+      ],
+      "answer": 2,
+      "picture": "seedling"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every is that should be are.",
+      "words": [
+        "The",
+        "team",
+        "is",
+        "ready,",
+        "and",
+        "the",
+        "players",
+        "is",
+        "excited."
+      ],
+      "answers": [
+        7
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the sentences: right, or does it need a fix?",
+      "groups": [
+        "Right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "The family is at the beach.",
+          "group": 0
+        },
+        {
+          "text": "The team are on the bus.",
+          "group": 1
+        },
+        {
+          "text": "The kids are on the bus.",
+          "group": 0
+        },
+        {
+          "text": "The flock are in the field.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The colony",
+      "after": "together to build a giant anthill.",
+      "choices": [
+        "work",
+        "works",
+        "working"
+      ],
+      "answer": 1,
+      "picture": "ant"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby's",
+        "fan",
+        "club",
+        "meets",
+        "inside",
+        "a",
+        "giant",
+        "pumpkin."
+      ],
+      "distractors": [
+        "meet"
+      ],
+      "picture": "jack-o-lantern"
+    }
+  ]
+}
