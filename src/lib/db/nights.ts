@@ -125,36 +125,8 @@ async function savedNight(studentId: string, weekStart: string, position: number
   return row ?? null;
 }
 
-/**
- * One of this week's nights, if it is open (NotFoundError otherwise). The first open picks and saves its questions;
- * later opens return the saved ones, minus any deleted or malformed since, and never pick again. The one exception is
- * a night saved with no questions at all (every bank was empty) and not finished: there is nothing to keep stable,
- * so it is picked again.
- */
-export async function openNight(studentId: string, position: number, now: Date = new Date()): Promise<NightData> {
-  if (!Number.isInteger(position) || position < 1 || position > NIGHTS_PER_WEEK) throw new NotFoundError('night');
-  const kid = await kidOf(studentId);
-  const weekStart = weekStartOf(now);
-  if (!isOpen(position, await doneIn(studentId, weekStart))) throw new NotFoundError('night');
-
-  let night = await savedNight(studentId, weekStart, position);
-  if (!night || (night.question_ids.length === 0 && night.completed_at === null)) {
-    const picked = await pickNight(studentId, kid.class_id, weekStart, position, now);
-    if (picked) {
-      // Two tabs opening at once: the first insert wins and both read it back. Only an empty, unfinished night is replaced.
-      await sql`
-        insert into wp_nights (student_id, week_start, position, target_code, question_ids, for_you_ids, bonus_question_id)
-        values (${studentId}, ${weekStart}, ${position}, ${picked.code}, ${picked.questionIds}::uuid[], ${picked.forYouIds}::uuid[], ${picked.bonusId})
-        on conflict (student_id, week_start, position) do update
-          set target_code = excluded.target_code, question_ids = excluded.question_ids,
-              for_you_ids = excluded.for_you_ids, bonus_question_id = excluded.bonus_question_id
-          where cardinality(wp_nights.question_ids) = 0 and wp_nights.completed_at is null`;
-      night = await savedNight(studentId, weekStart, position);
-    }
-  }
-  // No saved night and no class target to pick one from.
-  if (!night) throw new NotFoundError('target');
-
+/** A saved night's questions that are still playable (not deleted since, not malformed), in its order. */
+async function playable(night: WpNight): Promise<LessonQuestion[]> {
   const rows = night.question_ids.length === 0 ? [] : await sql<{ id: string; code: string | null; type: string; payload: unknown; audio: unknown }[]>`
     select id, code, type, payload, audio from wp_questions where id = any(${night.question_ids}::uuid[]) and deleted_at is null`;
   const byId = new Map(rows.map((r) => [r.id, r]));
@@ -172,6 +144,43 @@ export async function openNight(studentId: string, position: number, now: Date =
       // A malformed question is skipped rather than breaking the night.
     }
   }
+  return questions;
+}
+
+/**
+ * One of this week's nights, if it is open (NotFoundError otherwise). The first open picks and saves its questions;
+ * later opens return the saved ones, minus any deleted or malformed since, and never pick again. The one exception is
+ * an unfinished night with no playable question left (every bank was empty when it was saved, or every saved
+ * question was deleted since): there is nothing to keep stable, so it is picked again.
+ */
+export async function openNight(studentId: string, position: number, now: Date = new Date()): Promise<NightData> {
+  if (!Number.isInteger(position) || position < 1 || position > NIGHTS_PER_WEEK) throw new NotFoundError('night');
+  const kid = await kidOf(studentId);
+  const weekStart = weekStartOf(now);
+  if (!isOpen(position, await doneIn(studentId, weekStart))) throw new NotFoundError('night');
+
+  let night = await savedNight(studentId, weekStart, position);
+  let questions = night ? await playable(night) : [];
+  if (!night || (questions.length === 0 && night.completed_at === null)) {
+    const picked = await pickNight(studentId, kid.class_id, weekStart, position, now);
+    if (picked) {
+      // Two tabs opening at once: the first write wins and both read it back. A saved night is replaced only if it is
+      // still unfinished and still holds the questions read above (which had none playable).
+      const seen = night?.question_ids ?? null;
+      await sql`
+        insert into wp_nights (student_id, week_start, position, target_code, question_ids, for_you_ids, bonus_question_id)
+        values (${studentId}, ${weekStart}, ${position}, ${picked.code}, ${picked.questionIds}::uuid[], ${picked.forYouIds}::uuid[], ${picked.bonusId})
+        on conflict (student_id, week_start, position) do update
+          set target_code = excluded.target_code, question_ids = excluded.question_ids,
+              for_you_ids = excluded.for_you_ids, bonus_question_id = excluded.bonus_question_id
+          where wp_nights.completed_at is null and wp_nights.question_ids = ${seen}::uuid[]`;
+      night = await savedNight(studentId, weekStart, position);
+      questions = night ? await playable(night) : [];
+    }
+  }
+  // No saved night and no class target to pick one from.
+  if (!night) throw new NotFoundError('target');
+
   const weekStars = (await weekStarsFor([studentId], weekStart)).get(studentId) ?? 0;
   return {
     student: { id: kid.id, displayName: kid.display_name, blobColor: kid.blob_color, grade: kid.grade },

@@ -104,6 +104,46 @@ describe('opening a night', () => {
     await sql`update wp_questions set deleted_at = null where id = ${before[2]}`;
   });
 
+  it('a saved, unfinished night whose questions were all deleted since is picked again', async () => {
+    const { nights } = await db();
+    const kid = kidId(6);
+    await sql`insert into wp_students (id, class_id, display_name, link_secret) values (${kid}, ${CLASS.id}, 'Gone', ${'secret-' + kid})`;
+    const before = (await nights.openNight(kid, 1, NOW)).questions.map((q) => q.id);
+    expect(before.length).toBe(20);
+    await sql`update wp_questions set deleted_at = now() where id = any(${before}::uuid[])`;
+    try {
+      const after = await nights.openNight(kid, 1, NOW);
+      expect(after.questions.length).toBeGreaterThan(0);
+      expect(after.questions.every((q) => !before.includes(q.id))).toBe(true);
+      // saved: a reload shows the same new set
+      expect((await nights.openNight(kid, 1, NOW)).questions.map((q) => q.id)).toEqual(after.questions.map((q) => q.id));
+      const [{ n }] = await sql`select count(*)::int as n from wp_nights where student_id = ${kid}`;
+      expect(n).toBe(1);
+    } finally {
+      await sql`update wp_questions set deleted_at = null where id = any(${before}::uuid[])`;
+    }
+  });
+
+  it('a finished night whose questions were all deleted is kept as it is', async () => {
+    const { nights } = await db();
+    const kid = kidId(7);
+    await sql`insert into wp_students (id, class_id, display_name, link_secret) values (${kid}, ${CLASS.id}, 'Done', ${'secret-' + kid})`;
+    const n = await nights.openNight(kid, 1, NOW);
+    const before = n.questions.map((q) => q.id);
+    await nights.completeNight(kid, n.night.id, undefined, NOW);
+    await sql`update wp_questions set deleted_at = now() where id = any(${before}::uuid[])`;
+    try {
+      const after = await nights.openNight(kid, 1, NOW);
+      expect(after.questions).toEqual([]);
+      expect(after.night).toMatchObject({ id: n.night.id, done: true });
+      const [row] = await sql`select question_ids from wp_nights where id = ${n.night.id}`;
+      expect(row.question_ids).toEqual(before);
+    } finally {
+      await sql`update wp_questions set deleted_at = null where id = any(${before}::uuid[])`;
+      await sql`delete from wp_star_events where student_id = ${kid}`;
+    }
+  });
+
   it('a later night is not open before the one before it is done', async () => {
     const { nights, kid } = await db();
     await expect(nights.openNight(MINA, 2, NOW)).rejects.toBeInstanceOf(kid.NotFoundError);
