@@ -290,7 +290,7 @@
           "group": 1
         },
         {
-          "text": "Pip yawned when the movie ended.",
+          "text": "Theo yawned when the movie ended.",
           "group": 0
         },
         {
@@ -330,7 +330,7 @@
       "stretch": false,
       "prompt": "Tap the word that joins the two parts.",
       "words": [
-        "Pip",
+        "Zara",
         "drank",
         "a",
         "big",
@@ -373,8 +373,8 @@
           "right": "when she is hungry."
         },
         {
-          "left": "You can call me",
-          "right": "if you need help."
+          "left": "You can borrow my pencil",
+          "right": "if you lose yours."
         }
       ]
     },
@@ -385,8 +385,8 @@
       "tiles": [
         "The",
         "hikers",
-        "turned",
-        "back",
+        "went",
+        "home",
         "because",
         "a",
         "thick",
@@ -629,11 +629,11 @@
           "group": 0
         },
         {
-          "text": "Pip was sleeping ___ the alarm rang.",
+          "text": "Nova was sleeping ___ the alarm rang.",
           "group": 1
         },
         {
-          "text": "The floor is wet ___ Theo spilled his water.",
+          "text": "Theo's shirt is wet ___ he spilled his water.",
           "group": 0
         },
         {
@@ -670,8 +670,7 @@
         "Because,",
         "so"
       ],
-      "answer": 0,
-      "picture": "baby-chick"
+      "answer": 0
     },
     {
       "type": "tap_all",
@@ -759,7 +758,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Is it joined the right way? Sort them.",
       "groups": [
         "joined the right way",
@@ -868,11 +867,11 @@
       "type": "fill_blank",
       "stretch": true,
       "before": "The astronauts floated around the cabin",
-      "after": "there is no gravity in space.",
+      "after": "they were weightless.",
       "choices": [
         "because",
-        "when",
-        "so"
+        "so",
+        "or"
       ],
       "answer": 0,
       "picture": "astronaut"
@@ -904,7 +903,7 @@
         "I laughed because Finn sneezed.",
         "We sang when Zara arrived.",
         "If it snows tomorrow.",
-        "Pip waves when she sees us."
+        "Ruby waves when she sees us."
       ],
       "answer": 2
     },
@@ -944,16 +943,16 @@
       "prompt": "Match each start to its ending.",
       "pairs": [
         {
-          "left": "Blobby giggles",
-          "right": "when you tickle his toes."
+          "left": "Blobby was soaking wet",
+          "right": "because he fell in the pool."
         },
         {
-          "left": "Blobby turns purple",
-          "right": "if he eats too many grapes."
+          "left": "The aliens will turn purple",
+          "right": "if they eat too many grapes."
         },
         {
-          "left": "Blobby is soaking wet",
-          "right": "because he jumped in the pool."
+          "left": "Blobby's sister always giggles",
+          "right": "when you tickle her toes."
         }
       ]
     },
@@ -1028,7 +1027,7 @@
     },
     {
       "type": "tap_all",
-      "stretch": true,
+      "stretch": false,
       "prompt": "Tap every word in the if part.",
       "words": [
         "Blobby",
@@ -1052,12 +1051,12 @@
     {
       "type": "fill_blank",
       "stretch": false,
-      "before": "Otto stayed home",
-      "after": "he had a cold.",
+      "before": "Milo went to the",
+      "after": "his head hurt.",
       "choices": [
-        "because",
-        ". Because,",
-        "because,"
+        "nurse because",
+        "nurse. Because,",
+        "nurse because,"
       ],
       "answer": 0
     },

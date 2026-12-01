@@ -297,27 +297,27 @@
       ],
       "items": [
         {
-          "text": "The sky was gray but the sun came out.",
+          "text": "The sky was gray all morning but the sun came out after lunch.",
           "group": 0
         },
         {
-          "text": "Pip washed the dishes and dried them.",
+          "text": "Theo washed the dirty dishes and dried them with a towel.",
           "group": 1
         },
         {
-          "text": "The wind howled and the windows rattled.",
+          "text": "The wind howled through the trees and the windows rattled all night.",
           "group": 0
         },
         {
-          "text": "Nova packed a map and a flashlight.",
+          "text": "Nova packed a map and a flashlight for the hike.",
           "group": 1
         },
         {
-          "text": "Otto can play the drums or he can sing.",
+          "text": "Otto can play the drums at the concert or he can sing a song.",
           "group": 0
         },
         {
-          "text": "Finn tasted the soup but did not like it.",
+          "text": "Finn tasted the spicy soup but did not like it.",
           "group": 1
         }
       ]
@@ -401,8 +401,8 @@
       "prompt": "Match each start to its ending.",
       "pairs": [
         {
-          "left": "I was thirsty,",
-          "right": "so I drank some water."
+          "left": "My shoes were muddy,",
+          "right": "so I left them by the door."
         },
         {
           "left": "We can walk to the park,",
@@ -560,7 +560,7 @@
         "The road was flooded, or the bus took a different way.",
         "The road was flooded, the bus took a different way.",
         "The road was flooded, so the bus took a different way.",
-        "The road was flooded, but the bus took a different way."
+        "The road was flooded so, the bus took a different way."
       ],
       "answer": 2
     },
@@ -640,7 +640,7 @@
           "group": 0
         },
         {
-          "text": "Pip read a book, so, she was quiet.",
+          "text": "Nova read a book, so, she was quiet.",
           "group": 1
         },
         {
@@ -766,12 +766,13 @@
       "prompt": "Tap every word that needs a comma after it.",
       "words": [
         "The",
-        "bus",
+        "shop",
         "was",
-        "late",
+        "closed",
         "so",
         "we",
-        "walked.",
+        "went",
+        "home.",
         "I",
         "was",
         "tired",
@@ -782,7 +783,7 @@
       ],
       "answers": [
         3,
-        9
+        10
       ]
     },
     {
@@ -871,9 +872,9 @@
       "stretch": false,
       "prompt": "Which one is right?",
       "choices": [
-        "Pip likes soccer but, Zara likes tennis.",
-        "Pip likes soccer, Zara likes tennis.",
-        "Pip likes soccer, but Zara likes tennis."
+        "Otto likes soccer but, Zara likes tennis.",
+        "Otto likes soccer, Zara likes tennis.",
+        "Otto likes soccer, but Zara likes tennis."
       ],
       "answer": 2
     },
@@ -895,7 +896,7 @@
       "stretch": true,
       "prompt": "Build it!",
       "tiles": [
-        "Pip's",
+        "Ruby's",
         "kite",
         "got",
         "stuck",

@@ -10,7 +10,21 @@ stay as they are. The new ones are added after them, and only the new ones are l
 - Find and fix: the struck-out word is the one to tap. The fixes are listed below it.
 - Build it: the bold sentence is the one order the tiles allow. Extra tiles are distractors.
 - Answer order is mixed in the app. Here the right answer is wherever it falls.
-- Names are from the app's cast (Nova, Finn, Milo, Otto, Ruby, Theo, Pip, Zara, and Blobby in silly sentences).
+- Names are from the app's cast (Nova, Finn, Milo, Otto, Ruby, Theo, Zara, and Blobby in silly sentences). Pip is the cast's dog, so no new question gives Pip a human role.
+
+**Review fixes (round 1):** these were edited in place, with the same positions and counts.
+- Pip → a person in 5.8 #36, #47, #49 and 6.4 #19, #21, #36, #49.
+- 6.3 #31 dropped "hungry" (it could move).
+- 6.4 #24 "went home".
+- 6.4 #47 "weightless".
+- 5.8 #32 "but" distractor replaced.
+- 5.8 #20 longer clauses.
+- 6.3 #14 Nova.
+- Near-repeats replaced in 6.3 #27, #39, #43, 5.8 #25, #42 and 6.4 #23, #36, #57.
+- 6.4 #52: the grammar (tense, pronoun) now decides the matches.
+- 6.4 #57: no space before the period.
+- 6.4 #37: picture removed.
+- ⭐ moved from 6.4 #56 to #43.
 
 ---
 
@@ -20,7 +34,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 (questions 19–60, 20 stretch).
 
 - Joining words are and / but / so / or (the stage's linking words). Every right answer joins two full sentences with a comma before the joining word. Distractors show the stage's errors: no comma, a comma after the joining word, a comma with no joining word ("Ruby swam, Otto ran."), and a joining word that doesn't fit.
-- No because / when / if clauses as right answers (6.4). Two sort-its practice when not to use a comma ("Pip washed the dishes and dried them.").
+- No because / when / if clauses as right answers (6.4). Two sort-its practice when not to use a comma ("Theo washed the dirty dishes and dried them with a towel.").
 - Fill-the-blanks never offer two joining words that both fit. For example, "and" is never a distractor when "so" is the answer.
 - Find and fix: only the word before the joining word (it needs a comma), an extra comma after the joining word, or "or" used where it can't fit. I left out comma-splice find-and-fixes, because two different words could be changed to fix them.
 - Build it: each sentence was checked for a second valid order. The capital first tile, the comma tile and the period tile pin the two halves, and the second half starts with a lowercase word or refers back (it, he, they), so the halves can't swap.
@@ -32,8 +46,8 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 20. **⭐ 5.8 · Sort it**
    Two full sentences joined together need a comma. Sort them.  
-   needs a comma: **The sky was gray but the sun came out.**, **The wind howled and the windows rattled.**, **Otto can play the drums or he can sing.**  
-   no comma: **Pip washed the dishes and dried them.**, **Nova packed a map and a flashlight.**, **Finn tasted the soup but did not like it.**
+   needs a comma: **The sky was gray all morning but the sun came out after lunch.**, **The wind howled through the trees and the windows rattled all night.**, **Otto can play the drums at the concert or he can sing a song.**  
+   no comma: **Theo washed the dirty dishes and dried them with a towel.**, **Nova packed a map and a flashlight for the hike.**, **Finn tasted the spicy soup but did not like it.**
 
 21. **5.8 · Find and fix** (picture: bus)
    Zara missed the ~~bus~~ so she walked to school.  
@@ -52,7 +66,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 25. **5.8 · Match pairs**
    Match each start to its ending.  
-   I was thirsty, → **so I drank some water.** · We can walk to the park, → **or we can ride our bikes.** · The soup smelled great, → **but it tasted terrible.** · The whistle blew, → **and the race began.**
+   My shoes were muddy, → **so I left them by the door.** · We can walk to the park, → **or we can ride our bikes.** · The soup smelled great, → **but it tasted terrible.** · The whistle blew, → **and the race began.**
 
 26. **⭐ 5.8 · Build it**
    Build the sentence.  
@@ -81,7 +95,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 32. **⭐ 5.8 · Pick one**
    Join these two sentences: The road was flooded. The bus took a different way.  
-   The road was flooded, or the bus took a different way. · The road was flooded, the bus took a different way. · **The road was flooded, so the bus took a different way.** · The road was flooded, but the bus took a different way.
+   The road was flooded, or the bus took a different way. · The road was flooded, the bus took a different way. · **The road was flooded, so the bus took a different way.** · The road was flooded so, the bus took a different way.
 
 33. **⭐ 5.8 · Tap them all**
    Tap the and that joins two full sentences.  
@@ -97,7 +111,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 36. **5.8 · Sort it**
    Is it joined the right way? Sort them.  
    joined the right way: **The cat ate, and the dog slept.**, **We missed the train, so we took a taxi.**, **Theo can draw, or he can paint.**  
-   needs fixing: **Ruby swam, Otto ran.**, **Pip read a book, so, she was quiet.**, **The milk was old but Finn drank it.**
+   needs fixing: **Ruby swam, Otto ran.**, **Nova read a book, so, she was quiet.**, **The milk was old but Finn drank it.**
 
 37. **5.8 · Find and fix** (picture: coat)
    Ruby was cold, ~~or~~ she put on her warm coat.  
@@ -120,7 +134,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 42. **5.8 · Tap them all**
    Tap every word that needs a comma after it.  
-   The · bus · was · **late** · so · we · walked. · I · was · **tired** · but · I · kept · going.
+   The · shop · was · **closed** · so · we · went · home. · I · was · **tired** · but · I · kept · going.
 
 43. **5.8 · Odd one out**
    Which one is NOT a compound sentence?  
@@ -140,14 +154,14 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 47. **5.8 · Pick one**
    Which one is right?  
-   Pip likes soccer but, Zara likes tennis. · Pip likes soccer, Zara likes tennis. · **Pip likes soccer, but Zara likes tennis.**
+   Otto likes soccer but, Zara likes tennis. · Otto likes soccer, Zara likes tennis. · **Otto likes soccer, but Zara likes tennis.**
 
 48. **⭐ 5.8 · Fill the blank** (picture: castle)
    The old castle had a hundred rooms, \_\_\_ we got lost twice.   but · **so** · or
 
 49. **⭐ 5.8 · Build it** (picture: kite)
    Build it!  
-   **Pip's kite got stuck in a tree, so her dad climbed up to get it.**   Extra tile: *tree*
+   **Ruby's kite got stuck in a tree, so her dad climbed up to get it.**   Extra tile: *tree*
 
 50. **⭐ 5.8 · Sort it**
    Sort each sentence by the joining word it needs.  
@@ -255,7 +269,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 14. **⭐ 6.3 · Tap them all** (picture: violin)
    Tap every word in the phrases that tell when.  
-   Pip · practices · the · violin · **at** · **4** · **o'clock** · **on** · **Tuesdays.**
+   Nova · practices · the · violin · **at** · **4** · **o'clock** · **on** · **Tuesdays.**
 
 15. **6.3 · Fill the blank** (picture: soccer-ball)
    We have soccer practice \_\_\_ Wednesday.   at · in · **on**
@@ -307,7 +321,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 27. **⭐ 6.3 · Match pairs**
    Match each start to its ending.  
-   The owls hoot loudly at → **midnight.** · The cherry trees bloom in → **early April.** · Our class goes swimming on → **Thursday afternoons.**
+   The owls hoot loudly at → **midnight.** · The roses bloom in → **June.** · Our class goes swimming on → **Thursday afternoons.**
 
 28. **6.3 · Tap them all**
    Which words tell where? Tap them all.  
@@ -322,7 +336,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 31. **⭐ 6.3 · Build it** (picture: pig)
    Build it!  
-   **Every morning at six o'clock, the farmer feeds the hungry pigs.**   Extra tile: *on*
+   **Every morning at six o'clock, the farmer feeds his pigs.**   Extra tile: *on*
 
 32. **6.3 · Sort it**
    Which ones are right? Sort them.  
@@ -353,8 +367,8 @@ stay as they are. The new ones are added after them, and only the new ones are l
    Match each word to what it means.  
    under → **below something** · behind → **at the back of something** · between → **in the middle of two things** · across → **from one side to the other**
 
-39. **6.3 · Fill the blank** (picture: owl)
-   Owls hunt \_\_\_ night.   in · **at** · on
+39. **6.3 · Fill the blank** (picture: bat)
+   The bats fly out of the cave \_\_\_ night.   in · **at** · on
 
 40. **⭐ 6.3 · Tap them all** (picture: rocket) · *silly*
    Tap every word in the phrases that tell where.  
@@ -370,7 +384,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 43. **⭐ 6.3 · Sort it**
    Does the phrase tell where or when? Sort the sentences.  
-   tells where: **Zara practiced in the gym.**, **The comet appeared in the night sky.**, **We waited at the bus stop.**  
+   tells where: **Zara practiced in the gym.**, **The comet appeared in the night sky.**, **The kids played at the playground.**  
    tells when: **Zara practiced on Sunday.**, **The comet appeared in March.**, **The bakery opens at dawn.**
 
 44. **⭐ 6.3 · Build it**
@@ -460,7 +474,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 19. **6.4 · Sort it**
    Full sentence or not? Sort them.  
-   full sentence: **We built a snowman because the snow was deep.**, **Pip yawned when the movie ended.**, **Ask me if you need help.**  
+   full sentence: **We built a snowman because the snow was deep.**, **Theo yawned when the movie ended.**, **Ask me if you need help.**  
    not a full sentence: **Because the snow was deep.**, **When the movie ended.**, **If you need help.**
 
 20. **6.4 · Find and fix**
@@ -469,18 +483,18 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 21. **6.4 · Tap them all**
    Tap the word that joins the two parts.  
-   Pip · drank · a · big · glass · of · water · **because** · she · was · thirsty.
+   Zara · drank · a · big · glass · of · water · **because** · she · was · thirsty.
 
 22. **6.4 · Fill the blank** (picture: sun)
    Zara put on sunscreen \_\_\_ the sun was very strong.   so · **because** · than
 
 23. **6.4 · Match pairs**
    Match each start to its ending.  
-   Theo put on a bandage → **because he scraped his knee.** · The baby cries → **when she is hungry.** · You can call me → **if you need help.**
+   Theo put on a bandage → **because he scraped his knee.** · The baby cries → **when she is hungry.** · You can borrow my pencil → **if you lose yours.**
 
 24. **⭐ 6.4 · Build it** (picture: fog)
    Build the sentence.  
-   **The hikers turned back because a thick fog rolled over the mountain.**   Extra tile: *because,*
+   **The hikers went home because a thick fog rolled over the mountain.**   Extra tile: *because,*
 
 25. **⭐ 6.4 · Pick one**
    Which sentence is right?  
@@ -528,10 +542,10 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 36. **⭐ 6.4 · Sort it**
    Which word fits: because or when? Sort them.  
-   because: **Finn is tired today \_\_\_ he went to bed late.**, **The floor is wet \_\_\_ Theo spilled his water.**, **The garden is green \_\_\_ it rained all week.**  
-   when: **Pip was sleeping \_\_\_ the alarm rang.**, **Grandma was baking bread \_\_\_ the doorbell rang.**, **Milo was singing \_\_\_ the bus arrived.**
+   because: **Finn is tired today \_\_\_ he went to bed late.**, **Theo's shirt is wet \_\_\_ he spilled his water.**, **The garden is green \_\_\_ it rained all week.**  
+   when: **Nova was sleeping \_\_\_ the alarm rang.**, **Grandma was baking bread \_\_\_ the doorbell rang.**, **Milo was singing \_\_\_ the bus arrived.**
 
-37. **⭐ 6.4 · Find and fix** (picture: baby-chick)
+37. **⭐ 6.4 · Find and fix**
    The baby birds chirp loudly ~~Because~~ they want worms.  
    Fix: **because** · Because, · so
 
@@ -554,7 +568,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
    Which sentence is right?  
    We will build a snow fort if it will snow tomorrow. · We will build a snow fort. If it snows tomorrow. · We will build a snow fort if it snowed tomorrow. · **We will build a snow fort if it snows tomorrow.**
 
-43. **6.4 · Sort it**
+43. **⭐ 6.4 · Sort it**
    Is it joined the right way? Sort them.  
    joined the right way: **I ate lunch because I was hungry.**, **We laughed when the clown fell.**, **Take a coat if it is cold.**  
    needs fixing: **I ate lunch. Because, I was hungry.**, **We clapped. Because the show was great.**, **Nova smiled because, she won.**
@@ -572,7 +586,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
    The · ancient · bridge · collapsed · **because** · **heavy** · **trucks** · **crossed** · **it** · **every** · **day.**
 
 47. **⭐ 6.4 · Fill the blank** (picture: astronaut)
-   The astronauts floated around the cabin \_\_\_ there is no gravity in space.   **because** · when · so
+   The astronauts floated around the cabin \_\_\_ they were weightless.   **because** · so · or
 
 48. **6.4 · Match pairs**
    Match each start to its ending.  
@@ -580,7 +594,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 49. **6.4 · Odd one out**
    Which one is NOT a full sentence?  
-   I laughed because Finn sneezed. · We sang when Zara arrived. · **If it snows tomorrow.** · Pip waves when she sees us.
+   I laughed because Finn sneezed. · We sang when Zara arrived. · **If it snows tomorrow.** · Ruby waves when she sees us.
 
 50. **6.4 · Build it**
    Put the words in order.  
@@ -591,7 +605,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 52. **6.4 · Match pairs** · *silly*
    Match each start to its ending.  
-   Blobby giggles → **when you tickle his toes.** · Blobby turns purple → **if he eats too many grapes.** · Blobby is soaking wet → **because he jumped in the pool.**
+   Blobby was soaking wet → **because he fell in the pool.** · The aliens will turn purple → **if they eat too many grapes.** · Blobby's sister always giggles → **when you tickle her toes.**
 
 53. **6.4 · Sort it**
    What does each part tell? Sort them.  
@@ -607,12 +621,12 @@ stay as they are. The new ones are added after them, and only the new ones are l
    Which one is a full sentence?  
    Because the bus was late. · **Theo cried when the show ended.** · When the show ended.
 
-56. **⭐ 6.4 · Tap them all** · *silly*
+56. **6.4 · Tap them all** · *silly*
    Tap every word in the if part.  
    Blobby · will · sneeze · glitter · **if** · **you** · **tickle** · **his** · **nose.**
 
 57. **6.4 · Fill the blank**
-   Otto stayed home \_\_\_ he had a cold.   **because** · . Because, · because,
+   Milo went to the \_\_\_ his head hurt.   **nurse because** · nurse. Because, · nurse because,
 
 58. **⭐ 6.4 · Build it** (picture: goal-net)
    Tap the tiles in order.  

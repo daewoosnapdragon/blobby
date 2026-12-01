@@ -294,7 +294,7 @@
       "stretch": true,
       "prompt": "Tap every word in the phrases that tell when.",
       "words": [
-        "Pip",
+        "Nova",
         "practices",
         "the",
         "violin",
@@ -545,8 +545,8 @@
           "right": "midnight."
         },
         {
-          "left": "The cherry trees bloom in",
-          "right": "early April."
+          "left": "The roses bloom in",
+          "right": "June."
         },
         {
           "left": "Our class goes swimming on",
@@ -610,8 +610,7 @@
         "the",
         "farmer",
         "feeds",
-        "the",
-        "hungry",
+        "his",
         "pigs."
       ],
       "distractors": [
@@ -758,7 +757,7 @@
     {
       "type": "fill_blank",
       "stretch": false,
-      "before": "Owls hunt",
+      "before": "The bats fly out of the cave",
       "after": "night.",
       "choices": [
         "in",
@@ -766,7 +765,7 @@
         "on"
       ],
       "answer": 1,
-      "picture": "owl"
+      "picture": "bat"
     },
     {
       "type": "tap_all",
@@ -862,7 +861,7 @@
           "group": 1
         },
         {
-          "text": "We waited at the bus stop.",
+          "text": "The kids played at the playground.",
           "group": 0
         }
       ]
