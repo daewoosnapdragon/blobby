@@ -1,7 +1,9 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { isCode } from '@/lib/ladder';
 import {
-  CLOSEST_CODE_SKILLS, LEGACY_SKILL_CODES, isLegacySkill, legacyCode, mergeLegacyTrack, trackMappingSql, trackReviewMarkdown, type LegacyTrackRow,
+  CLOSEST_CODE_SKILLS, LEGACY_SKILL_CODES, isLegacySkill, legacyCode, mergeLegacyTrack, mappingTableMarkdown, trackMappingSql, trackReviewMarkdown, type LegacyTrackRow,
 } from '@/lib/legacySkills';
 
 describe('legacyCode', () => {
@@ -154,5 +156,27 @@ describe('trackReviewMarkdown', () => {
     expect(md).toContain('| Bo | 1 | mystery |');
     expect(md).toContain('4 rows rewritten');
     expect(md).toContain('1 row left as is');
+  });
+});
+
+describe('mappingTableMarkdown (the old-skill to code table Kyla checks)', () => {
+  const md = mappingTableMarkdown();
+  it('has a row per old skill with its code for each grade', () => {
+    expect(md).toContain('| Old skill | Grade 1 | Grade 2 | Grade 3 | Grade 4 | Note |');
+    expect(md).toContain('| articles | 1.8 | 1.8 | 5.3 | 5.3 |');
+    expect(md).toContain('| plurals | 3.1 | 3.2 | 3.2 | 3.2 |');
+    for (const k of Object.keys(LEGACY_SKILL_CODES)) expect(md).toContain(`| ${k} |`);
+  });
+  it('flags comma-splice and fragments: kept, but not practiced until Stage 8', () => {
+    expect(md).toMatch(/\| comma-splice \| 8\.5 \| 8\.5 \| 8\.5 \| 8\.5 \| Closest code: .*Stage 8/);
+    expect(md).toMatch(/\| fragments \| 8\.4 \| 8\.4 \| 8\.4 \| 8\.4 \| Closest code: .*Stage 8/);
+  });
+  it('says when a merge can bring back a removed skill', () => {
+    expect(md).toContain("a skill you removed comes back only when two old skills land on one code and one is still active");
+  });
+  it('is in the generated review list, and in the review file in content/review', () => {
+    expect(trackReviewMarkdown(mergeLegacyTrack([]), '2026-12-01')).toContain(md);
+    const file = fs.readFileSync(path.resolve(__dirname, '../../content/review/2026-12-ladder-track-mapping.md'), 'utf8');
+    expect(file).toContain(md);
   });
 });

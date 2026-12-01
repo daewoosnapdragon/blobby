@@ -1,7 +1,7 @@
 // The old grammar skill keys (Nov 26 review tracks), mapped to ladder codes (src/lib/ladder.ts) per grade.
 // Old content files (content/test-week-g*.json, content/review-bank-g*.json) still tag questions with these keys;
 // review tracks and new banks use ladder codes. scripts/legacy-skills-sql.ts rewrites kids' tracks with this table.
-import { isCode, kidLabel } from './ladder';
+import { isCode, kidLabel, targetOf } from './ladder';
 import type { SkillSource, SkillState } from './types';
 
 type Grade = 1 | 2 | 3 | 4;
@@ -187,6 +187,33 @@ commit;
 const cell = (s: string) => s.replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
+/** The mapping itself (old skill -> code per grade), with the codes' words and the notes Kyla should check. */
+export function mappingTableMarkdown(): string {
+  const codes = [...new Set(Object.values(LEGACY_SKILL_CODES).flatMap((g) => Object.values(g)))]
+    .sort((a, b) => targetOf(a).order - targetOf(b).order);
+  const note = (k: string) => (CLOSEST_CODE_SKILLS.has(k)
+    ? `Closest code: please check. Kept on the track, but not practiced until the class reaches Stage ${targetOf(LEGACY_SKILL_CODES[k][1]).stage}.`
+    : '');
+  return [
+    '## The mapping',
+    '',
+    'Each old skill moves to this ladder code, by the kid\'s grade (from `src/lib/legacySkills.ts`).',
+    '',
+    '| Old skill | Grade 1 | Grade 2 | Grade 3 | Grade 4 | Note |',
+    '| --- | --- | --- | --- | --- | --- |',
+    ...Object.entries(LEGACY_SKILL_CODES).map(([k, g]) => `| ${k} | ${g[1]} | ${g[2]} | ${g[3]} | ${g[4]} | ${note(k)} |`),
+    '',
+    'The codes:',
+    '',
+    ...codes.map((c) => `- ${cell(kidLabel(c))}`),
+    '',
+    'A skill you removed stays removed. When two old skills land on one code, the kid keeps one row with the more',
+    'active state, so a skill you removed comes back only when two old skills land on one code and one is still active',
+    '(for example, place-words and prepositions both land on 3.6 in grades 1 and 2).',
+    '',
+  ].join('\n');
+}
+
 /** The review file Kyla reads before loading the track mapping SQL: each kid's old skills and their new codes. */
 export function trackReviewMarkdown(result: ReturnType<typeof mergeLegacyTrack>, today: string): string {
   const byName = (a: { studentName: string }, b: { studentName: string }) => a.studentName.localeCompare(b.studentName);
@@ -207,6 +234,7 @@ export function trackReviewMarkdown(result: ReturnType<typeof mergeLegacyTrack>,
     '',
     `${plural(lines.length, 'row', 'rows')} rewritten, ${plural(result.unmapped.length, 'row', 'rows')} left as is.`,
     '',
+    mappingTableMarkdown(),
   ];
   if (flagged.length > 0) {
     out.push('## Please check', '', 'These old skills have no exact ladder code, so they got the closest one.', '',
