@@ -1,0 +1,3886 @@
+{
+  "code": "7.2",
+  "questions": [
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the mentor sentence.",
+      "tiles": [
+        "I",
+        "was",
+        "drawing",
+        "a",
+        "graph",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out."
+      ],
+      "distractors": [
+        "going"
+      ],
+      "picture": "bar-chart"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Yesterday",
+        "at",
+        "noon,",
+        "Theo",
+        "was",
+        "eat",
+        "a",
+        "sandwich",
+        "when",
+        "a",
+        "seagull",
+        "snatched",
+        "it."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "eats",
+        "eating",
+        "eaten"
+      ],
+      "answer": 1,
+      "picture": "sandwich"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova was practicing the piano when a string",
+      "after": "with a loud twang.",
+      "choices": [
+        "snapped",
+        "was snapping",
+        "snaps"
+      ],
+      "answer": 0,
+      "picture": "musical-keyboard"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "Otto",
+        "was",
+        "sketching",
+        "a",
+        "lighthouse",
+        "when",
+        "a",
+        "gust",
+        "of",
+        "wind",
+        "grabbed",
+        "his",
+        "paper."
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "picture": "lighthouse"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Long action or quick action? Sort them.",
+      "groups": [
+        "long action (was / were + -ing)",
+        "quick action (simple past)"
+      ],
+      "items": [
+        {
+          "text": "we were hiking",
+          "group": 0
+        },
+        {
+          "text": "a twig cracked",
+          "group": 1
+        },
+        {
+          "text": "Grandpa was snoring",
+          "group": 0
+        },
+        {
+          "text": "the door slammed",
+          "group": 1
+        },
+        {
+          "text": "the kids were swimming",
+          "group": 0
+        },
+        {
+          "text": "a tire burst",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one shows an action that got interrupted?",
+      "choices": [
+        "We walked in the park when a cyclist rang her bell.",
+        "We were walking in the park when a cyclist rang her bell."
+      ],
+      "answer": 1,
+      "picture": "bicycle"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its simple past form.",
+      "pairs": [
+        {
+          "left": "ring",
+          "right": "rang"
+        },
+        {
+          "left": "fall",
+          "right": "fell"
+        },
+        {
+          "left": "break",
+          "right": "broke"
+        },
+        {
+          "left": "go",
+          "right": "went"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "I was walking home when it was starting to rain.",
+      "right": false,
+      "picture": "umbrella-with-rain-drops"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are long actions. Which one is a quick action?",
+      "words": [
+        "was snoring",
+        "were rehearsing",
+        "slammed",
+        "was knitting"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "balloon",
+        "popped,",
+        "Pip",
+        "was",
+        "napping",
+        "on",
+        "the",
+        "couch."
+      ],
+      "distractors": [
+        "napped"
+      ],
+      "picture": "balloon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "thunder",
+        "boomed",
+        "Zara",
+        "was",
+        "hiding",
+        "under",
+        "her",
+        "blanket."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "boomed.",
+        "boomed,",
+        "booms,"
+      ],
+      "answer": 1,
+      "picture": "cloud-with-lightning"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We",
+      "after": "a sandcastle when a huge wave knocked it down.",
+      "choices": [
+        "was building",
+        "were building",
+        "were build"
+      ],
+      "answer": 1,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that shows the interruption.",
+      "words": [
+        "The",
+        "chef",
+        "was",
+        "whisking",
+        "eggs",
+        "when",
+        "the",
+        "bowl",
+        "slipped."
+      ],
+      "answers": [
+        8
+      ],
+      "picture": "egg"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Pip was chasing a butterfly when he tripped over a log.",
+        "Pip was chasing a butterfly when he was tripping over a log.",
+        "Pip chasing a butterfly when he tripped over a log."
+      ],
+      "answer": 0,
+      "picture": "butterfly"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Comma or no comma? Sort the sentences.",
+      "groups": [
+        "needs a comma",
+        "no comma"
+      ],
+      "items": [
+        {
+          "text": "When the window shattered the guests were dancing.",
+          "group": 0
+        },
+        {
+          "text": "Otto was building a robot when the screwdriver slipped.",
+          "group": 1
+        },
+        {
+          "text": "When Pip yelped Theo was setting the table.",
+          "group": 0
+        },
+        {
+          "text": "The baby was napping when the vacuum roared to life.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Only the long action gets -ing. Match each one to its quick form.",
+      "pairs": [
+        {
+          "left": "was ringing",
+          "right": "rang"
+        },
+        {
+          "left": "was falling",
+          "right": "fell"
+        },
+        {
+          "left": "was popping",
+          "right": "popped"
+        },
+        {
+          "left": "was breaking",
+          "right": "broke"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "squirrels",
+        "was",
+        "chasing",
+        "each",
+        "other",
+        "when",
+        "a",
+        "hawk",
+        "swooped",
+        "down."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "deciduous-tree"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Grandpa",
+        "was",
+        "fixing",
+        "the",
+        "fence",
+        "when",
+        "a",
+        "goat",
+        "butted",
+        "him."
+      ],
+      "distractors": [
+        "butting"
+      ],
+      "picture": "goat"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "When the doorbell rang, the twins were baking cookies.",
+      "right": true,
+      "picture": "cookie"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are spelled right. Which one is not?",
+      "words": [
+        "napping",
+        "hiking",
+        "runing",
+        "swimming"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "When the referee blew the whistle, the players",
+      "after": "toward the goal.",
+      "choices": [
+        "were sprinting",
+        "was sprinting",
+        "sprinting"
+      ],
+      "answer": 0,
+      "picture": "goal-net"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "Blobby",
+        "was",
+        "practicing",
+        "cartwheels",
+        "when",
+        "the",
+        "cake",
+        "toppled."
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "was",
+        "sleep",
+        "on",
+        "the",
+        "sofa",
+        "when",
+        "the",
+        "cat",
+        "leaped",
+        "onto",
+        "my",
+        "chest."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "sleeps",
+        "sleeping",
+        "slept"
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence with an interruption.",
+      "tiles": [
+        "Milo",
+        "was",
+        "flipping",
+        "pancakes",
+        "when",
+        "the",
+        "kitchen",
+        "timer",
+        "dinged."
+      ],
+      "distractors": [
+        "dinging"
+      ],
+      "picture": "pancakes"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Where does the comma go?",
+      "choices": [
+        "When the vase crashed to the floor, the kitten was napping.",
+        "When the vase crashed, to the floor the kitten was napping.",
+        "When the vase, crashed to the floor the kitten was napping."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "I",
+          "group": 0
+        },
+        {
+          "text": "the baby",
+          "group": 0
+        },
+        {
+          "text": "my cousins",
+          "group": 1
+        },
+        {
+          "text": "we",
+          "group": 1
+        },
+        {
+          "text": "Grandma",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each long action to what interrupted it.",
+      "pairs": [
+        {
+          "left": "Theo was blowing up a beach ball",
+          "right": "when the beach ball burst."
+        },
+        {
+          "left": "Zara was carrying a tray of glasses",
+          "right": "when one glass slid off and shattered."
+        },
+        {
+          "left": "Grandma was watering the tomatoes",
+          "right": "when the hose sprang a leak."
+        },
+        {
+          "left": "The kids were building a snowman",
+          "right": "when its head rolled away."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "baby",
+        "was",
+        "yawnning",
+        "when",
+        "the",
+        "radio",
+        "clicked",
+        "on."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "yawning",
+        "yawned",
+        "yawnin"
+      ],
+      "answer": 0,
+      "picture": "yawning-face"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The penguin was ice-skating when it sneezed.",
+      "right": true,
+      "picture": "penguin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these use was or were the right way. Which one does not?",
+      "words": [
+        "we were",
+        "I was",
+        "they was",
+        "she was"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "alarm",
+        "clock",
+        "rang,",
+        "Finn",
+        "was",
+        "dreaming",
+        "about",
+        "dragons."
+      ],
+      "distractors": [
+        "dreamed"
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby was doing a headstand when the lights suddenly",
+      "after": "out.",
+      "choices": [
+        "went",
+        "were going",
+        "go"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "While",
+        "Theo",
+        "was",
+        "mowing",
+        "the",
+        "lawn,",
+        "a",
+        "frog",
+        "hopped",
+        "onto",
+        "his",
+        "shoe."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "frog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "We were walking home when it started to rain.",
+        "We was walking home when it start to rain.",
+        "We were walking home when it was starting to rain."
+      ],
+      "answer": 0,
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it right, or does it need a fix? Sort the sentences.",
+      "groups": [
+        "right",
+        "needs a fix"
+      ],
+      "items": [
+        {
+          "text": "Otto was painting when the easel tipped over.",
+          "group": 0
+        },
+        {
+          "text": "The girls was dancing when the music stopped.",
+          "group": 1
+        },
+        {
+          "text": "When the plate fell, Pip was begging for scraps.",
+          "group": 0
+        },
+        {
+          "text": "Zara was surfing when a wave knock her over.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each sentence start to its ending.",
+      "pairs": [
+        {
+          "left": "The firefighters were eating lunch",
+          "right": "when their siren blared."
+        },
+        {
+          "left": "The astronaut was fixing a solar panel",
+          "right": "when a bolt floated away."
+        },
+        {
+          "left": "The farmer was milking the cow",
+          "right": "when it kicked over the bucket."
+        },
+        {
+          "left": "The baker was decorating a cake",
+          "right": "when the frosting bag burst."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "teacher",
+        "walked",
+        "in,",
+        "the",
+        "students",
+        "was",
+        "whispering",
+        "to",
+        "each",
+        "other."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "picture": "teacher"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "toddler",
+        "was",
+        "stacking",
+        "blocks",
+        "when",
+        "Pip",
+        "knocked",
+        "them",
+        "over."
+      ],
+      "distractors": [
+        "knocking"
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The astronauts were sleeping when a space rock hit the rocket.",
+        "The astronauts was sleeping when a space rock hit the rocket.",
+        "The astronauts were sleep when a space rock hit the rocket."
+      ],
+      "answer": 0,
+      "picture": "rocket"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Nova was sleep when the storm began.",
+      "right": false,
+      "picture": "cloud-with-lightning-and-rain"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "When the volcano erupted, the scientists",
+      "after": "samples nearby.",
+      "choices": [
+        "was collecting",
+        "were collecting",
+        "were collect"
+      ],
+      "answer": 1,
+      "picture": "volcano"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are quick actions. Which one is a long action?",
+      "words": [
+        "crashed",
+        "was humming",
+        "tripped",
+        "shattered"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every verb that shows a quick action.",
+      "words": [
+        "Milo",
+        "was",
+        "carrying",
+        "the",
+        "soup",
+        "to",
+        "the",
+        "table",
+        "when",
+        "he",
+        "tripped",
+        "and",
+        "spilled",
+        "it."
+      ],
+      "answers": [
+        10,
+        12
+      ],
+      "picture": "steaming-bowl"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby",
+        "was",
+        "taking",
+        "a",
+        "bubble",
+        "bath",
+        "when",
+        "the",
+        "rubber",
+        "duck",
+        "quacked."
+      ],
+      "distractors": [
+        "quacking"
+      ],
+      "picture": "bathtub"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which part is the background, and which part interrupted? Sort them.",
+      "groups": [
+        "background (was / were + -ing)",
+        "interruption (simple past)"
+      ],
+      "items": [
+        {
+          "text": "Ruby was feeding the ducks",
+          "group": 0
+        },
+        {
+          "text": "a goose snatched the bread",
+          "group": 1
+        },
+        {
+          "text": "the band was marching",
+          "group": 0
+        },
+        {
+          "text": "a drummer tripped",
+          "group": 1
+        },
+        {
+          "text": "it started to hail",
+          "group": 1
+        },
+        {
+          "text": "I was waiting for the bus",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "wind",
+        "was",
+        "howling",
+        "when",
+        "a",
+        "branch",
+        "crash",
+        "onto",
+        "the",
+        "roof."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "crashes",
+        "crashed",
+        "crashing"
+      ],
+      "answer": 1,
+      "picture": "house"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Otto was polishing his trumpet when the case slammed shut. Which part interrupted?",
+      "choices": [
+        "Otto was polishing",
+        "his trumpet",
+        "the case slammed shut"
+      ],
+      "answer": 2,
+      "picture": "trumpet"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Which interruption fits? Match the parts.",
+      "pairs": [
+        {
+          "left": "Nova was reading a mystery novel",
+          "right": "when the last page tore out."
+        },
+        {
+          "left": "Theo was building a model plane",
+          "right": "when a wing fell off."
+        },
+        {
+          "left": "Dad was frying an egg",
+          "right": "when the yolk broke."
+        },
+        {
+          "left": "The class was planting sunflowers",
+          "right": "when the seed packet ripped."
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The fireworks were lighting up the sky when a firecracker",
+      "after": "right above our heads.",
+      "choices": [
+        "exploded",
+        "was exploding",
+        "explodes"
+      ],
+      "answer": 0,
+      "picture": "fireworks"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the mentor sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "power",
+        "went",
+        "out,",
+        "Theo",
+        "was",
+        "playing",
+        "his",
+        "portable",
+        "game."
+      ],
+      "distractors": [
+        "played"
+      ],
+      "picture": "video-game"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the word that joins the two parts.",
+      "words": [
+        "Ruby",
+        "was",
+        "slicing",
+        "a",
+        "watermelon",
+        "when",
+        "a",
+        "seed",
+        "shot",
+        "across",
+        "the",
+        "table."
+      ],
+      "answers": [
+        5
+      ],
+      "picture": "watermelon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "week,",
+        "Finn",
+        "was",
+        "climbbing",
+        "the",
+        "rope",
+        "in",
+        "gym",
+        "class",
+        "when",
+        "his",
+        "sneaker",
+        "fell",
+        "off."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "climbing",
+        "climing",
+        "climbed"
+      ],
+      "answer": 0,
+      "picture": "running-shoe"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Regular or irregular? Sort the quick actions.",
+      "groups": [
+        "regular (-ed)",
+        "irregular"
+      ],
+      "items": [
+        {
+          "text": "popped",
+          "group": 0
+        },
+        {
+          "text": "slammed",
+          "group": 0
+        },
+        {
+          "text": "crashed",
+          "group": 0
+        },
+        {
+          "text": "fell",
+          "group": 1
+        },
+        {
+          "text": "broke",
+          "group": 1
+        },
+        {
+          "text": "rang",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Theo was buttering a bagel when the toast popped up.",
+        "Theo was buttering a bagel when the toast was popping up.",
+        "Theo buttering a bagel when the toast popped up."
+      ],
+      "answer": 0,
+      "picture": "bagel"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "The quick action needs the simple past. Match each verb to its past form.",
+      "pairs": [
+        {
+          "left": "shake",
+          "right": "shook"
+        },
+        {
+          "left": "sting",
+          "right": "stung"
+        },
+        {
+          "left": "tear",
+          "right": "tore"
+        },
+        {
+          "left": "slide",
+          "right": "slid"
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Zara",
+        "was",
+        "taking",
+        "a",
+        "photograph",
+        "of",
+        "the",
+        "lake",
+        "when",
+        "a",
+        "deer",
+        "ran",
+        "past",
+        "her."
+      ],
+      "distractors": [
+        "running"
+      ],
+      "picture": "deer"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "When the cymbals crashed, the audience was dozing.",
+      "right": true,
+      "picture": "drum"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these need a comma. Which one does not?",
+      "words": [
+        "When the train stopped we were singing.",
+        "When Pip barked the baby was napping.",
+        "We were reading when the bell rang.",
+        "When the vase fell Grandma was dusting."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto and Milo",
+      "after": "a bike tire when the pump broke.",
+      "choices": [
+        "was fixing",
+        "were fixing",
+        "fixing"
+      ],
+      "answer": 1,
+      "picture": "bicycle"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word of the past progressive.",
+      "words": [
+        "While",
+        "the",
+        "twins",
+        "were",
+        "raking",
+        "leaves,",
+        "a",
+        "squirrel",
+        "darted",
+        "through",
+        "the",
+        "pile."
+      ],
+      "answers": [
+        3,
+        4
+      ],
+      "picture": "fallen-leaf"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "night,",
+        "Nova",
+        "was",
+        "write",
+        "a",
+        "poem",
+        "when",
+        "her",
+        "eraser",
+        "rolled",
+        "away."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "writes",
+        "writing",
+        "wrote"
+      ],
+      "answer": 1,
+      "picture": "pencil"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "goalie",
+        "slipped,",
+        "the",
+        "fans",
+        "were",
+        "cheering",
+        "loudly."
+      ],
+      "distractors": [
+        "cheer"
+      ],
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Silly but right, or does it need a fix? Sort them.",
+      "groups": [
+        "right",
+        "needs a fix"
+      ],
+      "items": [
+        {
+          "text": "Blobby was juggling jellyfish when one stung Pip.",
+          "group": 0
+        },
+        {
+          "text": "A dragon was toasting marshmallows when it burped.",
+          "group": 0
+        },
+        {
+          "text": "A giraffe were knitting a scarf when the yarn tangled.",
+          "group": 1
+        },
+        {
+          "text": "The alien was ordering pizza when its spaceship crash.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The owl was hooting when a pinecone dropped.",
+        "The owl were hooting when a pinecone dropped.",
+        "The owl was hoot when a pinecone dropped."
+      ],
+      "answer": 0,
+      "picture": "owl"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is punctuated right?",
+      "choices": [
+        "Theo was tying his shoes, when the bus pulled up.",
+        "Theo was tying his shoes when the bus pulled up.",
+        "When the bus pulled up Theo was tying his shoes."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "The long action needs -ing. Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "sleep",
+          "right": "sleeping"
+        },
+        {
+          "left": "swim",
+          "right": "swimming"
+        },
+        {
+          "left": "ride",
+          "right": "riding"
+        },
+        {
+          "left": "dig",
+          "right": "digging"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "class",
+        "were",
+        "singing",
+        "its",
+        "holiday",
+        "song",
+        "when",
+        "the",
+        "fire",
+        "alarm",
+        "went",
+        "off."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "musical-notes"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Pip",
+        "was",
+        "chewing",
+        "my",
+        "slipper",
+        "when",
+        "the",
+        "phone",
+        "buzzed."
+      ],
+      "distractors": [
+        "buzzing"
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Grandma was knitting a scarf when the cat pounced on the yarn.",
+      "right": true,
+      "picture": "yarn"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that interrupted.",
+      "words": [
+        "A",
+        "dinosaur",
+        "was",
+        "brushing",
+        "its",
+        "enormous",
+        "teeth",
+        "when",
+        "the",
+        "toothbrush",
+        "snapped."
+      ],
+      "answers": [
+        10
+      ],
+      "picture": "t-rex"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "While Ruby",
+      "after": "laps in the pool, a whistle blew.",
+      "choices": [
+        "was swimming",
+        "were swimming",
+        "was swim"
+      ],
+      "answer": 0,
+      "picture": "person-swimming"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are long actions with was / were + -ing. Which one needs a fix?",
+      "words": [
+        "was nibbling",
+        "were whispering",
+        "was scribble",
+        "were dozing"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "I was sleeping when my alarm rang.",
+        "I was sleep when my alarm ring.",
+        "I sleeping when my alarm rang."
+      ],
+      "answer": 0,
+      "picture": "alarm-clock"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the orchestra",
+          "group": 0
+        },
+        {
+          "text": "the band",
+          "group": 0
+        },
+        {
+          "text": "everyone",
+          "group": 0
+        },
+        {
+          "text": "the dancers",
+          "group": 1
+        },
+        {
+          "text": "both drummers",
+          "group": 1
+        },
+        {
+          "text": "you",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "plumber",
+        "was",
+        "fixing",
+        "a",
+        "pipe",
+        "when",
+        "water",
+        "sprayed",
+        "everywhere."
+      ],
+      "distractors": [
+        "spraying"
+      ],
+      "picture": "wrench"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "cousins",
+        "was",
+        "playing",
+        "chess",
+        "with",
+        "each",
+        "other",
+        "when",
+        "Pip",
+        "stole",
+        "a",
+        "knight."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "chess-pawn"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Too many -ings! Match each one to the simple past.",
+      "pairs": [
+        {
+          "left": "was slamming",
+          "right": "slammed"
+        },
+        {
+          "left": "was shattering",
+          "right": "shattered"
+        },
+        {
+          "left": "were starting",
+          "right": "started"
+        },
+        {
+          "left": "was bursting",
+          "right": "burst"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "Ruby",
+        "was",
+        "feeding",
+        "the",
+        "goldfish",
+        "when",
+        "Pip",
+        "knocked",
+        "over",
+        "the",
+        "bowl."
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "picture": "fish"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "While the balloon popped, Pip was sleeping.",
+      "right": false
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one shows an action that got interrupted?",
+      "choices": [
+        "Otto ate his lunch when a wasp landed on his sandwich.",
+        "Otto was eating his lunch when a wasp landed on his sandwich."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "kite",
+        "string",
+        "snapped,",
+        "Finn",
+        "was",
+        "running",
+        "across",
+        "the",
+        "field."
+      ],
+      "distractors": [
+        "ran"
+      ],
+      "picture": "kite"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Grandpa was snoring in his armchair when a pinecone",
+      "after": "the window.",
+      "choices": [
+        "hit",
+        "was hitting",
+        "hits"
+      ],
+      "answer": 0,
+      "picture": "sleeping-face"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the parts of the sentences.",
+      "groups": [
+        "background (was / were + -ing)",
+        "interruption (simple past)"
+      ],
+      "items": [
+        {
+          "text": "the frogs were croaking",
+          "group": 0
+        },
+        {
+          "text": "a heron swooped down",
+          "group": 1
+        },
+        {
+          "text": "Theo was whistling",
+          "group": 0
+        },
+        {
+          "text": "a cup clattered down",
+          "group": 1
+        },
+        {
+          "text": "the waves were crashing",
+          "group": 0
+        },
+        {
+          "text": "the screen froze",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "We were building a snowman when its carrot nose fell off.",
+        "We was building a snowman when its carrot nose fell off.",
+        "We were build a snowman when its carrot nose fell off."
+      ],
+      "answer": 0,
+      "picture": "snowman"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "ice",
+        "cracked,",
+        "both",
+        "skaters",
+        "was",
+        "gliding",
+        "in",
+        "circles."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "ice-skate"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every verb that shows a quick action.",
+      "words": [
+        "When",
+        "the",
+        "thunder",
+        "boomed,",
+        "the",
+        "twins",
+        "were",
+        "reading,",
+        "and",
+        "Pip",
+        "dove",
+        "under",
+        "the",
+        "bed."
+      ],
+      "answers": [
+        3,
+        10
+      ],
+      "picture": "cloud-with-lightning-and-rain"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Nova was icing cupcakes when Pip snatched one. Which part is the long action?",
+      "choices": [
+        "Nova was icing cupcakes",
+        "Pip snatched one",
+        "when"
+      ],
+      "answer": 0,
+      "picture": "cupcake"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Double the last letter! Match each verb to its simple past form.",
+      "pairs": [
+        {
+          "left": "pop",
+          "right": "popped"
+        },
+        {
+          "left": "slam",
+          "right": "slammed"
+        },
+        {
+          "left": "trip",
+          "right": "tripped"
+        },
+        {
+          "left": "drop",
+          "right": "dropped"
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence with an interruption.",
+      "tiles": [
+        "The",
+        "giraffe",
+        "was",
+        "eating",
+        "lunch",
+        "when",
+        "its",
+        "necktie",
+        "got",
+        "caught",
+        "in",
+        "a",
+        "tree."
+      ],
+      "distractors": [
+        "getting"
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Zara was painting a mural when a jar of paint was smashing on the floor.",
+      "right": false,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "When the bubble",
+      "after": ", Pip was trying to catch it.",
+      "choices": [
+        "popped",
+        "was popping",
+        "pops"
+      ],
+      "answer": 0,
+      "picture": "bubbles"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are irregular past forms. Which one is regular?",
+      "words": [
+        "rang",
+        "fell",
+        "crashed",
+        "broke"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "puppy",
+        "was",
+        "chewwing",
+        "a",
+        "sock",
+        "when",
+        "the",
+        "vacuum",
+        "roared",
+        "to",
+        "life."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "chewing",
+        "chewed",
+        "chew"
+      ],
+      "answer": 0,
+      "picture": "socks"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Does it need a comma? Sort the sentences.",
+      "groups": [
+        "needs a comma",
+        "no comma"
+      ],
+      "items": [
+        {
+          "text": "When the guinea pig squeaked the class was reading.",
+          "group": 0
+        },
+        {
+          "text": "Grandma was humming when the kettle whistled.",
+          "group": 1
+        },
+        {
+          "text": "When the volcano erupted the villagers were sleeping.",
+          "group": 0
+        },
+        {
+          "text": "Pip was snoozing when the mail carrier knocked.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "We",
+        "were",
+        "watching",
+        "a",
+        "movie",
+        "when",
+        "a",
+        "moth",
+        "landed",
+        "on",
+        "the",
+        "screen."
+      ],
+      "distractors": [
+        "landing"
+      ],
+      "picture": "television"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "When the bus hit a bump, I was drinking juice.",
+        "When the bus was hitting a bump, I was drinking juice.",
+        "When the bus hit a bump I was drinking juice."
+      ],
+      "answer": 0,
+      "picture": "bus"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the joining word.",
+      "words": [
+        "While",
+        "Finn",
+        "was",
+        "sharpening",
+        "his",
+        "pencil,",
+        "the",
+        "tip",
+        "broke",
+        "off."
+      ],
+      "answers": [
+        0
+      ],
+      "picture": "pencil"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Which interruption goes with each long action? Match them.",
+      "pairs": [
+        {
+          "left": "Zara was paddling the canoe",
+          "right": "when an oar slipped into the lake."
+        },
+        {
+          "left": "Otto was roasting a marshmallow",
+          "right": "when the marshmallow caught fire."
+        },
+        {
+          "left": "The girls were pitching the tent",
+          "right": "when a pole cracked in half."
+        },
+        {
+          "left": "Grandpa was casting his fishing line",
+          "right": "when the hook snagged a boot."
+        }
+      ],
+      "picture": "camping"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Ruby",
+        "was",
+        "lieing",
+        "in",
+        "the",
+        "hammock",
+        "when",
+        "a",
+        "coconut",
+        "thumped",
+        "onto",
+        "the",
+        "sand."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "lying",
+        "lyeing",
+        "lain"
+      ],
+      "answer": 0,
+      "picture": "coconut"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "screen",
+        "door",
+        "banged,",
+        "the",
+        "baby",
+        "was",
+        "sleeping",
+        "peacefully."
+      ],
+      "distractors": [
+        "slept"
+      ],
+      "picture": "baby"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Long action or quick action? Sort them.",
+      "groups": [
+        "long action (was / were + -ing)",
+        "quick action (simple past)"
+      ],
+      "items": [
+        {
+          "text": "the bees were buzzing",
+          "group": 0
+        },
+        {
+          "text": "a jar tipped over",
+          "group": 1
+        },
+        {
+          "text": "I was daydreaming",
+          "group": 0
+        },
+        {
+          "text": "the teacher clapped once",
+          "group": 1
+        },
+        {
+          "text": "the ducks were paddling",
+          "group": 0
+        },
+        {
+          "text": "a frog leaped out",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The squirrels",
+      "after": "acorns in Grandpa's slippers when the gardener dropped a shovel.",
+      "choices": [
+        "were burying",
+        "was burying",
+        "burying"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that interrupted the long action.",
+      "words": [
+        "The",
+        "astronauts",
+        "were",
+        "floating",
+        "around",
+        "the",
+        "cabin",
+        "when",
+        "a",
+        "light",
+        "blinked."
+      ],
+      "answers": [
+        10
+      ],
+      "picture": "rocket"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Flip it: Otto was building a birdhouse when the hammer slipped. Which one is right?",
+      "choices": [
+        "When the hammer slipped, Otto was building a birdhouse.",
+        "When the hammer slipped Otto was building a birdhouse.",
+        "When the hammer slipped, Otto were building a birdhouse."
+      ],
+      "answer": 0,
+      "picture": "hammer"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "When the starting gun fired, the runners were tying their shoes.",
+      "right": true,
+      "picture": "running-shoe"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Fix the quick action. Match each mistake to the right past form.",
+      "pairs": [
+        {
+          "left": "ringed",
+          "right": "rang"
+        },
+        {
+          "left": "falled",
+          "right": "fell"
+        },
+        {
+          "left": "breaked",
+          "right": "broke"
+        },
+        {
+          "left": "runned",
+          "right": "ran"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "On",
+        "Saturday,",
+        "Ruby",
+        "was",
+        "ride",
+        "her",
+        "scooter",
+        "when",
+        "a",
+        "tire",
+        "went",
+        "flat."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "rides",
+        "riding",
+        "rode"
+      ],
+      "answer": 1,
+      "picture": "kick-scooter"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Milo",
+        "was",
+        "stirring",
+        "the",
+        "soup",
+        "when",
+        "a",
+        "cricket",
+        "hopped",
+        "in."
+      ],
+      "distractors": [
+        "hopping"
+      ],
+      "picture": "steaming-bowl"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these show an interruption. Which one does not?",
+      "words": [
+        "I was reading when the phone rang.",
+        "We were hiking when it started to snow.",
+        "Nova was swimming when a whistle blew.",
+        "The kids were laughing and joking."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We were riding to the tenth floor when the elevator",
+      "after": "to a stop.",
+      "choices": [
+        "jerked",
+        "was jerking",
+        "jerks"
+      ],
+      "answer": 0,
+      "picture": "elevator"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive.",
+      "words": [
+        "The",
+        "geese",
+        "were",
+        "honking",
+        "overhead",
+        "when",
+        "a",
+        "plane",
+        "roared",
+        "past."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "airplane"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which went on for a while, and which happened quickly? Sort them.",
+      "groups": [
+        "went on for a while",
+        "happened quickly"
+      ],
+      "items": [
+        {
+          "text": "Grandma was gardening",
+          "group": 0
+        },
+        {
+          "text": "a mole popped up",
+          "group": 1
+        },
+        {
+          "text": "the kids were splashing",
+          "group": 0
+        },
+        {
+          "text": "a cup tipped over",
+          "group": 1
+        },
+        {
+          "text": "the radio was playing",
+          "group": 0
+        },
+        {
+          "text": "someone knocked once",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "A penguin was surfing when a wave knocked off its hat.",
+        "A penguin were surfing when a wave knocked off its hat.",
+        "A penguin was surf when a wave knocked off its hat."
+      ],
+      "answer": 0,
+      "picture": "penguin"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "night,",
+        "Theo",
+        "was",
+        "studyng",
+        "for",
+        "a",
+        "spelling",
+        "test",
+        "when",
+        "his",
+        "lamp",
+        "flickered",
+        "off."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "studying",
+        "studing",
+        "studdying"
+      ],
+      "answer": 0,
+      "picture": "light-bulb"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "piñata",
+        "burst,",
+        "the",
+        "children",
+        "were",
+        "cheering."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "pinata"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Zara was shampooing Pip when he shook water all over her.",
+        "Zara shampooing Pip when he shook water all over her.",
+        "Zara were shampooing Pip when he shook water all over her."
+      ],
+      "answer": 0,
+      "picture": "soap"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each sentence to its flipped version.",
+      "pairs": [
+        {
+          "left": "Pip was snoozing when the mailbox clanged.",
+          "right": "When the mailbox clanged, Pip was snoozing."
+        },
+        {
+          "left": "We were singing when the lights dimmed.",
+          "right": "When the lights dimmed, we were singing."
+        },
+        {
+          "left": "Nova was sketching when the pencil broke.",
+          "right": "When the pencil broke, Nova was sketching."
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "We were hiking up the mountain when it started to hail.",
+      "right": true,
+      "picture": "snow-capped-mountain"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these need were. Which one needs was?",
+      "words": [
+        "we",
+        "the twins",
+        "my teammates",
+        "the goalie"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip",
+      "after": "for treasure when he found a dinosaur bone.",
+      "choices": [
+        "was digging",
+        "were digging",
+        "was dig"
+      ],
+      "answer": 0,
+      "picture": "bone"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the four words that show the long actions.",
+      "words": [
+        "While",
+        "the",
+        "lifeguard",
+        "was",
+        "napping",
+        "and",
+        "the",
+        "kids",
+        "were",
+        "splashing,",
+        "a",
+        "shark",
+        "fin",
+        "popped",
+        "up."
+      ],
+      "answers": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "picture": "shark"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "kitten",
+        "was",
+        "batting",
+        "at",
+        "a",
+        "feather",
+        "when",
+        "Pip",
+        "sneezed."
+      ],
+      "distractors": [
+        "sneezing"
+      ],
+      "picture": "feather"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the sentences.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "Pip ___ snoozing.",
+          "group": 0
+        },
+        {
+          "text": "The geese ___ honking.",
+          "group": 1
+        },
+        {
+          "text": "My brother and I ___ arguing.",
+          "group": 1
+        },
+        {
+          "text": "Nobody ___ listening.",
+          "group": 0
+        },
+        {
+          "text": "The scouts ___ hiking.",
+          "group": 1
+        },
+        {
+          "text": "The moon ___ rising.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "herd",
+        "were",
+        "grazing",
+        "by",
+        "its",
+        "watering",
+        "hole",
+        "when",
+        "lightning",
+        "struck",
+        "a",
+        "tree."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "Dad was grilling corn when a cob fell into the coals.",
+        "Dad were grilling corn when a cob fell into the coals.",
+        "Dad was grill corn when a cob fell into the coals."
+      ],
+      "answer": 0,
+      "picture": "ear-of-corn"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "",
+      "after": "the plate smashed, the waiter was juggling cups.",
+      "choices": [
+        "When",
+        "While",
+        "During"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "A",
+        "raccoon",
+        "was",
+        "rummaging",
+        "through",
+        "our",
+        "trash",
+        "when",
+        "the",
+        "porch",
+        "light",
+        "clicked",
+        "on."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "raccoon"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are quick interruptions. Which one is a background action?",
+      "words": [
+        "the vase smashed",
+        "the cork popped",
+        "the snow was falling",
+        "the gate clicked"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with While. Build the sentence.",
+      "tiles": [
+        "While",
+        "Grandma",
+        "was",
+        "pruning",
+        "the",
+        "roses,",
+        "a",
+        "bee",
+        "stung",
+        "her",
+        "thumb."
+      ],
+      "distractors": [
+        "stinged"
+      ],
+      "picture": "rose"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The hikers",
+      "after": "a steep trail when a goat stole their map.",
+      "choices": [
+        "was climbing",
+        "were climbing",
+        "were climb"
+      ],
+      "answer": 1,
+      "picture": "mountain"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "kids",
+        "were",
+        "swiming",
+        "in",
+        "the",
+        "lake",
+        "when",
+        "a",
+        "fish",
+        "nibbled",
+        "Finn's",
+        "toe."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "swimming",
+        "swim",
+        "swimed"
+      ],
+      "answer": 0,
+      "picture": "tropical-fish"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Right, or needs a fix? Sort the sentences.",
+      "groups": [
+        "right",
+        "needs a fix"
+      ],
+      "items": [
+        {
+          "text": "When the cork popped, everyone was laughing.",
+          "group": 0
+        },
+        {
+          "text": "When the cork popped, everyone were laughing.",
+          "group": 1
+        },
+        {
+          "text": "While the bread was baking, the timer went off.",
+          "group": 0
+        },
+        {
+          "text": "While the glass shattered, Grandpa was dozing.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "We were waiting for the bus when a truck splashed us. Which part is the quick action?",
+      "choices": [
+        "we were waiting",
+        "for the bus",
+        "a truck splashed us"
+      ],
+      "answer": 2,
+      "picture": "bus-stop"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Pip was reading the newspaper when a squirrel waved at him.",
+      "right": true,
+      "picture": "newspaper"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each long action to what interrupted it.",
+      "pairs": [
+        {
+          "left": "The magician was pulling out a rabbit",
+          "right": "when the rabbit hopped away."
+        },
+        {
+          "left": "The pilot was steering through the clouds",
+          "right": "when a goose flew past the window."
+        },
+        {
+          "left": "The scientist was mixing chemicals",
+          "right": "when a test tube cracked."
+        },
+        {
+          "left": "The tailor was hemming a dress",
+          "right": "when the needle broke."
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "While Theo",
+      "after": "the dog, it started to pour.",
+      "choices": [
+        "was walking",
+        "were walking",
+        "walking"
+      ],
+      "answer": 0,
+      "picture": "umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that interrupted the long action.",
+      "words": [
+        "Nova",
+        "was",
+        "balancing",
+        "a",
+        "spoon",
+        "on",
+        "her",
+        "nose",
+        "when",
+        "Otto",
+        "bumped",
+        "her",
+        "elbow."
+      ],
+      "answers": [
+        10
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one is not spelled right?",
+      "words": [
+        "dozing",
+        "flipping",
+        "skiping",
+        "tying"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Finn",
+        "was",
+        "brushing",
+        "his",
+        "teeth",
+        "when",
+        "a",
+        "spider",
+        "dropped",
+        "from",
+        "the",
+        "ceiling."
+      ],
+      "distractors": [
+        "dropping"
+      ],
+      "picture": "spider"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "We were walking home when a dog started to chase us.",
+        "We was walking home when a dog start to chase us.",
+        "We were walking home when a dog was starting to chase us."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "school",
+        "bell",
+        "ringed,",
+        "the",
+        "students",
+        "were",
+        "finishing",
+        "their",
+        "quiz."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "rang,",
+        "rung,",
+        "rings,"
+      ],
+      "answer": 0,
+      "picture": "bell"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Find the long action and the quick action. Sort them.",
+      "groups": [
+        "long action",
+        "quick action"
+      ],
+      "items": [
+        {
+          "text": "the chef was chopping onions",
+          "group": 0
+        },
+        {
+          "text": "a knife fell",
+          "group": 1
+        },
+        {
+          "text": "the twins were arguing",
+          "group": 0
+        },
+        {
+          "text": "Dad walked in",
+          "group": 1
+        },
+        {
+          "text": "the wind was whistling",
+          "group": 0
+        },
+        {
+          "text": "a window broke",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "A ghost was vacuuming the attic when its sheet got stuck.",
+        "A ghost were vacuuming the attic when its sheet got stuck.",
+        "A ghost vacuuming the attic when its sheet got stuck."
+      ],
+      "answer": 0,
+      "picture": "ghost"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A centipede was tying its shoelaces when the closet door",
+      "after": "shut.",
+      "choices": [
+        "slammed",
+        "were slamming",
+        "slam"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two quick actions.",
+      "words": [
+        "Ruby",
+        "was",
+        "frosting",
+        "a",
+        "cake",
+        "when",
+        "Pip",
+        "jumped",
+        "up",
+        "and",
+        "knocked",
+        "it",
+        "over."
+      ],
+      "answers": [
+        7,
+        10
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past form.",
+      "pairs": [
+        {
+          "left": "freeze",
+          "right": "froze"
+        },
+        {
+          "left": "fly",
+          "right": "flew"
+        },
+        {
+          "left": "bite",
+          "right": "bit"
+        },
+        {
+          "left": "catch",
+          "right": "caught"
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "drawbridge",
+        "creaked",
+        "open,",
+        "the",
+        "knights",
+        "were",
+        "polishing",
+        "their",
+        "armor."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "castle"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Last",
+        "Sunday,",
+        "Otto",
+        "was",
+        "fly",
+        "his",
+        "drone",
+        "when",
+        "a",
+        "gust",
+        "of",
+        "wind",
+        "blew",
+        "it",
+        "into",
+        "a",
+        "tree."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "flying",
+        "flew",
+        "flies"
+      ],
+      "answer": 0,
+      "picture": "helicopter"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one uses while the right way?",
+      "choices": [
+        "While we were eating dinner, a plate shattered.",
+        "While a plate shattered, we were eating dinner.",
+        "While we eating dinner, a plate shattered."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these set the scene. Which one interrupts?",
+      "words": [
+        "was humming",
+        "were chatting",
+        "burst",
+        "was drizzling"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the silly sentences: right, or needs a fix?",
+      "groups": [
+        "right",
+        "needs a fix"
+      ],
+      "items": [
+        {
+          "text": "A cactus was singing opera when its hat flew off.",
+          "group": 0
+        },
+        {
+          "text": "The pirates was dancing when the parrot squawked.",
+          "group": 1
+        },
+        {
+          "text": "A shark was polishing its fins when the mirror cracked.",
+          "group": 0
+        },
+        {
+          "text": "The robot was ironing socks when its battery die.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My grandparents",
+      "after": "a jigsaw puzzle when Pip ran off with a piece.",
+      "choices": [
+        "were finishing",
+        "was finishing",
+        "finishing"
+      ],
+      "answer": 0,
+      "picture": "puzzle-piece"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "A",
+        "woodpecker",
+        "was",
+        "tapping",
+        "out",
+        "a",
+        "drum",
+        "solo",
+        "when",
+        "its",
+        "helmet",
+        "slipped."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "bird"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Nova",
+        "was",
+        "sweeping",
+        "the",
+        "porch",
+        "when",
+        "the",
+        "broom",
+        "handle",
+        "broke."
+      ],
+      "distractors": [
+        "breaking"
+      ],
+      "picture": "broom"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The campers were sleeping when a raccoon knocked over the cooler.",
+        "The campers was sleeping when a raccoon knocked over the cooler.",
+        "The campers were sleep when a raccoon knocked over the cooler."
+      ],
+      "answer": 0,
+      "picture": "tent"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one shows an action that got interrupted?",
+      "choices": [
+        "Ruby was building a card house when Pip bumped the table.",
+        "Ruby built a card house when Pip bumped the table."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "trapdoor",
+        "opened,",
+        "the",
+        "audience",
+        "were",
+        "holding",
+        "its",
+        "breath."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "was",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "performing-arts"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the parts: background or interruption?",
+      "groups": [
+        "background (was / were + -ing)",
+        "interruption (simple past)"
+      ],
+      "items": [
+        {
+          "text": "the crowd was cheering",
+          "group": 0
+        },
+        {
+          "text": "the scoreboard blinked off",
+          "group": 1
+        },
+        {
+          "text": "my parents were chatting",
+          "group": 0
+        },
+        {
+          "text": "the umpire shouted",
+          "group": 1
+        },
+        {
+          "text": "Pip was begging",
+          "group": 0
+        },
+        {
+          "text": "a hot dog fell",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "When the canoe hit a rock,",
+      "after": "toward the island.",
+      "choices": [
+        "we were paddling",
+        "we was paddling",
+        "we paddling"
+      ],
+      "answer": 0,
+      "picture": "canoe"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these long actions are written right. Which one is not?",
+      "words": [
+        "were tiptoeing",
+        "was tumble",
+        "was sniffling",
+        "were rowing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word of the past progressive.",
+      "words": [
+        "When",
+        "the",
+        "zipper",
+        "broke,",
+        "Theo",
+        "was",
+        "packing",
+        "his",
+        "suitcase,",
+        "and",
+        "his",
+        "sister",
+        "was",
+        "folding",
+        "towels."
+      ],
+      "answers": [
+        5,
+        6,
+        12,
+        13
+      ],
+      "picture": "luggage"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "lifeguard",
+        "was",
+        "polishing",
+        "her",
+        "sunglasses",
+        "when",
+        "a",
+        "seagull",
+        "landed",
+        "on",
+        "the",
+        "chair."
+      ],
+      "distractors": [
+        "landing"
+      ],
+      "picture": "sunglasses"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Long action or quick action? Sort the verbs.",
+      "groups": [
+        "long action",
+        "quick action"
+      ],
+      "items": [
+        {
+          "text": "was reading",
+          "group": 0
+        },
+        {
+          "text": "heard",
+          "group": 1
+        },
+        {
+          "text": "was sitting",
+          "group": 0
+        },
+        {
+          "text": "crashed",
+          "group": 1
+        },
+        {
+          "text": "were whispering",
+          "group": 0
+        },
+        {
+          "text": "slipped",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "baby",
+        "was",
+        "crawling",
+        "across",
+        "the",
+        "rug",
+        "when",
+        "she",
+        "finded",
+        "a",
+        "crayon."
+      ],
+      "wrongIndex": 9,
+      "fixes": [
+        "found",
+        "finding",
+        "finds"
+      ],
+      "answer": 0,
+      "picture": "crayon"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The divers were exploring a shipwreck when an octopus squirted ink at them.",
+      "right": true,
+      "picture": "octopus"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "When the rope snapped, the climbers were resting on a ledge.",
+        "When the rope snapped the climbers were resting on a ledge.",
+        "When the rope was snapping, the climbers were resting on a ledge."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each subject to the rest of the sentence.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "was packing my backpack when the strap ripped."
+        },
+        {
+          "left": "The twins",
+          "right": "were flying their kite when it started to rain."
+        },
+        {
+          "left": "Pip",
+          "right": "was chasing his tail when the doorbell rang."
+        },
+        {
+          "left": "We",
+          "right": "were eating our lunch when a wasp appeared."
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that interrupted.",
+      "words": [
+        "The",
+        "baker",
+        "was",
+        "kneading",
+        "dough",
+        "when",
+        "the",
+        "oven",
+        "door",
+        "popped",
+        "open."
+      ],
+      "answers": [
+        9
+      ],
+      "picture": "bread"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with When. Build the sentence.",
+      "tiles": [
+        "When",
+        "the",
+        "scoreboard",
+        "flashed,",
+        "the",
+        "players",
+        "were",
+        "catching",
+        "their",
+        "breath."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "stadium"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A grasshopper was",
+      "after": "its violin when the music stand toppled over.",
+      "choices": [
+        "tuning",
+        "tune",
+        "tuned"
+      ],
+      "answer": 0,
+      "picture": "violin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these sentences are right. Which one needs a fix?",
+      "words": [
+        "Pip was snoring when the mail slot clanked.",
+        "When the vase fell, I was dusting.",
+        "I was hiking when a snake slithered past.",
+        "When the kite crashed, we was running."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Long action or quick action? Sort them.",
+      "groups": [
+        "long action (was / were + -ing)",
+        "quick action (simple past)"
+      ],
+      "items": [
+        {
+          "text": "the snow was falling",
+          "group": 0
+        },
+        {
+          "text": "the sled flipped over",
+          "group": 1
+        },
+        {
+          "text": "we were giggling",
+          "group": 0
+        },
+        {
+          "text": "my hat flew off",
+          "group": 1
+        },
+        {
+          "text": "the dogs were barking",
+          "group": 0
+        },
+        {
+          "text": "Dad slipped",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The toddler was blowing bubbles when one landed on Pip's nose.",
+        "The toddler was blowing bubbles when one was landing on Pip's nose.",
+        "The toddler were blowing bubbles when one landed on Pip's nose."
+      ],
+      "answer": 0,
+      "picture": "bubbles"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "sister",
+        "was",
+        "bakeing",
+        "muffins",
+        "when",
+        "the",
+        "flour",
+        "bag",
+        "ripped."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "baking",
+        "baked",
+        "bakking"
+      ],
+      "answer": 0,
+      "picture": "cupcake"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence with an interruption.",
+      "tiles": [
+        "Blobby",
+        "was",
+        "taking",
+        "a",
+        "selfie",
+        "with",
+        "a",
+        "koala",
+        "when",
+        "the",
+        "branch",
+        "cracked."
+      ],
+      "distractors": [
+        "cracking"
+      ],
+      "picture": "koala"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "While Pip sneezed, the baby was sleeping.",
+      "right": false
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each verb to its simple past form.",
+      "pairs": [
+        {
+          "left": "spin",
+          "right": "spun"
+        },
+        {
+          "left": "sink",
+          "right": "sank"
+        },
+        {
+          "left": "swing",
+          "right": "swung"
+        },
+        {
+          "left": "dive",
+          "right": "dove"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the two words that show the long action.",
+      "words": [
+        "Otto's",
+        "little",
+        "brother",
+        "was",
+        "scribbling",
+        "on",
+        "the",
+        "wall",
+        "when",
+        "Mom",
+        "peeked",
+        "in."
+      ],
+      "answers": [
+        3,
+        4
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "When the ice cream",
+      "after": "onto the sidewalk, Zara was licking the sprinkles.",
+      "choices": [
+        "plopped",
+        "was plopping",
+        "plops"
+      ],
+      "answer": 0,
+      "picture": "ice-cream"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "When the wave hit the boat, the fishermen were untangling their nets. Which part is the long action?",
+      "choices": [
+        "the wave hit the boat",
+        "the fishermen were untangling their nets",
+        "When"
+      ],
+      "answer": 1,
+      "picture": "fishing-pole"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Comma or no comma? Sort the sentences.",
+      "groups": [
+        "needs a comma",
+        "no comma"
+      ],
+      "items": [
+        {
+          "text": "When the cuckoo clock chirped Grandpa was dozing.",
+          "group": 0
+        },
+        {
+          "text": "Milo was whittling a stick when the bell rang.",
+          "group": 1
+        },
+        {
+          "text": "When the mailbox flag popped up Pip was napping.",
+          "group": 0
+        },
+        {
+          "text": "The kids were rehearsing when the curtain fell.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "I",
+        "was",
+        "folding",
+        "laundry",
+        "when",
+        "the",
+        "dryer",
+        "buzzed."
+      ],
+      "distractors": [
+        "buzzing"
+      ],
+      "picture": "t-shirt"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "When",
+        "the",
+        "shooting",
+        "star",
+        "streak",
+        "across",
+        "the",
+        "sky,",
+        "we",
+        "were",
+        "stargazing",
+        "on",
+        "the",
+        "roof."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "streaked",
+        "streaks",
+        "streaking"
+      ],
+      "answer": 0,
+      "picture": "shooting-star"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The cat was typing an email when the mouse squeaked.",
+        "The cat were typing an email when the mouse squeaked.",
+        "The cat was type an email when the mouse squeaked."
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these past forms are spelled right. Which one is not?",
+      "words": [
+        "slipped",
+        "dropped",
+        "sliped",
+        "tripped"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word of the past progressive.",
+      "words": [
+        "The",
+        "singers",
+        "were",
+        "warming",
+        "up",
+        "and",
+        "the",
+        "drummer",
+        "was",
+        "tuning",
+        "his",
+        "drums",
+        "when",
+        "the",
+        "stage",
+        "lights",
+        "flickered."
+      ],
+      "answers": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "picture": "drum"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Flip it: Pip was chewing a bone when the gate slammed shut. Which one is right?",
+      "choices": [
+        "When the gate slammed shut, Pip was chewing a bone.",
+        "When the gate slammed shut Pip was chewing a bone.",
+        "When the gate slammed shut, Pip were chewing a bone."
+      ],
+      "answer": 0,
+      "picture": "bone"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each mistake to its fix.",
+      "pairs": [
+        {
+          "left": "we was",
+          "right": "we were"
+        },
+        {
+          "left": "it start",
+          "right": "it started"
+        },
+        {
+          "left": "was sleep",
+          "right": "was sleeping"
+        },
+        {
+          "left": "my alarm ring",
+          "right": "my alarm rang"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo and his dad",
+      "after": "a snow fort when the roof caved in.",
+      "choices": [
+        "were building",
+        "was building",
+        "were build"
+      ],
+      "answer": 0,
+      "picture": "snowflake"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Start with While. Build the sentence.",
+      "tiles": [
+        "While",
+        "the",
+        "twins",
+        "were",
+        "washing",
+        "the",
+        "car,",
+        "the",
+        "hose",
+        "burst."
+      ],
+      "distractors": [
+        "bursting"
+      ],
+      "picture": "automobile"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Regular or irregular? Sort the quick actions.",
+      "groups": [
+        "regular (-ed)",
+        "irregular"
+      ],
+      "items": [
+        {
+          "text": "knocked",
+          "group": 0
+        },
+        {
+          "text": "slipped",
+          "group": 0
+        },
+        {
+          "text": "crashed",
+          "group": 0
+        },
+        {
+          "text": "broke",
+          "group": 1
+        },
+        {
+          "text": "stung",
+          "group": 1
+        },
+        {
+          "text": "threw",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Finn were tossing pebbles into the pond when a frog jumped out.",
+      "right": false,
+      "picture": "frog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the verb that interrupted the long action.",
+      "words": [
+        "The",
+        "whales",
+        "were",
+        "singing",
+        "to",
+        "each",
+        "other",
+        "when",
+        "a",
+        "ship's",
+        "horn",
+        "blasted."
+      ],
+      "answers": [
+        11
+      ],
+      "picture": "ship"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "were",
+        "painting",
+        "his",
+        "skateboard",
+        "by",
+        "himself",
+        "when",
+        "the",
+        "paint",
+        "can",
+        "tipped",
+        "over."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "picture": "skateboard"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "When the hamster escaped, Milo was cleaning its cage.",
+        "When the hamster escaped Milo was cleaning its cage.",
+        "When the hamster escaped, Milo were cleaning its cage."
+      ],
+      "answer": 0,
+      "picture": "hamster"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these can finish \"Nova was reading when ___.\" Which one cannot?",
+      "words": [
+        "the lamp fell",
+        "a moth landed on the page",
+        "the lights went out",
+        "the phone ringing"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Flip the mentor sentence. Start with When.",
+      "tiles": [
+        "When",
+        "a",
+        "cyclist",
+        "rang",
+        "her",
+        "bell,",
+        "we",
+        "were",
+        "walking",
+        "in",
+        "the",
+        "park."
+      ],
+      "distractors": [
+        "ringing"
+      ],
+      "picture": "bicycle"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The fans",
+      "after": "when the mascot's head fell off.",
+      "choices": [
+        "were cheering",
+        "was cheering",
+        "cheering"
+      ],
+      "answer": 0,
+      "picture": "stadium"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing verb.",
+      "words": [
+        "My",
+        "grandmother",
+        "was",
+        "dozing",
+        "in",
+        "the",
+        "sun",
+        "when",
+        "a",
+        "ladybug",
+        "landed",
+        "on",
+        "her",
+        "nose."
+      ],
+      "answers": [
+        3
+      ],
+      "picture": "lady-beetle"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "While Blobby was moonwalking across the stage, a sock flew into the crowd.",
+        "While Blobby moonwalking across the stage, a sock flew into the crowd.",
+        "While Blobby was moonwalking across the stage a sock flew into the crowd."
+      ],
+      "answer": 0
+    }
+  ]
+}
