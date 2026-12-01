@@ -4,6 +4,7 @@ import { sceneNow } from '@/lib/sceneOverride';
 import { NotFoundError, studentFromRequest } from '@/lib/db/kid';
 import { openNight, type NightData } from '@/lib/db/nights';
 import { NotOpenScreen } from '@/components/ui/KidProblems';
+import { koKid } from '@/lib/copy.ko';
 import { NightScreen } from './NightScreen';
 
 export const dynamic = 'force-dynamic';
@@ -22,7 +23,7 @@ export default async function NightPage({ params, searchParams }: { params: Prom
     data = await openNight(student.id, position);
   } catch (e) {
     // A night that isn't open yet (or past 5, or no class target): the same screen as a locked lesson.
-    if (e instanceof NotFoundError) return <NotOpenScreen message="Let’s go back home." backLabel="Back home" />;
+    if (e instanceof NotFoundError) return <NotOpenScreen message="Let’s go back home." backLabel="Back home" parentNote={koKid.notOpenNight} />;
     throw e;
   }
   // Keyed by the night: a refresh that brings another night (a sibling switched in) starts a fresh play, never a

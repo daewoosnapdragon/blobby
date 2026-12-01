@@ -248,6 +248,10 @@ describe('night page', () => {
     render(await page('3'));
     expect(screen.getByText('This isn’t open yet')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Back home/ })).toHaveAttribute('href', '/');
+    // the parent note talks about homework, not a lesson (수업)
+    const { koKid } = await import('@/lib/copy.ko');
+    expect(screen.getByText(koKid.notOpenNight)).toBeInTheDocument();
+    expect(screen.queryByText(/수업/)).toBeNull();
   });
 
   it('a refresh that brings another night (another kid) starts a fresh play', async () => {
