@@ -405,7 +405,7 @@
         "old",
         "map",
         "under",
-        "the",
+        "his",
         "bed."
       ],
       "distractors": [
@@ -626,10 +626,13 @@
         "movie",
         "lasted",
         "a",
-        "hour",
+        "hour,",
         "and",
-        "a",
-        "half."
+        "that",
+        "hour",
+        "felt",
+        "like",
+        "forever."
       ],
       "wrongIndex": 3,
       "fixes": [
@@ -666,7 +669,7 @@
           "group": 1
         },
         {
-          "text": "The sun is hot.",
+          "text": "The ocean is deep.",
           "group": 0
         },
         {
@@ -712,10 +715,7 @@
         "book",
         "about",
         "the",
-        "moon."
-      ],
-      "distractors": [
-        "a"
+        "pyramids."
       ],
       "picture": "books"
     },
@@ -752,7 +752,12 @@
       "stretch": true,
       "prompt": "Tap only the articles.",
       "words": [
-        "Another",
+        "One",
+        "tourist",
+        "stayed",
+        "behind,",
+        "but",
+        "another",
         "tourist",
         "and",
         "an",
@@ -763,8 +768,8 @@
         "volcano."
       ],
       "answers": [
-        3,
-        7
+        8,
+        12
       ]
     },
     {
@@ -784,11 +789,11 @@
       "prompt": "Match each sentence to the missing word.",
       "pairs": [
         {
-          "left": "It took ___ hour.",
+          "left": "Nova ate ___ ice cream cone.",
           "right": "an"
         },
         {
-          "left": "She wore ___ uniform.",
+          "left": "Otto made ___ useful tool.",
           "right": "a"
         },
         {
@@ -828,7 +833,7 @@
         "entire",
         "pizza",
         "in",
-        "the",
+        "Grandma's",
         "bathtub."
       ],
       "distractors": [
@@ -987,10 +992,10 @@
       "stretch": true,
       "prompt": "Three of these are right. Which one is not?",
       "words": [
-        "an hour",
-        "a unicorn",
-        "an uniform",
-        "an island"
+        "an island",
+        "a unicycle",
+        "an useful map",
+        "an onion"
       ],
       "answer": 2
     },

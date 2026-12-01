@@ -187,7 +187,7 @@
     {
       "type": "tap_all",
       "stretch": true,
-      "prompt": "Tap every word that compares.",
+      "prompt": "Tap the comparing words (-er and -est).",
       "words": [
         "In",
         "winter,",
@@ -475,8 +475,9 @@
         "the",
         "silliest",
         "joke",
-        "at",
+        "of",
         "the",
+        "whole",
         "party."
       ],
       "distractors": [
@@ -1032,7 +1033,7 @@
     {
       "type": "tap_all",
       "stretch": true,
-      "prompt": "Find the comparing words. Tap them all.",
+      "prompt": "Tap the comparing words (-er and -est).",
       "words": [
         "Our",
         "silver",
@@ -1122,8 +1123,9 @@
         "the",
         "biggest",
         "watermelon",
-        "at",
+        "in",
         "the",
+        "whole",
         "zoo."
       ],
       "distractors": [

@@ -19,8 +19,9 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 ## 4.4 · I can use was / were.
 
-**60 questions in the bank, 18 ⭐ stretch.** 30 came from the re-tag (1 stretch); the 30 new ones are below (questions 31–60, 17 stretch).
+**60 questions in the bank, 21 ⭐ stretch.** 30 came from the re-tag (4 stretch); the 30 new ones are below (questions 31–60, 17 stretch).
 
+- At review, 3 re-tag questions that are already harder were marked ⭐ stretch (their content is unchanged): 19. Otto and Milo were in the library when the lights went out. · 26. Zara, you were so brave at the doctor's office yesterday! · 30. was or were? (the teacher, the teachers, Finn and I, my best friend, you, the people)
 - Written for G2 (also seen by G3 and G4 as review). Right answers use only was / were. There is no was / were + -ing (that is 7.1), and was / were always comes right after its subject, never across a phrase like "the box of crayons" (7.7).
 - Subjects are names, I / you / we, plain or plural nouns, *Nova and I*, possessives (*Grandma's tomatoes*), and there was / there were. No collective nouns (team, family) and no irregular plurals (mice, children), since those are 6.7 and 4.7.
 - Find and fix: each sentence has an anchor that only the verb can satisfy: a number or *both* with a plural noun, *a* or *this* with a singular noun, or *ourselves*. Fix lists never offer another word that would also be right (no *is* after "this morning").
@@ -63,7 +64,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    Is this sentence right?  
    My new sneakers was too tight.   Right · **Wrong**
 
-40. **4.4 · Find and fix** (picture: shortcake)
+40. **4.4 · Find and fix**
    This chocolate cake ~~were~~ delicious.  
    Fix: **was** · are · be
 
@@ -123,7 +124,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    was: **a fox**, **the bus**  
    were: **the boxes**, **Mom and Dad**, **my favorite jeans**, **the strawberries**
 
-55. **⭐ 4.4 · Build it** (picture: soccer-ball)
+55. **⭐ 4.4 · Build it** (picture: running-shoe)
    Put the words in order.  
    **My brand-new sneakers were muddy after the tournament.**   Extra tile: *was*
 
@@ -150,14 +151,15 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 ## 5.2 · I can add -s to verbs with he / she / it.
 
-**60 questions in the bank, 6 ⭐ stretch.** 55 came from the re-tag (1 stretch); the 5 new ones are below (questions 56–60, 5 stretch).
+**60 questions in the bank, 18 ⭐ stretch.** 55 came from the re-tag (13 stretch); the 5 new ones are below (questions 56–60, 5 stretch).
 
-- Only 5 new questions were needed (55 came from the re-tag), so all 5 are stretch: -ies (studies), a verb that is missing -s next to one that is right without it (I feed), and sorting by spelling rule. The bank stays low on stretch (6 of 60), because the re-tag questions were almost all non-stretch.
+- At review, 12 re-tag questions that are already harder were marked ⭐ stretch (their content is unchanged): 22. After school, Finn finishes his homework and plays outside. · 24. The penguin always takes the bus because he lives far away. · 25. She watches TV after dinner, but her brother does his homework. · 32. Finish the sentence. Sort the verbs. (came, tells, thought, comes, told, thinks) · 35. The librarian notices the open window and closes it. · 36. Every day, Theo finishes his work and goes outside. · 37. My sister watches TV after she does her homework. · 38. When the phone rings, Dad always answers it right away. · 41. Ruby reads a book every night before she goes to bed. · 42. He calls his grandma on Sundays and tells her about school. · 50. My cousins live in Busan, so we visit them every summer. · 55. Every evening, Grandpa waters the plants and feed the cat.
+- Only 5 new questions were needed (55 came from the re-tag), so all 5 are stretch: -ies (studies), a verb that is missing -s next to one that is right without it (I feed), and sorting by spelling rule. The extra tile in the build it is *make*, which cannot make a past-tense sentence.
 - Mentor sentences used: 0. Silly sentences: 0.
 
 56. **⭐ 5.2 · Build it** (picture: scarf)
    Put the words in order.  
-   **Every winter, Grandpa knits a scarf for each grandchild.**   Extra tile: *knit*
+   **Every winter, Grandpa makes a scarf for each grandchild.**   Extra tile: *make*
 
 57. **⭐ 5.2 · Find and fix** (picture: crab)
    The scientist ~~studys~~ tiny crabs, and her assistant counts their shells.  
@@ -219,7 +221,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 26. **⭐ 5.3 · Build it**
    Put the words in order.  
-   **Otto found an old map under the bed.**   Extra tile: *a*
+   **Otto found an old map under his bed.**   Extra tile: *a*
 
 27. **⭐ 5.3 · Find and fix** · *mentor sentence*
    I opened a box. Inside ~~a~~ box was an old submarine.  
@@ -266,12 +268,12 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    **Once upon a time, an ogre lived in an enormous cave.**
 
 38. **⭐ 5.3 · Find and fix** (picture: clapper-board)
-   The movie lasted ~~a~~ hour and a half.  
+   The movie lasted ~~a~~ hour, and that hour felt like forever.  
    Fix: two · many · **an**
 
 39. **5.3 · Sort it**
    Right or not right? Sort them.  
-   Right: **My mom is a nurse.**, **I have an idea.**, **The sun is hot.**  
+   Right: **My mom is a nurse.**, **I have an idea.**, **The ocean is deep.**  
    Not right: **Look at a sky!**, **She ate a orange.**, **He is an pilot.**
 
 40. **5.3 · Fill the blank** (picture: hamster) · *silly*
@@ -283,7 +285,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 42. **5.3 · Build it** (picture: books)
    Put the words in order.  
-   **Zara read an exciting book about the moon.**   Extra tile: *a*
+   **Zara read an exciting book about the pyramids.**
 
 43. **5.3 · Find and fix** (picture: rabbit)
    Look! There is ~~an~~ rabbit in the garden, and the rabbit is eating carrots.  
@@ -291,7 +293,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 44. **⭐ 5.3 · Tap them all**
    Tap only the articles.  
-   Another · tourist · and · **an** · eager · guide · climbed · **a** · volcano.
+   One · tourist · stayed · behind, · but · another · tourist · and · **an** · eager · guide · climbed · **a** · volcano.
 
 45. **5.3 · Pick one**
    A robot wrote these. Which one is right?  
@@ -299,7 +301,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 46. **⭐ 5.3 · Match pairs**
    Match each sentence to the missing word.  
-   It took \_\_\_ hour. → **an** · She wore \_\_\_ uniform. → **a** · We swam in \_\_\_ Pacific Ocean. → **the**
+   Nova ate \_\_\_ ice cream cone. → **an** · Otto made \_\_\_ useful tool. → **a** · We swam in \_\_\_ Pacific Ocean. → **the**
 
 47. **⭐ 5.3 · Right or wrong**
    Is this sentence right?  
@@ -310,7 +312,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 49. **⭐ 5.3 · Build it** (picture: pizza) · *silly*
    Build the sentence.  
-   **Blobby ate an entire pizza in the bathtub.**   Extra tile: *a*
+   **Blobby ate an entire pizza in Grandma's bathtub.**   Extra tile: *a*
 
 50. **5.3 · Find and fix** (picture: dog)
    Nova found a puppy in the rain. ~~A~~ puppy had muddy paws.  
@@ -344,7 +346,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 57. **⭐ 5.3 · Odd one out**
    Three of these are right. Which one is not?  
-   an hour · a unicorn · **an uniform** · an island
+   an island · a unicycle · **an useful map** · an onion
 
 58. **5.3 · Fill the blank** (picture: astronaut)
    Theo wants to be \_\_\_ astronaut.   **an** · a · some
@@ -390,7 +392,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    A giraffe is \_\_\_ than a zebra.   **taller** · tallest · more tall
 
 10. **⭐ 5.5 · Tap them all**
-   Tap every word that compares.  
+   Tap the comparing words (-er and -est).  
    In · winter, · my · sister · skates · **faster** · than · her · coach · and · jumps · the · **highest** · of · all.
 
 11. **5.5 · Pick one** (picture: cat)
@@ -452,7 +454,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 25. **⭐ 5.5 · Build it** (picture: face-with-tears-of-joy) · *silly*
    Build the sentence.  
-   **Blobby told the silliest joke at the party.**   Extra tile: *sillier*
+   **Blobby told the silliest joke of the whole party.**   Extra tile: *sillier*
 
 26. **5.5 · Fill the blank** (picture: sandwich)
    Milo's sandwich is \_\_\_ than mine.   biggest · **bigger** · more big
@@ -566,7 +568,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    louder · sweeter · **newest** · warmer
 
 54. **⭐ 5.5 · Tap them all**
-   Find the comparing words. Tap them all.  
+   Tap the comparing words (-er and -est).  
    Our · silver · ladder · is · **longer** · than · Grandpa's · ladder, · but · his · rope · is · the · **longest.**
 
 55. **5.5 · Sort it**
@@ -580,7 +582,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 57. **5.5 · Build it** (picture: hippopotamus) · *silly*
    Make a sentence from the tiles.  
-   **The hungry hippo ate the biggest watermelon at the zoo.**   Extra tile: *bigger*
+   **The hungry hippo ate the biggest watermelon in the whole zoo.**   Extra tile: *bigger*
 
 58. **⭐ 5.5 · Pick one**
    Which one is right?  
@@ -599,7 +601,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 **60 questions in the bank, 21 ⭐ stretch.** The bank is new, so all 60 are listed below.
 
-- Written for G3. Right answers are -ly adverbs that tell how, plus *well* in two stretch questions (5.7 week 3). Wrong choices never put *slow*, *loud*, *quick*, *fast* or *hard* where they would work as adverbs without -ly, since "drive slow" and "sing loud" are fine English. (The one *slow* tile, in question 8, can only go in front of the verb, where it is not right.)
+- Written for G3. Right answers are -ly adverbs that tell how, plus *well* in two stretch questions (5.7 week 3). Wrong choices never put *slow*, *loud*, *quick*, *fast* or *hard* where they would work as adverbs without -ly, since "drive slow" and "sing loud" are fine English.
 - Find and fix: the wrong word is an adverb in front of a noun (*the happily kids*), a misspelled -ly word (*carefuly*), or an adjective after a moving verb with *into / across / onto*, so the fix cannot be to change the verb to *looked* or *was*.
 - Build it: the -ly word carries the period and comes last, so it cannot move. The one exception is the mentor sentence (*The careful driver slowly defrosted the windows.*), where the adverb has only one natural place.
 - Stretch questions use -ly adjectives as traps (*friendly, lovely, elderly, curly, chilly*), linking verbs that take an adjective (*smells delicious, looked calm, tasted terrible*), *well* vs *good*, and spellings like *gently, simply, angrily*.
@@ -635,9 +637,9 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 8. **⭐ 5.7 · Build it** (picture: automobile) · *mentor sentence*
    Put the words in order.  
-   **The careful driver slowly defrosted the windows.**   Extra tile: *slow*
+   **The careful driver slowly defrosted the windows.**
 
-9. **⭐ 5.7 · Find and fix** (picture: flashlight)
+9. **⭐ 5.7 · Find and fix**
    Finn tiptoed ~~nervous~~ into the dark basement.  
    Fix: **nervously** · nervousness · nervousy
 
@@ -685,7 +687,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
    Grandma's soup smells \_\_\_.   deliciously · **delicious** · deliciousy
 
 21. **5.7 · Tap them all** (picture: firefighter)
-   Tap every adjective (describing word).  
+   Tap every adjective.  
    The · **brave** · firefighter · quickly · climbed · the · **tall** · ladder.
 
 22. **5.7 · Find and fix** (picture: beach-with-umbrella)
@@ -812,7 +814,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 52. **5.7 · Match pairs** (picture: lion)
    Match the parts of each sentence.  
-   The lion roared → **fiercely.** · The lion was → **fierce.** · The kitten purred → **sweetly.**
+   The lion roared → **fiercely.** · The lion was → **fierce.**
 
 53. **⭐ 5.7 · Pick one**
    Which one would your teacher write?  

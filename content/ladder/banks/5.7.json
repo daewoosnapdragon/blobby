@@ -159,9 +159,6 @@
         "the",
         "windows."
       ],
-      "distractors": [
-        "slow"
-      ],
       "picture": "automobile"
     },
     {
@@ -182,8 +179,7 @@
         "nervousness",
         "nervousy"
       ],
-      "answer": 0,
-      "picture": "flashlight"
+      "answer": 0
     },
     {
       "type": "tap_all",
@@ -375,7 +371,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every adjective (describing word).",
+      "prompt": "Tap every adjective.",
       "words": [
         "The",
         "brave",
@@ -980,10 +976,6 @@
         {
           "left": "The lion was",
           "right": "fierce."
-        },
-        {
-          "left": "The kitten purred",
-          "right": "sweetly."
         }
       ],
       "picture": "lion"

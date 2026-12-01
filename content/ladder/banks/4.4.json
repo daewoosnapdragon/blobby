@@ -266,7 +266,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "Otto",
         "and",
@@ -382,7 +382,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "Zara, you",
       "after": "so brave at the doctor's office yesterday!",
       "choices": [
@@ -453,7 +453,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "was or were?",
       "groups": [
         "was",
@@ -673,8 +673,7 @@
         "are",
         "be"
       ],
-      "answer": 0,
-      "picture": "shortcake"
+      "answer": 0
     },
     {
       "type": "odd_one_out",
@@ -982,7 +981,7 @@
       "distractors": [
         "was"
       ],
-      "picture": "soccer-ball"
+      "picture": "running-shoe"
     },
     {
       "type": "fill_blank",

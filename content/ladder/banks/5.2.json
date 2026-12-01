@@ -319,7 +319,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "One of these is right. Tap it.",
       "choices": [
         "After school, Finn finishes his homework and plays outside.",
@@ -344,7 +344,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "The penguin always",
       "after": "the bus because he lives far away.",
       "choices": [
@@ -357,7 +357,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "She",
         "watches",
@@ -501,7 +501,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Finish the sentence. Sort the verbs.",
       "groups": [
         "Yesterday, he ...",
@@ -569,7 +569,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "A robot wrote these. Which one is right?",
       "choices": [
         "The librarian notices the open window and closes it.",
@@ -580,7 +580,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Which one would your teacher write?",
       "choices": [
         "Every day, Theo finish his work and goes outside.",
@@ -591,7 +591,7 @@
     },
     {
       "type": "pick_one",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Tap the sentence with no mistakes.",
       "choices": [
         "My sister watch TV after she does her homework.",
@@ -602,7 +602,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "When the phone rings, Dad always",
       "after": "it right away.",
       "choices": [
@@ -638,7 +638,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "Ruby",
         "reads",
@@ -662,7 +662,7 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
         "He",
         "call",
@@ -806,7 +806,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "My cousins",
       "after": "in Busan, so we visit them every summer.",
       "choices": [
@@ -911,7 +911,7 @@
     },
     {
       "type": "right_wrong",
-      "stretch": false,
+      "stretch": true,
       "sentence": "Every evening, Grandpa waters the plants and feed the cat.",
       "right": false
     },
@@ -923,7 +923,7 @@
         "Every",
         "winter,",
         "Grandpa",
-        "knits",
+        "makes",
         "a",
         "scarf",
         "for",
@@ -931,7 +931,7 @@
         "grandchild."
       ],
       "distractors": [
-        "knit"
+        "make"
       ],
       "picture": "scarf"
     },
