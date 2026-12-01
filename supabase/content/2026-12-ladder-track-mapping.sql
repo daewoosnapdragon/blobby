@@ -1,6 +1,7 @@
 -- Review tracks: old skill keys -> ladder codes (src/lib/legacySkills.ts). Safe to run twice.
--- Run after migration 0005. When two old skills land on one code, the row keeps the earlier added_at and the
--- more active state (active, then mastered, then removed).
+-- Run right after the new app is deployed (after migration 0005 and the bundles): the old app only knows the old
+-- names. When two old skills land on one code, the row keeps the earlier added_at and the more active state
+-- (active, then mastered, then removed).
 begin;
 
 with map(grade, old_skill, code) as (values

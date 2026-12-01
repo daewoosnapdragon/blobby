@@ -4,8 +4,9 @@
 // wp_student_skills row with the kid's name and class grade (read-only; it changes nothing) and writes two files:
 //   content/review/2026-12-ladder-track-mapping.md    the review list for Kyla: student, old skill, new code,
 //                                                      with closest-code skills (comma-splice, fragments) flagged
-//   supabase/content/2026-12-ladder-track-mapping.sql  the SQL Kyla pastes into the Supabase SQL editor, after
-//                                                      migration 0005 and before the ladder bank files
+//   supabase/content/2026-12-ladder-track-mapping.sql  the SQL Kyla pastes into the Supabase SQL editor, right
+//                                                      after the new app is deployed (migration 0005 and the
+//                                                      bundles come before the deploy)
 // The SQL doesn't depend on what the script read: it maps whatever old rows exist when it runs, merging two old
 // skills that land on one code (earlier added_at, more active state), and is safe to run twice. Run the script
 // again right before loading so the review list matches the data.

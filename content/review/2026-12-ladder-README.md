@@ -3,7 +3,7 @@
 Kyla, this is the one page to start from. It lists every review file for the new ladder banks, how many questions
 each code has, and the few things for you to decide. Every review file matches the bank files as they are now
 (checked Dec 2). To load everything into the app, follow `supabase/content/README.md`, "Loading the ladder banks"
-(migration 0005 first, then deploy, then the track mapping and the bundles, then the audio).
+(migration 0005, then the six bundles, then deploy, then the track mapping, then the audio).
 
 **In all: 3,179 questions in 43 codes, 1,050 of them ⭐ stretch.**
 
@@ -29,7 +29,8 @@ question.
 | 6.2 | `2026-12-ladder-bank-6.2.md` | Batch 4: G3's next target. |
 | 7.2 | `2026-12-ladder-bank-7.2.md` | Batch 4: G4's next target. |
 
-Also: `2026-12-ladder-track-mapping.md` says how to check kids' review skills after the track mapping, and
+Also: `2026-12-ladder-track-mapping.md` has the old-skill to code table to check, and how to check kids' review
+skills after the track mapping, and
 `2026-12-01-ladder-week1-sample.md` is the sample week you reacted to before the banks were written.
 
 ## Every code
@@ -114,7 +115,8 @@ None of these block loading. Each one is a choice we made for now; tell Claude i
 
 - **Leaderboard ties:** a night pays a flat 10 stars, so many kids can tie. The top-5 board shows everyone tied at a
   place up to 5, and in a small class the lowest kid with stars can appear at the bottom of the board.
-- **Free practice card:** for classes on nights, the "Mixed review for bonus stars" card may not appear (it still
-  depends on the old plan weeks). "Practice again" from Tricky today works.
+- **Free practice card:** for classes on nights, free practice mixes questions from the class's target and every
+  code below it, with a kid's missed ones coming back more often. "Practice again" from Tricky today works for any
+  code at or below the target, or on the kid's review skills.
 - **Older weeks on the class page:** you can see this week, last week and the total. A picker for older weeks is
   planned for Phase 2.

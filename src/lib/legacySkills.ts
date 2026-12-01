@@ -140,8 +140,9 @@ function mapValues(): string {
 export function trackMappingSql(): string {
   const map = `map(grade, old_skill, code) as (values\n    ${mapValues()}\n  )`;
   return `-- Review tracks: old skill keys -> ladder codes (src/lib/legacySkills.ts). Safe to run twice.
--- Run after migration 0005. When two old skills land on one code, the row keeps the earlier added_at and the
--- more active state (active, then mastered, then removed).
+-- Run right after the new app is deployed (after migration 0005 and the bundles): the old app only knows the old
+-- names. When two old skills land on one code, the row keeps the earlier added_at and the more active state
+-- (active, then mastered, then removed).
 begin;
 
 with ${map},
@@ -228,7 +229,7 @@ export function trackReviewMarkdown(result: ReturnType<typeof mergeLegacyTrack>,
     `# Review tracks: old skills to ladder codes (${today})`,
     '',
     'Each kid\'s review skills move from the old skill names to ladder codes. Read this list, then load',
-    '`supabase/content/2026-12-ladder-track-mapping.sql` in the Supabase SQL editor (after migration 0005).',
+    '`supabase/content/2026-12-ladder-track-mapping.sql` in the Supabase SQL editor, right after the new app is deployed.',
     'When two old skills land on one code, the kid keeps one row: the earlier start date and the more active state',
     '(working on, then mastered, then removed).',
     '',

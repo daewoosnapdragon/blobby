@@ -5,25 +5,33 @@ You paste each file into the Supabase SQL editor (SQL Editor → New query → p
 Before you load, have a look at the review index, `content/review/2026-12-ladder-README.md`: it lists every
 review file and a few things for you to decide.
 
-Do steps 1 to 4 in one sitting, in the evening (Korea time), when kids aren't practicing. The audio (step 5) can
-run on its own afterwards.
+Steps 1 and 2 only add things, and the app kids use now leaves them alone, so they're safe any time. Do steps 3 and 4
+together, when kids are least likely to be practicing: a weekday morning, Korea time (say 9 to 11 am), while
+they're at school. Not in the evening: that's when they do homework. The audio (step 5) can run on its own
+afterwards.
 
 ## Steps, in order
 
-1. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`), before you deploy. It adds what ladder
-   homework needs (codes on questions, class targets, nights, breaks) and starts each class at its grade's target.
-   It only adds things, so the app kids are using now keeps working after it.
-2. **Deploy the app.** The new app needs what step 1 added, which is why the migration goes first.
-3. **The track mapping** (`supabase/content/2026-12-ladder-track-mapping.sql`). It moves each kid's review skills
-   from the old skill names to ladder codes.
-4. **The six bundles** (`ladder-bundle-1-…sql` to `ladder-bundle-6-…sql`), in any order. Paste the whole file
-   and run it. Each one is a bit under 1 MB; the editor may take a few seconds to paste and run it.
+1. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`). It adds what ladder homework needs (codes
+   on questions, class targets, nights, breaks) and starts each class at its grade's target, counted from Monday,
+   Dec 7. It only adds things, so the app kids are using now keeps working after it.
+2. **The six bundles** (`ladder-bundle-1-…sql` to `ladder-bundle-6-…sql`), in any order. Paste bundle 4 first:
+   it's the smallest, so it's a quick test that pasting and running works. Paste the whole file and run it. Each
+   one is a bit under 1 MB; the editor may take a few seconds to paste and run it. The app kids use now ignores
+   these questions (they belong to no lesson and no grade), so nothing changes for kids yet.
+3. **Deploy the app.** The new app needs what steps 1 and 2 added: the migration's tables, and questions for the
+   first night.
+4. **The track mapping** (`supabase/content/2026-12-ladder-track-mapping.sql`), right after the deploy. It moves
+   each kid's review skills from the old skill names to ladder codes. Not before the deploy: the old app only
+   knows the old names, so it would stop mixing in "just for you" questions and add the old names back as kids
+   play.
 5. **Make the audio.** Open **Plans → Read-aloud audio** and press **Make missing audio**. Leave the page open
    until it says "All sentences have audio". The new questions have about 12,000 sentences to read aloud, and the
    card makes about 20 at a time (roughly 5 to 15 seconds each time), so plan on **roughly 1 to 2 hours**. It may be
    quicker, because sentences that already have audio are reused. If it stops with a message, wait a minute and
    press it again; what it already made is saved. You can also press **Stop** and come back later. Until it's done,
-   new questions have no "Hear it" button.
+   new questions have no "Hear it" button. (You can start this right after step 2 if you like: the card in the app
+   kids use now already counts the new questions.)
 
 ## What each bundle has
 

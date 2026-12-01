@@ -2,7 +2,7 @@
 -- Paste all of this into the Supabase SQL editor and press Run.
 -- Safe to run more than once: it adds questions that are missing and updates ones that changed.
 -- Questions you deleted in the app stay deleted. If anything goes wrong, nothing changes.
--- Load migration 0005 and 2026-12-ladder-track-mapping.sql first. The bundles can go in any order.
+-- Load migration 0005 first. The bundles can go in any order, before the new app is deployed.
 --
 -- code  questions  stretch
 -- 3.1   200        72
