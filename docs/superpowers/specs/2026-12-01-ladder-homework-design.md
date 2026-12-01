@@ -31,7 +31,7 @@ so questions should feel that way. No other teacher or class uses the app.
 4. **Missed questions come back at the end of the night.** The night isn't finished until each one is answered
    right on the first try of its comeback.
 5. **About 15 minutes a night, tops.**
-6. **Big banks, little repetition.** About **150 questions per current-target code**, about a third ⭐ stretch.
+6. **Big banks, little repetition.** About **200 questions per current-target code**, about a third ⭐ stretch.
    A kid doesn't see the same question within about 3 weeks, unless they missed it.
 7. **A Friday Write error checklist** for Kyla. She ticks the errors she sees in a kid's Friday Write, taken from
    the Scope and Sequence "Common errors at this stage" tables. Each error maps to a ladder code, and ticking it
@@ -299,6 +299,15 @@ How a night's questions come to exist:
 
   They are imported with the existing importer, extended for codes, stretch and `read_answer`. The importer
   rejects unknown codes, pictures that don't exist, and the schema's usual errors.
+- **One bank per code, shared by all four classes.** *(Claude's call, after the builder check.)*
+  - Every question in code X's bank uses only grammar at or below X: that code, its stage's "now expected"
+    codes, and earlier stages. It never uses a later target.
+  - That makes the bank safe for any class whose target is at or past X. For example, a 4.4 question written
+    for G2 is fine for G3 and G4 spiral slots.
+  - Older classes get a bank's ⭐ stretch questions first.
+  - Re-tagged questions (below) join a bank only if they follow the same rule.
+  - `bank_grade` is no longer used for ladder banks. Authorization is "the code is at or below the kid's class
+    target, or is on the kid's track."
 - **Pitch:** each code's bank is written for the class that is on it (3.x for G1, 4.x for G2, 6.x for G3,
   7.x for G4), at an advanced level:
   - rich vocabulary
@@ -312,7 +321,7 @@ How a night's questions come to exist:
 
   | Bank | Size |
   |---|---|
-  | Current-target codes | about 150 questions and 20 passages |
+  | Current-target codes | about 200 questions (50 a week for up to 4 weeks) and 20 passages |
   | Recent and spiral codes (earlier stages) | about 40 questions each |
 
 - **Reusing reviewed questions:** today's test-week and review-bank questions (about 730) are re-tagged with a
@@ -343,7 +352,7 @@ one-week plan in today's lesson model, so kids still practice ladder content. Sw
 ## Open questions for Kyla
 
 - **Winter break:** the class targets freeze on the last target before break, and nights keep mixing. But only
-  one or two targets will be done by then, and 25 nights × 10 current-target questions is more than a 150-bank
+  one or two targets will be done by then, and 25 nights × 10 current-target questions is more than a 200-question bank
   without repeats. Should break nights lean harder on the recent and spiral slots? Or should Kyla step the
   target forward through break as review of codes she has taught before?
 
