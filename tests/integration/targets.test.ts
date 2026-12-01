@@ -50,4 +50,51 @@ describe('class targets', () => {
     expect(await targetHistory(CLASS.id)).toEqual(['3.2']);
     await expect(setTarget(CLASS.id, '9.99', NOW)).rejects.toThrow();
   });
+
+  it('setTarget to the current code is a no-op', async () => {
+    const { setTarget, currentTarget } = await T();
+    const count = async () => (await sql<{ n: number }[]>`select count(*)::int as n from wp_class_targets where class_id = ${CLASS.id}`)[0].n;
+    const before = await count();
+    const later = new Date('2026-12-09T03:00:00Z');
+    await setTarget(CLASS.id, '3.1', later);
+    expect(await count()).toBe(before);
+    expect(await currentTarget(CLASS.id, later)).toEqual({ code: '3.1', setOn: '2026-12-01', weeks: 2 });
+  });
+
+  it('moveOn waits on the class row lock and then sees the serialized result', async () => {
+    const { moveOn, currentTarget } = await T();
+    const count = async () => (await sql<{ n: number }[]>`select count(*)::int as n from wp_class_targets where class_id = ${CLASS.id}`)[0].n;
+    const before = await count(); // current is 3.1
+    let release!: () => void;
+    const held = new Promise<void>((r) => { release = r; });
+    let locked!: () => void;
+    const gotLock = new Promise<void>((r) => { locked = r; });
+    const holder = sql.begin(async (tx) => {
+      await tx`select id from wp_classes where id = ${CLASS.id} for update`;
+      locked();
+      await held;
+      // Another teacher moved the class on while we held the lock.
+      await tx`insert into wp_class_targets (class_id, code, set_on, set_at) values (${CLASS.id}, '3.2', '2026-12-01', clock_timestamp())`;
+    });
+    await gotLock;
+    let done = false;
+    const mover = moveOn(CLASS.id, '3.1', NOW).then((r) => { done = true; return r; });
+    await new Promise((r) => setTimeout(r, 300));
+    expect(done).toBe(false);
+    expect(await count()).toBe(before);
+    release();
+    await holder;
+    expect((await mover).code).toBe('3.2');
+    expect(await count()).toBe(before + 1); // no double advance
+    expect((await currentTarget(CLASS.id, NOW))?.code).toBe('3.2');
+  });
+
+  it('moveOn on the last code is a no-op', async () => {
+    const { moveOn, setTarget, currentTarget } = await T();
+    const { LADDER } = await import('../../src/lib/ladder');
+    const last = LADDER[LADDER.length - 1].code;
+    await setTarget(CLASS.id, last, NOW);
+    expect((await moveOn(CLASS.id, last, NOW)).code).toBe(last);
+    expect((await currentTarget(CLASS.id, NOW))?.code).toBe(last);
+  });
 });

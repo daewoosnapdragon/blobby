@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { TargetCard } from '@/app/teacher/class/[id]/TargetCard';
-import { kidLabel } from '@/lib/ladder';
+import { kidLabel, LADDER } from '@/lib/ladder';
 
 const noop = async () => {};
 
@@ -14,5 +14,12 @@ describe('TargetCard', () => {
     expect(screen.getByText('Do nothing to stay on this target.')).toBeInTheDocument();
     expect(screen.getByRole('combobox', { name: 'Set target…' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Set' })).toBeInTheDocument();
+  });
+
+  it('hides Move on at the end of the ladder', () => {
+    const last = LADDER[LADDER.length - 1].code;
+    render(<TargetCard classId="c1" code={last} weeks={1} moveOnAction={noop} setTargetAction={noop} />);
+    expect(screen.queryByRole('button', { name: /Move on/ })).toBeNull();
+    expect(screen.getByText('Do nothing to stay on this target.')).toBeInTheDocument();
   });
 });

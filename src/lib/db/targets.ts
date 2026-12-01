@@ -57,6 +57,10 @@ export async function setTarget(classId: string, code: string, now: Date = new D
   if (!isCode(code)) throw new Error(`Not a ladder code: ${code}`);
   await sql.begin(async (tx) => {
     await tx`select id from wp_classes where id = ${classId} for update`;
+    // Same code again (a stray double tap on Set) changes nothing, so "Week N" is not reset.
+    const [cur] = await tx<{ code: string }[]>`
+      select code from wp_class_targets where class_id = ${classId} order by set_at desc, id limit 1`;
+    if (cur?.code === code) return;
     await tx`insert into wp_class_targets (class_id, code, set_on, set_at) values (${classId}, ${code}, ${seoulDate(now)}, clock_timestamp())`;
   });
 }
