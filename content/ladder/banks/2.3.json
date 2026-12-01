@@ -573,27 +573,16 @@
       ]
     },
     {
-      "type": "match_pairs",
+      "type": "fill_blank",
       "stretch": true,
-      "prompt": "Match each one to the word that can take its place.",
-      "pairs": [
-        {
-          "left": "my aunt and uncle",
-          "right": "they"
-        },
-        {
-          "left": "my classmates and I",
-          "right": "we"
-        },
-        {
-          "left": "the rhinoceros",
-          "right": "it"
-        },
-        {
-          "left": "my grandma",
-          "right": "she"
-        }
-      ]
+      "before": "My aunt and uncle are from Mexico.",
+      "after": "are both pilots.",
+      "choices": [
+        "We",
+        "She",
+        "They"
+      ],
+      "answer": 2
     },
     {
       "type": "fill_blank",
@@ -620,7 +609,7 @@
     },
     {
       "type": "build_it",
-      "stretch": true,
+      "stretch": false,
       "prompt": "Put the tiles in order.",
       "tiles": [
         "The",
@@ -872,7 +861,7 @@
     },
     {
       "type": "sort_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Is it right? Sort them.",
       "groups": [
         "Right",
@@ -888,7 +877,7 @@
           "group": 0
         },
         {
-          "text": "The cats are fluffy.",
+          "text": "The hedgehogs are prickly.",
           "group": 0
         },
         {
@@ -900,7 +889,7 @@
           "group": 1
         },
         {
-          "text": "The dogs is wet.",
+          "text": "The raccoons is sneaky.",
           "group": 1
         }
       ]

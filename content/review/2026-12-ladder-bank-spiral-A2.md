@@ -42,9 +42,8 @@ here is in the app yet.
    we: **Nova and I**, **my dad and I**, **my sister and I**  
    they: **Theo and Finn**, **the ducks**, **the teachers**
 
-35. **⭐ 2.3 · Match pairs**
-   Match each one to the word that can take its place.  
-   my aunt and uncle → **they** · my classmates and I → **we** · the rhinoceros → **it** · my grandma → **she**
+35. **⭐ 2.3 · Fill the blank**
+   My aunt and uncle are from Mexico. \_\_\_ are both pilots.   We · She · **They**
 
 36. **⭐ 2.3 · Fill the blank**
    Theo and I are on a team. \_\_\_ are teammates.   He · It · **We**
@@ -53,7 +52,7 @@ here is in the app yet.
    Pick the right sentence.  
    The frogs is green. · **The frogs are green.** · The frogs am green.
 
-38. **⭐ 2.3 · Build it**
+38. **2.3 · Build it**
    Put the tiles in order.  
    **The giraffes are very tall.**   Extra tile: *is*
 
@@ -113,10 +112,10 @@ here is in the app yet.
    Put the words in order.  
    **My neighbors are from Brazil.**   Extra tile: *is*
 
-53. **2.3 · Sort it**
+53. **⭐ 2.3 · Sort it**
    Is it right? Sort them.  
-   Right: **We are hungry.**, **They are kind.**, **The cats are fluffy.**  
-   Not right: **We is sleepy.**, **They am cold.**, **The dogs is wet.**
+   Right: **We are hungry.**, **They are kind.**, **The hedgehogs are prickly.**  
+   Not right: **We is sleepy.**, **They am cold.**, **The raccoons is sneaky.**
 
 54. **⭐ 2.3 · Fill the blank** (picture: rocket)
    The scientists \_\_\_ excited about the rocket.   is · **are** · am
@@ -154,7 +153,8 @@ here is in the app yet.
 
 - Every right answer is *I / you / we / they* (or *my sister and I*, *my friends and I*) + a plain action word, with no *am / is / are* before it. That is the 🟡 *I am like pizza* error.
 - There is no *he / she* + verb, so no *-s* verbs (5.2). There is no *can* (2.7), no *-ing* (3.4), no *don't* (3.8) and no past tense. *Am / is / are* only appear with a describing word or noun (*I am hungry*, *It is tiny*) to contrast with action words, as in the Week 4 lesson.
-- The app's Find and fix can only swap a word, not delete one. So the extra-*am* error is practiced with Tap them all ("Tap every extra word"), Build it (extra tile *am* / *are*), Sort it, Pick one and Fill the blank. The 4 Find and fix questions swap a be verb that has taken the action word's place (*I ~~am~~ two eggs for breakfast* → *eat*), or the reverse (*I ~~eat~~ seven years old* → *am*). In each one, no other single word can be changed to make the sentence right.
+- The app's Find and fix can only swap a word, not delete one. So the extra-*am* error is practiced with Tap them all ("Tap every extra word"), Build it (extra tile *am* / *are*), Sort it, Pick one and Fill the blank. The 2 Find and fix questions swap a be verb that has taken the action word's place (*We ~~are~~ three books every week* → *read*, *I ~~am~~ two eggs for breakfast* → *eat*). In each one, no other single word can be changed to make the sentence right.
+- Sort it blanks for *am / are* only take a describing word (*I \_\_\_ sleepy.*, *You \_\_\_ funny.*), so an action word can't also fit.
 - Tap them all sentences also have a correct *am / is / are* in them (*They are sing. They are loud.*), so kids can't just tap every *are*.
 - Mentor sentences used: 2 (*We play soccer.*, *I walk to school.*). Silly sentences: 7.
 
@@ -176,7 +176,7 @@ here is in the app yet.
 6. **2.6 · Sort it**
    Is it right? Sort them.  
    Right: **I swim.**, **They jump.**, **You sing.**  
-   Not right: **You are sing.**, **I am hop.**, **They are run.**
+   Not right: **You are sing.**, **I am hop.**, **They are kick.**
 
 7. **2.6 · Match pairs**
    Match each start to its end.  
@@ -186,9 +186,9 @@ here is in the app yet.
    Put the tiles in order.  
    **We collect seashells at the beach.**   Extra tile: *are*
 
-9. **2.6 · Find and fix**
-   I ~~eat~~ seven years old.  
-   Fix: **am** · is · are
+9. **2.6 · Build it**
+   Make a sentence from the tiles.  
+   **I eat noodles with chopsticks.**   Extra tile: *am*
 
 10. **⭐ 2.6 · Tap them all** (picture: snowman)
    Which word should go? Tap it.  
@@ -200,7 +200,7 @@ here is in the app yet.
 
 12. **2.6 · Sort it**
    Does it need am? Sort them.  
-   Needs am: **I \_\_\_ hungry.**, **I \_\_\_ ten years old.**, **I \_\_\_ a student.**  
+   Needs am: **I \_\_\_ hungry.**, **I \_\_\_ ten years old.**, **I \_\_\_ sleepy.**  
    Needs an action word: **I \_\_\_ the piano.**, **I \_\_\_ my bike.**, **I \_\_\_ milk.**
 
 13. **⭐ 2.6 · Fill the blank**
@@ -208,7 +208,7 @@ here is in the app yet.
 
 14. **2.6 · Right or wrong** (picture: ice-cream)
    Is this sentence right?  
-   I am like ice cream.   Right · **Wrong**
+   I am love ice cream.   Right · **Wrong**
 
 15. **2.6 · Build it** (picture: school) · *mentor sentence*
    Make a sentence from the tiles.  
@@ -222,7 +222,7 @@ here is in the app yet.
    Tap the words we don't need.  
    You · **are** · ride · a · bike. · I · **am** · walk.
 
-18. **⭐ 2.6 · Build it** (picture: t-rex) · *silly*
+18. **2.6 · Build it** (picture: t-rex) · *silly*
    Build it!  
    **We ride dinosaurs to school.**   Extra tile: *are*
 
@@ -273,21 +273,21 @@ here is in the app yet.
    Put the words in order.  
    **They speak three languages.**   Extra tile: *are*
 
-31. **2.6 · Find and fix**
-   You ~~are~~ a bike to school.  
-   Fix: am · **ride** · is
+31. **2.6 · Tap them all**
+   Tap the word we don't need.  
+   You · **are** · ride · a · scooter. · You · are · fast.
 
 32. **⭐ 2.6 · Odd one out**
    Three of these are right. Which one is not?  
    We plant seeds in the spring. · **They are build sandcastles.** · I feed my goldfish. · You paint beautiful pictures.
 
 33. **2.6 · Tap them all** · *silly*
-   Which words should go? Tap them all.  
+   Which word should go? Tap it.  
    Blobby · and · I · **are** · eat · clouds. · We · are · full.
 
 34. **⭐ 2.6 · Sort it**
    Does it need are? Sort them.  
-   Needs are: **We \_\_\_ twins.**, **We \_\_\_ sleepy.**, **You \_\_\_ my best friend.**  
+   Needs are: **We \_\_\_ thirsty.**, **We \_\_\_ sleepy.**, **You \_\_\_ funny.**  
    Needs an action word: **They \_\_\_ basketball.**, **They \_\_\_ their teeth.**, **We \_\_\_ sandwiches.**
 
 35. **2.6 · Build it** (picture: glass-of-milk)
@@ -301,7 +301,7 @@ here is in the app yet.
 37. **⭐ 2.6 · Fill the blank** (picture: crescent-moon) · *silly*
    At night, the owls and I \_\_\_ songs to the moon.   am sing · **sing** · are sing
 
-38. **2.6 · Build it** (picture: musical-keyboard)
+38. **⭐ 2.6 · Build it** (picture: musical-keyboard)
    Put the tiles in order.  
    **I practice the piano after dinner.**   Extra tile: *am*
 
@@ -375,7 +375,7 @@ here is in the app yet.
 56. **2.6 · Sort it**
    Right or not right? Sort them.  
    Right: **I nap.**, **You smile.**, **We laugh.**  
-   Not right: **We are cook.**, **They are read.**, **I am sneeze.**
+   Not right: **We are cook.**, **They are clap.**, **I am sneeze.**
 
 57. **2.6 · Build it**
    Make a sentence from the tiles.  
@@ -452,8 +452,8 @@ here is in the app yet.
 
 12. **⭐ 2.8 · Sort it**
    Question mark or period? Sort them.  
-   ?: **Is the volcano dangerous**, **Can the parrot talk**, **Are the twins in Grade 2**  
-   .: **The volcano is dangerous**, **The parrot can talk**, **The twins are in Grade 2**
+   ?: **Is the volcano dangerous**, **Can the parrot talk**, **Are the twins in second grade**  
+   .: **The volcano is dangerous**, **The parrot can talk**, **The twins are in second grade**
 
 13. **2.8 · Build it** · *mentor sentence*
    Make a question from the tiles.  
@@ -467,7 +467,7 @@ here is in the app yet.
    Which ones are questions? Tap them all.  
    **Is Blobby in the fridge** · The milk is very cold · **Are the pickles scared** · **Can the carrots hide**
 
-16. **2.8 · Fill the blank**
+16. **⭐ 2.8 · Fill the blank**
    Can you ride a \_\_\_   **unicycle?** · unicycle. · unicycle,
 
 17. **⭐ 2.8 · Match pairs**
@@ -546,7 +546,7 @@ here is in the app yet.
    Is this question written right?  
    Can a pancake sing?   **Right** · Wrong
 
-36. **⭐ 2.8 · Build it** (picture: koala)
+36. **2.8 · Build it** (picture: koala)
    Put the tiles in order.  
    **Are the koalas asleep?**   Extra tile: *asleep.*
 
@@ -609,9 +609,9 @@ here is in the app yet.
    Build the question.  
    **Are they your cousins?**   Extra tile: *cousins.*
 
-52. **⭐ 2.8 · Tap them all** (picture: jellyfish)
+52. **⭐ 2.8 · Tap them all** (picture: shark)
    Tap every one that is written right.  
-   **Is the aquarium crowded?** · Can sharks swim fast. · **Are the jellyfish dangerous?** · Can turtles breathe underwater.
+   **Is the aquarium crowded?** · Can turtles swim fast. · **Are the sharks dangerous?** · Can seals clap.
 
 53. **2.8 · Fill the blank** (picture: snail) · *silly*
    Can a snail \_\_\_   dances? · **dance?** · dance.

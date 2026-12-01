@@ -101,7 +101,7 @@
           "group": 0
         },
         {
-          "text": "They are run.",
+          "text": "They are kick.",
           "group": 1
         }
       ]
@@ -143,22 +143,19 @@
       "picture": "spiral-shell"
     },
     {
-      "type": "find_fix",
+      "type": "build_it",
       "stretch": false,
-      "words": [
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
         "I",
         "eat",
-        "seven",
-        "years",
-        "old."
+        "noodles",
+        "with",
+        "chopsticks."
       ],
-      "wrongIndex": 1,
-      "fixes": [
-        "am",
-        "is",
-        "are"
-      ],
-      "answer": 0
+      "distractors": [
+        "am"
+      ]
     },
     {
       "type": "tap_all",
@@ -220,7 +217,7 @@
           "group": 1
         },
         {
-          "text": "I ___ a student.",
+          "text": "I ___ sleepy.",
           "group": 0
         },
         {
@@ -244,7 +241,7 @@
     {
       "type": "right_wrong",
       "stretch": false,
-      "sentence": "I am like ice cream.",
+      "sentence": "I am love ice cream.",
       "right": false,
       "picture": "ice-cream"
     },
@@ -296,7 +293,7 @@
     },
     {
       "type": "build_it",
-      "stretch": true,
+      "stretch": false,
       "prompt": "Build it!",
       "tiles": [
         "We",
@@ -504,23 +501,22 @@
       ]
     },
     {
-      "type": "find_fix",
+      "type": "tap_all",
       "stretch": false,
+      "prompt": "Tap the word we don't need.",
       "words": [
         "You",
         "are",
-        "a",
-        "bike",
-        "to",
-        "school."
-      ],
-      "wrongIndex": 1,
-      "fixes": [
-        "am",
         "ride",
-        "is"
+        "a",
+        "scooter.",
+        "You",
+        "are",
+        "fast."
       ],
-      "answer": 1
+      "answers": [
+        1
+      ]
     },
     {
       "type": "odd_one_out",
@@ -537,7 +533,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Which words should go? Tap them all.",
+      "prompt": "Which word should go? Tap it.",
       "words": [
         "Blobby",
         "and",
@@ -563,7 +559,7 @@
       ],
       "items": [
         {
-          "text": "We ___ twins.",
+          "text": "We ___ thirsty.",
           "group": 0
         },
         {
@@ -579,7 +575,7 @@
           "group": 1
         },
         {
-          "text": "You ___ my best friend.",
+          "text": "You ___ funny.",
           "group": 0
         },
         {
@@ -629,7 +625,7 @@
     },
     {
       "type": "build_it",
-      "stretch": false,
+      "stretch": true,
       "prompt": "Put the tiles in order.",
       "tiles": [
         "I",
@@ -947,7 +943,7 @@
           "group": 0
         },
         {
-          "text": "They are read.",
+          "text": "They are clap.",
           "group": 1
         },
         {

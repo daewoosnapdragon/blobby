@@ -211,11 +211,11 @@
           "group": 1
         },
         {
-          "text": "Are the twins in Grade 2",
+          "text": "Are the twins in second grade",
           "group": 0
         },
         {
-          "text": "The twins are in Grade 2",
+          "text": "The twins are in second grade",
           "group": 1
         }
       ]
@@ -264,7 +264,7 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
+      "stretch": true,
       "before": "Can you ride a",
       "after": "",
       "choices": [
@@ -596,7 +596,7 @@
     },
     {
       "type": "build_it",
-      "stretch": true,
+      "stretch": false,
       "prompt": "Put the tiles in order.",
       "tiles": [
         "Are",
@@ -855,15 +855,15 @@
       "prompt": "Tap every one that is written right.",
       "words": [
         "Is the aquarium crowded?",
-        "Can sharks swim fast.",
-        "Are the jellyfish dangerous?",
-        "Can turtles breathe underwater."
+        "Can turtles swim fast.",
+        "Are the sharks dangerous?",
+        "Can seals clap."
       ],
       "answers": [
         0,
         2
       ],
-      "picture": "jellyfish"
+      "picture": "shark"
     },
     {
       "type": "fill_blank",
