@@ -1,0 +1,17 @@
+{
+  "code": "2.6",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "I is have a cat.",
+        "I have a cat.",
+        "I am have a cat."
+      ],
+      "answer": 1,
+      "picture": "cat"
+    }
+  ]
+}

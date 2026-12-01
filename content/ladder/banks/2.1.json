@@ -1,0 +1,52 @@
+{
+  "code": "2.1",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "I am happy.",
+        "I is happy.",
+        "I are happy."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "You",
+      "after": "my friend.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "seven years old.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "eight years old.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0
+    }
+  ]
+}

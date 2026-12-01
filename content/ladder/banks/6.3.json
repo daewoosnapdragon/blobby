@@ -1,0 +1,53 @@
+{
+  "code": "6.3",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We waited",
+      "after": "the bus stop.",
+      "choices": [
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which word goes with each one: on, in, or at?",
+      "groups": [
+        "on",
+        "in",
+        "at"
+      ],
+      "items": [
+        {
+          "text": "Monday",
+          "group": 0
+        },
+        {
+          "text": "July",
+          "group": 1
+        },
+        {
+          "text": "7 o'clock",
+          "group": 2
+        },
+        {
+          "text": "my birthday",
+          "group": 0
+        },
+        {
+          "text": "the morning",
+          "group": 1
+        },
+        {
+          "text": "night",
+          "group": 2
+        }
+      ]
+    }
+  ]
+}

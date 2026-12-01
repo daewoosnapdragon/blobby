@@ -1,0 +1,187 @@
+{
+  "code": "8.5",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the commas and periods right?",
+      "choices": [
+        "The library was quiet, everyone was reading.",
+        "The library was quiet. Everyone was reading.",
+        "The library was quiet everyone was reading."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the capital letters and periods right?",
+      "choices": [
+        "We heard a noise. then the lights went out.",
+        "We heard a noise then the lights went out.",
+        "We heard a noise. Then the lights went out."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby closed the",
+      "after": "she turned off the light.",
+      "choices": [
+        "book. Then",
+        "book, then",
+        "book then"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The cat slept. The dog barked.",
+          "group": 0
+        },
+        {
+          "text": "The cat slept, the dog barked.",
+          "group": 1
+        },
+        {
+          "text": "I was cold, so I got a blanket.",
+          "group": 0
+        },
+        {
+          "text": "We read a story. it was funny.",
+          "group": 1
+        },
+        {
+          "text": "Finn laughed he could not stop.",
+          "group": 1
+        },
+        {
+          "text": "Nova smiled. She liked the book.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the commas and periods right?",
+      "choices": [
+        "Milo picked up the box, it was very heavy.",
+        "Milo picked up the box. It was very heavy.",
+        "Milo picked up the box it was very heavy.",
+        "Milo picked up the box. it was very heavy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "We played tag, then we ate ice cream, after that we went home.",
+        "We played tag then we ate ice cream after that we went home.",
+        "We played tag. then we ate ice cream. after that, we went home.",
+        "We played tag. Then we ate ice cream. After that, we went home."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo opened the",
+      "after": "A cold wind blew in.",
+      "choices": [
+        "door,",
+        "door",
+        "door."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "finished",
+        "his",
+        "homework,",
+        "He",
+        "went",
+        "outside",
+        "to",
+        "play."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "homework",
+        "homework.",
+        "homeworks,"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Needs a period"
+      ],
+      "items": [
+        {
+          "text": "I was cold, so I put on a hat.",
+          "group": 0
+        },
+        {
+          "text": "I was cold, I put on a hat.",
+          "group": 1
+        },
+        {
+          "text": "The cat jumped. It landed on the bed.",
+          "group": 0
+        },
+        {
+          "text": "The cat jumped, it landed on the bed.",
+          "group": 1
+        },
+        {
+          "text": "Milo laughed, he couldn't stop.",
+          "group": 1
+        },
+        {
+          "text": "When Milo laughed, his friends laughed too.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Two sentences got stuck together. Tap the word that starts the second one.",
+      "words": [
+        "Theo",
+        "built",
+        "a",
+        "big",
+        "sandcastle",
+        "the",
+        "waves",
+        "knocked",
+        "it",
+        "down."
+      ],
+      "answers": [
+        5
+      ]
+    }
+  ]
+}

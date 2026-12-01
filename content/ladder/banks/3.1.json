@@ -1,0 +1,85 @@
+{
+  "code": "3.1",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "I have a ten chairs.",
+        "I have ten chairs.",
+        "I have ten chair."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Theo has 4 pencil.",
+        "Theo has 4 pencils.",
+        "Theo has a 4 pencils."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova has three",
+      "after": "at home.",
+      "choices": [
+        "dog",
+        "dogs",
+        "a dog"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There is one",
+      "after": "in the box.",
+      "choices": [
+        "toy",
+        "toys"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Three",
+        "bird",
+        "are",
+        "in",
+        "the",
+        "tree."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "birds",
+        "birdes",
+        "a bird"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "I",
+        "have",
+        "two",
+        "red",
+        "balls."
+      ],
+      "distractors": [
+        "ball.",
+        "a"
+      ]
+    }
+  ]
+}

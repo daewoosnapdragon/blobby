@@ -1,0 +1,272 @@
+{
+  "code": "5.8",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Otto is reading, but Theo is sleeping.",
+        "Otto is reading but, Theo is sleeping.",
+        "Otto is reading, but, Theo is sleeping."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "It was raining so, we stayed inside.",
+        "It was raining, so we stayed inside.",
+        "It was raining. so we stayed inside."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Nova likes cats and, Finn likes dogs.",
+        "Nova likes cats, Finn likes dogs.",
+        "Nova likes cats, and Finn likes dogs."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I was hungry,",
+      "after": "I ate a banana.",
+      "choices": [
+        "so",
+        "or",
+        "because"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo wanted to play,",
+      "after": "it was time for bed.",
+      "choices": [
+        "so",
+        "but",
+        "because"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo has a red ball,",
+      "after": "Nova has a blue ball.",
+      "choices": [
+        "so",
+        "because",
+        "and"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "was",
+        "tired,",
+        "so,",
+        "he",
+        "took",
+        "a",
+        "nap."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "so",
+        "so.",
+        "So"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "sang,",
+        "Milo",
+        "danced."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "and Milo",
+        "Milo,",
+        "the Milo"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "It",
+        "was",
+        "hot,",
+        "so",
+        "we",
+        "swam."
+      ],
+      "distractors": [
+        "hot"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is the comma in the right place?",
+      "groups": [
+        "yes",
+        "no"
+      ],
+      "items": [
+        {
+          "text": "The bus was late, so I walked.",
+          "group": 0
+        },
+        {
+          "text": "I have a cat, but I want a dog.",
+          "group": 0
+        },
+        {
+          "text": "Mom sang, and Dad played the piano.",
+          "group": 0
+        },
+        {
+          "text": "The bus was late so, I walked.",
+          "group": 1
+        },
+        {
+          "text": "I have a cat but, I want a dog.",
+          "group": 1
+        },
+        {
+          "text": "Mom sang and, Dad played the piano.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Dad made pancakes, and we ate them all.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "It started to rain, so they ran inside.",
+        "It started to rain. so they ran inside.",
+        "It started to rain so, they ran inside."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It was very",
+      "after": "we put on our coats.",
+      "choices": [
+        "cold, so",
+        "cold so,",
+        "cold. so"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "was",
+        "hungry,",
+        "he",
+        "ate",
+        "his",
+        "sandwich",
+        "early."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "so he",
+        "he,",
+        "him"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "It",
+        "was",
+        "late,",
+        "so",
+        "we",
+        "went",
+        "home."
+      ],
+      "distractors": [
+        "late",
+        "So"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "It was late, we were very tired.",
+        "It was late we were very tired.",
+        "It was late, and we were very tired.",
+        "It was late, And we were very tired."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby was thirsty,",
+      "after": "she drank some water.",
+      "choices": [
+        "so",
+        "because",
+        "when"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "bell",
+        "rang,",
+        "and",
+        "everyone",
+        "ran",
+        "outside."
+      ],
+      "distractors": [
+        "rang."
+      ]
+    }
+  ]
+}

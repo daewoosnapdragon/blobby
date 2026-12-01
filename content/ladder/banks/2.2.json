@@ -1,0 +1,229 @@
+{
+  "code": "2.2",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The dog are big.",
+        "The dog am big.",
+        "The dog is big."
+      ],
+      "answer": 2,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My cat",
+      "after": "black.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0,
+      "picture": "black-cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "This",
+        "ball",
+        "are",
+        "red."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "am",
+        "is",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "dad",
+        "am",
+        "tall."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "man"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "The",
+        "sun",
+        "is",
+        "hot."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "sun"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The frog are green.",
+      "right": false,
+      "picture": "frog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The boy are tall.",
+        "The boy is tall.",
+        "The boy tall."
+      ],
+      "answer": 1,
+      "picture": "boy"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova is my sister.",
+      "after": "is five.",
+      "choices": [
+        "She",
+        "They",
+        "We"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "She",
+        "is",
+        "my",
+        "best",
+        "friend."
+      ],
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"is\". Which one does not?",
+      "words": [
+        "my big sister",
+        "Theo",
+        "Finn and Zara",
+        "the teacher"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"is\". Which one does not?",
+      "words": [
+        "Pip",
+        "the sun",
+        "two cats",
+        "Dad"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "The boy are happy.",
+        "The boy is happy.",
+        "The boy am happy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "He are my brother.",
+        "He is my brother.",
+        "He am my brother."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "are",
+        "in",
+        "my",
+        "class."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "It",
+        "is",
+        "a",
+        "big",
+        "box."
+      ],
+      "distractors": [
+        "are",
+        "am"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "One cat are on the bed.",
+        "One cat were on the bed.",
+        "One cat is on the bed."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My brother",
+      "after": "scared of the dark, but I am not.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 0
+    }
+  ]
+}

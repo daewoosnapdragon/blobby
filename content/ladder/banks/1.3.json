@@ -1,0 +1,222 @@
+{
+  "code": "1.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the capital letters and periods right?",
+      "choices": [
+        "the cat is soft.",
+        "The cat is soft",
+        "The cat is soft."
+      ],
+      "answer": 2,
+      "picture": "cat"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence starts and ends the right way?",
+      "choices": [
+        "I have a dog. it is brown.",
+        "I have a dog. It is brown.",
+        "I have a dog it is brown."
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I like my",
+      "after": "",
+      "choices": [
+        "teacher.",
+        "teacher",
+        "Teacher."
+      ],
+      "answer": 0,
+      "picture": "teacher"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "are",
+        "at",
+        "the",
+        "zoo"
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "zoo.",
+        "Zoo.",
+        "zoo,"
+      ],
+      "answer": 0,
+      "picture": "giraffe"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "The duck can swim.",
+      "right": true,
+      "picture": "duck"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the capital letters and periods right?",
+      "choices": [
+        "I like apples. they are sweet.",
+        "I like apples they are sweet.",
+        "I like apples. They are sweet."
+      ],
+      "answer": 2,
+      "picture": "red-apple"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one has the capital letters and periods right?",
+      "choices": [
+        "I have a ball. It is red.",
+        "I have a ball. it is red.",
+        "I have a ball it is red."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the one with capitals and periods in the right places.",
+      "choices": [
+        "Finn has a cat the cat is gray.",
+        "Finn has a cat. the cat is gray.",
+        "Finn has a cat. The cat is gray."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence starts and ends the right way?",
+      "choices": [
+        "the bus is yellow.",
+        "The bus is yellow.",
+        "The bus is yellow"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo is my",
+      "after": "",
+      "choices": [
+        "friend",
+        "friend.",
+        "Friend."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "cake",
+        "is",
+        "sweet"
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "sweet.",
+        "Sweet.",
+        "sweet,"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "The",
+        "little",
+        "fish",
+        "can",
+        "swim."
+      ],
+      "distractors": [
+        "the",
+        "swim"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "We like pizza.",
+          "group": 0
+        },
+        {
+          "text": "I can run.",
+          "group": 0
+        },
+        {
+          "text": "The bus is big.",
+          "group": 0
+        },
+        {
+          "text": "we like cake.",
+          "group": 1
+        },
+        {
+          "text": "My hat is red",
+          "group": 1
+        },
+        {
+          "text": "it is cold.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence starts and ends the right way?",
+      "choices": [
+        "We went to the beach. We swam in the sea.",
+        "We went to the beach we swam in the sea.",
+        "We went to the beach. we swam in the sea."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "ate",
+        "a",
+        "big",
+        "sandwich"
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "sandwich.",
+        "sandwich,",
+        "Sandwich"
+      ],
+      "answer": 0
+    }
+  ]
+}

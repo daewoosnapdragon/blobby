@@ -1,3 +1,34 @@
+# Loading the ladder banks (Dec 2026)
+
+Kyla, the ladder bank files put the new practice questions into the app, one file per ladder code
+(`<date>-ladder-<code>.sql`). Read the batch's review file in `content/review/2026-12-ladder-banks-<batch>.md`
+before you load it. You paste each file into the Supabase SQL editor, the same way as below. No terminal needed.
+
+**Load in this order:**
+
+1. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`), once. It adds the code and stretch
+   columns the bank files fill in.
+2. **The track mapping** (`2026-12-ladder-track-mapping.sql`), once. It moves kids' review tracks from the old
+   skill names to ladder codes. Read `content/review/2026-12-ladder-track-mapping.md` first.
+3. **The bank files**, in any order. Each file is one part (no PART 1 / PART 2): paste the whole file and run
+   it. It says "Success. No rows returned" when it worked. It only adds questions that aren't there yet and
+   updates ones whose text changed, so running it twice is safe.
+4. **Make the audio.** When all the bank files are in, open Plans → Read-aloud audio and press
+   **Make missing audio**, and leave the page open until it says "All sentences have audio".
+
+**Batches:**
+
+| Batch | Files | Questions | Review file |
+| --- | --- | --- | --- |
+| 1. Re-tag | `2026-12-01-ladder-<code>.sql`, 35 files (1.2 to 8.8) | 653 | `content/review/2026-12-ladder-banks-retag.md` |
+
+A later batch adds questions to the end of a bank file and makes a new SQL file for it with that day's date.
+Load the newest file for each code; it includes everything in the older one.
+
+For the developer: each bank file is checked with `npx tsx scripts/check-ladder-banks.ts` and turned into SQL
+with `npx tsx scripts/ladder-bank-sql.ts content/ladder/banks/<code>.json`. Questions are matched by code and
+position, so later batches only append to a bank file; never reorder or delete inside one.
+
 # Loading the Nov 26 content pass
 
 Kyla, these eight files put this content pass into the app: the new names, the new prompts, the silly

@@ -1,0 +1,919 @@
+{
+  "code": "5.2",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "She like cats.",
+        "She likes cats.",
+        "She liking cats."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The dog run fast.",
+        "The dog runs fast.",
+        "The dog running fast."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "Milo plays with his toys.",
+        "Milo play with his toys.",
+        "Milo playing with his toys."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "He",
+      "after": "milk.",
+      "choices": [
+        "drink",
+        "drinks",
+        "drinking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The cow",
+      "after": "to school.",
+      "choices": [
+        "walk",
+        "walks",
+        "walking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "my dog.",
+      "choices": [
+        "love",
+        "loves",
+        "loving"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "eat",
+        "rice",
+        "every",
+        "day."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "eats",
+        "eating",
+        "to eat"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "sing",
+        "every",
+        "morning."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "sings",
+        "singing",
+        "to sing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "My",
+        "dad",
+        "drives",
+        "a",
+        "car."
+      ],
+      "distractors": [
+        "drive"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the words: she or they?",
+      "groups": [
+        "she",
+        "they"
+      ],
+      "items": [
+        {
+          "text": "runs",
+          "group": 0
+        },
+        {
+          "text": "run",
+          "group": 1
+        },
+        {
+          "text": "plays",
+          "group": 0
+        },
+        {
+          "text": "play",
+          "group": 1
+        },
+        {
+          "text": "eats",
+          "group": 0
+        },
+        {
+          "text": "eat",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Pip sleeps on my bed.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "She like pizza.",
+        "She likes pizza.",
+        "She liking pizza."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "My dog sleep on the sofa.",
+        "My dog sleeping on the sofa.",
+        "My dog sleeps on the sofa."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "The girl comes to school by bus.",
+        "The girl come to school by bus.",
+        "The girl coming to school by bus."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My brother",
+      "after": "soccer every Sunday.",
+      "choices": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The hippo",
+      "after": "his teeth every night.",
+      "choices": [
+        "brush",
+        "brushing",
+        "brushes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It",
+      "after": "a lot in summer.",
+      "choices": [
+        "rains",
+        "rain",
+        "raining"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "always",
+        "crash",
+        "his",
+        "toy",
+        "car."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "crashes",
+        "crashing",
+        "crashs"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Ruby",
+        "watches",
+        "TV",
+        "after",
+        "dinner."
+      ],
+      "distractors": [
+        "watch"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which word goes with They, and which goes with She?",
+      "groups": [
+        "They",
+        "She"
+      ],
+      "items": [
+        {
+          "text": "run",
+          "group": 0
+        },
+        {
+          "text": "runs",
+          "group": 1
+        },
+        {
+          "text": "eats",
+          "group": 1
+        },
+        {
+          "text": "eat",
+          "group": 0
+        },
+        {
+          "text": "goes",
+          "group": 1
+        },
+        {
+          "text": "go",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs an s.",
+      "words": [
+        "Zara",
+        "sing",
+        "and",
+        "Milo",
+        "dance",
+        "every",
+        "day."
+      ],
+      "answers": [
+        1,
+        4
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "After school, Finn finishes his homework and plays outside.",
+        "After school, Finn finish his homework and plays outside.",
+        "After school, Finn finishes his homework and play outside."
+      ],
+      "answer": 0,
+      "picture": "memo"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My brother",
+      "after": "his teeth before bed every night.",
+      "choices": [
+        "brushes",
+        "brush",
+        "brushs"
+      ],
+      "answer": 0,
+      "picture": "toothbrush"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The penguin always",
+      "after": "the bus because he lives far away.",
+      "choices": [
+        "take",
+        "taked",
+        "takes"
+      ],
+      "answer": 2,
+      "picture": "penguin"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "She",
+        "watches",
+        "TV",
+        "after",
+        "dinner,",
+        "but",
+        "her",
+        "brother",
+        "do",
+        "his",
+        "homework."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "does",
+        "dos",
+        "doing"
+      ],
+      "answer": 0,
+      "picture": "television"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "sister",
+        "reads",
+        "a",
+        "book",
+        "every",
+        "night."
+      ],
+      "distractors": [
+        "reading"
+      ],
+      "picture": "open-book"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "ghost",
+        "lives",
+        "in",
+        "an",
+        "old",
+        "library."
+      ],
+      "distractors": [
+        "live"
+      ],
+      "picture": "ghost"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "He or she ... Sort the verbs: -s or -es?",
+      "groups": [
+        "-s",
+        "-es"
+      ],
+      "items": [
+        {
+          "text": "plays",
+          "group": 0
+        },
+        {
+          "text": "watches",
+          "group": 1
+        },
+        {
+          "text": "runs",
+          "group": 0
+        },
+        {
+          "text": "fixes",
+          "group": 1
+        },
+        {
+          "text": "likes",
+          "group": 0
+        },
+        {
+          "text": "goes",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs an s.",
+      "words": [
+        "Every",
+        "afternoon,",
+        "Pip",
+        "sleep",
+        "on",
+        "the",
+        "sofa",
+        "and",
+        "dream",
+        "about",
+        "bones."
+      ],
+      "answers": [
+        3,
+        8
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with \"loves pizza\". Which one does not?",
+      "words": [
+        "Zara",
+        "the little cat",
+        "Blobby",
+        "the children"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Every Saturday, Ruby",
+      "after": "to the library with her dad.",
+      "choices": [
+        "goes",
+        "go",
+        "gos"
+      ],
+      "answer": 0,
+      "picture": "books"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Finish the sentence. Sort the verbs.",
+      "groups": [
+        "Yesterday, he ...",
+        "Every day, he ..."
+      ],
+      "items": [
+        {
+          "text": "came",
+          "group": 0
+        },
+        {
+          "text": "tells",
+          "group": 1
+        },
+        {
+          "text": "thought",
+          "group": 0
+        },
+        {
+          "text": "comes",
+          "group": 1
+        },
+        {
+          "text": "told",
+          "group": 0
+        },
+        {
+          "text": "thinks",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs an s.",
+      "words": [
+        "On",
+        "Sundays,",
+        "Grandma",
+        "bake",
+        "bread",
+        "and",
+        "Grandpa",
+        "clean",
+        "the",
+        "car."
+      ],
+      "answers": [
+        3,
+        7
+      ],
+      "picture": "bread"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Some people think the library is haunted.",
+        "Some people thinks the library is haunted.",
+        "Some people think the library are haunted."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The librarian notices the open window and closes it.",
+        "The librarian notice the open window and closes it.",
+        "The librarian notices the open window and close it."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Every day, Theo finish his work and goes outside.",
+        "Every day, Theo finishes his work and goes outside.",
+        "Every day, Theo finishes his work and go outside."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "My sister watch TV after she does her homework.",
+        "My sister watches TV after she do her homework.",
+        "My sister watches TV after she does her homework."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "When the phone rings, Dad always",
+      "after": "it right away.",
+      "choices": [
+        "answers",
+        "answer",
+        "answering"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The ghost in the story",
+      "after": "in the old library at night.",
+      "choices": [
+        "hides",
+        "hide",
+        "hiding"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The duck",
+      "after": "the bus to school every morning.",
+      "choices": [
+        "catches",
+        "catchs",
+        "catch"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "reads",
+        "a",
+        "book",
+        "every",
+        "night",
+        "before",
+        "she",
+        "go",
+        "to",
+        "bed."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "goes",
+        "gos",
+        "going"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "He",
+        "call",
+        "his",
+        "grandma",
+        "on",
+        "Sundays",
+        "and",
+        "tells",
+        "her",
+        "about",
+        "school."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "calls",
+        "calling",
+        "to call"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "She",
+        "brushes",
+        "her",
+        "teeth",
+        "every",
+        "night."
+      ],
+      "distractors": [
+        "brush"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ones are right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "The dog barks at night.",
+          "group": 0
+        },
+        {
+          "text": "She like pizza.",
+          "group": 1
+        },
+        {
+          "text": "He fixes the old bike.",
+          "group": 0
+        },
+        {
+          "text": "It rain a lot here.",
+          "group": 1
+        },
+        {
+          "text": "Mom drives us to school.",
+          "group": 0
+        },
+        {
+          "text": "The teacher teachs math.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs an s.",
+      "words": [
+        "Every",
+        "Saturday,",
+        "Theo",
+        "clean",
+        "his",
+        "room",
+        "and",
+        "Zara",
+        "feed",
+        "the",
+        "fish."
+      ],
+      "answers": [
+        3,
+        8
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "The boy alway come to school early.",
+        "The boy always come to school early.",
+        "The boy always comes to school early.",
+        "The boy alway comes to school early."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "My brother watches TV every night.",
+        "My brother watch TV every night.",
+        "My brother watchs TV every night."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Every morning, Otto",
+      "after": "his dog to the park.",
+      "choices": [
+        "take",
+        "takes",
+        "taking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara",
+      "after": "to be a doctor when she grows up.",
+      "choices": [
+        "wants",
+        "want",
+        "wanting"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My cousins",
+      "after": "in Busan, so we visit them every summer.",
+      "choices": [
+        "lives",
+        "living",
+        "live"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "She",
+        "like",
+        "him",
+        "because",
+        "he",
+        "is",
+        "funny."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "liking",
+        "likes",
+        "likees"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Every",
+        "day,",
+        "Theo",
+        "want",
+        "to",
+        "play",
+        "outside."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "wants",
+        "wanting",
+        "to want"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Finn",
+        "reads",
+        "comic",
+        "books",
+        "before",
+        "he",
+        "sleeps."
+      ],
+      "distractors": [
+        "read",
+        "sleep"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which one fits?",
+      "groups": [
+        "She ___",
+        "They ___"
+      ],
+      "items": [
+        {
+          "text": "runs",
+          "group": 0
+        },
+        {
+          "text": "run",
+          "group": 1
+        },
+        {
+          "text": "watches",
+          "group": 0
+        },
+        {
+          "text": "watch",
+          "group": 1
+        },
+        {
+          "text": "has",
+          "group": 0
+        },
+        {
+          "text": "have",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Every evening, Grandpa waters the plants and feed the cat.",
+      "right": false
+    }
+  ]
+}

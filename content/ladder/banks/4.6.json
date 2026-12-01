@@ -1,0 +1,141 @@
+{
+  "code": "4.6",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "A ghost floated into the library. The librarian did not noticed it.",
+        "A ghost floated into the library. The librarian not noticed it.",
+        "A ghost floated into the library. The librarian did not notice it."
+      ],
+      "answer": 2,
+      "picture": "ghost"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The cow looked for her phone, but she didn't",
+      "after": "it anywhere.",
+      "choices": [
+        "find",
+        "found",
+        "finds"
+      ],
+      "answer": 0,
+      "picture": "cow"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "was",
+        "reading",
+        "a",
+        "comic,",
+        "so",
+        "he",
+        "didn't",
+        "heard",
+        "the",
+        "phone."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "hear",
+        "hears",
+        "heared"
+      ],
+      "answer": 0,
+      "picture": "mobile-phone"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "She",
+        "didn't",
+        "see",
+        "the",
+        "ghost",
+        "behind",
+        "her."
+      ],
+      "distractors": [
+        "saw"
+      ],
+      "picture": "ghost"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "We",
+        "didn't",
+        "know",
+        "the",
+        "answer,",
+        "so",
+        "we",
+        "guessed."
+      ],
+      "distractors": [
+        "knew"
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "didn't climb",
+        "didn't drew",
+        "didn't laugh",
+        "didn't wash"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Finn didn't bring his lunch, so he was hungry later.",
+        "Finn didn't brought his lunch, so he was hungry later.",
+        "Finn not bring his lunch, so he was hungry later."
+      ],
+      "answer": 0,
+      "picture": "sandwich"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "The",
+        "dinosaur",
+        "didn't",
+        "eat",
+        "his",
+        "carrots",
+        "at",
+        "dinner."
+      ],
+      "distractors": [
+        "ate"
+      ],
+      "picture": "sauropod"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Yesterday, Otto didn't go to school because he was sick.",
+      "right": true,
+      "picture": "school"
+    }
+  ]
+}

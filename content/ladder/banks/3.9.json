@@ -1,0 +1,175 @@
+{
+  "code": "3.9",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Novas bag is under the table.",
+        "Nova's bag is under the table.",
+        "Novas' bag is under the table.",
+        "Nova bag's is under the table."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The dog's are barking at the mail carrier.",
+        "The dogs' are barking at the mail carrier.",
+        "The dogs are barking at the mail carrier."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Milo's sister's play with Milos toys.",
+        "Milos sisters play with Milo's toys.",
+        "Milo's sister's play with Milo's toys.",
+        "Milo's sisters play with Milo's toys."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The",
+      "after": "neck was sore after the long day.",
+      "choices": [
+        "teachers",
+        "teacher's",
+        "teachers's"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The bear borrowed his",
+      "after": "bike for the race.",
+      "choices": [
+        "brother's",
+        "brothers",
+        "brother"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "found",
+        "Theos",
+        "pencil",
+        "under",
+        "her",
+        "desk."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "Theos'",
+        "Theo's",
+        "Theo"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "cat's",
+        "were",
+        "sleeping",
+        "on",
+        "the",
+        "sofa."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "cats",
+        "cats'",
+        "cat"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Ruby's",
+        "shoes",
+        "were",
+        "wet",
+        "from",
+        "the",
+        "rain."
+      ],
+      "distractors": [
+        "Rubys"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them.",
+      "groups": [
+        "Belongs to someone",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "the cat's tail",
+          "group": 0
+        },
+        {
+          "text": "the cats",
+          "group": 1
+        },
+        {
+          "text": "Finn's box",
+          "group": 0
+        },
+        {
+          "text": "two boxes",
+          "group": 1
+        },
+        {
+          "text": "the teacher's desk",
+          "group": 0
+        },
+        {
+          "text": "four desks",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs an apostrophe.",
+      "words": [
+        "Zaras",
+        "two",
+        "kittens",
+        "sleep",
+        "on",
+        "Dads",
+        "big",
+        "chair."
+      ],
+      "answers": [
+        0,
+        5
+      ]
+    }
+  ]
+}

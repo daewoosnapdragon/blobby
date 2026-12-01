@@ -1,0 +1,25 @@
+{
+  "code": "7.1",
+  "questions": [
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "and",
+        "Milo",
+        "was",
+        "playing",
+        "soccer."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "is",
+        "were",
+        "am"
+      ],
+      "answer": 1,
+      "picture": "soccer-ball"
+    }
+  ]
+}

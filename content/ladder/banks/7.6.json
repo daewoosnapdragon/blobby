@@ -1,0 +1,30 @@
+{
+  "code": "7.6",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which story stays in the past?",
+      "choices": [
+        "Milo went to the library. He finds a book about ghosts.",
+        "Milo went to the library. He found a book about ghosts.",
+        "Milo goes to the library. He found a book about ghosts."
+      ],
+      "answer": 1,
+      "picture": "books"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which mini-story stays in the past?",
+      "choices": [
+        "The witch waved her wand. Then she turn into a black cat.",
+        "The witch waves her wand. Then she turned into a black cat.",
+        "The witch waved her wand. Then she turned into a black cat.",
+        "The witch waved her wand. Then she turns into a black cat."
+      ],
+      "answer": 2,
+      "picture": "black-cat"
+    }
+  ]
+}

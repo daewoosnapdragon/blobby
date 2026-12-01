@@ -1,0 +1,784 @@
+{
+  "code": "4.2",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Yesterday, Milo play soccer.",
+        "Yesterday, Milo played soccer.",
+        "Yesterday, Milo playing soccer."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday, we",
+      "after": "in the park.",
+      "choices": [
+        "play",
+        "played",
+        "playing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Yesterday,",
+        "I",
+        "walk",
+        "to",
+        "school."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "walked",
+        "walking",
+        "walks"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Yesterday,",
+        "we",
+        "played",
+        "in",
+        "the",
+        "snow."
+      ],
+      "distractors": [
+        "play"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Yesterday, Nova spill water on the floor.",
+        "Yesterday, Nova spilled water on the floor.",
+        "Yesterday, Nova spilling water on the floor."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last week, the frog",
+      "after": "his toy car.",
+      "choices": [
+        "fix",
+        "fixed",
+        "fixing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Two days ago, Milo",
+      "after": "a red crayon to draw a sun.",
+      "choices": [
+        "use",
+        "using",
+        "used"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "Ruby",
+        "dropped",
+        "her",
+        "cup",
+        "and",
+        "cried."
+      ],
+      "distractors": [
+        "drop"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Last night the baby cryed, so Mom picked her up.",
+        "Last night the baby cried, so Mom picked her up.",
+        "Last night the baby cried, so Mom pick her up."
+      ],
+      "answer": 1,
+      "picture": "baby"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "Nova smiled when she opened the old book.",
+        "Nova smiled when she open the old book.",
+        "Nova smileed when she opened the old book."
+      ],
+      "answer": 0,
+      "picture": "open-book"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "After school, they wait for Finn and then hurried home.",
+        "After school, they waited for Finn and then hurryed home.",
+        "After school, they waited for Finn and then hurried home."
+      ],
+      "answer": 2,
+      "picture": "school"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The giant turtle",
+      "after": "at the corner, and we got on.",
+      "choices": [
+        "stoped",
+        "stopped",
+        "stopping"
+      ],
+      "answer": 1,
+      "picture": "turtle"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last night, Finn",
+      "after": "his spelling words for an hour.",
+      "choices": [
+        "studyed",
+        "studies",
+        "studied"
+      ],
+      "answer": 2,
+      "picture": "pencil"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby",
+      "after": "the ghost story, so she read it again.",
+      "choices": [
+        "liked",
+        "likeed",
+        "liking"
+      ],
+      "answer": 0,
+      "picture": "ghost"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Dad",
+        "heard",
+        "a",
+        "strange",
+        "noise",
+        "and",
+        "call",
+        "the",
+        "police."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "called",
+        "calls",
+        "calling"
+      ],
+      "answer": 0,
+      "picture": "police-car"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "door",
+        "open",
+        "slowly,",
+        "and",
+        "we",
+        "peeked",
+        "inside."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "opens",
+        "opened",
+        "openned"
+      ],
+      "answer": 1,
+      "picture": "door"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "hopped",
+        "over",
+        "the",
+        "puddle",
+        "and",
+        "hurryed",
+        "to",
+        "class."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "hurried",
+        "hurry",
+        "hurries"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "What does this say? Put it in order.",
+      "tiles": [
+        "The",
+        "baby",
+        "cried",
+        "and",
+        "dropped",
+        "her",
+        "spoon."
+      ],
+      "distractors": [
+        "cryed"
+      ],
+      "picture": "spoon"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "We",
+        "planned",
+        "a",
+        "trip",
+        "to",
+        "the",
+        "zoo."
+      ],
+      "distractors": [
+        "planed"
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "How do we spell the past? Sort the verbs.",
+      "groups": [
+        "Just add -ed",
+        "Double the last letter",
+        "Change y to i"
+      ],
+      "items": [
+        {
+          "text": "jumped",
+          "group": 0
+        },
+        {
+          "text": "stopped",
+          "group": 1
+        },
+        {
+          "text": "cried",
+          "group": 2
+        },
+        {
+          "text": "played",
+          "group": 0
+        },
+        {
+          "text": "hopped",
+          "group": 1
+        },
+        {
+          "text": "studied",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last night, Blobby carryed a big cake up the stairs.",
+      "right": false,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are spelled the right way. Which one is not?",
+      "words": [
+        "hugged",
+        "tried",
+        "grabed",
+        "rested"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "tap",
+          "right": "tapped"
+        },
+        {
+          "left": "tape",
+          "right": "taped"
+        },
+        {
+          "left": "fry",
+          "right": "fried"
+        },
+        {
+          "left": "mix",
+          "right": "mixed"
+        },
+        {
+          "left": "bake",
+          "right": "baked"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "and",
+        "Nova",
+        "got",
+        "to",
+        "the",
+        "bus",
+        "stop",
+        "early,",
+        "so",
+        "they",
+        "wait",
+        "for",
+        "ten",
+        "minutes."
+      ],
+      "wrongIndex": 11,
+      "fixes": [
+        "waits",
+        "waited",
+        "waitted"
+      ],
+      "answer": 1,
+      "picture": "bus-stop"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Yesterday, Milo opened a box, and a tiny frog jumps out.",
+      "right": false,
+      "picture": "frog"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "The door open, and a ghost floated into the room.",
+        "The door opened, and a ghost floated into the room.",
+        "The door opened, and a ghost float into the room."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "hopped",
+        "over",
+        "a",
+        "puddle",
+        "and",
+        "droped",
+        "her",
+        "lunch",
+        "box."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "dropped",
+        "drops",
+        "drop"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Nova droped her spoon and picked it up.",
+        "Nova drop her spoon and picked it up.",
+        "Nova dropped her spoon and pick it up.",
+        "Nova dropped her spoon and picked it up."
+      ],
+      "answer": 3,
+      "picture": "spoon"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Otto carryed the heavy box upstairs.",
+        "Otto carried the heavy box upstairs.",
+        "Otto caried the heavy box upstairs.",
+        "Otto carry the heavy box upstairs."
+      ],
+      "answer": 1,
+      "picture": "package"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Yesterday, Milo decided to clean his room, and he started with the bed.",
+        "Yesterday, Milo decideed to clean his room, and he started with the bed.",
+        "Yesterday, Milo decided to clean his room, and he start with the bed.",
+        "Yesterday, Milo decide to clean his room, and he started with the bed."
+      ],
+      "answer": 0,
+      "picture": "bed"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The baby",
+      "after": "all night, so nobody slept well.",
+      "choices": [
+        "cryed",
+        "cry",
+        "cried"
+      ],
+      "answer": 2,
+      "picture": "baby"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The bear on a bike",
+      "after": "at the red light, and everyone waited.",
+      "choices": [
+        "stoped",
+        "stopped",
+        "stopping"
+      ],
+      "answer": 1,
+      "picture": "bear"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Last summer, my family",
+      "after": "in a small town by the sea.",
+      "choices": [
+        "stayed",
+        "staied",
+        "stay"
+      ],
+      "answer": 0,
+      "picture": "water-wave"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "hurried",
+        "to",
+        "the",
+        "bus",
+        "stop",
+        "and",
+        "wave",
+        "to",
+        "her",
+        "friend."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "waved",
+        "waveed",
+        "waving"
+      ],
+      "answer": 0,
+      "picture": "bus-stop"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "studyed",
+        "for",
+        "two",
+        "hours",
+        "and",
+        "then",
+        "watched",
+        "a",
+        "movie."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "studies",
+        "studied",
+        "studed"
+      ],
+      "answer": 1,
+      "picture": "popcorn"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "kids",
+        "clapped",
+        "and",
+        "shoutted",
+        "when",
+        "the",
+        "show",
+        "ended."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "shout",
+        "shouts",
+        "shouted"
+      ],
+      "answer": 2,
+      "picture": "clapping-hands"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "Zara",
+        "tried",
+        "to",
+        "open",
+        "the",
+        "jar,",
+        "but",
+        "it",
+        "slipped."
+      ],
+      "distractors": [
+        "tryed"
+      ],
+      "picture": "jar"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "We",
+        "hurried",
+        "because",
+        "the",
+        "show",
+        "started",
+        "at",
+        "six."
+      ],
+      "distractors": [
+        "hurryed"
+      ],
+      "picture": "circus-tent"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "How do you make the past tense? Sort the words.",
+      "groups": [
+        "just add -ed",
+        "double the last letter + -ed",
+        "change y to i + -ed"
+      ],
+      "items": [
+        {
+          "text": "played",
+          "group": 0
+        },
+        {
+          "text": "dropped",
+          "group": 1
+        },
+        {
+          "text": "studied",
+          "group": 2
+        },
+        {
+          "text": "jumped",
+          "group": 0
+        },
+        {
+          "text": "clapped",
+          "group": 1
+        },
+        {
+          "text": "carried",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are spelled the right way. Which one is not?",
+      "words": [
+        "chatted",
+        "copied",
+        "shoped",
+        "rained"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last Saturday, Blobby fryed six eggs for breakfast.",
+      "right": false,
+      "picture": "egg"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its past tense.",
+      "pairs": [
+        {
+          "left": "hop",
+          "right": "hopped"
+        },
+        {
+          "left": "worry",
+          "right": "worried"
+        },
+        {
+          "left": "enjoy",
+          "right": "enjoyed"
+        },
+        {
+          "left": "fix",
+          "right": "fixed"
+        },
+        {
+          "left": "hope",
+          "right": "hoped"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo tripped on a rock. He",
+      "after": "to stand up, but his knee hurt.",
+      "choices": [
+        "trying",
+        "tried",
+        "tries"
+      ],
+      "answer": 1,
+      "picture": "rock"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Last night, Dad told me a story and turns off the light.",
+      "right": false,
+      "picture": "light-bulb"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "spill",
+        "his",
+        "juice,",
+        "so",
+        "he",
+        "grabbed",
+        "a",
+        "towel",
+        "and",
+        "cleaned",
+        "it",
+        "up."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "spills",
+        "spilling",
+        "spilled"
+      ],
+      "answer": 2,
+      "picture": "beverage-box"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "knocked",
+        "over",
+        "his",
+        "cup,",
+        "and",
+        "he",
+        "spill",
+        "milk",
+        "everywhere."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "spills",
+        "spilled",
+        "spilling"
+      ],
+      "answer": 1
+    }
+  ]
+}

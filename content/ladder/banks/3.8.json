@@ -1,0 +1,70 @@
+{
+  "code": "3.8",
+  "questions": [
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "She",
+        "don't",
+        "come",
+        "to",
+        "the",
+        "park."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "doesn't",
+        "not",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "One boy don't know the answer, but the other kids do.",
+        "One boy doesn't know the answer, but the other kids does.",
+        "One boy doesn't know the answer, but the other kids do."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "little",
+        "brother",
+        "don't",
+        "like",
+        "ghost",
+        "stories,",
+        "but",
+        "I",
+        "do."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "Milo doesn't likes carrots.",
+        "Milo don't like carrots.",
+        "Milo not likes carrots.",
+        "Milo doesn't like carrots."
+      ],
+      "answer": 3
+    }
+  ]
+}

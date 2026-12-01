@@ -1,0 +1,49 @@
+{
+  "code": "6.5",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Ruby put on her coat. Before she went outside.",
+        "Before she went outside. Ruby put on her coat.",
+        "Before she went outside Ruby put on her coat.",
+        "Ruby put on her coat before she went outside."
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby brushed her teeth",
+      "after": "she went to bed.",
+      "choices": [
+        "because of",
+        "then",
+        "before"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "After",
+        "the",
+        "game",
+        "ended",
+        "we",
+        "ate",
+        "pizza."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "ended.",
+        "ended,",
+        "ending"
+      ],
+      "answer": 1
+    }
+  ]
+}

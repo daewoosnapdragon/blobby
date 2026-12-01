@@ -1,0 +1,206 @@
+{
+  "code": "3.2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "There are two",
+      "after": "on the plate.",
+      "choices": [
+        "peaches",
+        "peachs",
+        "peach"
+      ],
+      "answer": 0,
+      "picture": "peach"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "are",
+        "many",
+        "book",
+        "in",
+        "my",
+        "bag."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "booke",
+        "books",
+        "bookes"
+      ],
+      "answer": 1,
+      "picture": "backpack"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Finn has three box.",
+        "Finn has three boxs.",
+        "Finn has three boxes."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "saw",
+        "4",
+        "cow",
+        "in",
+        "the",
+        "pool."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "cows",
+        "cowes",
+        "cow's"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Wait a few moment, and then you can come in.",
+        "Wait a few moments, and then you can come in.",
+        "Wait a few momentes, and then you can come in."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "There are plenty of",
+      "after": "on the top shelf.",
+      "choices": [
+        "books",
+        "book",
+        "bookes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Milo",
+        "read",
+        "three",
+        "storys",
+        "about",
+        "ghosts",
+        "and",
+        "two",
+        "about",
+        "dragons."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "stories",
+        "story",
+        "storyes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Every",
+        "student",
+        "took",
+        "two",
+        "book",
+        "from",
+        "the",
+        "box",
+        "by",
+        "the",
+        "door."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "books",
+        "bookes",
+        "a book"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "There",
+        "were",
+        "three",
+        "frog",
+        "in",
+        "the",
+        "art",
+        "room."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "frogs",
+        "frog's",
+        "froges"
+      ],
+      "answer": 0,
+      "picture": "frog"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "peach",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Pip hid three peaches in his bed.",
+        "Pip hid three peachs in his bed.",
+        "Pip hid three peach in his bed."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Ruby has a lot of",
+      "after": "about animals.",
+      "choices": [
+        "books",
+        "book",
+        "bookes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Three",
+        "student",
+        "were",
+        "reading",
+        "in",
+        "the",
+        "library."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "studentes",
+        "student's",
+        "students"
+      ],
+      "answer": 2
+    }
+  ]
+}

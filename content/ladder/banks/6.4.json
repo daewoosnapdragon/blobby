@@ -1,0 +1,254 @@
+{
+  "code": "6.4",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Nova is happy because her dog is home.",
+        "Nova is happy. Because her dog is home.",
+        "Because her dog is home."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "I wear a coat. When it is cold.",
+        "I wear a coat when it is cold.",
+        "When it is cold."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "When the bell rang. We went outside.",
+        "The bell rang. When we went outside.",
+        "When the bell rang, we went outside."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip wore mittens",
+      "after": "it was cold.",
+      "choices": [
+        "because",
+        "because of",
+        "or"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo was sleeping",
+      "after": "the phone rang.",
+      "choices": [
+        "because",
+        "when",
+        "so"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It was dark",
+      "after": "we got home.",
+      "choices": [
+        "because",
+        "than",
+        "when"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "is",
+        "happy",
+        "Because",
+        "it",
+        "is",
+        "his",
+        "birthday."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "because",
+        "so",
+        "because."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "wear",
+        "sunglasses",
+        "or",
+        "it",
+        "is",
+        "sunny."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "when",
+        "than",
+        "of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Finn",
+        "is",
+        "happy",
+        "because",
+        "it",
+        "is",
+        "Friday."
+      ],
+      "distractors": [
+        "Because"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it a full sentence?",
+      "groups": [
+        "full sentence",
+        "not a full sentence"
+      ],
+      "items": [
+        {
+          "text": "Because it was hot.",
+          "group": 1
+        },
+        {
+          "text": "I ran because I was late.",
+          "group": 0
+        },
+        {
+          "text": "When we got home.",
+          "group": 1
+        },
+        {
+          "text": "We sang when Mom came home.",
+          "group": 0
+        },
+        {
+          "text": "Because the dog barked.",
+          "group": 1
+        },
+        {
+          "text": "We cheered when Finn won.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "sentence": "Zara was sad because her kite broke.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "Because the bus was late. We missed the show.",
+        "Because the bus was late we missed the show.",
+        "Because the bus was late, we missed the show.",
+        "Because, the bus was late we missed the show."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "the phone rang, Zara answered it.",
+      "choices": [
+        "Then",
+        "When",
+        "So"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "",
+      "after": "we ran inside.",
+      "choices": [
+        "When it started to rain",
+        "When it started to rain.",
+        "When it started to rain,"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Finn",
+        "stayed",
+        "inside",
+        "because",
+        "the",
+        "heavy",
+        "rain."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "when",
+        "so",
+        "because of"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Because",
+        "it",
+        "was",
+        "raining,",
+        "the",
+        "children",
+        "stayed",
+        "inside."
+      ],
+      "distractors": [
+        "raining"
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this a complete sentence?",
+      "sentence": "Because the train was two hours late.",
+      "right": false
+    }
+  ]
+}

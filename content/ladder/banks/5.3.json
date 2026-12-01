@@ -1,0 +1,248 @@
+{
+  "code": "5.3",
+  "questions": [
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "I gave it to teacher.",
+        "I gave it to the teacher.",
+        "I gave it to an teacher."
+      ],
+      "answer": 1,
+      "picture": "teacher"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "One of these is right. Tap it.",
+      "choices": [
+        "The sky is blue today.",
+        "Sky is blue today.",
+        "A sky is blue today."
+      ],
+      "answer": 0,
+      "picture": "cloud"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I have a dog.",
+      "after": "dog is brown.",
+      "choices": [
+        "An",
+        "The",
+        "Two"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "At night, we can see",
+      "after": "moon.",
+      "choices": [
+        "the",
+        "an",
+        "many"
+      ],
+      "answer": 0,
+      "picture": "crescent-moon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "is",
+        "eating",
+        "a",
+        "banana",
+        "in",
+        "bathtub."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "two bathtub.",
+        "an bathtub.",
+        "the bathtub."
+      ],
+      "answer": 2,
+      "picture": "bathtub"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "sun",
+        "is",
+        "very",
+        "hot",
+        "today."
+      ],
+      "distractors": [
+        "A"
+      ],
+      "picture": "sun"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "rainbow",
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Look at the rainbow!",
+        "Look at an rainbow!",
+        "Look at rainbow!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Nova gave the book to teacher.",
+        "Nova gave the book to an teacher.",
+        "Nova gave the book to the teacher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "We looked at moon last night.",
+        "We looked at the moon last night.",
+        "We looked at a moon last night."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo has a cat.",
+      "after": "cat is very soft.",
+      "choices": [
+        "The",
+        "An",
+        "Many"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "There is man at the door.",
+        "There is a man at the door.",
+        "There is a man at door."
+      ],
+      "answer": 1,
+      "picture": "door"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Every Friday, Ruby goes to",
+      "after": "to get new books.",
+      "choices": [
+        "library",
+        "the library",
+        "librarys"
+      ],
+      "answer": 1,
+      "picture": "books"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto found a little box under his bed.",
+      "after": "box was full of old coins.",
+      "choices": [
+        "A",
+        "The"
+      ],
+      "answer": 1,
+      "picture": "coin"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "On Friday, we go to library after lunch.",
+        "On Friday, we go to the library after lunch.",
+        "On Friday, we go to an library after lunch."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Every day after school, Finn plays",
+      "after": "with his friends.",
+      "choices": [
+        "soccer",
+        "a soccer",
+        "an soccer"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "and",
+        "Milo",
+        "went",
+        "to",
+        "they",
+        "library",
+        "to",
+        "find",
+        "a",
+        "ghost",
+        "book."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "the",
+        "them",
+        "an"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "A robot wrote these. Which one is right?",
+      "choices": [
+        "There was boy in the garden.",
+        "There was a boy in the garden.",
+        "There was an boy in the garden.",
+        "There was a boy in garden."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "At night, we looked up at",
+      "after": "moon.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": 2
+    }
+  ]
+}

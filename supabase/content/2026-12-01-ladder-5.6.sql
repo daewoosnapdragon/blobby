@@ -1,0 +1,26 @@
+-- Blobby ladder bank. Run in the Supabase SQL editor. Safe to run more than once.
+begin;
+
+-- Ladder bank 5.6: 5 questions
+insert into wp_questions (code, position, type, payload, stretch) select '5.6', 1, 'pick_one', '{"prompt":"One of these is right. Tap it.","choices":["Nova''s drawing is better than mine.","Nova''s drawing is gooder than mine.","Nova''s drawing is more better than mine.","Nova''s drawing is best than mine."],"answer":0,"picture":"artist-palette"}'::jsonb, false
+  where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = '5.6' and position = 1);
+update wp_questions set type = 'pick_one', payload = '{"prompt":"One of these is right. Tap it.","choices":["Nova''s drawing is better than mine.","Nova''s drawing is gooder than mine.","Nova''s drawing is more better than mine.","Nova''s drawing is best than mine."],"answer":0,"picture":"artist-palette"}'::jsonb, stretch = false, updated_at = now() where lesson_id is null and bank_grade is null and code = '5.6' and position = 1 and deleted_at is null
+  and (type <> 'pick_one' or payload <> '{"prompt":"One of these is right. Tap it.","choices":["Nova''s drawing is better than mine.","Nova''s drawing is gooder than mine.","Nova''s drawing is more better than mine.","Nova''s drawing is best than mine."],"answer":0,"picture":"artist-palette"}'::jsonb or stretch <> false);
+insert into wp_questions (code, position, type, payload, stretch) select '5.6', 2, 'fill_blank', '{"before":"Yesterday was the","after":"day of my life. I lost my bag and missed the bus!","choices":["baddest","worse","worst","most bad"],"answer":2,"picture":"disappointed-face"}'::jsonb, false
+  where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = '5.6' and position = 2);
+update wp_questions set type = 'fill_blank', payload = '{"before":"Yesterday was the","after":"day of my life. I lost my bag and missed the bus!","choices":["baddest","worse","worst","most bad"],"answer":2,"picture":"disappointed-face"}'::jsonb, stretch = false, updated_at = now() where lesson_id is null and bank_grade is null and code = '5.6' and position = 2 and deleted_at is null
+  and (type <> 'fill_blank' or payload <> '{"before":"Yesterday was the","after":"day of my life. I lost my bag and missed the bus!","choices":["baddest","worse","worst","most bad"],"answer":2,"picture":"disappointed-face"}'::jsonb or stretch <> false);
+insert into wp_questions (code, position, type, payload, stretch) select '5.6', 3, 'build_it', '{"prompt":"Tap the tiles in order.","tiles":["Ruby''s","story","was","better","than","mine."],"distractors":["gooder","best"],"picture":"open-book"}'::jsonb, false
+  where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = '5.6' and position = 3);
+update wp_questions set type = 'build_it', payload = '{"prompt":"Tap the tiles in order.","tiles":["Ruby''s","story","was","better","than","mine."],"distractors":["gooder","best"],"picture":"open-book"}'::jsonb, stretch = false, updated_at = now() where lesson_id is null and bank_grade is null and code = '5.6' and position = 3 and deleted_at is null
+  and (type <> 'build_it' or payload <> '{"prompt":"Tap the tiles in order.","tiles":["Ruby''s","story","was","better","than","mine."],"distractors":["gooder","best"],"picture":"open-book"}'::jsonb or stretch <> false);
+insert into wp_questions (code, position, type, payload, stretch) select '5.6', 4, 'build_it', '{"prompt":"What does this say? Put it in order.","tiles":["My","grandma","makes","the","best","cookies","in","the","world."],"distractors":["goodest"],"picture":"cookie"}'::jsonb, false
+  where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = '5.6' and position = 4);
+update wp_questions set type = 'build_it', payload = '{"prompt":"What does this say? Put it in order.","tiles":["My","grandma","makes","the","best","cookies","in","the","world."],"distractors":["goodest"],"picture":"cookie"}'::jsonb, stretch = false, updated_at = now() where lesson_id is null and bank_grade is null and code = '5.6' and position = 4 and deleted_at is null
+  and (type <> 'build_it' or payload <> '{"prompt":"What does this say? Put it in order.","tiles":["My","grandma","makes","the","best","cookies","in","the","world."],"distractors":["goodest"],"picture":"cookie"}'::jsonb or stretch <> false);
+insert into wp_questions (code, position, type, payload, stretch) select '5.6', 5, 'odd_one_out', '{"prompt":"Three of these are right. Which one is not?","words":["louder","more careful","thiner","happier"],"answer":2}'::jsonb, false
+  where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = '5.6' and position = 5);
+update wp_questions set type = 'odd_one_out', payload = '{"prompt":"Three of these are right. Which one is not?","words":["louder","more careful","thiner","happier"],"answer":2}'::jsonb, stretch = false, updated_at = now() where lesson_id is null and bank_grade is null and code = '5.6' and position = 5 and deleted_at is null
+  and (type <> 'odd_one_out' or payload <> '{"prompt":"Three of these are right. Which one is not?","words":["louder","more careful","thiner","happier"],"answer":2}'::jsonb or stretch <> false);
+
+commit;

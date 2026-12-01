@@ -1,0 +1,80 @@
+{
+  "code": "5.5",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The blue whale is the",
+      "after": "animal in the world.",
+      "choices": [
+        "bigest",
+        "bigger",
+        "most big",
+        "biggest"
+      ],
+      "answer": 3,
+      "picture": "whale"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Otto",
+        "is",
+        "the",
+        "strongiest",
+        "boy",
+        "in",
+        "our",
+        "class,",
+        "but",
+        "Milo",
+        "is",
+        "faster."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "stronger",
+        "strongerest",
+        "strongest"
+      ],
+      "answer": 2,
+      "picture": "flexed-biceps"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its \"-er\" form.",
+      "pairs": [
+        {
+          "left": "hot",
+          "right": "hotter"
+        },
+        {
+          "left": "funny",
+          "right": "funnier"
+        },
+        {
+          "left": "wide",
+          "right": "wider"
+        },
+        {
+          "left": "sad",
+          "right": "sadder"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is right?",
+      "choices": [
+        "Winter is the coldest season, and summer is the hottest.",
+        "Winter is the coldiest season, and summer is the hottest.",
+        "Winter is the coldest season, and summer is the hotest."
+      ],
+      "answer": 0,
+      "picture": "snowman"
+    }
+  ]
+}
