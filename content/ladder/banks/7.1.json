@@ -20,6 +20,3734 @@
       ],
       "answer": 1,
       "picture": "soccer-ball"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "The",
+        "campers",
+        "were",
+        "roasting",
+        "marshmallows",
+        "by",
+        "the",
+        "campfire."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "camping"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "was",
+        "bake",
+        "banana",
+        "bread,",
+        "and",
+        "the",
+        "whole",
+        "kitchen",
+        "smelled",
+        "amazing."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "bakes",
+        "baking",
+        "bakeing"
+      ],
+      "answer": 1,
+      "picture": "bread"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Thick fog",
+      "after": "over the harbor.",
+      "choices": [
+        "was drifting",
+        "were drifting",
+        "was drift"
+      ],
+      "answer": 0,
+      "picture": "fog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "The",
+        "lights",
+        "were",
+        "flickering,",
+        "and",
+        "the",
+        "old",
+        "floorboards",
+        "were",
+        "creaking."
+      ],
+      "answers": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "picture": "candle"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "I",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        },
+        {
+          "text": "my grandmother",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        },
+        {
+          "text": "the kitten",
+          "group": 0
+        },
+        {
+          "text": "the kittens",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one sets the scene, showing what was happening?",
+      "choices": [
+        "It rained, and the wind howled around the old aquarium.",
+        "It was raining, and the wind was howling around the old aquarium."
+      ],
+      "answer": 1,
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "run",
+          "right": "running"
+        },
+        {
+          "left": "make",
+          "right": "making"
+        },
+        {
+          "left": "lie",
+          "right": "lying"
+        },
+        {
+          "left": "swim",
+          "right": "swimming"
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are was / were + -ing. Which one is not?",
+      "words": [
+        "was whispering",
+        "were gliding",
+        "was shiver",
+        "were giggling"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The fireflies were spelling my name in the sky.",
+      "right": true,
+      "picture": "night-with-stars"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the mentor sentence.",
+      "tiles": [
+        "The",
+        "birds",
+        "were",
+        "singing,",
+        "and",
+        "a",
+        "truck",
+        "was",
+        "transporting",
+        "apples",
+        "to",
+        "the",
+        "market."
+      ],
+      "distractors": [
+        "transport"
+      ],
+      "picture": "delivery-truck"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Both",
+        "twins",
+        "was",
+        "giggling",
+        "at",
+        "the",
+        "cartoon."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "television"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The snowman were melting in the sun.",
+        "The snowman was melting in the sun.",
+        "The snowman was melt in the sun."
+      ],
+      "answer": 1,
+      "picture": "snowman"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The twins",
+      "after": "their bikes up the steep hill.",
+      "choices": [
+        "was pushing",
+        "were pushing",
+        "were push"
+      ],
+      "answer": 1,
+      "picture": "bicycle"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing verbs.",
+      "words": [
+        "The",
+        "goats",
+        "were",
+        "nibbling",
+        "grass,",
+        "and",
+        "a",
+        "farmer",
+        "was",
+        "fixing",
+        "the",
+        "fence."
+      ],
+      "answers": [
+        3,
+        9
+      ],
+      "picture": "goat"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the audience",
+          "group": 0
+        },
+        {
+          "text": "the musicians",
+          "group": 1
+        },
+        {
+          "text": "the flock",
+          "group": 0
+        },
+        {
+          "text": "both birds",
+          "group": 1
+        },
+        {
+          "text": "everyone",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "The leaves were falling, and the kids were laughing.",
+        "The leaves was falling, and the kids was laughing.",
+        "The leaves were fall, and the kids were laughing."
+      ],
+      "answer": 0,
+      "picture": "fallen-leaf"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Snow",
+        "was",
+        "piling",
+        "up",
+        "on",
+        "the",
+        "porch."
+      ],
+      "distractors": [
+        "were",
+        "pile"
+      ],
+      "picture": "snowflake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "kids",
+        "were",
+        "runing",
+        "toward",
+        "the",
+        "ice",
+        "cream",
+        "truck."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "run",
+        "runs",
+        "running"
+      ],
+      "answer": 2,
+      "picture": "ice-cream"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "The thunder",
+          "right": "was rumbling in the distance."
+        },
+        {
+          "left": "The campers",
+          "right": "were zipping up their tents."
+        },
+        {
+          "left": "The tent",
+          "right": "was flapping in the wind."
+        }
+      ],
+      "picture": "tent"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The orchestra",
+      "after": "its final piece one more time.",
+      "choices": [
+        "were rehearsing",
+        "was rehearse",
+        "was rehearsing"
+      ],
+      "answer": 2,
+      "picture": "violin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with was. Which one goes with were?",
+      "words": [
+        "the pilot",
+        "the moon",
+        "the passengers",
+        "my aunt"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every subject that goes with were.",
+      "words": [
+        "you",
+        "the referee",
+        "both goalies",
+        "my coach",
+        "the fans",
+        "everyone"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that shows what was happening.",
+      "tiles": [
+        "Grandpa",
+        "was",
+        "snoring",
+        "in",
+        "his",
+        "favorite",
+        "armchair."
+      ],
+      "distractors": [
+        "snore"
+      ],
+      "picture": "sleeping-face"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Grandma",
+        "were",
+        "knitting",
+        "a",
+        "scarf",
+        "for",
+        "herself."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "was",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "scarf"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "How do you add -ing? Sort the verbs.",
+      "groups": [
+        "Double the last letter",
+        "Drop the e",
+        "Just add -ing"
+      ],
+      "items": [
+        {
+          "text": "shop",
+          "group": 0
+        },
+        {
+          "text": "bake",
+          "group": 1
+        },
+        {
+          "text": "jump",
+          "group": 2
+        },
+        {
+          "text": "hop",
+          "group": 0
+        },
+        {
+          "text": "smile",
+          "group": 1
+        },
+        {
+          "text": "fix",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "While Mom was reading the manual we were setting the table.",
+        "While Mom were reading the manual, we were setting the table.",
+        "While Mom was reading the manual, we were setting the table."
+      ],
+      "answer": 2,
+      "picture": "open-book"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The baby were giggling at the bubbles.",
+      "right": false,
+      "picture": "bubbles"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each subject to the rest of the sentence.",
+      "pairs": [
+        {
+          "left": "The audience",
+          "right": "was clapping for an encore."
+        },
+        {
+          "left": "The actors",
+          "right": "were bowing on the stage."
+        },
+        {
+          "left": "The curtain",
+          "right": "was closing slowly."
+        }
+      ],
+      "picture": "performing-arts"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "my homework at the kitchen table.",
+      "choices": [
+        "was finishing",
+        "were finishing",
+        "was finish"
+      ],
+      "answer": 0,
+      "picture": "pencil"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "While",
+        "the",
+        "kettle",
+        "was",
+        "whistling,",
+        "the",
+        "twins",
+        "were",
+        "setting",
+        "the",
+        "table."
+      ],
+      "distractors": [
+        "sets"
+      ],
+      "picture": "teapot"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "At",
+        "8",
+        "o'clock",
+        "last",
+        "night,",
+        "my",
+        "cat",
+        "was",
+        "sleep",
+        "by",
+        "the",
+        "portable",
+        "heater."
+      ],
+      "wrongIndex": 8,
+      "fixes": [
+        "sleeping",
+        "sleeps",
+        "slept"
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the was or were that helps an -ing verb.",
+      "words": [
+        "It",
+        "was",
+        "dark,",
+        "and",
+        "the",
+        "owls",
+        "were",
+        "hooting",
+        "in",
+        "the",
+        "pines."
+      ],
+      "answers": [
+        6
+      ],
+      "picture": "owl"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "Milo was swimming across the pool.",
+        "Milo were swimming across the pool.",
+        "Milo was swiming across the pool."
+      ],
+      "answer": 0,
+      "picture": "person-swimming"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it set the scene or tell what happened? Sort them.",
+      "groups": [
+        "Sets the scene (was / were + -ing)",
+        "Tells what happened (simple past)"
+      ],
+      "items": [
+        {
+          "text": "The rain was pouring.",
+          "group": 0
+        },
+        {
+          "text": "The door slammed.",
+          "group": 1
+        },
+        {
+          "text": "The owls were hooting.",
+          "group": 0
+        },
+        {
+          "text": "Theo sneezed.",
+          "group": 1
+        },
+        {
+          "text": "Leaves were rustling.",
+          "group": 0
+        },
+        {
+          "text": "The phone rang.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one shows what was in progress at 8 o'clock?",
+      "choices": [
+        "At 8 o'clock, Pip practiced the piano.",
+        "At 8 o'clock, Pip was practicing the piano."
+      ],
+      "answer": 1,
+      "picture": "musical-keyboard"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these go with was. Which one goes with were?",
+      "words": [
+        "the audience",
+        "the flock",
+        "everyone",
+        "the dancers"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that sets the scene.",
+      "tiles": [
+        "It",
+        "was",
+        "drizzling,",
+        "and",
+        "the",
+        "wind",
+        "was",
+        "howling",
+        "around",
+        "the",
+        "lighthouse."
+      ],
+      "distractors": [
+        "howl"
+      ],
+      "picture": "lighthouse"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "herd",
+        "were",
+        "crossing",
+        "the",
+        "river",
+        "with",
+        "its",
+        "newborn",
+        "calves."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "be",
+        "are",
+        "was"
+      ],
+      "answer": 2,
+      "picture": "bison"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Everyone",
+      "after": "for the home team.",
+      "choices": [
+        "were cheering",
+        "was cheering",
+        "was cheer"
+      ],
+      "answer": 1,
+      "picture": "stadium"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "hop",
+          "right": "hopping"
+        },
+        {
+          "left": "hope",
+          "right": "hoping"
+        },
+        {
+          "left": "tie",
+          "right": "tying"
+        },
+        {
+          "left": "write",
+          "right": "writing"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the -ing words that are spelled correctly.",
+      "words": [
+        "running",
+        "swiming",
+        "baking",
+        "writeing",
+        "lying",
+        "shoping"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "The flock was swooping over the harbor.",
+      "right": true,
+      "picture": "sailboat"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "puppies",
+        "were",
+        "chasing",
+        "their",
+        "tails",
+        "in",
+        "the",
+        "backyard."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "paw-prints"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "was",
+        "wrap",
+        "presents",
+        "in",
+        "his",
+        "bedroom."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "wraping",
+        "wrapping",
+        "wraps"
+      ],
+      "answer": 1,
+      "picture": "wrapped-gift"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it correct, or does it need a fix? Sort them.",
+      "groups": [
+        "Correct",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "was running",
+          "group": 0
+        },
+        {
+          "text": "was jump",
+          "group": 1
+        },
+        {
+          "text": "were jumping",
+          "group": 0
+        },
+        {
+          "text": "were runing",
+          "group": 1
+        },
+        {
+          "text": "was making",
+          "group": 0
+        },
+        {
+          "text": "was makeing",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one fits? ___ was humming in the hallway.",
+      "choices": [
+        "The janitors",
+        "The janitor",
+        "You"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby",
+      "after": "a tower of wooden blocks for her baby brother.",
+      "choices": [
+        "was build",
+        "were building",
+        "was building"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these double the last letter before -ing. Which one does not?",
+      "words": [
+        "run",
+        "rain",
+        "swim",
+        "shop"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "The birds",
+          "right": "were singing."
+        },
+        {
+          "left": "A truck",
+          "right": "was transporting apples to the market."
+        },
+        {
+          "left": "The sun",
+          "right": "was rising over the hills."
+        }
+      ],
+      "picture": "sunrise"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Otto",
+        "was",
+        "juggling",
+        "three",
+        "watermelons",
+        "on",
+        "a",
+        "unicycle."
+      ],
+      "distractors": [
+        "juggle"
+      ],
+      "picture": "person-juggling"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "We",
+        "was",
+        "huddling",
+        "together",
+        "under",
+        "one",
+        "small",
+        "umbrella."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "be",
+        "were"
+      ],
+      "answer": 2,
+      "picture": "closed-umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "At",
+        "noon,",
+        "the",
+        "sun",
+        "was",
+        "blazing,",
+        "and",
+        "the",
+        "ice",
+        "cream",
+        "was",
+        "melting",
+        "fast."
+      ],
+      "answers": [
+        4,
+        5,
+        10,
+        11
+      ],
+      "picture": "sun"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The rocket was zoomming toward the stars.",
+        "The rocket were zooming toward the stars.",
+        "The rocket was zooming toward the stars."
+      ],
+      "answer": 2,
+      "picture": "rocket"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The kids were",
+      "after": "down the hill on their sleds.",
+      "choices": [
+        "sliding",
+        "slideing",
+        "slidding"
+      ],
+      "answer": 0,
+      "picture": "sled"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "Finn",
+          "group": 0
+        },
+        {
+          "text": "the twins",
+          "group": 1
+        },
+        {
+          "text": "the moon",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        },
+        {
+          "text": "it",
+          "group": 0
+        },
+        {
+          "text": "our neighbors",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "What do the -ing verbs tell you in \"The crickets were chirping, and the stars were twinkling\"?",
+      "choices": [
+        "what was going on in the background",
+        "what happened in one quick moment",
+        "what will happen next"
+      ],
+      "answer": 0,
+      "picture": "night-with-stars"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "audience",
+        "was",
+        "clapping",
+        "along",
+        "to",
+        "the",
+        "music."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "clapping-hands"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "old",
+        "lantern",
+        "was",
+        "flicker",
+        "in",
+        "the",
+        "window."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "flickers",
+        "flickering",
+        "flickered"
+      ],
+      "answer": 1,
+      "picture": "candle"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Otto was dribble the basketball down the court.",
+      "right": false,
+      "picture": "basketball"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every subject that goes with was.",
+      "words": [
+        "I",
+        "we",
+        "the crowd",
+        "you",
+        "my sister",
+        "the kittens"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "The goat",
+          "right": "was nibbling its own tail."
+        },
+        {
+          "left": "Pip",
+          "right": "was laughing at himself."
+        },
+        {
+          "left": "Two parrots",
+          "right": "were singing to themselves."
+        }
+      ],
+      "picture": "parrot"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "You",
+      "after": "in your sleep last night!",
+      "choices": [
+        "was giggling",
+        "were giggling",
+        "were giggle"
+      ],
+      "answer": 1,
+      "picture": "sleeping-face"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that sets the scene.",
+      "tiles": [
+        "At",
+        "midnight,",
+        "the",
+        "raccoons",
+        "were",
+        "rummaging",
+        "through",
+        "our",
+        "trash",
+        "cans."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "class",
+        "were",
+        "finishing",
+        "its",
+        "mural",
+        "before",
+        "lunch."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these drop the e before -ing. Which one does not?",
+      "words": [
+        "make",
+        "ride",
+        "bake",
+        "see"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "everyone",
+          "group": 0
+        },
+        {
+          "text": "the students",
+          "group": 1
+        },
+        {
+          "text": "nobody",
+          "group": 0
+        },
+        {
+          "text": "Zara and Ruby",
+          "group": 1
+        },
+        {
+          "text": "the class",
+          "group": 0
+        },
+        {
+          "text": "they",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Everyone were singing along.",
+        "Everyone was singing along.",
+        "Everyone was sing along."
+      ],
+      "answer": 1,
+      "picture": "microphone"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing verbs.",
+      "words": [
+        "Blobby",
+        "was",
+        "wearing",
+        "a",
+        "cape",
+        "and",
+        "was",
+        "zooming",
+        "around",
+        "the",
+        "classroom."
+      ],
+      "answers": [
+        2,
+        7
+      ],
+      "picture": "superhero"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "At",
+        "8",
+        "o'clock",
+        "last",
+        "night,",
+        "I",
+        "was",
+        "doing",
+        "my",
+        "homework."
+      ],
+      "distractors": [
+        "were",
+        "do"
+      ],
+      "picture": "eight-oclock"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Theo",
+        "was",
+        "swiming",
+        "laps",
+        "in",
+        "the",
+        "pool."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "swimming",
+        "swim",
+        "swims"
+      ],
+      "answer": 0,
+      "picture": "person-swimming"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The herd",
+      "after": "slowly toward the watering hole.",
+      "choices": [
+        "were moving",
+        "was move",
+        "was moving"
+      ],
+      "answer": 2,
+      "picture": "elephant"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each mistake to its fix.",
+      "pairs": [
+        {
+          "left": "was play",
+          "right": "was playing"
+        },
+        {
+          "left": "were sing",
+          "right": "were singing"
+        },
+        {
+          "left": "was runing",
+          "right": "was running"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "While the bread was baking, Nova was writing a grocery list.",
+      "right": true,
+      "picture": "bread"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "How do you add -ing? Sort the -ing words.",
+      "groups": [
+        "Doubled the last letter",
+        "Dropped the e"
+      ],
+      "items": [
+        {
+          "text": "running",
+          "group": 0
+        },
+        {
+          "text": "writing",
+          "group": 1
+        },
+        {
+          "text": "sitting",
+          "group": 0
+        },
+        {
+          "text": "dancing",
+          "group": 1
+        },
+        {
+          "text": "chopping",
+          "group": 0
+        },
+        {
+          "text": "sliding",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one sets the scene for a spooky story?",
+      "choices": [
+        "An owl hooted, and a branch scraped against the window.",
+        "Owls were hooting, and branches were scraping against the window."
+      ],
+      "answer": 1,
+      "picture": "owl"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "waves",
+        "were",
+        "crashing",
+        "against",
+        "the",
+        "rocks."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "giraffe",
+        "was",
+        "ride",
+        "the",
+        "roller",
+        "coaster",
+        "with",
+        "its",
+        "eyes",
+        "closed."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "rides",
+        "rideing",
+        "riding"
+      ],
+      "answer": 2,
+      "picture": "roller-coaster"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the background action (was / were + -ing).",
+      "words": [
+        "The",
+        "crowd",
+        "was",
+        "chanting,",
+        "and",
+        "then",
+        "the",
+        "drummer",
+        "dropped",
+        "his",
+        "sticks."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "drum"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The cat was chase a ball of yarn.",
+        "The cat was chasing a ball of yarn.",
+        "The cat were chasing a ball of yarn."
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo and Pip",
+      "after": "comic books under a blanket fort.",
+      "choices": [
+        "were reading",
+        "was reading",
+        "were read"
+      ],
+      "answer": 0,
+      "picture": "books"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these set the scene. Which one tells a quick action?",
+      "words": [
+        "was drizzling",
+        "slammed",
+        "were rustling",
+        "was flickering"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each time to what was happening.",
+      "pairs": [
+        {
+          "left": "At 6 o'clock in the morning,",
+          "right": "the roosters were crowing."
+        },
+        {
+          "left": "At noon,",
+          "right": "the sun was blazing overhead."
+        },
+        {
+          "left": "At midnight,",
+          "right": "the owls were hooting in the forest."
+        }
+      ],
+      "picture": "rooster"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that shows what was happening.",
+      "tiles": [
+        "Blobby",
+        "was",
+        "practicing",
+        "cartwheels",
+        "in",
+        "the",
+        "library."
+      ],
+      "distractors": [
+        "practice"
+      ],
+      "picture": "person-cartwheeling"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "While",
+        "Zara",
+        "were",
+        "brushing",
+        "her",
+        "teeth,",
+        "Finn",
+        "was",
+        "singing",
+        "in",
+        "the",
+        "shower."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "are",
+        "be",
+        "was"
+      ],
+      "answer": 2,
+      "picture": "shower"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Background or quick action? Sort the verbs.",
+      "groups": [
+        "Background (was / were + -ing)",
+        "Quick action (simple past)"
+      ],
+      "items": [
+        {
+          "text": "was snoring",
+          "group": 0
+        },
+        {
+          "text": "slammed",
+          "group": 1
+        },
+        {
+          "text": "were glowing",
+          "group": 0
+        },
+        {
+          "text": "sneezed",
+          "group": 1
+        },
+        {
+          "text": "was ticking",
+          "group": 0
+        },
+        {
+          "text": "popped",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "What is the -ing form of hop?",
+      "choices": [
+        "hoping",
+        "hopeing",
+        "hopping"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the -ing verbs.",
+      "words": [
+        "Zara",
+        "was",
+        "humming",
+        "a",
+        "tune",
+        "while",
+        "she",
+        "was",
+        "watering",
+        "the",
+        "tomatoes."
+      ],
+      "answers": [
+        2,
+        8
+      ],
+      "picture": "tomato"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My uncle was",
+      "after": "in the hammock all afternoon.",
+      "choices": [
+        "lieing",
+        "lying",
+        "lie"
+      ],
+      "answer": 1,
+      "picture": "palm-tree"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "My",
+        "little",
+        "brother",
+        "was",
+        "hiding",
+        "behind",
+        "the",
+        "curtains."
+      ],
+      "distractors": [
+        "were",
+        "hide"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Several",
+        "hikers",
+        "was",
+        "resting",
+        "beside",
+        "the",
+        "waterfall."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "has"
+      ],
+      "answer": 0,
+      "picture": "hiking-boot"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "My pet rock was singing in the shower.",
+      "right": true,
+      "picture": "rock"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with were. Which one goes with was?",
+      "words": [
+        "I",
+        "you",
+        "we",
+        "the twins"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "sit",
+          "right": "sitting"
+        },
+        {
+          "left": "smile",
+          "right": "smiling"
+        },
+        {
+          "left": "fix",
+          "right": "fixing"
+        },
+        {
+          "left": "plan",
+          "right": "planning"
+        }
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "a lonely wolf",
+          "group": 0
+        },
+        {
+          "text": "the wolves",
+          "group": 1
+        },
+        {
+          "text": "my best friend",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        },
+        {
+          "text": "I",
+          "group": 0
+        },
+        {
+          "text": "you",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "A polar bear was selling lemonade on the beach.",
+        "A polar bear were selling lemonade on the beach.",
+        "A polar bear was sell lemonade on the beach."
+      ],
+      "answer": 0,
+      "picture": "polar-bear"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "Steam",
+        "was",
+        "rising",
+        "from",
+        "our",
+        "mugs",
+        "of",
+        "cocoa."
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "picture": "hot-beverage"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The pancakes",
+      "after": "in the pan.",
+      "choices": [
+        "was sizzling",
+        "were sizzle",
+        "were sizzling"
+      ],
+      "answer": 2,
+      "picture": "pancakes"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "flock",
+        "was",
+        "gliding",
+        "south",
+        "over",
+        "the",
+        "lake."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "goose"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "chef",
+        "was",
+        "chop",
+        "onions,",
+        "and",
+        "tears",
+        "were",
+        "streaming",
+        "down",
+        "his",
+        "face."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "choping",
+        "chopping",
+        "chops"
+      ],
+      "answer": 1,
+      "picture": "onion"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "A rainbow was shining over the hills.",
+        "A rainbow was shineing over the hills.",
+        "A rainbow were shining over the hills."
+      ],
+      "answer": 0,
+      "picture": "rainbow"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that shows what was happening.",
+      "tiles": [
+        "Ruby",
+        "was",
+        "making",
+        "a",
+        "bracelet",
+        "for",
+        "her",
+        "grandmother."
+      ],
+      "distractors": [
+        "makeing"
+      ],
+      "picture": "gem-stone"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Blobby",
+        "was",
+        "sneeze",
+        "glitter",
+        "all",
+        "over",
+        "the",
+        "classroom."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "sneezes",
+        "sneezeing",
+        "sneezing"
+      ],
+      "answer": 2,
+      "picture": "sneezing-face"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "While Dad",
+      "after": "the dishes, we were drying them.",
+      "choices": [
+        "was washing",
+        "were washing",
+        "was wash"
+      ],
+      "answer": 0,
+      "picture": "soap"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every subject that goes with were.",
+      "words": [
+        "the spectators",
+        "the stadium",
+        "the players",
+        "their coach",
+        "we"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "Blobby",
+          "group": 0
+        },
+        {
+          "text": "three pirates",
+          "group": 1
+        },
+        {
+          "text": "a dancing pickle",
+          "group": 0
+        },
+        {
+          "text": "the aliens",
+          "group": 1
+        },
+        {
+          "text": "the robot",
+          "group": 0
+        },
+        {
+          "text": "you and I",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which sentence is in the past progressive?",
+      "choices": [
+        "The kites are soaring above the beach.",
+        "The kites soar above the beach.",
+        "The kites were soaring above the beach."
+      ],
+      "answer": 2,
+      "picture": "kite"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each subject to the rest of the sentence.",
+      "pairs": [
+        {
+          "left": "The orchestra",
+          "right": "was tuning its instruments."
+        },
+        {
+          "left": "The violinists",
+          "right": "were tightening their strings."
+        },
+        {
+          "left": "The conductor",
+          "right": "was raising her baton."
+        }
+      ],
+      "picture": "violin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are spelled correctly. Which one is not?",
+      "words": [
+        "hopping",
+        "writing",
+        "lying",
+        "swiming"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "Everyone were wearing a costume to the party.",
+      "right": false,
+      "picture": "party-popper"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Everyone",
+        "was",
+        "laughing",
+        "at",
+        "Pip's",
+        "terrible",
+        "jokes."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "face-with-tears-of-joy"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "swarm",
+        "were",
+        "buzzing",
+        "around",
+        "its",
+        "hive."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "honeybee"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A squirrel",
+      "after": "a tiny shopping cart through the park.",
+      "choices": [
+        "were steering",
+        "was steering",
+        "was steer"
+      ],
+      "answer": 1,
+      "picture": "shopping-cart"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing word that is spelled incorrectly.",
+      "words": [
+        "The",
+        "kids",
+        "were",
+        "hopping,",
+        "skipping,",
+        "and",
+        "runing",
+        "across",
+        "the",
+        "field."
+      ],
+      "answers": [
+        6
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "How do you add -ing? Sort the verbs.",
+      "groups": [
+        "Change ie to y",
+        "Drop the e",
+        "Just add -ing"
+      ],
+      "items": [
+        {
+          "text": "lie",
+          "group": 0
+        },
+        {
+          "text": "hike",
+          "group": 1
+        },
+        {
+          "text": "sing",
+          "group": 2
+        },
+        {
+          "text": "tie",
+          "group": 0
+        },
+        {
+          "text": "wave",
+          "group": 1
+        },
+        {
+          "text": "climb",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one fixes \"The kids was play outside when it got dark\"?",
+      "choices": [
+        "The kids was playing outside when it got dark.",
+        "The kids were playing outside when it got dark.",
+        "The kids were play outside when it got dark."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "The princess",
+          "right": "was admiring herself in the mirror."
+        },
+        {
+          "left": "A hungry dragon",
+          "right": "was warming itself by the fire."
+        },
+        {
+          "left": "The knights",
+          "right": "were hiding behind their shields."
+        }
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "The",
+        "baker",
+        "was",
+        "frosting",
+        "a",
+        "towering",
+        "cake."
+      ],
+      "distractors": [
+        "frost"
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "wind",
+        "was",
+        "howl",
+        "around",
+        "the",
+        "old",
+        "aquarium."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "howls",
+        "howling",
+        "howled"
+      ],
+      "answer": 1,
+      "picture": "wind-face"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "A penguin were skateboarding down the hill.",
+        "A penguin was skateboard down the hill.",
+        "A penguin was skateboarding down the hill."
+      ],
+      "answer": 2,
+      "picture": "penguin"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Two firefighters were",
+      "after": "a long ladder to the truck.",
+      "choices": [
+        "carriing",
+        "carring",
+        "carrying"
+      ],
+      "answer": 2,
+      "picture": "ladder"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are past progressive. Which one is not?",
+      "words": [
+        "was sketching",
+        "is sketching",
+        "were sketching",
+        "was painting"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "Two",
+        "dolphins",
+        "were",
+        "leaping",
+        "beside",
+        "our",
+        "boat."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "dolphin"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "A",
+        "walrus",
+        "was",
+        "riding",
+        "a",
+        "skateboard",
+        "down",
+        "the",
+        "hallway."
+      ],
+      "distractors": [
+        "ride",
+        "rideing"
+      ],
+      "picture": "skateboard"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "parents",
+        "was",
+        "arguing",
+        "with",
+        "each",
+        "other",
+        "about",
+        "the",
+        "map."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "world-map"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it correct, or does it need a fix? Sort them.",
+      "groups": [
+        "Correct",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "we were laughing",
+          "group": 0
+        },
+        {
+          "text": "they was laughing",
+          "group": 1
+        },
+        {
+          "text": "I was reading",
+          "group": 0
+        },
+        {
+          "text": "you was reading",
+          "group": 1
+        },
+        {
+          "text": "she was singing",
+          "group": 0
+        },
+        {
+          "text": "she were singing",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one fits? ___ were rehearsing for the play.",
+      "choices": [
+        "The actors",
+        "The drama club",
+        "Our director"
+      ],
+      "answer": 0,
+      "picture": "performing-arts"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The kids were jumping in the puddles.",
+      "right": true,
+      "picture": "closed-umbrella"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each mistake to its fix.",
+      "pairs": [
+        {
+          "left": "you was laughing",
+          "right": "you were laughing"
+        },
+        {
+          "left": "everyone were waiting",
+          "right": "everyone was waiting"
+        },
+        {
+          "left": "we was dancing",
+          "right": "we were dancing"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The wind",
+      "after": "Grandpa's wig across the parking lot.",
+      "choices": [
+        "was blowing",
+        "were blowing",
+        "was blow"
+      ],
+      "answer": 0,
+      "picture": "leaf-fluttering-in-wind"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build a sentence that sets the scene.",
+      "tiles": [
+        "The",
+        "orchestra",
+        "was",
+        "tuning",
+        "its",
+        "instruments",
+        "backstage."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "violin"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Finn",
+        "was",
+        "hoping",
+        "across",
+        "the",
+        "hopscotch",
+        "squares."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "hopping",
+        "hops",
+        "hope"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing verbs.",
+      "words": [
+        "A",
+        "llama",
+        "was",
+        "knitting",
+        "mittens,",
+        "and",
+        "two",
+        "chickens",
+        "were",
+        "singing",
+        "opera."
+      ],
+      "answers": [
+        3,
+        9
+      ],
+      "picture": "llama"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the herd",
+          "group": 0
+        },
+        {
+          "text": "the cows",
+          "group": 1
+        },
+        {
+          "text": "the school band",
+          "group": 0
+        },
+        {
+          "text": "the trumpet players",
+          "group": 1
+        },
+        {
+          "text": "the crowd",
+          "group": 0
+        },
+        {
+          "text": "the fans",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "At noon, the lifeguards was blowing their whistles.",
+        "at noon, the lifeguards were blowing their whistles.",
+        "At noon, the lifeguards were blowing their whistles."
+      ],
+      "answer": 2,
+      "picture": "ring-buoy"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are correct. Which one needs a fix?",
+      "words": [
+        "you were yawning",
+        "we was yawning",
+        "they were yawning",
+        "I was yawning"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Theo",
+        "was",
+        "digging",
+        "for",
+        "buried",
+        "treasure",
+        "on",
+        "the",
+        "beach."
+      ],
+      "distractors": [
+        "diging"
+      ],
+      "picture": "shovel"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "volcano",
+        "was",
+        "rumble,",
+        "and",
+        "smoke",
+        "was",
+        "rising",
+        "from",
+        "the",
+        "top."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "rumbles,",
+        "rumbled,",
+        "rumbling,"
+      ],
+      "answer": 2,
+      "picture": "volcano"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "At 7 o'clock, the robins",
+      "after": "outside my window.",
+      "choices": [
+        "was chirping",
+        "were chirping",
+        "were chirp"
+      ],
+      "answer": 1,
+      "picture": "sunrise"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "dig",
+          "right": "digging"
+        },
+        {
+          "left": "ride",
+          "right": "riding"
+        },
+        {
+          "left": "tie",
+          "right": "tying"
+        },
+        {
+          "left": "read",
+          "right": "reading"
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the was or were that helps an -ing verb.",
+      "words": [
+        "The",
+        "museum",
+        "was",
+        "quiet,",
+        "but",
+        "the",
+        "security",
+        "guards",
+        "were",
+        "whispering",
+        "about",
+        "a",
+        "famous",
+        "painting."
+      ],
+      "answers": [
+        8
+      ],
+      "picture": "framed-picture"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "The ice cream was melting down Pip's arm.",
+      "right": true,
+      "picture": "ice-cream"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "Lava was oozing down the mountain, and smoke were billowing into the sky.",
+        "Lava was oozing down the mountain, and smoke was billowing into the sky.",
+        "Lava was ooze down the mountain, and smoke was billowing into the sky."
+      ],
+      "answer": 1,
+      "picture": "volcano"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "We",
+        "were",
+        "whispering",
+        "because",
+        "the",
+        "baby",
+        "was",
+        "sleeping."
+      ],
+      "distractors": [
+        "sleep"
+      ],
+      "picture": "baby"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Two",
+        "hippos",
+        "was",
+        "taking",
+        "a",
+        "bubble",
+        "bath",
+        "in",
+        "our",
+        "bathtub."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "be",
+        "were",
+        "is"
+      ],
+      "answer": 1,
+      "picture": "bathtub"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it set the scene or tell what happened? Sort them.",
+      "groups": [
+        "Sets the scene (was / were + -ing)",
+        "Tells what happened (simple past)"
+      ],
+      "items": [
+        {
+          "text": "Sparks were flying.",
+          "group": 0
+        },
+        {
+          "text": "The rocket launched.",
+          "group": 1
+        },
+        {
+          "text": "Engines were roaring.",
+          "group": 0
+        },
+        {
+          "text": "Someone cheered.",
+          "group": 1
+        },
+        {
+          "text": "The ground was shaking.",
+          "group": 0
+        },
+        {
+          "text": "A siren stopped.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "What is the -ing form of lie?",
+      "choices": [
+        "lieing",
+        "lying",
+        "liing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The team",
+      "after": "its victory in the locker room.",
+      "choices": [
+        "were celebrating",
+        "was celebrate",
+        "was celebrating"
+      ],
+      "answer": 2,
+      "picture": "trophy"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these go with was. Which one goes with were?",
+      "words": [
+        "Ruby and Theo",
+        "Ruby",
+        "Theo",
+        "the robot"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "Zara",
+          "right": "was humming to herself."
+        },
+        {
+          "left": "The twins",
+          "right": "were whispering to each other."
+        },
+        {
+          "left": "Otto",
+          "right": "was talking to himself."
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that shows what was happening.",
+      "tiles": [
+        "The",
+        "leaves",
+        "were",
+        "swirling",
+        "around",
+        "the",
+        "playground."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "playground-slide"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "was",
+        "writting",
+        "a",
+        "poem",
+        "about",
+        "the",
+        "ocean."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "writing",
+        "write",
+        "writes"
+      ],
+      "answer": 0,
+      "picture": "memo"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "Rain",
+        "was",
+        "drumming",
+        "on",
+        "the",
+        "roof,",
+        "so",
+        "we",
+        "were",
+        "playing",
+        "board",
+        "games",
+        "inside."
+      ],
+      "answers": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Nova",
+      "after": "to music while she was cleaning her room.",
+      "choices": [
+        "was dancing",
+        "were dancing",
+        "was dance"
+      ],
+      "answer": 0,
+      "picture": "headphone"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Double the last letter or just add -ing? Sort the verbs.",
+      "groups": [
+        "Double the last letter",
+        "Just add -ing"
+      ],
+      "items": [
+        {
+          "text": "stop",
+          "group": 0
+        },
+        {
+          "text": "rain",
+          "group": 1
+        },
+        {
+          "text": "plan",
+          "group": 0
+        },
+        {
+          "text": "snow",
+          "group": 1
+        },
+        {
+          "text": "jog",
+          "group": 0
+        },
+        {
+          "text": "fix",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "While the soup was simmer, Grandpa was slicing bread.",
+        "While the soup was simmering, Grandpa was slicing bread.",
+        "While the soup were simmering, Grandpa was slicing bread."
+      ],
+      "answer": 1,
+      "picture": "steaming-bowl"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "While",
+        "it",
+        "was",
+        "snowing,",
+        "we",
+        "were",
+        "building",
+        "a",
+        "fort."
+      ],
+      "distractors": [
+        "build"
+      ],
+      "picture": "snowman"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "You",
+        "was",
+        "humming",
+        "to",
+        "yourself",
+        "the",
+        "whole",
+        "time."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "be",
+        "were"
+      ],
+      "answer": 2,
+      "picture": "musical-note"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "We was building a robot for the science fair.",
+      "right": false,
+      "picture": "robot"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every subject that goes with was.",
+      "words": [
+        "everyone",
+        "the triplets",
+        "the herd",
+        "you",
+        "nobody",
+        "the cows"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each subject to the rest of the sentence.",
+      "pairs": [
+        {
+          "left": "The flock",
+          "right": "was circling above the pond."
+        },
+        {
+          "left": "The geese",
+          "right": "were honking at one another."
+        },
+        {
+          "left": "The farmer",
+          "right": "was waving his hat at them."
+        }
+      ],
+      "picture": "goose"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The baby",
+      "after": "at the puppy.",
+      "choices": [
+        "were giggling",
+        "was giggling",
+        "was giggle"
+      ],
+      "answer": 1,
+      "picture": "baby"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "My",
+        "goldfish",
+        "was",
+        "reading",
+        "a",
+        "mystery",
+        "novel."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "fish"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "tired",
+        "puppy",
+        "was",
+        "lieing",
+        "on",
+        "the",
+        "doormat."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "lies",
+        "lying",
+        "lay"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these just add -ing. Which one does not?",
+      "words": [
+        "fix",
+        "snow",
+        "skate",
+        "play"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "my aunt",
+          "group": 0
+        },
+        {
+          "text": "my aunts",
+          "group": 1
+        },
+        {
+          "text": "the snowman",
+          "group": 0
+        },
+        {
+          "text": "the snowmen",
+          "group": 1
+        },
+        {
+          "text": "I",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Why is it were in \"The puppies were yapping\"?",
+      "choices": [
+        "because there is more than one puppy",
+        "because the yapping happened only once",
+        "because yapping ends in -ing"
+      ],
+      "answer": 0,
+      "picture": "paw-prints"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The chef was flipping pancakes.",
+        "The chef was fliping pancakes.",
+        "The chef were flipping pancakes."
+      ],
+      "answer": 0,
+      "picture": "man-cook"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the -ing verbs.",
+      "words": [
+        "Grandpa",
+        "was",
+        "frying",
+        "eggs,",
+        "and",
+        "the",
+        "toast",
+        "was",
+        "burning."
+      ],
+      "answers": [
+        2,
+        8
+      ],
+      "picture": "egg"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Zara",
+        "was",
+        "writing",
+        "a",
+        "letter",
+        "to",
+        "her",
+        "pen",
+        "pal."
+      ],
+      "distractors": [
+        "writeing"
+      ],
+      "picture": "envelope"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "choir",
+        "were",
+        "rehearsing",
+        "its",
+        "new",
+        "song",
+        "in",
+        "the",
+        "gym."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "was",
+        "be",
+        "are"
+      ],
+      "answer": 0,
+      "picture": "musical-score"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto was",
+      "after": "his kite higher and higher.",
+      "choices": [
+        "fliing",
+        "flyying",
+        "flying"
+      ],
+      "answer": 2,
+      "picture": "kite"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each mistake to its fix.",
+      "pairs": [
+        {
+          "left": "was dance",
+          "right": "was dancing"
+        },
+        {
+          "left": "were swiming",
+          "right": "were swimming"
+        },
+        {
+          "left": "was lieing",
+          "right": "was lying"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "I was lieing on the beach towel.",
+      "right": false,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it correct, or does it need a fix? Sort them.",
+      "groups": [
+        "Correct",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "It was snowing.",
+          "group": 0
+        },
+        {
+          "text": "It were snowing.",
+          "group": 1
+        },
+        {
+          "text": "The kids were sledding.",
+          "group": 0
+        },
+        {
+          "text": "The kids was sledding.",
+          "group": 1
+        },
+        {
+          "text": "Everyone was shivering.",
+          "group": 0
+        },
+        {
+          "text": "Everyone were shivering.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Why is it was in \"The crowd was roaring\"?",
+      "choices": [
+        "because crowds are loud",
+        "because a crowd is one group",
+        "because roaring ends in -ing"
+      ],
+      "answer": 1,
+      "picture": "stadium"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build a sentence that sets the scene.",
+      "tiles": [
+        "The",
+        "fans",
+        "were",
+        "waving",
+        "enormous",
+        "banners."
+      ],
+      "distractors": [
+        "was"
+      ],
+      "picture": "stadium"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Milo",
+        "was",
+        "shop",
+        "for",
+        "a",
+        "backpack",
+        "for",
+        "his",
+        "pet",
+        "hamster."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "shops",
+        "shoping",
+        "shopping"
+      ],
+      "answer": 2,
+      "picture": "hamster"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the -ing words that are spelled correctly.",
+      "words": [
+        "making",
+        "siting",
+        "digging",
+        "hopeing",
+        "tying",
+        "skateing"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these go with was. Which one goes with were?",
+      "words": [
+        "nobody",
+        "everybody",
+        "the herd",
+        "the cows"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "The dinosaurs",
+      "after": "a conga line through the museum.",
+      "choices": [
+        "were leading",
+        "was leading",
+        "were lead"
+      ],
+      "answer": 0,
+      "picture": "classical-building"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each verb to its -ing form.",
+      "pairs": [
+        {
+          "left": "shop",
+          "right": "shopping"
+        },
+        {
+          "left": "shine",
+          "right": "shining"
+        },
+        {
+          "left": "snow",
+          "right": "snowing"
+        },
+        {
+          "left": "begin",
+          "right": "beginning"
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Milo",
+        "was",
+        "lying",
+        "in",
+        "the",
+        "grass",
+        "under",
+        "an",
+        "oak",
+        "tree."
+      ],
+      "distractors": [
+        "lieing"
+      ],
+      "picture": "deciduous-tree"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Three",
+        "seagulls",
+        "was",
+        "fighting",
+        "over",
+        "a",
+        "single",
+        "french",
+        "fry."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "picture": "french-fries"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Drop the e or just add -ing? Sort the verbs.",
+      "groups": [
+        "Drop the e",
+        "Just add -ing"
+      ],
+      "items": [
+        {
+          "text": "smile",
+          "group": 0
+        },
+        {
+          "text": "cook",
+          "group": 1
+        },
+        {
+          "text": "glide",
+          "group": 0
+        },
+        {
+          "text": "paint",
+          "group": 1
+        },
+        {
+          "text": "bake",
+          "group": 0
+        },
+        {
+          "text": "rest",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one sets the scene?",
+      "choices": [
+        "Two aliens tap danced on the roof, and the moon giggled.",
+        "Two aliens were tap dancing on the roof, and the moon was giggling."
+      ],
+      "answer": 1,
+      "picture": "alien"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word of the past progressive (was / were + -ing).",
+      "words": [
+        "Theo",
+        "was",
+        "polishing",
+        "his",
+        "trumpet",
+        "before",
+        "the",
+        "concert."
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "picture": "trumpet"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "It",
+      "after": "so hard that the streets were flooding.",
+      "choices": [
+        "were pouring",
+        "was pouring",
+        "was pour"
+      ],
+      "answer": 1,
+      "picture": "cloud-with-rain"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The sloth was hang from a branch.",
+        "The sloth were hanging from a branch.",
+        "The sloth was hanging from a branch."
+      ],
+      "answer": 2,
+      "picture": "sloth"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Two",
+        "penguins",
+        "were",
+        "waltzing",
+        "on",
+        "an",
+        "iceberg."
+      ],
+      "distractors": [
+        "was"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "was",
+        "make",
+        "a",
+        "sandcastle",
+        "with",
+        "a",
+        "deep",
+        "moat."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "makes",
+        "making",
+        "makeing"
+      ],
+      "answer": 1,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Two dinosaurs was playing ping-pong in the attic.",
+      "right": false,
+      "picture": "ping-pong"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are correct. Which one needs a fix?",
+      "words": [
+        "it was raining",
+        "he were reading",
+        "she was reading",
+        "I was reading"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "The volcano",
+          "right": "was spitting out lava."
+        },
+        {
+          "left": "The scientists",
+          "right": "were measuring its heat."
+        },
+        {
+          "left": "A helicopter",
+          "right": "was circling overhead."
+        }
+      ],
+      "picture": "helicopter"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Was or were? Sort the subjects.",
+      "groups": [
+        "was",
+        "were"
+      ],
+      "items": [
+        {
+          "text": "the band",
+          "group": 0
+        },
+        {
+          "text": "the drummers",
+          "group": 1
+        },
+        {
+          "text": "the lead singer",
+          "group": 0
+        },
+        {
+          "text": "my parents",
+          "group": 1
+        },
+        {
+          "text": "the spotlight",
+          "group": 0
+        },
+        {
+          "text": "we",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "My dog was barked at the mail carrier.",
+        "My dog were barking at the mail carrier.",
+        "My dog was barking at the mail carrier."
+      ],
+      "answer": 2,
+      "picture": "dog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the background action (was / were + -ing).",
+      "words": [
+        "The",
+        "kittens",
+        "were",
+        "napping",
+        "in",
+        "a",
+        "sunbeam,",
+        "and",
+        "suddenly",
+        "the",
+        "doorbell",
+        "rang."
+      ],
+      "answers": [
+        2,
+        3
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The crowd",
+      "after": "the singer's name.",
+      "choices": [
+        "were chanting",
+        "was chant",
+        "was chanting"
+      ],
+      "answer": 2,
+      "picture": "microphone"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build a sentence that shows what was happening.",
+      "tiles": [
+        "The",
+        "crowd",
+        "was",
+        "cheering",
+        "as",
+        "the",
+        "runners",
+        "crossed",
+        "the",
+        "finish",
+        "line."
+      ],
+      "distractors": [
+        "were"
+      ],
+      "picture": "chequered-flag"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "was",
+        "skateing",
+        "on",
+        "the",
+        "frozen",
+        "pond."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "skates",
+        "skatting",
+        "skating"
+      ],
+      "answer": 2,
+      "picture": "ice-skate"
     }
   ]
 }
