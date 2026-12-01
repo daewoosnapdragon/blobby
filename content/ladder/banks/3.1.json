@@ -165,7 +165,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that names more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "We",
         "can",
@@ -484,16 +484,14 @@
       "tiles": [
         "We",
         "have",
-        "one",
-        "kite",
-        "and",
         "four",
+        "shiny",
         "marbles."
       ],
       "distractors": [
-        "kites"
-      ],
-      "picture": "kite"
+        "marble.",
+        "shinys"
+      ]
     },
     {
       "type": "pick_one",
@@ -733,7 +731,7 @@
     {
       "type": "tap_all",
       "stretch": true,
-      "prompt": "Tap the words that name more than one.",
+      "prompt": "Tap the naming words that mean more than one.",
       "words": [
         "This",
         "delicious",
@@ -1062,12 +1060,10 @@
         "need",
         "a",
         "dozen",
-        "eggs",
-        "for",
-        "breakfast."
+        "eggs."
       ],
       "distractors": [
-        "egg"
+        "egg."
       ],
       "picture": "egg"
     },
@@ -1199,13 +1195,11 @@
         "Both",
         "my",
         "sneakers",
-        "have",
-        "muddy",
-        "laces."
+        "are",
+        "muddy."
       ],
       "distractors": [
-        "sneaker",
-        "muddys"
+        "sneaker"
       ],
       "picture": "running-shoe"
     },
@@ -1275,19 +1269,17 @@
         "eat",
         "a",
         "hundred",
-        "pancakes",
-        "for",
-        "lunch."
+        "pancakes."
       ],
       "distractors": [
-        "pancake"
+        "pancake."
       ],
       "picture": "pancakes"
     },
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that names more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "Blobby",
         "has",
@@ -1712,7 +1704,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that name more than one.",
+      "prompt": "Tap the naming words that mean more than one.",
       "words": [
         "Ruby",
         "can",
@@ -1815,11 +1807,10 @@
         "hear",
         "several",
         "noisy",
-        "crickets",
-        "outside."
+        "crickets."
       ],
       "distractors": [
-        "cricket"
+        "cricket."
       ],
       "picture": "cricket"
     },
@@ -1951,14 +1942,11 @@
         "The",
         "farmer",
         "has",
-        "two",
-        "cows",
-        "and",
-        "a",
-        "goat."
+        "twenty",
+        "cows."
       ],
       "distractors": [
-        "cow"
+        "cow."
       ],
       "picture": "cow"
     },
@@ -2258,7 +2246,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that names more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "The",
         "dragon",
@@ -2282,13 +2270,11 @@
         "I",
         "see",
         "two",
-        "rainbows",
-        "in",
-        "the",
-        "sky."
+        "bright",
+        "rainbows."
       ],
       "distractors": [
-        "rainbow"
+        "rainbow."
       ],
       "picture": "rainbow"
     },
@@ -2491,14 +2477,13 @@
       "tiles": [
         "Theo",
         "has",
-        "one",
-        "brother",
-        "and",
         "two",
+        "older",
         "sisters."
       ],
       "distractors": [
-        "sister."
+        "sister.",
+        "olders"
       ]
     },
     {
@@ -2616,13 +2601,10 @@
         "robot",
         "has",
         "seven",
-        "noses",
-        "and",
-        "one",
-        "ear."
+        "noses."
       ],
       "distractors": [
-        "nose"
+        "nose."
       ],
       "picture": "robot"
     },
@@ -2677,7 +2659,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that name more than one.",
+      "prompt": "Tap the naming words that mean more than one.",
       "words": [
         "We",
         "can",
@@ -2916,7 +2898,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that names more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "Otto",
         "has",
@@ -3377,7 +3359,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that name more than one.",
+      "prompt": "Tap the naming words that mean more than one.",
       "words": [
         "I",
         "like",

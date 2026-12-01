@@ -50,7 +50,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    I see two unhappys cat and two dogs. · I see two unhappy cat and two dogs. · **I see two unhappy cats and two dogs.**
 
 12. **3.1 · Tap them all** (picture: giraffe)
-   Tap every word that names more than one.  
+   Tap every naming word for more than one.  
    We · can · see · two · **giraffes** · and · one · zebra · at · the · zoo.
 
 13. **3.1 · Fill the blank** · *mentor sentence*
@@ -120,9 +120,9 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Look at the picture. Which words fit?  
    two eye · one eyes · **two eyes**
 
-30. **3.1 · Build it** (picture: kite)
+30. **3.1 · Build it**
    Put the words in order.  
-   **We have one kite and four marbles.**   Extra tile: *kites*
+   **We have four shiny marbles.**   Extra tiles: *marble.*, *shinys*
 
 31. **3.1 · Pick one** (picture: turtle)
    Which one would your teacher write?  
@@ -180,7 +180,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Nova can see \_\_\_ owls in the barn.   **three** · a · one
 
 45. **⭐ 3.1 · Tap them all** (picture: pie)
-   Tap the words that name more than one.  
+   Tap the naming words that mean more than one.  
    This · delicious · pie · has · **apples** · and · **plums** · in · it.
 
 46. **3.1 · Find and fix** (picture: crayon)
@@ -253,7 +253,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 63. **⭐ 3.1 · Build it** (picture: egg)
    Put it in order.  
-   **We need a dozen eggs for breakfast.**   Extra tile: *egg*
+   **We need a dozen eggs.**   Extra tile: *egg.*
 
 64. **⭐ 3.1 · Odd one out** (picture: cookie)
    Which one means more than one?  
@@ -281,7 +281,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 70. **⭐ 3.1 · Build it** (picture: running-shoe)
    Make a sentence from the tiles.  
-   **Both my sneakers have muddy laces.**   Extra tiles: *sneaker*, *muddys*
+   **Both my sneakers are muddy.**   Extra tile: *sneaker*
 
 71. **3.1 · Pick one** (picture: watermelon) · *silly*
    Which one is right?  
@@ -300,10 +300,10 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 75. **⭐ 3.1 · Build it** (picture: pancakes) · *silly*
    Build the sentence.  
-   **Blobby can eat a hundred pancakes for lunch.**   Extra tile: *pancake*
+   **Blobby can eat a hundred pancakes.**   Extra tile: *pancake.*
 
 76. **3.1 · Tap them all** · *silly*
-   Tap every word that names more than one.  
+   Tap every naming word for more than one.  
    Blobby · has · three · **hats** · and · two · silly · **mustaches.**
 
 77. **⭐ 3.1 · Sort it** (picture: parrot)
@@ -403,7 +403,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Not right: **four sleepy owl**, **two unhappys cat**, **three reds kites**
 
 101. **3.1 · Tap them all** (picture: duck)
-   Tap the words that name more than one.  
+   Tap the naming words that mean more than one.  
    Ruby · can · see · four · **ducks** · in · the · pond.
 
 102. **3.1 · Build it** (picture: dragon) · *silly*
@@ -427,7 +427,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 107. **⭐ 3.1 · Build it** (picture: cricket)
    Put the words in order.  
-   **Zara can hear several noisy crickets outside.**   Extra tile: *cricket*
+   **Zara can hear several noisy crickets.**   Extra tile: *cricket.*
 
 108. **3.1 · Pick one** (picture: rabbit)
    Which one would your teacher write?  
@@ -459,7 +459,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 115. **3.1 · Build it** (picture: cow)
    Put it in order.  
-   **The farmer has two cows and a goat.**   Extra tile: *cow*
+   **The farmer has twenty cows.**   Extra tile: *cow.*
 
 116. **3.1 · Tap them all** (picture: astronaut)
    Tap every naming word for more than one.  
@@ -526,12 +526,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    More than one: **four pears**, **three lemons**, **two oranges**
 
 132. **3.1 · Tap them all** (picture: dragon) · *silly*
-   Tap every word that names more than one.  
+   Tap every naming word for more than one.  
    The · dragon · can · eat · twelve · **pizzas** · for · lunch.
 
 133. **3.1 · Build it** (picture: rainbow)
    Put the words in order.  
-   **I see two rainbows in the sky.**   Extra tile: *rainbow*
+   **I see two bright rainbows.**   Extra tile: *rainbow.*
 
 134. **⭐ 3.1 · Odd one out**
    Which word does not name more than one?  
@@ -582,7 +582,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 146. **3.1 · Build it**
    Make a sentence from the tiles.  
-   **Theo has one brother and two sisters.**   Extra tile: *sister.*
+   **Theo has two older sisters.**   Extra tiles: *sister.*, *olders*
 
 147. **3.1 · Pick one** (picture: rocket)
    Which sentence is about one thing?  
@@ -613,7 +613,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
 
 154. **3.1 · Build it** (picture: robot) · *silly*
    Build the sentence.  
-   **My robot has seven noses and one ear.**   Extra tile: *nose*
+   **My robot has seven noses.**   Extra tile: *nose.*
 
 155. **3.1 · Sort it** (picture: zebra)
    Sort the zoo words.  
@@ -625,7 +625,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    I have two bag and three unread books. · I have two bags and three unreads book. · **I have two bags and three unread books.**
 
 157. **3.1 · Tap them all** (picture: footprints)
-   Tap the words that name more than one.  
+   Tap the naming words that mean more than one.  
    We · can · see · **footprints** · in · the · snow.
 
 158. **⭐ 3.1 · Right or wrong** (picture: cook)
@@ -684,7 +684,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    **We have two noisy roosters.**   Extra tiles: *rooster.*, *noisys*
 
 172. **3.1 · Tap them all**
-   Tap every word that names more than one.  
+   Tap every naming word for more than one.  
    Otto · has · three · **crackers** · and · a · pear.
 
 173. **⭐ 3.1 · Find and fix** (picture: snowman)
@@ -788,7 +788,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    More than one: **I have two questions.**, **The tigers are hungry.**, **My uncles have red trucks.**
 
 198. **3.1 · Tap them all** (picture: rocket)
-   Tap the words that name more than one.  
+   Tap the naming words that mean more than one.  
    I · like · **rockets** · and · **planets.**
 
 199. **⭐ 3.1 · Build it** · *silly*
