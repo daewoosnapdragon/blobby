@@ -1,0 +1,6 @@
+/* Night done: the lesson-done look (lessonDone.module.css) plus the comeback line. */
+.fixed { margin: 10px 0 0; display: inline-flex; align-items: center; background: var(--mint); border-radius: 999px; padding: 8px 18px; font-size: 17px; font-weight: 800; color: var(--ink); }
+
+@media (min-width: 640px) {
+  .fixed { font-size: 19px; padding: 10px 22px; }
+}

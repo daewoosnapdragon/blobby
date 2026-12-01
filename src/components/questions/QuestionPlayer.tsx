@@ -67,6 +67,8 @@ export type QuestionPlayerProps = {
   bare?: boolean;
   /** a night: first-try misses come back after the last question (no onAnswer, no stars) */
   comeback?: boolean;
+  /** a small visible line under the top bar (a night's target); the comeback round shows "Try again: N left" there */
+  caption?: string;
 };
 
 /** A video step (watch_answer's first step) or one answerable question. */
@@ -169,7 +171,7 @@ function Body({ q, status, onAnswer, onFound }: { q: NonWatchQuestion; status: S
  * free practice (Task 12) and watch-and-answer (Task 14).
  */
 export function QuestionPlayer({
-  questions, onAnswer, onFinish, blobColor, hat = null, stars, autoRead = false, answerStars = 0, bonusStars = 0, closeHref = '/', closeLabel = 'Close lesson', bare = false, comeback = false,
+  questions, onAnswer, onFinish, blobColor, hat = null, stars, autoRead = false, answerStars = 0, bonusStars = 0, closeHref = '/', closeLabel = 'Close lesson', bare = false, comeback = false, caption,
 }: QuestionPlayerProps) {
   const nudge = useNudge();
   const steps = useMemo(
@@ -266,7 +268,7 @@ export function QuestionPlayer({
     const n = queue.current.length;
     return (
       <div className={s.screen}>
-        {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={0} total={n} stars={stars} label={`Try again: ${n} left`} />}
+        {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={0} total={n} stars={stars} label={`Try again: ${n} left`} caption={`Try again: ${n} left`} />}
         <div className={s.main}>
           <section className={s.qCard} aria-labelledby="comeback-title" style={{ alignItems: 'center', textAlign: 'center' }}>
             <div className={s.qBlob}>
@@ -285,13 +287,13 @@ export function QuestionPlayer({
   const done = steps.slice(0, index).filter((x) => x.question).length;
   const left = queue.current.length + 1;
   const barProps = replay
-    ? { current: replayTotal.current - left, total: replayTotal.current, label: `Try again: ${left} left` }
-    : { current: done + 1, total: qSteps.length };
+    ? { current: replayTotal.current - left, total: replayTotal.current, label: `Try again: ${left} left`, caption: `Try again: ${left} left` }
+    : { current: done + 1, total: qSteps.length, label: undefined, caption };
   if (!step.question) {
     return (
       <div className={s.screen}>
         {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={done} total={qSteps.length} stars={stars}
-          label={`Watch the video, then ${qSteps.length} ${qSteps.length === 1 ? 'question' : 'questions'}`} />}
+          label={`Watch the video, then ${qSteps.length} ${qSteps.length === 1 ? 'question' : 'questions'}`} caption={caption} />}
         <div className={s.main}>
           <WatchAnswer key={step.key} youtubeId={step.video} onDone={next} />
         </div>
@@ -372,7 +374,7 @@ export function QuestionPlayer({
 
   return (
     <div className={s.screen}>
-      {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={barProps.current} total={barProps.total} stars={stars} label={barProps.label} />}
+      {bare ? null : <TopBar closeHref={closeHref} closeLabel={closeLabel} starsRef={pillRef} current={barProps.current} total={barProps.total} stars={stars} label={barProps.label} caption={barProps.caption} />}
 
       {/* phone: fills the screen, feedback at the bottom (D-Question). Wider: a centered column, feedback right under the answers. */}
       <div className={s.main}>

@@ -57,6 +57,18 @@ describe('comeback round', () => {
     expect(onAnswer).toHaveBeenCalledTimes(3);
   });
 
+  it('shows "Try again: N left" as visible text during the replay', () => {
+    setup(true);
+    wrongThenRight('a');
+    wrongThenRight('b');
+    right('c');
+    fireEvent.click(btn("Let's go"));
+    expect(screen.getByText('Try again: 2 left')).toBeVisible();
+    expect(screen.getByRole('progressbar').getAttribute('aria-label')).toBe('Try again: 2 left');
+    right('a');
+    expect(screen.getByText('Try again: 1 left')).toBeVisible();
+  });
+
   it('with no misses it finishes right after the last question', () => {
     const { onFinish } = setup(true);
     right('a'); right('b'); right('c');
