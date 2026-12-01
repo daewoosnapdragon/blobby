@@ -294,23 +294,23 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match each word to its capital start.",
+      "prompt": "Which word needs a capital? Match them.",
       "pairs": [
         {
-          "left": "the",
-          "right": "The"
+          "left": "I see a cat. it is big.",
+          "right": "it"
         },
         {
-          "left": "we",
-          "right": "We"
+          "left": "My dad and i like tea.",
+          "right": "i"
         },
         {
-          "left": "my",
-          "right": "My"
+          "left": "the bus is red.",
+          "right": "the"
         },
         {
-          "left": "it",
-          "right": "It"
+          "left": "We like jam. we have toast.",
+          "right": "we"
         }
       ]
     },
@@ -328,7 +328,6 @@
         "noodles."
       ],
       "distractors": [
-        "my",
         "i"
       ]
     },
@@ -479,16 +478,22 @@
       "prompt": "Tap every word that needs a capital letter.",
       "words": [
         "we",
+        "go",
+        "to",
+        "the",
+        "beach.",
+        "my",
+        "sister",
+        "and",
+        "i",
         "see",
         "a",
-        "whale.",
-        "it",
-        "is",
-        "huge."
+        "whale."
       ],
       "answers": [
         0,
-        4
+        5,
+        8
       ],
       "picture": "spouting-whale"
     },
@@ -506,23 +511,19 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match the small letters to the capitals.",
+      "prompt": "How many capital letters does it need? Match them.",
       "pairs": [
         {
-          "left": "eggs",
-          "right": "Eggs"
+          "left": "i like the beach.",
+          "right": "one capital"
         },
         {
-          "left": "queens",
-          "right": "Queens"
+          "left": "i like the beach. it is sunny.",
+          "right": "two capitals"
         },
         {
-          "left": "rain",
-          "right": "Rain"
-        },
-        {
-          "left": "giants",
-          "right": "Giants"
+          "left": "my dad and i like the beach. it is sunny.",
+          "right": "three capitals"
         }
       ]
     },
@@ -793,14 +794,16 @@
       "stretch": false,
       "prompt": "Tap every word that needs a capital letter.",
       "words": [
-        "i",
-        "have",
-        "a",
+        "my",
         "teddy",
-        "bear.",
-        "it",
+        "bear",
         "is",
-        "soft."
+        "soft.",
+        "i",
+        "hug",
+        "it",
+        "at",
+        "night."
       ],
       "answers": [
         0,
@@ -989,7 +992,6 @@
         "cake."
       ],
       "distractors": [
-        "my",
         "i"
       ],
       "picture": "birthday-cake"

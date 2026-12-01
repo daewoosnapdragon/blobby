@@ -23,7 +23,7 @@ Nothing here is in the app yet.
 
 - Every choice ends with a period, so only the capital letters differ. Wrong choices show a small letter at the start, a small *i*, or a capital in the middle (*my Umbrella*).
 - Tap them all only uses small letters, so the only words to tap are the ones that need a capital.
-- Grammar stays at Stage 1: *I like / I see / I have*, *We like / We see*, *It is a*, *My ___ is ___*. There is no *he / she*, no past tense and no *can*. Stretch questions add *My ___ and I*, two sentences, and words like *scarlet macaw*, *dumplings* and *jazz music*.
+- New questions use only present-tense Stage 1 sentences: *I / we / my ___ and I* + an action word (*like, see, have, love, visit, feed, eat, play, go, hug*), *It is a / an*, and *My ___ is ___*. None of them use *he / she*, the past tense or *can*. (A few re-tag questions already in the bank use *can* and the past tense, for example *We went to the library*. They were kept as they are.) Stretch questions add *My ___ and I*, two sentences, and words like *scarlet macaw*, *dumplings* and *jazz music*.
 - Mentor sentences used: 1. Silly sentences: 7.
 
 13. **1.2 · Build it**
@@ -48,12 +48,12 @@ Nothing here is in the app yet.
    **My umbrella is green.** · my Umbrella is green. · my umbrella is green.
 
 18. **1.2 · Match pairs**
-   Match each word to its capital start.  
-   the → **The** · we → **We** · my → **My** · it → **It**
+   Which word needs a capital? Match them.  
+   I see a cat. it is big. → **it** · My dad and i like tea. → **i** · the bus is red. → **the** · We like jam. we have toast. → **we**
 
 19. **⭐ 1.2 · Build it**
    Put the tiles in order.  
-   **My grandma and I like spicy noodles.**   Extra tiles: *my*, *i*
+   **My grandma and I like spicy noodles.**   Extra tile: *i*
 
 20. **⭐ 1.2 · Find and fix** (picture: beach-with-umbrella)
    We love the beach. ~~the~~ sand is warm.  
@@ -90,15 +90,15 @@ Nothing here is in the app yet.
 
 28. **1.2 · Tap them all** (picture: spouting-whale)
    Tap every word that needs a capital letter.  
-   **we** · see · a · whale. · **it** · is · huge.
+   **we** · go · to · the · beach. · **my** · sister · and · **i** · see · a · whale.
 
 29. **⭐ 1.2 · Pick one**
    Which one has every capital right?  
    **My cousin and I like cartoons.** · my cousin and I like cartoons. · My cousin and i like cartoons.
 
 30. **1.2 · Match pairs**
-   Match the small letters to the capitals.  
-   eggs → **Eggs** · queens → **Queens** · rain → **Rain** · giants → **Giants**
+   How many capital letters does it need? Match them.  
+   i like the beach. → **one capital** · i like the beach. it is sunny. → **two capitals** · my dad and i like the beach. it is sunny. → **three capitals**
 
 31. **1.2 · Fill the blank**
    We have a tent. \_\_\_ is green and orange.   it · **It** · It.
@@ -162,7 +162,7 @@ Nothing here is in the app yet.
 
 46. **1.2 · Tap them all** (picture: teddy-bear)
    Tap every word that needs a capital letter.  
-   **i** · have · a · teddy · bear. · **it** · is · soft.
+   **my** · teddy · bear · is · soft. · **i** · hug · it · at · night.
 
 47. **⭐ 1.2 · Build it**
    Make a sentence. Watch the capitals!  
@@ -202,7 +202,7 @@ Nothing here is in the app yet.
 
 56. **1.2 · Build it** (picture: birthday-cake) · *mentor sentence*
    Build the sentence.  
-   **My mom and I like cake.**   Extra tiles: *my*, *i*
+   **My mom and I like cake.**   Extra tile: *i*
 
 57. **⭐ 1.2 · Find and fix** (picture: t-rex) · *silly*
    My grandpa and ~~i~~ have a pet dinosaur.  
@@ -422,7 +422,7 @@ Nothing here is in the app yet.
 **60 questions in the bank, 21 ⭐ stretch.** 4 came from the re-tag (0 stretch). The 56 new ones are below
 (questions 5–60, 21 stretch).
 
-- Right answers only use *I am* and *you are*. They never use *we / they are* (2.3) or *he / she is* (2.2). *It is* (1.7, already expected) appears only in two Match pairs, to contrast with am / are.
+- Right answers only use *I am* and *you are*. They never use *we / they are* (2.3), *he / she is* (2.2) or *it is*.
 - Wrong choices show the Stage 2 errors: *I is*, *I are*, *you is*, *you am*, and a missing *am* (*I sleepy.*).
 - Find and fix only uses a sentence where the subject can't be swapped to fix it: *You am my teacher* (*I am my teacher* makes no sense), *I is proud of myself*.
 - Mentor sentences used: 1. Silly sentences: 7.
@@ -452,7 +452,7 @@ Nothing here is in the app yet.
    Fix: be · is · **are**
 
 11. **2.1 · Picture first** (picture: woman-astronaut)
-   Which one matches the picture?  
+   Which one is right?  
    **I am an astronaut.** · I is an astronaut. · I are an astronaut.
 
 12. **⭐ 2.1 · Fill the blank** (picture: artist-palette)
@@ -462,9 +462,9 @@ Nothing here is in the app yet.
    Put the tiles in order.  
    **You are a fantastic singer.**   Extra tile: *am*
 
-14. **2.1 · Match pairs** (picture: pirate-flag)
-   Match the sentence to the missing word.  
-   I \_\_\_ a pirate. → **am** · You \_\_\_ a pirate too. → **are** · It \_\_\_ a pirate ship. → **is**
+14. **2.1 · Pick one** (picture: pirate-flag)
+   Which one has both sentences right?  
+   I am a pirate. You is my parrot. · **I am a pirate. You are my parrot.** · I is a pirate. You are my parrot.
 
 15. **2.1 · Odd one out**
    Three are right. Which one is not?  
@@ -488,8 +488,8 @@ Nothing here is in the app yet.
    Fix: **am** · are · be
 
 20. **2.1 · Tap them all**
-   Tap every word that should be are.  
-   You · **is** · tall. · I · am · short. · You · **am** · fast.
+   Tap every am and are that is used right.  
+   I · **am** · short. · You · is · tall. · I · are · fast. · You · **are** · funny.
 
 21. **2.1 · Fill the blank** (picture: waving-hand)
    Hello! I \_\_\_ Ruby.   **am** · are · is
@@ -508,7 +508,7 @@ Nothing here is in the app yet.
    are: **You \_\_\_ a marvelous dancer.**, **You \_\_\_ always so cheerful.**
 
 25. **2.1 · Picture first** (picture: man-cook)
-   Which one matches the picture?  
+   Which one is right?  
    **I am a cook.** · I are a cook. · I is a cook.
 
 26. **2.1 · Fill the blank** (picture: alarm-clock)
@@ -530,9 +530,9 @@ Nothing here is in the app yet.
    Which one is right?  
    **You are an excellent chef.** · You is an excellent chef. · You am an excellent chef.
 
-31. **2.1 · Match pairs** (picture: snowman)
-   Match the sentence to the missing word.  
-   I \_\_\_ cold. → **am** · You \_\_\_ warm. → **are**
+31. **2.1 · Match pairs**
+   Match the start to the end.  
+   Hooray! I → **am the winner.** · Yawn! I → **am so sleepy.** · Wow! You → **are so fast.**
 
 32. **2.1 · Sort it**
    Who does it go with? Sort them.  
@@ -542,9 +542,9 @@ Nothing here is in the app yet.
 33. **2.1 · Fill the blank** (picture: dragon) · *silly*
    I \_\_\_ a dragon, and I breathe fire.   is · **am** · are
 
-34. **⭐ 2.1 · Build it** (picture: soccer-ball)
+34. **⭐ 2.1 · Build it** (picture: fish)
    Build the sentence.  
-   **I am the captain of our soccer team.**   Extra tile: *is*
+   **I am responsible for feeding the fish.**   Extra tile: *is*
 
 35. **2.1 · Right or wrong** (picture: house)
    Is this sentence right?  
@@ -587,12 +587,12 @@ Nothing here is in the app yet.
    I · **are** · a · cupcake. · You · are · a · cookie. · I · **is** · so · sweet.
 
 45. **2.1 · Picture first** (picture: detective)
-   Which one matches the picture?  
+   Which one is right?  
    **I am a detective.** · I are a detective. · I is a detective.
 
-46. **⭐ 2.1 · Match pairs** (picture: gear)
-   Match the sentence to the missing word.  
-   I \_\_\_ an inventor. → **am** · You \_\_\_ my assistant. → **are** · It \_\_\_ a time machine. → **is**
+46. **⭐ 2.1 · Pick one** (picture: gear)
+   Which one has both parts right?  
+   I are an inventor, and you are my assistant. · I am an inventor, and you is my assistant. · **I am an inventor, and you are my assistant.**
 
 47. **2.1 · Pick one** (picture: banana) · *silly*
    Which one is right?  
@@ -623,8 +623,8 @@ Nothing here is in the app yet.
    You are a lollipop. · I am a jelly bean. · **You is a marshmallow.** · I am a gumdrop.
 
 54. **2.1 · Tap them all**
-   Tap every word that should be are.  
-   You · **am** · my · friend. · You · **is** · kind. · I · am · lucky.
+   Tap every word that is not right.  
+   You · **am** · my · friend. · I · **is** · lucky. · You · are · kind.
 
 55. **⭐ 2.1 · Right or wrong** (picture: family)
    Is this sentence right?  
@@ -658,8 +658,8 @@ Nothing here is in the app yet.
 
 - Right answers use *is* with *he / she / it* or with one person or thing. *Are* is never a right answer.
 - He or she always comes from a word in the sentence (*sister*, *uncle*, *grandma*) or from a picture, never from a cast name alone.
-- Find and fix uses anchors so only one word can be fixed: *This telescope are* (not *these*), *He am my uncle* (*I am my uncle* makes no sense), and *Ruby is my sister. He…*.
-- Mentor sentences used: 1. Silly sentences: 6.
+- Find and fix uses anchors so only one word can be fixed: *This telescope are* (not *these*), *He am my uncle* (*I am my uncle* makes no sense), and two gendered words for he / she (*My grandma is seventy. ~~He~~ is a kind lady.*). Changing only one of those words can't fix the sentence.
+- Mentor sentences used: 1. Silly sentences: 5.
 
 16. **2.2 · Fill the blank** (picture: girl)
    This is Ruby. \_\_\_ is my sister.   He · It · **She**
@@ -682,8 +682,8 @@ Nothing here is in the app yet.
    My · dad · **are** · tall. · He · **am** · funny.
 
 21. **2.2 · Find and fix**
-   Ruby is my sister. ~~He~~ is ten.  
-   Fix: We · It · **She**
+   My grandma is seventy. ~~He~~ is a kind lady.  
+   Fix: We · **She** · It
 
 22. **2.2 · Match pairs** (picture: bicycle)
    Match each one to the right word.  
@@ -765,9 +765,9 @@ Nothing here is in the app yet.
    Which one matches the picture?  
    She is a pilot. · He am a pilot. · **He is a pilot.**
 
-42. **2.2 · Find and fix** (picture: baby)
-   Pip is my little brother. ~~She~~ is three.  
-   Fix: It · They · **He**
+42. **2.2 · Find and fix** (picture: boy)
+   My little brother is three. ~~She~~ is a funny boy.  
+   Fix: **He** · They · It
 
 43. **⭐ 2.2 · Sort it**
    He, she, or it? Sort them.  
@@ -791,8 +791,8 @@ Nothing here is in the app yet.
    The giraffe \_\_\_ a great dancer.   **is** · are · am
 
 48. **2.2 · Match pairs** (picture: mermaid) · *silly*
-   Match each one to its silly sentence.  
-   my sister → **She is a mermaid.** · my grandpa → **He is a vampire.** · my sandwich → **It is a spaceship.**
+   Match each sentence to the next one.  
+   My sister is a mermaid. → **She is a fast swimmer.** · My grandpa is a vampire. → **He is awake all night.** · My sandwich is a spaceship. → **It is ready to fly.**
 
 49. **⭐ 2.2 · Find and fix** (picture: hippopotamus)
    The hippo ~~are~~ enormous. It is very hungry.  
@@ -819,9 +819,9 @@ Nothing here is in the app yet.
    My umbrella is broken. ~~He~~ is full of holes.  
    Fix: **It** · She · They
 
-55. **2.2 · Tap them all** (picture: pencil) · *silly*
+55. **2.2 · Tap them all** (picture: pencil)
    Tap every word that should be it.  
-   My · pencil · is · magic. · **He** · is · purple. · **He** · is · so · sparkly.
+   My · pencil · is · new. · **He** · is · yellow. · **He** · is · very · sharp.
 
 56. **⭐ 2.2 · Build it** (picture: open-book)
    Tap the tiles in order.  
@@ -832,8 +832,8 @@ Nothing here is in the app yet.
    She is a champion swimmer. · My uncle is a clever mechanic. · **My grandma are an amazing gardener.** · The tiger is ferocious.
 
 58. **2.2 · Match pairs**
-   Match each one to a sentence about it.  
-   my brother → **He is six.** · my sister → **She is nine.** · my pillow → **It is soft.**
+   Who is each sentence about? Match them.  
+   He is tall. → **my uncle** · She is tall. → **my aunt** · It is tall. → **the tower**
 
 59. **2.2 · Sort it** · *silly*
    Sort the silly sentences.  

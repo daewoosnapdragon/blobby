@@ -156,7 +156,7 @@
       "type": "picture_first",
       "stretch": false,
       "picture": "woman-astronaut",
-      "prompt": "Which one matches the picture?",
+      "prompt": "Which one is right?",
       "choices": [
         "I am an astronaut.",
         "I is an astronaut.",
@@ -194,23 +194,15 @@
       "picture": "singer"
     },
     {
-      "type": "match_pairs",
+      "type": "pick_one",
       "stretch": false,
-      "prompt": "Match the sentence to the missing word.",
-      "pairs": [
-        {
-          "left": "I ___ a pirate.",
-          "right": "am"
-        },
-        {
-          "left": "You ___ a pirate too.",
-          "right": "are"
-        },
-        {
-          "left": "It ___ a pirate ship.",
-          "right": "is"
-        }
+      "prompt": "Which one has both sentences right?",
+      "choices": [
+        "I am a pirate. You is my parrot.",
+        "I am a pirate. You are my parrot.",
+        "I is a pirate. You are my parrot."
       ],
+      "answer": 1,
       "picture": "pirate-flag"
     },
     {
@@ -300,21 +292,24 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that should be are.",
+      "prompt": "Tap every am and are that is used right.",
       "words": [
-        "You",
-        "is",
-        "tall.",
         "I",
         "am",
         "short.",
         "You",
-        "am",
-        "fast."
+        "is",
+        "tall.",
+        "I",
+        "are",
+        "fast.",
+        "You",
+        "are",
+        "funny."
       ],
       "answers": [
         1,
-        7
+        10
       ]
     },
     {
@@ -388,7 +383,7 @@
       "type": "picture_first",
       "stretch": false,
       "picture": "man-cook",
-      "prompt": "Which one matches the picture?",
+      "prompt": "Which one is right?",
       "choices": [
         "I am a cook.",
         "I are a cook.",
@@ -484,18 +479,21 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match the sentence to the missing word.",
+      "prompt": "Match the start to the end.",
       "pairs": [
         {
-          "left": "I ___ cold.",
-          "right": "am"
+          "left": "Hooray! I",
+          "right": "am the winner."
         },
         {
-          "left": "You ___ warm.",
-          "right": "are"
+          "left": "Yawn! I",
+          "right": "am so sleepy."
+        },
+        {
+          "left": "Wow! You",
+          "right": "are so fast."
         }
-      ],
-      "picture": "snowman"
+      ]
     },
     {
       "type": "sort_it",
@@ -544,17 +542,16 @@
       "tiles": [
         "I",
         "am",
+        "responsible",
+        "for",
+        "feeding",
         "the",
-        "captain",
-        "of",
-        "our",
-        "soccer",
-        "team."
+        "fish."
       ],
       "distractors": [
         "is"
       ],
-      "picture": "soccer-ball"
+      "picture": "fish"
     },
     {
       "type": "right_wrong",
@@ -736,7 +733,7 @@
       "type": "picture_first",
       "stretch": false,
       "picture": "detective",
-      "prompt": "Which one matches the picture?",
+      "prompt": "Which one is right?",
       "choices": [
         "I am a detective.",
         "I are a detective.",
@@ -745,23 +742,15 @@
       "answer": 0
     },
     {
-      "type": "match_pairs",
+      "type": "pick_one",
       "stretch": true,
-      "prompt": "Match the sentence to the missing word.",
-      "pairs": [
-        {
-          "left": "I ___ an inventor.",
-          "right": "am"
-        },
-        {
-          "left": "You ___ my assistant.",
-          "right": "are"
-        },
-        {
-          "left": "It ___ a time machine.",
-          "right": "is"
-        }
+      "prompt": "Which one has both parts right?",
+      "choices": [
+        "I are an inventor, and you are my assistant.",
+        "I am an inventor, and you is my assistant.",
+        "I am an inventor, and you are my assistant."
       ],
+      "answer": 2,
       "picture": "gear"
     },
     {
@@ -885,18 +874,18 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap every word that should be are.",
+      "prompt": "Tap every word that is not right.",
       "words": [
         "You",
         "am",
         "my",
         "friend.",
-        "You",
-        "is",
-        "kind.",
         "I",
-        "am",
-        "lucky."
+        "is",
+        "lucky.",
+        "You",
+        "are",
+        "kind."
       ],
       "answers": [
         1,

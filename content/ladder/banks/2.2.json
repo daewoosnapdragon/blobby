@@ -299,21 +299,23 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Ruby",
+        "My",
+        "grandma",
         "is",
-        "my",
-        "sister.",
+        "seventy.",
         "He",
         "is",
-        "ten."
+        "a",
+        "kind",
+        "lady."
       ],
       "wrongIndex": 4,
       "fixes": [
         "We",
-        "It",
-        "She"
+        "She",
+        "It"
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "type": "match_pairs",
@@ -666,23 +668,25 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Pip",
-        "is",
-        "my",
+        "My",
         "little",
-        "brother.",
+        "brother",
+        "is",
+        "three.",
         "She",
         "is",
-        "three."
+        "a",
+        "funny",
+        "boy."
       ],
       "wrongIndex": 5,
       "fixes": [
-        "It",
+        "He",
         "They",
-        "He"
+        "It"
       ],
-      "answer": 2,
-      "picture": "baby"
+      "answer": 0,
+      "picture": "boy"
     },
     {
       "type": "sort_it",
@@ -790,19 +794,19 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match each one to its silly sentence.",
+      "prompt": "Match each sentence to the next one.",
       "pairs": [
         {
-          "left": "my sister",
-          "right": "She is a mermaid."
+          "left": "My sister is a mermaid.",
+          "right": "She is a fast swimmer."
         },
         {
-          "left": "my grandpa",
-          "right": "He is a vampire."
+          "left": "My grandpa is a vampire.",
+          "right": "He is awake all night."
         },
         {
-          "left": "my sandwich",
-          "right": "It is a spaceship."
+          "left": "My sandwich is a spaceship.",
+          "right": "It is ready to fly."
         }
       ],
       "picture": "mermaid"
@@ -935,14 +939,14 @@
         "My",
         "pencil",
         "is",
-        "magic.",
+        "new.",
         "He",
         "is",
-        "purple.",
+        "yellow.",
         "He",
         "is",
-        "so",
-        "sparkly."
+        "very",
+        "sharp."
       ],
       "answers": [
         4,
@@ -981,19 +985,19 @@
     {
       "type": "match_pairs",
       "stretch": false,
-      "prompt": "Match each one to a sentence about it.",
+      "prompt": "Who is each sentence about? Match them.",
       "pairs": [
         {
-          "left": "my brother",
-          "right": "He is six."
+          "left": "He is tall.",
+          "right": "my uncle"
         },
         {
-          "left": "my sister",
-          "right": "She is nine."
+          "left": "She is tall.",
+          "right": "my aunt"
         },
         {
-          "left": "my pillow",
-          "right": "It is soft."
+          "left": "It is tall.",
+          "right": "the tower"
         }
       ]
     },
