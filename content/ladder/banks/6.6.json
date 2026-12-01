@@ -462,7 +462,7 @@
           "group": 0
         },
         {
-          "text": "\"I'm ready\" said Milo.",
+          "text": "\"I'm ready,\" said Milo.",
           "group": 1
         },
         {
@@ -470,7 +470,7 @@
           "group": 0
         },
         {
-          "text": "\"The bus is here\" said Mom.",
+          "text": "\"The bus is here,\" said Mom.",
           "group": 1
         }
       ]
@@ -652,7 +652,7 @@
         "Theo said, \"He is eating a carrot\"."
       ],
       "answer": 3,
-      "picture": "carrot"
+      "picture": "hamster"
     },
     {
       "type": "fill_blank",
@@ -764,7 +764,7 @@
         "Is",
         "this",
         "your",
-        "jacket?\"",
+        "coat?\"",
         "asked",
         "Mom."
       ],

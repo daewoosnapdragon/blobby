@@ -460,25 +460,37 @@
       ]
     },
     {
-      "type": "match_pairs",
+      "type": "sort_it",
       "stretch": false,
-      "prompt": "Match each subject to the right ending.",
-      "pairs": [
+      "prompt": "Sort them: waits or wait?",
+      "groups": [
+        "waits by the gate",
+        "wait by the gate"
+      ],
+      "items": [
         {
-          "left": "The family",
-          "right": "is eating dinner."
+          "text": "the class",
+          "group": 0
         },
         {
-          "left": "The children",
-          "right": "are eating dinner."
+          "text": "the students",
+          "group": 1
         },
         {
-          "left": "The herd",
-          "right": "drinks from the river."
+          "text": "the herd",
+          "group": 0
         },
         {
-          "left": "The zebras",
-          "right": "drink from the river."
+          "text": "the cows",
+          "group": 1
+        },
+        {
+          "text": "the choir",
+          "group": 0
+        },
+        {
+          "text": "the singers",
+          "group": 1
         }
       ]
     },
@@ -1060,8 +1072,7 @@
         "works",
         "working"
       ],
-      "answer": 1,
-      "picture": "ant"
+      "answer": 1
     },
     {
       "type": "build_it",

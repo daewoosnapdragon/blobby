@@ -210,7 +210,7 @@ Nothing here is in the app yet.
 
 49. **⭐ 6.5 · Build it** (picture: butterfly)
    Put it in order.  
-   **After the caterpillar spins a cocoon, we wait for two weeks.**   Extra tile: *cocoon*
+   **After the caterpillar forms a chrysalis, we wait for two weeks.**   Extra tile: *chrysalis*
 
 50. **⭐ 6.5 · Fill the blank** (picture: fire-engine)
    After the firefighters put out the \_\_\_ they rolled up their long hoses.   blaze · blaze. · **blaze,**
@@ -371,7 +371,7 @@ Nothing here is in the app yet.
 26. **6.6 · Sort it**
    Does it need a question mark? Sort the lines.  
    Needs a question mark: **"Are you ready" asked Milo.**, **"Where is my lunch" asked Theo.**  
-   Does not need a question mark: **"I'm ready" said Milo.**, **"The bus is here" said Mom.**
+   Does not need a question mark: **"I'm ready," said Milo.**, **"The bus is here," said Mom.**
 
 27. **6.6 · Fill the blank** (picture: tooth)
    "I lost my tooth!" \_\_\_ Zara.   Shouted · **shouted** · shouted,
@@ -412,7 +412,7 @@ Nothing here is in the app yet.
    "These sneakers are too ~~tight",~~ complained Otto.  
    Fix: tight" · **tight,"** · tight."
 
-37. **⭐ 6.6 · Odd one out** (picture: carrot)
+37. **⭐ 6.6 · Odd one out** (picture: hamster)
    Which line has a mistake?  
    Ruby asked, "Where did my hamster go?" · "He is behind the couch," whispered Theo. · "I see his tail!" shouted Ruby. · **Theo said, "He is eating a carrot".**
 
@@ -441,7 +441,7 @@ Nothing here is in the app yet.
    **"I will feed the fish," said Theo.**   Extra tile: *fish."*
 
 44. **6.6 · Find and fix** (picture: coat)
-   ~~Is~~ this your jacket?" asked Mom.  
+   ~~Is~~ this your coat?" asked Mom.  
    Fix: Is" · "is · **"Is**
 
 45. **6.6 · Tap them all** (picture: snail) · *silly*
@@ -619,9 +619,10 @@ Nothing here is in the app yet.
    Put it in order.  
    **The whole class is wearing pajamas today.**   Extra tile: *are*
 
-26. **6.7 · Match pairs**
-   Match each subject to the right ending.  
-   The family → **is eating dinner.** · The children → **are eating dinner.** · The herd → **drinks from the river.** · The zebras → **drink from the river.**
+26. **6.7 · Sort it**
+   Sort them: waits or wait?  
+   waits by the gate: **the class**, **the herd**, **the choir**  
+   wait by the gate: **the students**, **the cows**, **the singers**
 
 27. **6.7 · Find and fix** (picture: drum)
    That band ~~practice~~ in Theo's garage.  
@@ -751,7 +752,7 @@ Nothing here is in the app yet.
    Right: **The family is at the beach.**, **The kids are on the bus.**  
    Needs a fix: **The team are on the bus.**, **The flock are in the field.**
 
-59. **⭐ 6.7 · Fill the blank** (picture: ant)
+59. **⭐ 6.7 · Fill the blank**
    The colony \_\_\_ together to build a giant anthill.   work · **works** · working
 
 60. **⭐ 6.7 · Build it** (picture: jack-o-lantern) · *silly*
