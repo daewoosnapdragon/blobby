@@ -47,6 +47,950 @@
         "are"
       ],
       "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "a fast runner.",
+      "choices": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer": 1,
+      "picture": "person-running"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "I",
+        "am",
+        "a",
+        "brave",
+        "knight."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which word goes in the blank? Sort them.",
+      "groups": [
+        "am",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "I ___ cold.",
+          "group": 0
+        },
+        {
+          "text": "You ___ kind.",
+          "group": 1
+        },
+        {
+          "text": "You ___ funny.",
+          "group": 1
+        },
+        {
+          "text": "I ___ a twin.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "You are tall.",
+        "You am tall.",
+        "You is tall."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be am.",
+      "words": [
+        "I",
+        "is",
+        "thirsty.",
+        "You",
+        "are",
+        "hungry.",
+        "I",
+        "are",
+        "tired."
+      ],
+      "answers": [
+        1,
+        7
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "You",
+        "am",
+        "my",
+        "teacher."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "be",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "teacher"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "woman-astronaut",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "I am an astronaut.",
+        "I is an astronaut.",
+        "I are an astronaut."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "You",
+      "after": "a wonderful painter.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "artist-palette"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the tiles in order.",
+      "tiles": [
+        "You",
+        "are",
+        "a",
+        "fantastic",
+        "singer."
+      ],
+      "distractors": [
+        "am"
+      ],
+      "picture": "singer"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the sentence to the missing word.",
+      "pairs": [
+        {
+          "left": "I ___ a pirate.",
+          "right": "am"
+        },
+        {
+          "left": "You ___ a pirate too.",
+          "right": "are"
+        },
+        {
+          "left": "It ___ a pirate ship.",
+          "right": "is"
+        }
+      ],
+      "picture": "pirate-flag"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three are right. Which one is not?",
+      "words": [
+        "I is glad.",
+        "You are kind.",
+        "You are quick.",
+        "I am cold."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the right sentence.",
+      "choices": [
+        "I is a goalie.",
+        "I are a goalie.",
+        "I am a goalie."
+      ],
+      "answer": 2,
+      "picture": "goal-net"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Is it right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "I am sad.",
+          "group": 0
+        },
+        {
+          "text": "You am cool.",
+          "group": 1
+        },
+        {
+          "text": "You are fast.",
+          "group": 0
+        },
+        {
+          "text": "I is tired.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "You",
+        "are",
+        "nine",
+        "years",
+        "old."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "I",
+        "is",
+        "proud",
+        "of",
+        "myself."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be are.",
+      "words": [
+        "You",
+        "is",
+        "tall.",
+        "I",
+        "am",
+        "short.",
+        "You",
+        "am",
+        "fast."
+      ],
+      "answers": [
+        1,
+        7
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Hello! I",
+      "after": "Ruby.",
+      "choices": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "picture": "waving-hand"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "I am curious about volcanoes.",
+        "I are curious about volcanoes.",
+        "I is curious about volcanoes."
+      ],
+      "answer": 0,
+      "picture": "volcano"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "I",
+        "am",
+        "a",
+        "sleepy",
+        "volcano."
+      ],
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which word fits? Sort them.",
+      "groups": [
+        "am",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "I ___ allergic to peanuts.",
+          "group": 0
+        },
+        {
+          "text": "I ___ thirsty after soccer.",
+          "group": 0
+        },
+        {
+          "text": "You ___ a marvelous dancer.",
+          "group": 1
+        },
+        {
+          "text": "You ___ always so cheerful.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "man-cook",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "I am a cook.",
+        "I are a cook.",
+        "I is a cook."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "You",
+      "after": "late for school.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "alarm-clock"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that should be am.",
+      "words": [
+        "You",
+        "are",
+        "a",
+        "great",
+        "drummer.",
+        "I",
+        "is",
+        "a",
+        "noisy",
+        "trumpeter.",
+        "I",
+        "are",
+        "proud",
+        "of",
+        "you."
+      ],
+      "answers": [
+        6,
+        11
+      ],
+      "picture": "trumpet"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "You",
+        "are",
+        "my",
+        "hero."
+      ],
+      "distractors": [
+        "am"
+      ],
+      "picture": "superhero"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "You",
+        "am",
+        "my",
+        "favorite",
+        "cousin."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "be",
+        "are"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "You are an excellent chef.",
+        "You is an excellent chef.",
+        "You am an excellent chef."
+      ],
+      "answer": 0,
+      "picture": "woman-cook"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the sentence to the missing word.",
+      "pairs": [
+        {
+          "left": "I ___ cold.",
+          "right": "am"
+        },
+        {
+          "left": "You ___ warm.",
+          "right": "are"
+        }
+      ],
+      "picture": "snowman"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Who does it go with? Sort them.",
+      "groups": [
+        "Goes with I",
+        "Goes with you"
+      ],
+      "items": [
+        {
+          "text": "are brave",
+          "group": 1
+        },
+        {
+          "text": "am ready",
+          "group": 0
+        },
+        {
+          "text": "are my friend",
+          "group": 1
+        },
+        {
+          "text": "am seven",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I",
+      "after": "a dragon, and I breathe fire.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 1,
+      "picture": "dragon"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "I",
+        "am",
+        "the",
+        "captain",
+        "of",
+        "our",
+        "soccer",
+        "team."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "You is my neighbor.",
+      "right": false,
+      "picture": "house"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that should be are.",
+      "words": [
+        "You",
+        "is",
+        "so",
+        "strong.",
+        "I",
+        "am",
+        "impressed.",
+        "You",
+        "am",
+        "a",
+        "real",
+        "champion."
+      ],
+      "answers": [
+        1,
+        8
+      ],
+      "picture": "trophy"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "I sleepy.",
+        "I am sleepy.",
+        "I are sleepy."
+      ],
+      "answer": 1,
+      "picture": "sleepy-face"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "You",
+        "is",
+        "proud",
+        "of",
+        "yourself."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "are",
+        "be",
+        "am"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence. Use the right word.",
+      "tiles": [
+        "You",
+        "are",
+        "a",
+        "talented",
+        "gymnast."
+      ],
+      "distractors": [
+        "is"
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Is it right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "I am ready for the concert.",
+          "group": 0
+        },
+        {
+          "text": "I am a curious explorer.",
+          "group": 0
+        },
+        {
+          "text": "You am a fantastic cook.",
+          "group": 1
+        },
+        {
+          "text": "You are a terrific listener.",
+          "group": 0
+        },
+        {
+          "text": "I are an artist.",
+          "group": 1
+        },
+        {
+          "text": "You is a clever detective.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three are right. Which one is not?",
+      "words": [
+        "I am terrified of spiders.",
+        "You am a superb swimmer.",
+        "I am a careful driver.",
+        "You are a brilliant scientist."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "I",
+      "after": "nervous about the spelling test.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "I",
+        "am",
+        "in",
+        "the",
+        "garden."
+      ],
+      "distractors": [
+        "are"
+      ],
+      "picture": "sunflower"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be am.",
+      "words": [
+        "I",
+        "are",
+        "a",
+        "cupcake.",
+        "You",
+        "are",
+        "a",
+        "cookie.",
+        "I",
+        "is",
+        "so",
+        "sweet."
+      ],
+      "answers": [
+        1,
+        9
+      ],
+      "picture": "cupcake"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "detective",
+      "prompt": "Which one matches the picture?",
+      "choices": [
+        "I am a detective.",
+        "I are a detective.",
+        "I is a detective."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the sentence to the missing word.",
+      "pairs": [
+        {
+          "left": "I ___ an inventor.",
+          "right": "am"
+        },
+        {
+          "left": "You ___ my assistant.",
+          "right": "are"
+        },
+        {
+          "left": "It ___ a time machine.",
+          "right": "is"
+        }
+      ],
+      "picture": "gear"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "I am a talking banana.",
+        "I is a talking banana.",
+        "I are a talking banana."
+      ],
+      "answer": 0,
+      "picture": "banana"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "I",
+        "am",
+        "excited",
+        "about",
+        "the",
+        "field",
+        "trip."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "bus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "You",
+        "am",
+        "my",
+        "big",
+        "brother."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "picture": "boy"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the silly sentences.",
+      "groups": [
+        "am",
+        "are"
+      ],
+      "items": [
+        {
+          "text": "You ___ a singing shoe.",
+          "group": 1
+        },
+        {
+          "text": "You ___ a dancing pickle.",
+          "group": 1
+        },
+        {
+          "text": "I ___ a flying pancake.",
+          "group": 0
+        },
+        {
+          "text": "I ___ a purple ghost.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Thank you, Finn! You",
+      "after": "so helpful.",
+      "choices": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the tiles in order.",
+      "tiles": [
+        "You",
+        "are",
+        "a",
+        "very",
+        "polite",
+        "dinosaur."
+      ],
+      "distractors": [
+        "am"
+      ],
+      "picture": "sauropod"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one is not right?",
+      "words": [
+        "You are a lollipop.",
+        "I am a jelly bean.",
+        "You is a marshmallow.",
+        "I am a gumdrop."
+      ],
+      "answer": 2,
+      "picture": "candy"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that should be are.",
+      "words": [
+        "You",
+        "am",
+        "my",
+        "friend.",
+        "You",
+        "is",
+        "kind.",
+        "I",
+        "am",
+        "lucky."
+      ],
+      "answers": [
+        1,
+        5
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "I am grateful for my family.",
+      "right": true,
+      "picture": "family"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Who does it go with? Sort them.",
+      "groups": [
+        "Goes with I",
+        "Goes with you"
+      ],
+      "items": [
+        {
+          "text": "am the goalie today",
+          "group": 0
+        },
+        {
+          "text": "are very generous",
+          "group": 1
+        },
+        {
+          "text": "are an amazing artist",
+          "group": 1
+        },
+        {
+          "text": "am a little nervous",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "You",
+      "after": "my best friend.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "picture": "handshake"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "I are in the school orchestra.",
+        "I is in the school orchestra.",
+        "I am in the school orchestra."
+      ],
+      "answer": 2,
+      "picture": "violin"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "I",
+      "after": "the new student in Room 4.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 1,
+      "picture": "school"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "I",
+        "am",
+        "a",
+        "happy",
+        "camper."
+      ],
+      "distractors": [
+        "is"
+      ],
+      "picture": "camping"
     }
   ]
 }

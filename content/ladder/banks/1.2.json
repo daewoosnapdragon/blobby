@@ -192,6 +192,895 @@
         "The"
       ],
       "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence. Start with a capital letter.",
+      "tiles": [
+        "My",
+        "kite",
+        "is",
+        "yellow."
+      ],
+      "distractors": [
+        "my"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "i",
+        "like",
+        "my",
+        "new",
+        "shoes."
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "I.",
+        "Me",
+        "I"
+      ],
+      "answer": 2,
+      "picture": "running-shoe"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "the",
+        "owl",
+        "is",
+        "awake.",
+        "it",
+        "is",
+        "dark."
+      ],
+      "answers": [
+        0,
+        4
+      ],
+      "picture": "owl"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it start with a capital? Sort them.",
+      "groups": [
+        "Starts with a capital",
+        "Needs a capital"
+      ],
+      "items": [
+        {
+          "text": "the sky is blue.",
+          "group": 1
+        },
+        {
+          "text": "It is a bus.",
+          "group": 0
+        },
+        {
+          "text": "We like soup.",
+          "group": 0
+        },
+        {
+          "text": "i see a bee.",
+          "group": 1
+        },
+        {
+          "text": "my hat is big.",
+          "group": 1
+        },
+        {
+          "text": "My cat is gray.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one starts the right way?",
+      "choices": [
+        "My umbrella is green.",
+        "my Umbrella is green.",
+        "my umbrella is green."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its capital start.",
+      "pairs": [
+        {
+          "left": "the",
+          "right": "The"
+        },
+        {
+          "left": "we",
+          "right": "We"
+        },
+        {
+          "left": "my",
+          "right": "My"
+        },
+        {
+          "left": "it",
+          "right": "It"
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the tiles in order.",
+      "tiles": [
+        "My",
+        "grandma",
+        "and",
+        "I",
+        "like",
+        "spicy",
+        "noodles."
+      ],
+      "distractors": [
+        "my",
+        "i"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "We",
+        "love",
+        "the",
+        "beach.",
+        "the",
+        "sand",
+        "is",
+        "warm."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "the.",
+        "They",
+        "The"
+      ],
+      "answer": 2,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "my",
+        "aunt",
+        "and",
+        "i",
+        "like",
+        "jazz",
+        "music."
+      ],
+      "answers": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "my turtle is slow.",
+      "right": false,
+      "picture": "turtle"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "penguin",
+      "prompt": "Look at the picture. Which one is written right?",
+      "choices": [
+        "It is a Penguin.",
+        "it is a penguin.",
+        "It is a penguin."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three start the right way. Which one needs a capital?",
+      "words": [
+        "I see a cloud.",
+        "We like rain.",
+        "my dog is wet.",
+        "It is a frog."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby",
+        "is",
+        "a",
+        "purple",
+        "pancake."
+      ],
+      "distractors": [
+        "blobby"
+      ],
+      "picture": "pancakes"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "the",
+        "bus",
+        "is",
+        "full."
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "the.",
+        "The",
+        "Then"
+      ],
+      "answer": 1,
+      "picture": "bus"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort them. Are the capitals right?",
+      "groups": [
+        "Capitals right",
+        "Needs a capital"
+      ],
+      "items": [
+        {
+          "text": "My little brother and I like puzzles.",
+          "group": 0
+        },
+        {
+          "text": "Our classroom is noisy.",
+          "group": 0
+        },
+        {
+          "text": "the library is quiet.",
+          "group": 1
+        },
+        {
+          "text": "It is a dragonfly.",
+          "group": 0
+        },
+        {
+          "text": "i see a double rainbow.",
+          "group": 1
+        },
+        {
+          "text": "my sister and i like tennis.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "we",
+        "see",
+        "a",
+        "whale.",
+        "it",
+        "is",
+        "huge."
+      ],
+      "answers": [
+        0,
+        4
+      ],
+      "picture": "spouting-whale"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one has every capital right?",
+      "choices": [
+        "My cousin and I like cartoons.",
+        "my cousin and I like cartoons.",
+        "My cousin and i like cartoons."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the small letters to the capitals.",
+      "pairs": [
+        {
+          "left": "eggs",
+          "right": "Eggs"
+        },
+        {
+          "left": "queens",
+          "right": "Queens"
+        },
+        {
+          "left": "rain",
+          "right": "Rain"
+        },
+        {
+          "left": "giants",
+          "right": "Giants"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We have a tent.",
+      "after": "is green and orange.",
+      "choices": [
+        "it",
+        "It",
+        "It."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "It",
+        "is",
+        "an",
+        "octopus."
+      ],
+      "distractors": [
+        "it"
+      ],
+      "picture": "octopus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "see",
+        "a",
+        "cow",
+        "in",
+        "my",
+        "bathtub.",
+        "it",
+        "is",
+        "happy."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "It",
+        "Its",
+        "it."
+      ],
+      "answer": 0,
+      "picture": "cow"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "my",
+        "best",
+        "friend",
+        "and",
+        "i",
+        "love",
+        "stormy",
+        "weather.",
+        "we",
+        "play",
+        "in",
+        "puddles."
+      ],
+      "answers": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "My uncle and I like the mountains.",
+      "right": true,
+      "picture": "mountain"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "volcano",
+      "prompt": "Which sentence is written right?",
+      "choices": [
+        "I see a smoky volcano. It is very tall.",
+        "I see a smoky volcano. it is very tall.",
+        "i see a smoky volcano. It is very tall."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "I",
+        "see",
+        "a",
+        "scarlet",
+        "macaw."
+      ],
+      "distractors": [
+        "i",
+        "Macaw."
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Our",
+        "school",
+        "garden",
+        "is",
+        "full",
+        "of",
+        "tulips.",
+        "it",
+        "is",
+        "so",
+        "colorful."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "Is",
+        "Its",
+        "It"
+      ],
+      "answer": 2,
+      "picture": "tulip"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the sentences.",
+      "groups": [
+        "Starts with a capital",
+        "Starts with a small letter"
+      ],
+      "items": [
+        {
+          "text": "i see a fox.",
+          "group": 1
+        },
+        {
+          "text": "we like ducks.",
+          "group": 1
+        },
+        {
+          "text": "I like grapes.",
+          "group": 0
+        },
+        {
+          "text": "it is a cake.",
+          "group": 1
+        },
+        {
+          "text": "We see the sea.",
+          "group": 0
+        },
+        {
+          "text": "My cap is red.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is written right?",
+      "choices": [
+        "my dog is a pirate.",
+        "My dog is a pirate.",
+        "My Dog is a pirate."
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "i",
+        "see",
+        "a",
+        "pig",
+        "in",
+        "a",
+        "tutu.",
+        "it",
+        "is",
+        "so",
+        "pink."
+      ],
+      "answers": [
+        0,
+        7
+      ],
+      "picture": "pig"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build it!",
+      "tiles": [
+        "We",
+        "like",
+        "the",
+        "playground."
+      ],
+      "distractors": [
+        "we"
+      ],
+      "picture": "playground-slide"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three are written right. Which one is not?",
+      "words": [
+        "My sister and I like chess.",
+        "we see a glowing lantern.",
+        "I see an enormous cloud.",
+        "It is a gentle giraffe."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "have",
+        "a",
+        "red",
+        "ball.",
+        "it",
+        "is",
+        "bouncy."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "It.",
+        "Is",
+        "It"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "it is a hamster.",
+      "right": false,
+      "picture": "hamster"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "i",
+        "have",
+        "a",
+        "teddy",
+        "bear.",
+        "it",
+        "is",
+        "soft."
+      ],
+      "answers": [
+        0,
+        5
+      ],
+      "picture": "teddy-bear"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence. Watch the capitals!",
+      "tiles": [
+        "Every",
+        "morning",
+        "I",
+        "feed",
+        "my",
+        "goldfish."
+      ],
+      "distractors": [
+        "every",
+        "i"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "On",
+        "Sundays",
+        "my",
+        "family",
+        "and",
+        "i",
+        "eat",
+        "dumplings."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "I",
+        "Me",
+        "I."
+      ],
+      "answer": 0,
+      "picture": "dumpling"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Are the capitals right? Sort them.",
+      "groups": [
+        "Capitals right",
+        "Needs a capital"
+      ],
+      "items": [
+        {
+          "text": "It is a clever raccoon.",
+          "group": 0
+        },
+        {
+          "text": "Grandma and i like baking.",
+          "group": 1
+        },
+        {
+          "text": "My cousin and I like volleyball.",
+          "group": 0
+        },
+        {
+          "text": "my uncle and I like soccer.",
+          "group": 1
+        },
+        {
+          "text": "We like crunchy carrots.",
+          "group": 0
+        },
+        {
+          "text": "it is a sleepy koala.",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "rainbow",
+      "prompt": "Look at the picture. Which one is written right?",
+      "choices": [
+        "we see a rainbow.",
+        "We see a rainbow.",
+        "We see a Rainbow."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Tap the tiles in order.",
+      "tiles": [
+        "My",
+        "cat",
+        "is",
+        "a",
+        "queen."
+      ],
+      "distractors": [
+        "my",
+        "Queen."
+      ],
+      "picture": "cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "we",
+        "see",
+        "a",
+        "tiger."
+      ],
+      "wrongIndex": 0,
+      "fixes": [
+        "We",
+        "Me",
+        "We."
+      ],
+      "answer": 0,
+      "picture": "tiger"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one has every capital right?",
+      "choices": [
+        "We visit the aquarium. It is enormous.",
+        "We visit the aquarium. it is enormous.",
+        "we visit the aquarium. It is enormous."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "at",
+        "night",
+        "i",
+        "see",
+        "a",
+        "silver",
+        "moon.",
+        "it",
+        "is",
+        "beautiful."
+      ],
+      "answers": [
+        0,
+        2,
+        7
+      ],
+      "picture": "crescent-moon"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "I like the museum.",
+      "after": "is full of dinosaur bones.",
+      "choices": [
+        "It.",
+        "It",
+        "it"
+      ],
+      "answer": 1,
+      "picture": "sauropod"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "My",
+        "mom",
+        "and",
+        "I",
+        "like",
+        "cake."
+      ],
+      "distractors": [
+        "my",
+        "i"
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "grandpa",
+        "and",
+        "i",
+        "have",
+        "a",
+        "pet",
+        "dinosaur."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "Me",
+        "I",
+        "I."
+      ],
+      "answer": 1,
+      "picture": "t-rex"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one needs a capital?",
+      "words": [
+        "My cup is red.",
+        "It is a duck.",
+        "we like milk.",
+        "I see a bus."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word that needs a capital letter.",
+      "words": [
+        "my",
+        "pillow",
+        "is",
+        "a",
+        "marshmallow.",
+        "it",
+        "is",
+        "squishy."
+      ],
+      "answers": [
+        0,
+        5
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort them.",
+      "groups": [
+        "Capitals right",
+        "Needs a capital"
+      ],
+      "items": [
+        {
+          "text": "it is a big tree.",
+          "group": 1
+        },
+        {
+          "text": "my sock is wet.",
+          "group": 1
+        },
+        {
+          "text": "i like the snow.",
+          "group": 1
+        },
+        {
+          "text": "My pencil is sharp.",
+          "group": 0
+        },
+        {
+          "text": "It is a sunny day.",
+          "group": 0
+        },
+        {
+          "text": "I see a beetle.",
+          "group": 0
+        }
+      ]
     }
   ]
 }
