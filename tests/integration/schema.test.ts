@@ -173,6 +173,10 @@ describe('ladder homework (0005)', () => {
       })).rejects.toMatchObject({ code: '42501' });
     }
   });
+  it('indexes attempts by kid, question and time (first-open lookups)', async () => {
+    const [r] = await sql`select indexdef from pg_indexes where indexname = 'wp_attempts_student_question_idx'`;
+    expect(r?.indexdef).toMatch(/ON public\.wp_attempts USING btree \(student_id, question_id, created_at DESC\)/);
+  });
   it('a bank row with only a code inserts; no lesson, grade or code is rejected', async () => {
     const [q] = await sql`insert into wp_questions (code, position, type, payload) values ('3.1', 1, 'pick_one', '{}'::jsonb) returning stretch`;
     expect(q.stretch).toBe(false);

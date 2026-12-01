@@ -13,6 +13,9 @@ alter table wp_questions add constraint wp_questions_lesson_or_bank
 create unique index if not exists wp_questions_ladder_pos on wp_questions (code, position)
   where lesson_id is null and bank_grade is null;
 
+-- A kid's answers to one question, newest first: the nights' and review picks' "last answer" lookups.
+create index if not exists wp_attempts_student_question_idx on wp_attempts (student_id, question_id, created_at desc);
+
 -- Where each class is on the ladder. The newest row (by set_at) is the current target.
 create table if not exists wp_class_targets (
   id       uuid primary key default gen_random_uuid(),
