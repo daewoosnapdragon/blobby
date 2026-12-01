@@ -2,7 +2,8 @@
 
 Kyla, this is the one page to start from. It lists every review file for the new ladder banks, how many questions
 each code has, and the few things for you to decide. Every review file matches the bank files as they are now
-(checked Dec 2). To load everything into the app, follow `supabase/content/README.md`, "Loading the ladder banks".
+(checked Dec 2). To load everything into the app, follow `supabase/content/README.md`, "Loading the ladder banks"
+(migration 0005 first, then deploy, then the track mapping and the bundles, then the audio).
 
 **In all: 3,179 questions in 43 codes, 1,050 of them ⭐ stretch.**
 

@@ -5,21 +5,25 @@ You paste each file into the Supabase SQL editor (SQL Editor → New query → p
 Before you load, have a look at the review index, `content/review/2026-12-ladder-README.md`: it lists every
 review file and a few things for you to decide.
 
-Do it in one sitting, in the evening (Korea time), when kids aren't practicing.
+Do steps 1 to 4 in one sitting, in the evening (Korea time), when kids aren't practicing. The audio (step 5) can
+run on its own afterwards.
 
 ## Steps, in order
 
-1. **Deploy the app.** Then go straight on to step 2: the new app needs the migration.
-2. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`). It adds what ladder homework needs
-   (codes on questions, class targets, nights, breaks). It starts each class at its grade's target.
+1. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`), before you deploy. It adds what ladder
+   homework needs (codes on questions, class targets, nights, breaks) and starts each class at its grade's target.
+   It only adds things, so the app kids are using now keeps working after it.
+2. **Deploy the app.** The new app needs what step 1 added, which is why the migration goes first.
 3. **The track mapping** (`supabase/content/2026-12-ladder-track-mapping.sql`). It moves each kid's review skills
    from the old skill names to ladder codes.
 4. **The six bundles** (`ladder-bundle-1-…sql` to `ladder-bundle-6-…sql`), in any order. Paste the whole file
    and run it. Each one is a bit under 1 MB; the editor may take a few seconds to paste and run it.
 5. **Make the audio.** Open **Plans → Read-aloud audio** and press **Make missing audio**. Leave the page open
-   until it says "All sentences have audio". It's about 3,200 new questions, so this takes a while. If it stops
-   with a message, wait a minute and press it again; what it already made is saved. You can also press **Stop**
-   and come back later. Until it's done, new questions have no "Hear it" button.
+   until it says "All sentences have audio". The new questions have about 12,000 sentences to read aloud, and the
+   card makes about 20 at a time (roughly 5 to 15 seconds each time), so plan on **roughly 1 to 2 hours**. It may be
+   quicker, because sentences that already have audio are reused. If it stops with a message, wait a minute and
+   press it again; what it already made is saved. You can also press **Stop** and come back later. Until it's done,
+   new questions have no "Hear it" button.
 
 ## What each bundle has
 

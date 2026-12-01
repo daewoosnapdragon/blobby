@@ -31,6 +31,7 @@ migration early is safe, because the old code ignores the new columns. Each file
 - `0001_wp_init.sql`: all the tables, locked down.
 - `0002_preview_student.sql`: the practice student behind **Try it as a student**.
 - `0004_player_feel.sql`: must run before the player-feel code deploys, because `getLesson` selects `wp_review_picks.bonus_question_id` and `completeLesson` inserts star events with reason `lesson_bonus`.
+- `0005_ladder_homework.sql`: must run before the ladder homework code deploys, because kid and class pages read `wp_class_targets`, `wp_nights` and `wp_questions.code`. It only adds tables and columns and widens checks, so the old app keeps working after it. Then load the ladder content as `supabase/content/README.md` says.
 
 ## Region
 
