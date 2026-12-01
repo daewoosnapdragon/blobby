@@ -254,13 +254,13 @@
         "do",
         "with",
         "your",
-        "mittens."
+        "gloves."
       ],
       "wrongIndex": 13,
       "fixes": [
-        "mittens?",
-        "mittens!",
-        "Mittens."
+        "gloves?",
+        "gloves!",
+        "Gloves."
       ],
       "answer": 0,
       "picture": "gloves"
@@ -417,7 +417,7 @@
     {
       "type": "build_it",
       "stretch": false,
-      "prompt": "Make it a question.",
+      "prompt": "Build the question.",
       "tiles": [
         "Are",
         "the",
@@ -531,8 +531,7 @@
           "text": "What a fancy tuxedo!",
           "group": 3
         }
-      ],
-      "picture": "man-in-tuxedo"
+      ]
     },
     {
       "type": "fill_blank",
@@ -1593,11 +1592,10 @@
         "no,",
         "the",
         "sandcastle",
-        "is",
-        "crumbling!"
+        "crumbled!"
       ],
       "distractors": [
-        "crumbling."
+        "crumbled."
       ]
     },
     {
@@ -1989,7 +1987,7 @@
       "wrongIndex": 11,
       "fixes": [
         "there?",
-        "their?",
+        "there!",
         "There."
       ],
       "answer": 0
@@ -2140,7 +2138,7 @@
         "Wow,",
         "the",
         "waterfall",
-        "is",
+        "looks",
         "enormous!"
       ],
       "distractors": [
@@ -2692,7 +2690,7 @@
       "wrongIndex": 4,
       "fixes": [
         "It",
-        "Its",
+        "In",
         "They"
       ],
       "answer": 0,

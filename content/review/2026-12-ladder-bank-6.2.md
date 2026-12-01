@@ -106,8 +106,8 @@ it), so every question is new and all of them are listed below. Nothing here is 
    Milo built a robot out of cardboard. · Did Milo build a robot? · **Build a robot out of cardboard.** · What a clever robot!
 
 14. **⭐ 6.2 · Find and fix** (picture: gloves) · *mentor sentence*
-   Wow, it's snowing! Put on your boots. What did you do with your ~~mittens.~~  
-   Fix: **mittens?** · mittens! · Mittens.
+   Wow, it's snowing! Put on your boots. What did you do with your ~~gloves.~~  
+   Fix: **gloves?** · gloves! · Gloves.
 
 15. **6.2 · Match pairs**
    Match each sentence type to what it does.  
@@ -142,7 +142,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
    Fix: **have?** · has. · Have.
 
 23. **6.2 · Build it** (picture: penguin)
-   Make it a question.  
+   Build the question.  
    **Are the penguins asleep?**   Extra tile: *asleep.*
 
 24. **⭐ 6.2 · Right or wrong** (picture: tomato)
@@ -165,7 +165,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
    Build the statement.  
    **Octopuses have three hearts.**   Extra tile: *hearts?*
 
-29. **⭐ 6.2 · Sort it** (picture: man-in-tuxedo) · *silly*
+29. **⭐ 6.2 · Sort it** · *silly*
    Sort the sentences into the 4 types.  
    Statement: **Blobby wears a tuxedo on Tuesdays.**  
    Question: **Why is Blobby wearing a tuxedo?**  
@@ -419,7 +419,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
 
 90. **⭐ 6.2 · Build it**
    Build the exclamation.  
-   **Oh no, the sandcastle is crumbling!**   Extra tile: *crumbling.*
+   **Oh no, the sandcastle crumbled!**   Extra tile: *crumbled.*
 
 91. **6.2 · Tap them all**
    Tap every question.  
@@ -510,7 +510,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
 
 112. **⭐ 6.2 · Find and fix**
    We are going to the aquarium tomorrow. What will we see ~~there.~~  
-   Fix: **there?** · their? · There.
+   Fix: **there?** · there! · There.
 
 113. **6.2 · Build it** (picture: giraffe)
    Build the statement.  
@@ -546,7 +546,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
 
 121. **⭐ 6.2 · Build it**
    Build the exclamation.  
-   **Wow, the waterfall is enormous!**   Extra tile: *enormous.*
+   **Wow, the waterfall looks enormous!**   Extra tile: *enormous.*
 
 122. **6.2 · Tap them all** (picture: parrot) · *silly*
    Tap every question.  
@@ -674,7 +674,7 @@ it), so every question is new and all of them are listed below. Nothing here is 
 
 152. **6.2 · Find and fix** (picture: coat)
    Put on your coat. ~~it~~ is freezing outside.  
-   Fix: **It** · Its · They
+   Fix: **It** · In · They
 
 153. **⭐ 6.2 · Build it**
    Build the polite command.  
