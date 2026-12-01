@@ -79,11 +79,14 @@ describe('class targets', () => {
     await gotLock;
     let done = false;
     const mover = moveOn(CLASS.id, '3.1', NOW).then((r) => { done = true; return r; });
-    await new Promise((r) => setTimeout(r, 300));
-    expect(done).toBe(false);
-    expect(await count()).toBe(before);
-    release();
-    await holder;
+    try {
+      await new Promise((r) => setTimeout(r, 300));
+      expect(done).toBe(false);
+      expect(await count()).toBe(before);
+    } finally {
+      release(); // never leave the class row locked, even when an assertion above fails
+      await holder;
+    }
     expect((await mover).code).toBe('3.2');
     expect(await count()).toBe(before + 1); // no double advance
     expect((await currentTarget(CLASS.id, NOW))?.code).toBe('3.2');
