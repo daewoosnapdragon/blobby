@@ -6,8 +6,9 @@ import { bonusPick, countRun, forgetPicks, mixIn, reviewQuestions, skillPractice
 import { isPracticeBonus, lessonBonusSeed } from '../bonus';
 import { SESSION_COOKIE, verifyStudent } from '../session';
 import { UUID_RE } from '../uuid';
-import { isWeekOpen, seoulDate } from '../dates';
+import { isWeekOpen, seoulDate, weekStartOf } from '../dates';
 import { atOrBelow, isCode } from '../ladder';
+import { rankBoard, type Board } from '../board';
 import { STAR_VALUES, weekBonusDue } from '../stars';
 import { BLOB_COLOR_KEYS, type BlobColorKey } from '../blobColors';
 import { parseQuestion, type Question } from '../questions/schema';
@@ -128,8 +129,8 @@ export async function completeLesson(
       on conflict (student_id, lesson_id) do nothing returning id`;
     if (completion) {
       const [ev] = await tx`
-        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-        values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.lesson}, 'lesson', ${lessonId})
+        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+        values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.lesson}, 'lesson', ${lessonId}, ${now})
         on conflict (student_id, reason, ref_id) do nothing returning id`;
       if (ev) {
         starsAwarded += STAR_VALUES.lesson;
@@ -146,8 +147,8 @@ export async function completeLesson(
           order by created_at asc, id asc limit 1`;
         if (first?.correct) {
           const [bonusEv] = await tx`
-            insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-            values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.lessonBonus}, 'lesson_bonus', ${lessonId})
+            insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+            values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.lessonBonus}, 'lesson_bonus', ${lessonId}, ${now})
             on conflict (student_id, reason, ref_id) do nothing returning id`;
           if (bonusEv) {
             starsAwarded += STAR_VALUES.lessonBonus;
@@ -177,8 +178,8 @@ export async function completeLesson(
     let weekDone = false;
     if (weekBonusDue(lessonIds, done)) {
       const [bonus] = await tx`
-        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-        values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.weekBonus}, 'week_bonus', ${lesson.week_id})
+        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+        values (${studentId}, ${lesson.plan_id}, ${STAR_VALUES.weekBonus}, 'week_bonus', ${lesson.week_id}, ${now})
         on conflict (student_id, reason, ref_id) do nothing returning id`;
       if (bonus) {
         starsAwarded += STAR_VALUES.weekBonus;
@@ -256,14 +257,14 @@ export async function recordAttempt(
     }
 
     if (input.correct && input.context === 'free') {
-      // A bank question belongs to no plan: its star counts toward the plan on the kid's home screen. No plan, no star.
+      // A bank question belongs to no plan: its star is filed under the plan on the kid's home screen, or under no
+      // plan when there is none. Either way it pays: stars no longer depend on plans (design §10).
       const planId = q.plan_id ?? (await getHome(studentId, now)).plan?.id ?? null;
-      if (!planId) return { starsAwarded: 0 };
       // The day of this answer decides, not the day the set was loaded.
       const amount = isPracticeBonus(studentId, seoulDate(now), input.questionId) ? STAR_VALUES.freeBonus : STAR_VALUES.freeCorrect;
       const [ev] = await tx`
-        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-        values (${studentId}, ${planId}, ${amount}, 'free_correct', ${inserted.id})
+        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+        values (${studentId}, ${planId}, ${amount}, 'free_correct', ${inserted.id}, ${now})
         on conflict (student_id, reason, ref_id) do nothing returning id`;
       if (ev) return { starsAwarded: amount };
     }
@@ -295,7 +296,10 @@ export async function practicedDays(studentId: string, month: string): Promise<s
 
 export interface HomeData {
   student: { id: string; displayName: string; blobColor: string | null };
+  /** every star ever earned */
   totalStars: number;
+  /** this Seoul week's stars: the home pill */
+  weekStars: number;
   plan: { id: string; title: string } | null;
   weeks: {
     id: string; number: number; skill: string; opensOn: string | null; open: boolean; done: boolean;
@@ -349,7 +353,9 @@ export async function getHome(studentId: string, now: Date = new Date()): Promis
   const plans = await sql<{ id: string; title: string }[]>`
     select id, title from wp_plans where id in (${assignedTo(sql, studentId)})
     order by created_at desc, id`;
-  const [total, byPlan] = await Promise.all([totalStarsFor(studentId), weeksByPlan(studentId, plans.map((p) => p.id), now, student.is_preview)]);
+  const [total, weekStars, byPlan] = await Promise.all([
+    totalStarsFor(studentId), weekStarsOf(studentId, now), weeksByPlan(studentId, plans.map((p) => p.id), now, student.is_preview),
+  ]);
   const weeksOf = (p: { id: string }) => byPlan.get(p.id) ?? [];
   const plan =
     plans.find((p) => weeksOf(p).some((w) => w.open && !w.done)) ??
@@ -363,6 +369,7 @@ export async function getHome(studentId: string, now: Date = new Date()): Promis
   return {
     student: { id: student.id, displayName: student.display_name, blobColor: student.blob_color },
     totalStars: total,
+    weekStars,
     plan: plan ? { id: plan.id, title: plan.title } : null,
     weeks,
     currentWeekId,
@@ -371,7 +378,8 @@ export async function getHome(studentId: string, now: Date = new Date()): Promis
 
 export interface WeekData {
   student: HomeData['student'];
-  totalStars: number;
+  /** this Seoul week's stars (the pill) */
+  weekStars: number;
   week: HomeWeek;
 }
 
@@ -383,12 +391,12 @@ export async function getWeek(studentId: string, weekId: string, now: Date = new
   const [row] = await sql<{ plan_id: string; opens_on: string | null }[]>`
     select plan_id, opens_on from wp_weeks where id = ${weekId} and plan_id in (${assignedTo(sql, studentId)})`;
   if (!row || !weekIsOpen(row.opens_on, now, student.is_preview)) return null;
-  const [byPlan, totalStars] = await Promise.all([weeksByPlan(studentId, [row.plan_id], now, student.is_preview), totalStarsFor(studentId)]);
+  const [byPlan, weekStars] = await Promise.all([weeksByPlan(studentId, [row.plan_id], now, student.is_preview), weekStarsOf(studentId, now)]);
   const week = byPlan.get(row.plan_id)?.find((w) => w.id === weekId);
   if (!week) return null;
   return {
     student: { id: student.id, displayName: student.display_name, blobColor: student.blob_color },
-    totalStars,
+    weekStars,
     week,
   };
 }
@@ -399,18 +407,13 @@ export async function setBlobColor(studentId: string, color: BlobColorKey): Prom
 }
 
 /**
- * Star events that count toward a kid's total: those from plans assigned to that kid (their class or them).
- * The one definition of "stars this break", shared by the kid's pill and the teacher view.
+ * Every star event of these kids, whatever its plan (night stars have none). Stars are never deleted, so their sum
+ * is the all-time total (design §10).
  */
 export async function starEventsFor(studentIds: string[]): Promise<{ studentId: string; amount: number }[]> {
   if (studentIds.length === 0) return [];
   return sql<{ studentId: string; amount: number }[]>`
-    select e.student_id as "studentId", e.amount from wp_star_events e
-    where e.student_id = any(${studentIds}::uuid[])
-      and e.plan_id in (
-        select a.plan_id from wp_plan_assignments a
-        where a.student_id = e.student_id
-           or a.class_id = (select class_id from wp_students where id = e.student_id))`;
+    select student_id as "studentId", amount from wp_star_events where student_id = any(${studentIds}::uuid[])`;
 }
 
 /**
@@ -429,9 +432,34 @@ export async function weekStarsFor(studentIds: string[], weekStart: string): Pro
   return out;
 }
 
-/** Stars from the kid's assigned plan(s): the number on the home pill and the treasure chest. */
+/** Every star this kid ever earned ("N stars earned so far", the treasure chest). */
 export async function totalStarsFor(studentId: string): Promise<number> {
-  return (await starEventsFor([studentId])).reduce((n, e) => n + e.amount, 0);
+  const [row] = await sql<{ n: number }[]>`
+    select coalesce(sum(amount), 0)::int as n from wp_star_events where student_id = ${studentId}`;
+  return row.n;
+}
+
+/** This kid's stars in the Seoul week holding `now`: the star pill, and the number Kyla copies to Pokémon Classroom. */
+export async function weekStarsOf(studentId: string, now: Date = new Date()): Promise<number> {
+  return (await weekStarsFor([studentId], weekStartOf(now))).get(studentId) ?? 0;
+}
+
+/**
+ * This week's leaderboard for a class: its kids (never the practice student) ranked by this Seoul week's stars.
+ * A viewer who isn't on the class list (the teacher trying it as a student) still sees their own number.
+ */
+export async function classBoard(classId: string, viewerId: string, now: Date = new Date()): Promise<Board> {
+  if (!UUID_RE.test(classId)) throw new NotFoundError('class');
+  const kids = await sql<{ id: string; display_name: string; blob_color: string | null }[]>`
+    select id, display_name, blob_color from wp_students where class_id = ${classId} and not is_preview`;
+  const listed = kids.some((k) => k.id === viewerId);
+  const ids = listed || !UUID_RE.test(viewerId) ? kids.map((k) => k.id) : [...kids.map((k) => k.id), viewerId];
+  const stars = await weekStarsFor(ids, weekStartOf(now));
+  const board = rankBoard(
+    kids.map((k) => ({ id: k.id, displayName: k.display_name, blobColor: k.blob_color, stars: stars.get(k.id) ?? 0 })),
+    viewerId,
+  );
+  return listed ? board : { ...board, you: { stars: stars.get(viewerId) ?? 0, inTop: false } };
 }
 
 async function studentWithGrade(studentId: string) {
@@ -457,7 +485,8 @@ export interface LessonQuestion {
 
 export interface LessonData {
   student: { id: string; displayName: string; blobColor: string | null; grade: number };
-  totalStars: number;
+  /** this Seoul week's stars (the counter in the top bar) */
+  weekStars: number;
   lesson: { id: string; title: string; position: number };
   week: { id: string; number: number; skill: string; lessonCount: number; done: boolean };
   /** this kid finished this lesson before (a redo earns no stars) */
@@ -480,7 +509,7 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
   const student = await studentWithGrade(studentId);
   const auth = await authorizedLesson(sql, studentId, lessonId, now);
 
-  const [[lesson], [week], lessons, qs, totalStars] = await Promise.all([
+  const [[lesson], [week], lessons, qs, weekStars] = await Promise.all([
     sql<{ id: string; title: string; position: number }[]>`select id, title, position from wp_lessons where id = ${lessonId}`,
     sql<{ id: string; position: number; skill: string }[]>`select id, position, skill from wp_weeks where id = ${auth.week_id}`,
     sql<{ id: string; done: boolean }[]>`
@@ -489,7 +518,7 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
     sql<{ id: string; type: string; payload: unknown; audio: unknown; code: string | null }[]>`
       select id, type, payload, audio, code from wp_questions
       where lesson_id = ${lessonId} and deleted_at is null order by position, id`,
-    totalStarsFor(studentId),
+    weekStarsOf(studentId, now),
   ]);
 
   const questions: LessonQuestion[] = [];
@@ -509,7 +538,7 @@ export async function getLesson(studentId: string, lessonId: string, now: Date =
   const bonus = await bonusPick(studentId, lessonId, bonusable, lessonBonusSeed(studentId, lessonId, done.has(lessonId)));
   return {
     student: { id: student.id, displayName: student.display_name, blobColor: student.blob_color, grade: student.grade },
-    totalStars,
+    weekStars,
     lesson,
     week: {
       id: week.id, number: week.position, skill: week.skill, lessonCount: lessons.length,
@@ -627,10 +656,10 @@ export async function practiceAvailable(studentId: string, now: Date = new Date(
   return weeks.some((w) => weekIsOpen(w.opens_on, now, w.preview));
 }
 
-/** What the practice screen needs besides the questions. */
-export async function getPracticeStudent(studentId: string) {
-  const [student, totalStars] = await Promise.all([studentWithGrade(studentId), totalStarsFor(studentId)]);
-  return { id: student.id, displayName: student.display_name, blobColor: student.blob_color, grade: student.grade, totalStars };
+/** What the practice screen needs besides the questions; weekStars is the pill (this Seoul week). */
+export async function getPracticeStudent(studentId: string, now: Date = new Date()) {
+  const [student, weekStars] = await Promise.all([studentWithGrade(studentId), weekStarsOf(studentId, now)]);
+  return { id: student.id, displayName: student.display_name, blobColor: student.blob_color, grade: student.grade, weekStars };
 }
 
 /** Practice again: up to 5 questions on one ladder code (the kid's missed ones first, then the code's bank, then open class questions). */

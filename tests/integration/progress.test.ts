@@ -33,7 +33,7 @@ beforeAll(async () => {
   await sql`insert into wp_questions (id, lesson_id, position, type, payload) values
     (${Q.a1}, ${L.a}, 1, 'pick', '{}'), (${Q.a2}, ${L.a}, 2, 'pick', '{}'), (${Q.b1}, ${L.b}, 1, 'pick', '{}'),
     (${Q.fut}, ${L.fut}, 1, 'pick', '{}'), (${Q.other}, ${L.other}, 1, 'pick', '{}')`;
-  await sql`insert into wp_star_events (student_id, plan_id, amount, reason, ref_id) values (${MINA}, ${P.other}, 99, 'free_correct', ${id(999)})`;
+  await sql`insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at) values (${MINA}, ${P.other}, 99, 'free_correct', ${id(999)}, '2025-06-01T00:00:00Z')`;
 });
 afterAll(async () => {
   await sql.end();
@@ -192,13 +192,16 @@ describe('weeks with no opens_on', () => {
 });
 
 describe('getHome and setBlobColor', () => {
-  it('returns the assigned plan, weeks, open/done flags and only assigned-plan stars', async () => {
+  it('returns the assigned plan, weeks, open/done flags, and stars of every plan', async () => {
     const { getHome } = await import('@/lib/db/kid');
-    // MINA has the 99-star event on the unassigned plan; it must not count
+    // MINA's 99-star event is on a plan she isn't assigned: stars no longer depend on plans
     const home = await getHome(MINA, NOW);
     expect(home.student).toEqual({ id: MINA, displayName: 'Mina', blobColor: null });
     expect(home.plan).toEqual({ id: P.plan, title: 'Winter' });
-    expect(home.totalStars).toBe(10 + 10 + 10 + 10 /* 3 lessons + bonus */ + 2 /* soft-deleted free, a bonus that day */);
+    const earned = 10 + 10 + 10 + 10 /* 3 lessons + bonus */ + 2; /* soft-deleted free, a bonus that day */
+    expect(home.totalStars).toBe(earned + 99);
+    // the pill: this Seoul week only (every star above was earned at NOW, except the seeded 99)
+    expect(home.weekStars).toBe(earned);
     expect(home.weeks.map((w) => [w.skill, w.open, w.done])).toEqual([
       ['nouns', true, true],
       ['verbs', true, false],
@@ -233,6 +236,7 @@ describe('getHome and setBlobColor', () => {
     expect(h.plan).toBeNull();
     expect(h.weeks).toEqual([]);
     expect(h.totalStars).toBe(0);
+    expect(h.weekStars).toBe(0);
     expect(h.currentWeekId).toBeNull();
   });
 
@@ -240,5 +244,69 @@ describe('getHome and setBlobColor', () => {
     const { setBlobColor, studentById } = await import('@/lib/db/kid');
     await setBlobColor(JUN, 'grape');
     expect((await studentById(JUN))?.blob_color).toBe('grape');
+  });
+});
+
+describe('stars by week, total and the class board', () => {
+  const MON_0001 = new Date('2026-12-06T15:01:00Z'); // Monday Dec 7, 00:01 in Seoul
+  const PREVIEW = id(7000);
+
+  beforeAll(async () => {
+    await sql`insert into wp_students (id, class_id, display_name, link_secret, is_preview) values (${PREVIEW}, ${CLASS.id}, 'Practice', 'preview-secret', true)`;
+  });
+
+  const night = async (student: string, weekStart: string, position: number) => {
+    const [n] = await sql<{ id: string }[]>`
+      insert into wp_nights (student_id, week_start, position, target_code, question_ids)
+      values (${student}, ${weekStart}, ${position}, '3.1', ${[Q.a1]}::uuid[]) returning id`;
+    return n.id;
+  };
+
+  it('a night finished at 00:01 Monday (Seoul) counts in the new week, and last week stays put (Review Focus #5)', async () => {
+    const { completeNight } = await import('@/lib/db/nights');
+    const { weekStarsFor } = await import('@/lib/db/kid');
+    // last week's 5th night, opened on Sunday and finished just after midnight
+    const n = await night(JUN, '2026-11-30', 5);
+    const before = (await weekStarsFor([JUN], '2026-11-30')).get(JUN);
+    expect((await completeNight(JUN, n, undefined, MON_0001)).nightStars).toBe(10);
+    expect((await weekStarsFor([JUN], '2026-12-07')).get(JUN)).toBe(10);
+    expect((await weekStarsFor([JUN], '2026-11-30')).get(JUN)).toBe(before);
+  });
+
+  it('totalStarsFor is every star the kid ever earned: nights, test plans, any plan', async () => {
+    const { totalStarsFor } = await import('@/lib/db/kid');
+    const all = async (s: string) => Number((await sql`select coalesce(sum(amount),0)::int as n from wp_star_events where student_id = ${s}`)[0].n);
+    expect(await totalStarsFor(JUN)).toBe(await all(JUN));
+    expect(await totalStarsFor(JUN)).toBeGreaterThanOrEqual(20 + 20 + 10); // lessons on two plans + the night
+    expect(await totalStarsFor(MINA)).toBe(await all(MINA));
+    expect(await totalStarsFor(MINA)).toBeGreaterThanOrEqual(99); // the star on a test plan nobody is assigned
+  });
+
+  it('classBoard ranks the class by this week, and never lists the practice student', async () => {
+    const { classBoard } = await import('@/lib/db/kid');
+    await sql`insert into wp_star_events (student_id, amount, reason, ref_id, created_at) values
+      (${PREVIEW}, 500, 'night', ${id(7001)}, ${MON_0001}),
+      (${LEO}, 3, 'night', ${id(7002)}, ${MON_0001})`;
+    const board = await classBoard(CLASS.id, LEO, MON_0001);
+    expect(board.top.map((r) => [r.displayName, r.place, r.stars])).toEqual([['Jun', 1, 10], ['Leo', 2, 3]]);
+    expect(board.top.some((r) => r.id === PREVIEW)).toBe(false);
+    expect(board.you).toEqual({ stars: 3, inTop: true });
+    // Mina earned nothing this week: not on the board, but she still sees her own 0
+    expect(await classBoard(CLASS.id, MINA, MON_0001)).toMatchObject({ you: { stars: 0, inTop: false } });
+    // the teacher trying it as a student sees their own stars, never a place
+    const asPreview = await classBoard(CLASS.id, PREVIEW, MON_0001);
+    expect(asPreview.you).toEqual({ stars: 500, inTop: false });
+    expect(asPreview.top.some((r) => r.id === PREVIEW)).toBe(false);
+  });
+
+  it('classStats gives each kid this week, last week and total; the practice student is not a row', async () => {
+    const { classStats } = await import('@/lib/db/teacher');
+    const { totalStarsFor } = await import('@/lib/db/kid');
+    const later = new Date('2026-12-14T01:00:00Z'); // the week after: Dec 7 is now last week
+    const jun = (await classStats(CLASS.id, later))!.rows.find((r) => r.studentId === JUN)!;
+    expect(jun).toMatchObject({ weekStars: 0, lastWeekStars: 10, stars: await totalStarsFor(JUN) });
+    const now = (await classStats(CLASS.id, MON_0001))!;
+    expect(now.rows.find((r) => r.studentId === LEO)).toMatchObject({ weekStars: 3, lastWeekStars: 0 });
+    expect(now.rows.some((r) => r.studentId === PREVIEW)).toBe(false);
   });
 });

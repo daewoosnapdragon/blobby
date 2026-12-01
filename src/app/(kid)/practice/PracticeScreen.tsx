@@ -11,7 +11,7 @@ import { usePracticePing } from '@/components/usePracticePing';
 import { WhoAreYouScreen } from '@/components/ui/KidProblems';
 import { PracticeDone } from './PracticeDone';
 
-type Student = { id: string; displayName: string; blobColor: string | null; grade: number; totalStars: number };
+type Student = { id: string; displayName: string; blobColor: string | null; grade: number; weekStars: number };
 
 /**
  * Free practice: one set of mixed questions with QuestionPlayer (context 'free'). Only the first try at each
@@ -52,7 +52,7 @@ export function PracticeScreen({ student, questions }: { student: Student; quest
 
   if (phase === 'signedOut') return <WhoAreYouScreen />;
   const color = toBlobColor(student.blobColor);
-  const stars = student.totalStars + earned;
+  const stars = student.weekStars + earned;
   if (phase === 'done') {
     return (
       <>

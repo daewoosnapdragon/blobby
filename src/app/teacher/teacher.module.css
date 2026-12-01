@@ -139,3 +139,8 @@
 .targetCard .sub { margin: 0; }
 .targetSet { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .targetSelect { min-height: 44px; padding: 0 12px; border: 2px solid #E6DFD7; border-radius: 12px; background: #fff; color: var(--ink); font: inherit; }
+
+/* Copy last week, under the class list */
+.copyRow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 8px 8px; }
+.copyRow .hint { flex-basis: 100%; }
+.copyStatus { font-weight: 700; font-size: 14px; }

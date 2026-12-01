@@ -46,7 +46,7 @@ describe('getLesson', () => {
     const { getLesson } = await import('@/lib/db/kid');
     const l = await getLesson(LEO, L1, NOW);
     expect(l.student).toEqual({ id: LEO, displayName: 'Leo', blobColor: 'mint', grade: CLASS.grade });
-    expect(l.totalStars).toBe(0);
+    expect(l.weekStars).toBe(0);
     expect(l.lesson).toEqual({ id: L1, title: 'Yesterday', position: 1 });
     expect(l.week).toEqual({ id: W1, number: 1, skill: 'Past tense', lessonCount: 2, done: false });
     expect(l.lessonDone).toBe(false);
@@ -60,12 +60,14 @@ describe('getLesson', () => {
     const { getLesson, completeLesson } = await import('@/lib/db/kid');
     await completeLesson(LEO, L2, NOW);
     let l = await getLesson(LEO, L1, NOW);
-    expect([l.lessonDone, l.otherLessonsDone, l.week.done, l.totalStars]).toEqual([false, true, false, 10]);
+    expect([l.lessonDone, l.otherLessonsDone, l.week.done, l.weekStars]).toEqual([false, true, false, 10]);
     await completeLesson(LEO, L1, NOW);
     l = await getLesson(LEO, L1, NOW);
-    expect([l.lessonDone, l.otherLessonsDone, l.week.done, l.totalStars]).toEqual([true, true, true, 30]);
+    expect([l.lessonDone, l.otherLessonsDone, l.week.done, l.weekStars]).toEqual([true, true, true, 30]);
+    // the counter is this Seoul week's stars: a week later it starts again at 0
+    expect((await getLesson(LEO, L1, new Date('2026-01-12T03:00:00Z'))).weekStars).toBe(0);
     const m = await getLesson(MINA, L1, NOW);
-    expect([m.lessonDone, m.otherLessonsDone, m.week.done, m.totalStars]).toEqual([false, false, false, 0]);
+    expect([m.lessonDone, m.otherLessonsDone, m.week.done, m.weekStars]).toEqual([false, false, false, 0]);
     expect(m.student.blobColor).toBeNull();
   });
 

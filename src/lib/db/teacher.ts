@@ -1,6 +1,6 @@
 import 'server-only';
 import { sql } from './admin';
-import { starEventsFor, NotFoundError } from './kid';
+import { starEventsFor, weekStarsFor, NotFoundError } from './kid';
 import { makeLinkSecret } from '../roster';
 import { UUID_RE } from '../uuid';
 import type { SkillSource, WpStudent } from '../types';
@@ -11,7 +11,7 @@ import { spokenStrings } from '../spoken';
 import { missingStrings } from '../audioBacklog';
 import { ensureAudio, defaultAudioDeps, type AudioDeps } from '../tts';
 import { checkEmbeddable, parseYouTubeId } from '../youtube';
-import { isRealDate, weekdayName } from '../dates';
+import { isRealDate, weekStartOf, weekdayName } from '../dates';
 import { computeClassStats, skillHistory, type StatLesson, type StatAttempt, type StudentStats } from '../stats';
 
 export interface ClassCard { id: string; name: string; classCode: string; grade: number; kidCount: number; totalStars: number }
@@ -42,16 +42,21 @@ async function lessonsForClass(classId: string): Promise<StatLesson[]> {
 
 export interface ClassView { classId: string; className: string; classCode: string; rows: StudentStats[] }
 
-export async function classStats(classId: string): Promise<ClassView | null> {
+/** Each kid's numbers, with stars for this Seoul week, last week (what Kyla enters on Monday) and all time. */
+export async function classStats(classId: string, now: Date = new Date()): Promise<ClassView | null> {
   if (!UUID_RE.test(classId)) return null;
   const [cls] = await sql<{ id: string; name: string; class_code: string }[]>`select id, name, class_code from wp_classes where id = ${classId}`;
   if (!cls) return null;
   const kids = await sql<{ id: string; display_name: string; blob_color: string | null }[]>`
     select id, display_name, blob_color from wp_students where class_id = ${classId} and not is_preview order by display_name, id`;
   const ids = kids.map((k) => k.id);
+  const thisWeek = weekStartOf(now);
+  const lastWeek = new Date(Date.parse(`${thisWeek}T00:00:00Z`) - 7 * 86_400_000).toISOString().slice(0, 10); // a calendar date: no time zone
 
-  const [starEvents, practiceDays, completions, lessons, attempts] = await Promise.all([
+  const [starEvents, weekStars, lastWeekStars, practiceDays, completions, lessons, attempts] = await Promise.all([
     starEventsFor(ids),
+    weekStarsFor(ids, thisWeek),
+    weekStarsFor(ids, lastWeek),
     sql<{ studentId: string; day: string; seconds: number }[]>`
       select student_id as "studentId", day, seconds from wp_practice_days where student_id = any(${ids}::uuid[])`,
     sql<{ studentId: string; lessonId: string }[]>`
@@ -72,7 +77,7 @@ export async function classStats(classId: string): Promise<ClassView | null> {
     classId: cls.id, className: cls.name, classCode: cls.class_code,
     rows: computeClassStats({
       students: kids.map((k) => ({ id: k.id, displayName: k.display_name, blobColor: k.blob_color })),
-      starEvents, practiceDays, completions, lessons, attempts,
+      starEvents, weekStars, lastWeekStars, practiceDays, completions, lessons, attempts,
     }),
   };
 }

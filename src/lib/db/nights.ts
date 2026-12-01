@@ -185,7 +185,7 @@ export async function openNight(studentId: string, position: number, now: Date =
 /**
  * Finishes a night once: 10 stars, +2 when the run's first try at the night's bonus question was right, and a 10-star
  * week bonus when all 5 of that week's nights are done. Repeats pay nothing but report what the night already paid.
- * Night stars belong to no plan.
+ * Night stars belong to no plan, and count in the Seoul week of `now` (the moment of finishing), not the night's week.
  */
 export async function completeNight(
   studentId: string,
@@ -208,8 +208,8 @@ export async function completeNight(
       update wp_nights set completed_at = ${now} where id = ${nightId} and completed_at is null returning id`;
     if (fresh) {
       const [ev] = await tx`
-        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-        values (${studentId}, null, ${STAR_VALUES.night}, 'night', ${nightId})
+        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+        values (${studentId}, null, ${STAR_VALUES.night}, 'night', ${nightId}, ${now})
         on conflict (student_id, reason, ref_id) do nothing returning id`;
       if (ev) nightStars = STAR_VALUES.night;
       if (night.bonus_question_id && run) {
@@ -219,8 +219,8 @@ export async function completeNight(
           order by created_at asc, id asc limit 1`;
         if (first?.correct) {
           const [bonusEv] = await tx`
-            insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-            values (${studentId}, null, ${STAR_VALUES.nightBonus}, 'night_bonus', ${nightId})
+            insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+            values (${studentId}, null, ${STAR_VALUES.nightBonus}, 'night_bonus', ${nightId}, ${now})
             on conflict (student_id, reason, ref_id) do nothing returning id`;
           if (bonusEv) bonusStars = STAR_VALUES.nightBonus;
         }
@@ -245,8 +245,8 @@ export async function completeNight(
     const first = week.find((n) => n.position === 1);
     if (first && week.filter((n) => n.done).length === NIGHTS_PER_WEEK) {
       const [bonus] = await tx`
-        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id)
-        values (${studentId}, null, ${STAR_VALUES.nightWeek}, 'night_week', ${first.id})
+        insert into wp_star_events (student_id, plan_id, amount, reason, ref_id, created_at)
+        values (${studentId}, null, ${STAR_VALUES.nightWeek}, 'night_week', ${first.id}, ${now})
         on conflict (student_id, reason, ref_id) do nothing returning id`;
       if (bonus) {
         starsAwarded += STAR_VALUES.nightWeek;

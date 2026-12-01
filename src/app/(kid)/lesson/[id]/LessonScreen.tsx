@@ -16,7 +16,7 @@ import { WhoAreYouScreen } from '@/components/ui/KidProblems';
 import { LessonDone, type DoneState } from './LessonDone';
 
 type CompleteRes = {
-  starsAwarded: number; weekDone: boolean; lessonStars: number; bonusStars: number; totalStars: number; studentId: string;
+  starsAwarded: number; weekDone: boolean; lessonStars: number; bonusStars: number; weekStars: number; studentId: string;
 };
 
 /**
@@ -71,8 +71,8 @@ export function LessonScreen({ data, hat = null }: { data: LessonData; hat?: Hat
       kind: 'saved',
       firstTime: out.firstTime,
       nextHref: out.toWeekDone ? `/week-done/${page.week.id}` : '/',
-      starsBefore: res.totalStars - res.starsAwarded,
-      starsAfter: res.totalStars,
+      starsBefore: res.weekStars - res.starsAwarded,
+      starsAfter: res.weekStars,
       lessonStars: res.lessonStars,
       bonusStars: res.bonusStars,
     });
@@ -86,7 +86,7 @@ export function LessonScreen({ data, hat = null }: { data: LessonData; hat?: Hat
         state={done}
         name={data.student.displayName}
         color={toBlobColor(data.student.blobColor)}
-        stars={data.totalStars}
+        stars={data.weekStars}
         onRetry={() => void finish()}
         tricky={trickyToday(answers.current)}
         tally={tally}
@@ -100,7 +100,7 @@ export function LessonScreen({ data, hat = null }: { data: LessonData; hat?: Hat
       onFinish={(t) => void finish(t)}
       blobColor={toBlobColor(data.student.blobColor)}
       hat={hat}
-      stars={data.totalStars}
+      stars={data.weekStars}
       bonusStars={data.lessonDone ? 0 : STAR_VALUES.lessonBonus}
       autoRead={data.student.grade <= 2}
     />

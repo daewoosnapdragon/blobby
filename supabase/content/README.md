@@ -11,9 +11,8 @@ The list of everything that changed, to read before you load, is `content/review
 It takes about 20 to 30 minutes for all eight files plus the audio. Do it in one sitting, in the evening
 (Korea time), when kids aren't practicing.
 
-Load these files **before** you reset the test stars (`docs/reset-test-stars.md`). Running a test-week
-file again after the reset puts the test plan back on kids' home screens (PART 2 adds the assignment
-back). So after the reset, don't run the test-week files again.
+The test-star reset these files used to come before (`docs/reset-test-stars.md`) is retired: stars are
+kept now, so there is no reset to plan around.
 
 ## What each file does
 

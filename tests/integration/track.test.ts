@@ -232,10 +232,18 @@ describe('review tracks and the rest of the app', () => {
     expect(ev.plan_id).toBe(PLAN.id);
   });
 
-  it('a kid with no plan gets no phantom star for a review question', async () => {
+  it('a kid with no plan still earns a free-practice star, on no plan', async () => {
     const { kid } = await db();
-    const r = await kid.recordAttempt(GRADE2_KID, { clientAttemptId: randomUUID(), questionId: grade2BankId, correct: true, context: 'free' });
-    expect(r.starsAwarded).toBe(0);
+    const now = new Date();
+    const before = await kid.totalStarsFor(GRADE2_KID);
+    const attemptId = randomUUID();
+    const r = await kid.recordAttempt(GRADE2_KID, { clientAttemptId: attemptId, questionId: grade2BankId, correct: true, context: 'free' }, now);
+    expect(r.starsAwarded).toBe(isPracticeBonus(GRADE2_KID, seoulDate(now), grade2BankId) ? 2 : 1);
+    const ev = await sql`
+      select e.plan_id, e.amount from wp_star_events e join wp_attempts a on a.id = e.ref_id
+      where a.client_attempt_id = ${attemptId} and e.reason = 'free_correct'`;
+    expect(ev.map((e) => [e.plan_id, e.amount])).toEqual([[null, r.starsAwarded]]);
+    expect(await kid.totalStarsFor(GRADE2_KID)).toBe(before + r.starsAwarded);
   });
 
   it('resetting the practice student clears its review track too', async () => {

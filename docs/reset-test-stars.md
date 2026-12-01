@@ -1,4 +1,9 @@
-# Resetting test stars before break
+# Resetting test stars before break (retired)
+
+> **Retired on Dec 1, 2026. Don't run it.** Kyla decided to keep every star (design §10, ladder homework spec).
+> Stars now count by week, Monday to Sunday in Seoul: "back to 0" is just a new week starting, and test-week
+> stars stay in the kids' totals like any other. This reset deletes stars for good, so it would take them out
+> of the totals and the weekly numbers. The steps below are kept only as a record.
 
 **When:** after the test weeks are over and before winter break starts, so every kid begins break at 0 stars on the winter plan.
 

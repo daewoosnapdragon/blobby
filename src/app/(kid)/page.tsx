@@ -14,7 +14,7 @@ import { NotYou } from '@/components/auth/NotYou';
 import { StarCount } from '@/components/ui/StarCount';
 import { PillButton } from '@/components/ui/PillButton';
 import { MuteToggle } from '@/components/ui/MuteToggle';
-import { ArrowIcon, CheckIcon, ChestIcon, DiceIcon, LockIcon, Sparkle } from '@/components/ui/icons';
+import { ArrowIcon, CheckIcon, ChestIcon, DiceIcon, LockIcon, Sparkle, StarIcon } from '@/components/ui/icons';
 import { PokeBlob } from './home/PokeBlob';
 import { Rail } from './home/Rail';
 import styles from './home/home.module.css';
@@ -236,7 +236,10 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
           <NotYou compact />
         </div>
         <MuteToggle />
-        <StarCount value={home.totalStars} />
+        {/* This week's stars (they go back to 0 each Monday); tap for the class board and the total. */}
+        <Link href="/stars" className={styles.starLink} aria-label={`My stars: ${home.weekStars} this week`}>
+          <StarCount value={home.weekStars} />
+        </Link>
       </header>
 
       <NudgeLine />
@@ -289,6 +292,11 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
       <Link href="/stamps" className={styles.stamps}>
         <span className={styles.stampsIcon}><MiniBlob color={color} size={30} /></span>
         <span className={styles.stampsTitle}>My stamps</span>
+        <span className={styles.stampsArrow}><ArrowIcon size={16} /></span>
+      </Link>
+      <Link href="/stars" className={styles.stamps}>
+        <span className={styles.stampsIcon}><StarIcon size={24} /></span>
+        <span className={styles.stampsTitle}>My stars</span>
         <span className={styles.stampsArrow}><ArrowIcon size={16} /></span>
       </Link>
     </main>

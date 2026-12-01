@@ -11,7 +11,7 @@ const lessons = [
   { id: 'l2', weekId: 'w1', weekSkill: 'Past tense' },
   { id: 'l3', weekId: 'w2', weekSkill: 'Plurals' },
 ];
-const base = { students, starEvents: [], practiceDays: [], completions: [], lessons, attempts: [] };
+const base = { students, starEvents: [], weekStars: new Map<string, number>(), lastWeekStars: new Map<string, number>(), practiceDays: [], completions: [], lessons, attempts: [] };
 const row = (r: ReturnType<typeof computeClassStats>, id: string) => r.find((x) => x.studentId === id)!;
 
 describe('computeClassStats', () => {
@@ -20,7 +20,7 @@ describe('computeClassStats', () => {
     expect(r).toHaveLength(2);
     expect(row(r, 's1')).toEqual({
       studentId: 's1', displayName: 'Mina', blobColor: 'mint',
-      stars: 0, daysPracticed: 0, secondsPracticed: 0, weeksDone: 0, lastSkill: null,
+      weekStars: 0, lastWeekStars: 0, stars: 0, daysPracticed: 0, secondsPracticed: 0, weeksDone: 0, lastSkill: null,
     });
   });
 
@@ -34,6 +34,12 @@ describe('computeClassStats', () => {
     });
     expect(row(r, 's1').stars).toBe(21);
     expect(row(r, 's2').stars).toBe(10);
+  });
+
+  it('passes through this week and last week by kid, 0 for a kid with none', () => {
+    const r = computeClassStats({ ...base, weekStars: new Map([['s1', 12]]), lastWeekStars: new Map([['s1', 40], ['s2', 3]]) });
+    expect(row(r, 's1')).toMatchObject({ weekStars: 12, lastWeekStars: 40 });
+    expect(row(r, 's2')).toMatchObject({ weekStars: 0, lastWeekStars: 3 });
   });
 
   it('days are distinct practice_days rows and time is the sum of seconds', () => {

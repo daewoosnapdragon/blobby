@@ -22,6 +22,7 @@ const OTHER_KID = '00000000-0000-4000-8000-000000000003';
 const home: HomeData = {
   student: { id: KID, displayName: 'Mina', blobColor: 'mint' },
   totalStars: 40,
+  weekStars: 40,
   plan: { id: 'p1', title: 'Spring plan' },
   weeks: [{ id: 'w1', number: 1, skill: 'be', opensOn: null, open: true, done: false, lessons: [{ id: 'l1', title: 'L1', done: false }] }],
   currentWeekId: 'w1',

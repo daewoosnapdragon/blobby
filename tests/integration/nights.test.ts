@@ -195,6 +195,7 @@ describe('attempts on ladder bank questions', () => {
     await expect(kid.recordAttempt(JUN, { clientAttemptId: randomUUID(), questionId: set[0].id, correct: true, context: 'free' }, NOW)).resolves.toBeDefined();
     await sql`delete from wp_attempts where student_id = ${JUN}`;
     await sql`delete from wp_practice_days where student_id = ${JUN}`;
+    await sql`delete from wp_star_events where student_id = ${JUN}`; // a free-practice star, now paid without a plan
   });
 });
 
