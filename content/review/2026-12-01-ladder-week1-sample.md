@@ -1,252 +1,247 @@
-# Ladder sample: Week 1, Lesson 1 for each class
+# Ladder sample: Week 1, Lesson 1 for each class (second draft)
 
 A first look at app questions built from the Grammar Ladder, for Kyla to react to before more are written.
 Nothing here is in the app yet.
 
-- **Snapdragon G1** starts at **3.1**, **G2** at **4.1**, **G3** at **6.1**, **G4** at **7.1**.
-- Each lesson has 12 class questions, like today's lessons. The 3 "just for you" questions are added on top and
-  are not shown here.
-- Each question is tagged with its ladder code. Most practise the week's target. One practises the deck's
-  "Spiral back in" code, and one follows the "Watch for" error.
-- Sentences reuse that week's mentor sentence and Edit sentence from the Scope and Sequence where they fit, so a
-  kid meets at home what they saw that morning.
-- Names come from the app's cast (Nova, Finn, Milo, Otto, Ruby, Theo, Pip, Zara), never real students. Each
-  lesson has one silly sentence.
-- Correct answers are in **bold**.
-- At the end of each grade there is an **optional word-part question** (un-, mis-, anti-, port). Keep it or drop it.
+**Changed from the first draft (Kyla, Dec 1):**
+- The mentor sentence appears about once per lesson. It is no longer the base for most questions.
+- Richer vocabulary and longer sentences throughout, pitched for Snapdragon's advanced classes.
+- About 3 **⭐ stretch** questions per lesson. They use the same target in a harder setting: number words like
+  *several* and *a few*, long subjects, collective nouns, and two clauses.
+- Stretch questions stay inside what's been taught or is "now expected." They never test a later target.
 
-**What the kid sees at the top of the lesson** (proposal): the "I can" line from the slide, with the code
-small beside it, for example *3.1 · I can tell one from more than one.*
+**Set-up:**
+- **Starting targets:** G1 at **3.1**, G2 at **4.1**, G3 at **6.1**, G4 at **7.1**.
+- **Size:** 12 class questions per lesson. The 3 "just for you" questions are added on top and are not shown here.
+- **Tags:** every question carries its ladder code. Each lesson has one question on the deck's "Spiral back in"
+  code and one on the target's "Watch for" error.
+- **Names:** from the app's cast (Nova, Finn, Milo, Otto, Ruby, Theo, Pip, Zara), never real students. Each
+  lesson has one silly sentence.
+- **Answers:** correct answers are in **bold**.
+- **Top of the lesson (proposal):** the "I can" line from the slide, with the code small beside it.
 
 ---
 
 ## Grade 1: 3.1 · I can tell one from more than one
 
-Mentor sentence (Week 1): *I see one unhappy cat and two dogs.* Spiral back in: 1.8 (a / an).
-Watch for: no plural ("two cat"), a 🟡 Korean L1 error.
+Spiral back in: 1.8 (a / an). Watch for: no plural ("two cat"), a 🟡 Korean L1 error.
+Plural answers use plain -s only, since -es comes in 3.2.
 
-1. **3.1 · Notice · Tap them all** (picture: dog)
-   Which word has an -s for more than one? Tap it.
-   I · see · one · unhappy · cat · and · two · **dogs**
+1. **3.1 · Notice · Tap them all** (picture: cat)
+   Tap the word that names more than one thing.
+   My · curious · kitten · found · two · **marbles** · and · one · shiny · button.
 
-2. **3.1 · Sort it**
-   One or more than one? Sort the words.
-   One: **cat, bag, hat** · More than one: **dogs, books, cups**
+2. **3.1 · Compare · Pick one** *(mentor sentence)*
+   *I see one unhappy cat and two dogs.* → *I see two unhappy cats and two dogs.* What had to change?
+   **cat → cats** · unhappy → unhappys · dogs → dog
 
-3. **3.1 · Compare · Pick one**
-   *I see one cat.* → *I see two cats.* What changed?
-   **cat changed to cats** · I changed to we · see changed to sees
+3. **⭐ 3.1 · Sort it**
+   One or more than one? Sort them.
+   One: **a rocket, one astronaut, the moon** · More than one: **several planets, many stars, a few comets**
 
-4. **3.1 · Fill the blank** (picture: dog)
-   I see two ___ .   dog · **dogs**
+4. **3.1 · Fill the blank** (picture: red-apple)
+   Zara packed four juicy ___ and one big blanket.   apple · **apples**
 
-5. **3.1 · Fill the blank** (picture: cat)
-   I see one ___ .   **cat** · cats
+5. **3.1 · Fill the blank** (picture: cookie)
+   Milo nibbled one chocolate ___ .   **cookie** · cookies
 
-6. **3.1 · Watch for · Right or wrong** (picture: bird)
-   I see three bird.   Right · **Wrong**
+6. **⭐ 3.1 · Watch for · Right or wrong** (picture: tulip)
+   My grandma grows many beautiful flower in her garden.   Right · **Wrong**
 
-7. **3.1 · Imitate · Build it** (picture: frog)
+7. **3.1 · Imitate · Build it** (picture: owl)
    Put it in order.
-   **I see one frog and two ducks.**   Extra tile that doesn't belong: *duck.*
+   **Two sleepy owls watched one tiny mouse.**   Extra tile: *owl*
 
-8. **3.1 · Edit · Find and fix** (picture: pencil)
-   Ruby has four ~~pencil.~~
-   Fix: **pencils.** · a pencil.
+8. **3.1 · Edit · Find and fix** (picture: boy)
+   Otto has three older ~~brother~~ and one baby sister.
+   Fix: **brothers** · a brother
 
-9. **3.1 · Odd one out**
-   Three of these mean more than one. Which one means just one?
-   cats · books · **hat** · pigs
+9. **⭐ 3.1 · Odd one out**
+   Three of these name more than one. Which one names just one?
+   both shoes · several kites · **a dragon** · many friends
 
-10. **3.1 · Picture first** (picture: egg)
-    Which one matches the picture?
-    **one egg** · two eggs
+10. **3.1 · Find and fix**
+    The pirate buried two ~~chest~~ of gold on the island.
+    Fix: **chests** · a chest
 
-11. **1.8 · Spiral · Fill the blank** (picture: cat)
-    I see ___ unhappy cat.   a · **an**
-    *(This matches the Thursday Edit sentence: "I see a unhappy cat.")*
+11. **1.8 · Spiral · Fill the blank** (picture: compass)
+    Pip found ___ old map and two shiny coins.   a · **an**
 
-12. **3.1 · Silly · Right or wrong** (picture: elephant)
-    Blobby sees three pink elephants.   **Right** · Wrong
+12. **3.1 · Silly · Right or wrong** (picture: dragon)
+    A dragon with three heads ate twelve pancakes for breakfast.   **Right** · Wrong
 
 **Optional word part · un-**
-*Unhappy* means ___ .   **not happy** · very happy · happy again
+After the party, the room was *untidy*. *Untidy* means ___ .   **not neat** · very neat · neat again
 
 ---
 
 ## Grade 2: 4.1 · I can sort past, present, and future time words
 
-Mentor sentence (Week 1): *Yesterday I misspelled "cat." Today I practice it. Tomorrow I will spell it right.*
-Spiral back in: 2.6 (no extra be: "I am play"). Watch for: a time word with the wrong verb ("Yesterday I play."), a 🔴 target error.
+Spiral back in: 2.6 (no extra be). Watch for: a time word with the wrong verb ("Yesterday I play."), a 🔴 target error.
+Verbs that are answers stay regular -ed or will + verb, since -ed (4.2) and irregular past (4.3) come later.
 
-The verbs stay regular -ed and will + verb, since 4.2 (-ed) and 4.3 (irregular past) come later.
-
-1. **4.1 · Notice · Tap them all**
+1. **4.1 · Notice · Tap them all** (picture: mountain)
    Tap the time words.
-   **Yesterday** · I · misspelled · "cat." · **Today** · I · practice · it. · **Tomorrow** · I · will · spell · it · right.
+   **Last summer** · my · cousins · explored · a · cave, · and · **next winter** · we · will · climb · a · mountain.
 
-2. **4.1 · Sort it**
+2. **⭐ 4.1 · Sort it**
    When is it? Sort the time words.
-   Past: **yesterday, last week** · Now: **today, now** · Future: **tomorrow, next week**
+   Past: **the day before yesterday, two years ago** · Now: **right now, at this moment** · Future: **the day after tomorrow, someday**
 
-3. **4.1 · Compare · Pick one**
-   *Today I practice it.* → *Yesterday I practiced it.* What changed?
-   **practice changed to practiced** · it changed to them · I changed to we
+3. **4.1 · Compare · Pick one** (picture: violin)
+   *Every morning Ruby practices the violin.* → *Yesterday morning Ruby practiced the violin.* What changed, and why?
+   **practices → practiced, because yesterday is in the past** · violin → violins, because there are two · Ruby → she, because it is shorter
 
-4. **4.1 · Fill the blank** (picture: broom)
-   Yesterday I ___ my room.   **cleaned** · clean · will clean
+4. **4.1 · Fill the blank** (picture: cloud-with-lightning)
+   Last night the thunderstorm ___ the whole town.   **startled** · startles · will startle
 
-5. **4.1 · Fill the blank** (picture: elephant)
-   Tomorrow I ___ the zoo.   visited · **will visit** · visits
+5. **4.1 · Fill the blank** (picture: rocket)
+   Next Saturday the astronauts ___ the rocket.   launched · **will launch** · launches
 
 6. **4.1 · Match pairs**
-   Match the time word to the sentence.
-   Yesterday → **I jumped.** · Today → **I jump.** · Tomorrow → **I will jump.**
+   Match each time word to the sentence that fits.
+   A moment ago → **the puppy barked.** · Every day → **the puppy plays.** · Tonight → **the puppy will rest.**
 
-7. **4.1 · Watch for · Right or wrong** (picture: soccer-ball)
-   Yesterday I play soccer.   Right · **Wrong**
+7. **4.1 · Watch for · Right or wrong** (picture: microscope)
+   Two days ago Theo visit the science museum.   Right · **Wrong**
 
-8. **4.1 · Edit · Find and fix** (picture: lion)
-   Last week we ~~visit~~ the zoo.
-   Fix: **visited** · will visit · visits
+8. **4.1 · Edit · Find and fix**
+   Last weekend we ~~decorate~~ the classroom for the festival.
+   Fix: **decorated** · will decorate · decorates
 
-9. **2.6 · Spiral · Pick one** (picture: soccer-ball)
+9. **2.6 · Spiral · Pick one** (picture: violin)
    Which one would your teacher write?
-   Today I am play soccer. · **Today I play soccer.**
-   *(This matches the Thursday Edit sentence: "today I am play soccer.")*
+   Every afternoon I am practice the piano. · **Every afternoon I practice the piano.**
 
-10. **4.1 · Imitate · Build it** (picture: movie-camera)
-    Put it in order.
-    **Yesterday I watched a movie.**   Extra tiles: *watch, will*
+10. **⭐ 4.1 · Find and fix** (picture: snowman)
+    Yesterday it snowed, so tomorrow we ~~built~~ a snowman.
+    Fix: **will build** · builds · building
 
-11. **4.1 · Odd one out**
+11. **4.1 · Silly · Odd one out**
     Three of these are about the past. Which one is not?
-    yesterday · last night · **tomorrow** · last week
+    We celebrated Chuseok. · The volcano erupted. · **Aliens will invade Mars.** · Grandpa repaired the fence.
 
-12. **4.1 · Silly · Pick one** (picture: crescent-moon)
-    Which one is about the future?
-    **Tomorrow Blobby will jump over the moon.** · Yesterday Blobby jumped over the moon. · Today Blobby jumps over the moon.
+12. **⭐ 4.1 · Imitate · Build it** (picture: footprints)
+    Put it in order.
+    **Tomorrow afternoon we will investigate the mysterious footprints.**   Extra tile: *investigated*
 
-**Optional word part · mis-**
-*Misspelled* means spelled ___ .   **wrongly** · again · before
+**Optional word part · mis-** *(mentor sentence)*
+*Yesterday I misspelled "cat."* *Misspelled* means spelled ___ .   **wrongly** · again · before
 
 ---
 
 ## Grade 3: 6.1 · I can find the subject and the predicate
 
-Mentor sentence (Week 1): *The anti-bullying club made posters.* Spiral back in: 4.4 (was / were).
-Watch for: no subject ("Is very fun."), a 🟡 Korean L1 error.
+Spiral back in: 4.4 (was / were). Watch for: no subject ("Is very fun."), a 🟡 Korean L1 error.
+Of-phrases in subjects stay singular-with-singular and plural-with-plural, since agreement across a phrase is 7.7.
 
-1. **6.1 · Notice · Tap them all**
+1. **⭐ 6.1 · Notice · Tap them all** (picture: stadium)
    Tap every word in the subject: who or what the sentence is about.
-   **The** · **anti-bullying** · **club** · made · posters.
+   **The** · **enormous** · **crowd** · **at** · **the** · **stadium** · cheered · for · the · champions.
 
-2. **6.1 · Compare · Pick one**
-   *The anti-bullying club made posters.* → *The club made posters.* What changed?
-   **The subject got shorter.** · The predicate got shorter. · Nothing changed.
+2. **6.1 · Compare · Pick one** *(mentor sentence)*
+   *The anti-bullying club made posters.* → *The anti-bullying club designed colorful posters for the hallway.* What changed?
+   **The predicate got longer.** · The subject got longer. · Both changed.
 
 3. **6.1 · Sort it**
    Subject or predicate? Sort the parts.
-   Subject: **Nova and Finn, The old bus, My little brother** · Predicate: **ate all the cookies, sang a song, is very sleepy**
+   Subject: **My grandmother's old piano, Everyone in the library, The curious raccoon** · Predicate: **migrated south for the winter, whispered nervously, needs to be tuned**
 
-4. **6.1 · Pick one** (picture: dog)
-   *Milo's dog barked at the mailbox.* Which part is the predicate?
-   Milo's dog · **barked at the mailbox** · the mailbox
+4. **⭐ 6.1 · Pick one** (picture: scientist)
+   *The scientist in the white coat carefully examined the fossil.* Which part is the whole subject?
+   The scientist · **The scientist in the white coat** · carefully examined the fossil
 
-5. **6.1 · Imitate · Build it** (picture: trophy)
+5. **6.1 · Imitate · Build it** (picture: snow-capped-mountain)
    Put it in order.
-   **The tired players drank cold water.**   Extra tile: *drinked*
+   **The exhausted hikers finally reached the summit.**   Extra tile: *reach*
 
-6. **6.1 · Watch for · Right or wrong** (picture: sun)
-   Are these sentences right? *We went to the beach. Was very hot.*   Right · **Wrong**
+6. **6.1 · Watch for · Find and fix** (picture: tropical-fish)
+   We visited the aquarium yesterday. ~~Was~~ incredibly crowded.
+   Fix: **It was** · Were · Is
 
-7. **6.1 · Edit · Find and fix** (picture: soccer-ball)
-   My brother plays soccer. ~~Is~~ very fun.
-   Fix: **It is** · Are · Was
-   *(This matches the Week 2 Thursday Edit sentence: "My brother play soccer. Is very fun.")*
+7. **6.1 · Right or wrong**
+   Rained all afternoon, so the game was postponed.   Right · **Wrong**
 
-8. **4.4 · Spiral · Find and fix** (picture: trophy)
-   The players ~~was~~ tired after the game.
+8. **4.4 · Spiral · Find and fix** (picture: violin)
+   The violinists ~~was~~ nervous before the concert.
    Fix: **were** · is · be
 
 9. **6.1 · Odd one out**
-   Three of these can be a subject. Which one is a predicate?
-   The tall giraffe · My best friend · **ran to the park** · Theo and Pip
+   Three of these are subjects. Which one is a predicate?
+   A mysterious package · Both of my cousins · **tiptoed past the sleeping guard** · The tallest tower
 
-10. **6.1 · Fill the blank** (picture: frog)
-    ___ jumped over the puddle.   **The little frog** · Jumped · Very wet
+10. **6.1 · Fill the blank**
+    ___ discovered a secret tunnel under the castle.   **The brave explorers** · Discovered · Under the castle
 
-11. **6.1 · Pick one**
-    Which one is a complete sentence, with a subject and a predicate?
-    Played outside after school. · **The kids played outside after school.** · The kids after school.
+11. **⭐ 6.1 · Pick one** (picture: robot)
+    Which sentence has two people in the subject?
+    **Nova and her brother built a robot.** · Nova built a robot and named it Bolt. · Nova built a robot for her brother.
 
-12. **6.1 · Silly · Tap them all** (picture: snowman)
+12. **6.1 · Silly · Tap them all** (picture: squid)
     Tap every word in the subject.
-    **A** · **giant** · **snowman** · **with** · **a** · **red** · **scarf** · danced · on · the · roof.
+    **A** · **gigantic** · **squid** · **wearing** · **sunglasses** · played · the · drums · at · our · school · concert.
 
 **Optional word part · anti-**
-In *anti-bullying*, anti- means ___ .   **against** · again · before
+An *antibiotic* fights germs. In *antibiotic*, anti- means ___ .   **against** · again · before
 
 ---
 
 ## Grade 4: 7.1 · I can use the past progressive (was / were + -ing)
 
-Mentor sentence (Week 1): *The birds were singing, and a truck was transporting apples to the market.*
 Spiral back in: 4.4 (was / were). Watch for: "was play", a 🔴 target error.
+Collective nouns take was, as expected from 6.7.
 
-1. **7.1 · Notice · Tap them all**
+1. **7.1 · Notice · Tap them all** (picture: tent)
    Tap the was / were + -ing words.
-   The · birds · **were** · **singing,** · and · a · truck · **was** · **transporting** · apples · to · the · market.
+   Thunder · **was** · **rumbling** · in · the · distance, · and · the · campers · **were** · **scrambling** · into · their · tents.
 
-2. **7.1 · Compare · Pick one**
-   Which one sets the scene, telling what was happening?
-   **The birds were singing, and a truck was carrying apples.** · The birds sang, and a truck carried apples.
+2. **7.1 · Compare · Pick one** *(mentor sentence)*
+   Which one sets the scene, showing what was happening?
+   **The birds were singing, and a truck was transporting apples to the market.** · The birds sang, and a truck transported apples to the market.
 
-3. **7.1 · Fill the blank**
-   The kids ___ outside when it got dark.   **were playing** · was playing · were play
+3. **⭐ 7.1 · Fill the blank** (picture: violin)
+   The orchestra ___ when the power went out.   **was performing** · were performing · was perform
 
-4. **7.1 · Fill the blank** (picture: cloud-with-rain)
-   It ___ , and the wind was howling.   **was raining** · were raining · was rain
+4. **7.1 · Fill the blank** (picture: snowflake)
+   Snow ___ softly, and the streetlights were flickering.   **was falling** · were falling · was fall
 
-5. **7.1 · Sort it**
+5. **⭐ 7.1 · Sort it**
    Was or were? Sort the subjects.
-   was ___ing: **The dog, I, Zara** · were ___ing: **My friends, We, The leaves**
+   was ___ing: **The detective, Everyone in my family, My class** · were ___ing: **Both twins, The firefighters, You**
 
-6. **7.1 · Watch for · Find and fix** (picture: video-game)
-   Finn was ~~play~~ video games when Mom came home.
-   Fix: **playing** · played · plays
+6. **7.1 · Watch for · Find and fix** (picture: wrench)
+   Grandpa was ~~repair~~ the leaky faucet when the doorbell rang.
+   Fix: **repairing** · repaired · repairs
 
-7. **4.4 · Spiral · Find and fix** (picture: fallen-leaf)
-   The leaves ~~was~~ falling, and the kids were laughing.
+7. **4.4 · Spiral · Find and fix** (picture: ambulance)
+   The paramedics ~~was~~ rushing toward the ambulance.
    Fix: **were** · is · be
 
-8. **7.1 · Imitate · Build it** (picture: snowflake)
+8. **⭐ 7.1 · Imitate · Build it** (picture: magic-wand)
    Put it in order.
-   **It was snowing, and the dogs were barking.**   Extra tile: *barked.*
+   **While the audience was applauding, the magician was vanishing behind a curtain.**   Extra tile: *vanished*
 
-9. **7.1 · Right or wrong**
-   While Mom was cooking, we were setting the table.   **Right** · Wrong
+9. **7.1 · Right or wrong** (picture: raccoon)
+   At midnight, the raccoons were rummaging through our recycling bins.   **Right** · Wrong
 
 10. **7.1 · Edit · Pick one**
     Which one would your teacher write?
-    **At 8 o'clock, I was doing my homework.** · At 8 o'clock, I was do my homework. · At 8 o'clock, I were doing my homework.
+    **At 9 o'clock, we were watching a documentary about sharks.** · at 9 o'clock, we was watching a documentary about sharks. · At 9 o'clock, we were watch a documentary about sharks.
 
 11. **7.1 · Odd one out**
     Three of these are was / were + -ing. Which one is not?
-    was sleeping · were running · **was jumped** · were eating
+    was whispering · were gliding · **has wandered** · was shivering
 
-12. **7.1 · Silly · Right or wrong** (picture: ice-skate)
-    Three penguins was dancing on the frozen lake.   Right · **Wrong**
+12. **7.1 · Silly · Right or wrong** (picture: penguin)
+    Three penguins in tuxedos was waltzing across the frozen lake.   Right · **Wrong**
 
-**Optional word part · port**
-In *transporting*, port means ___ .   **carry** · water · hand
+**Optional word part · port** *(mentor sentence)*
+*A truck was transporting apples.* In *transporting*, port means ___ .   **carry** · water · hand
 
 ---
 
 ## Things to react to
 
-- **Difficulty:** is each grade pitched right, especially G1 at Stage 3 with kids who mostly can't read yet?
-- **Mentor and Edit sentences:** is reusing the slide sentences at home good (it makes the link to class
-  obvious), or would you rather the app always use fresh sentences?
-- **Mix:** about 9 target, 1 spiral, 1 watch-for and 1 silly per lesson. More or less spiral?
+- **Level:** is this closer? Too far in any grade?
+- **Stretch:** about 3 per lesson, marked ⭐. More, fewer, or should stretch be its own optional bonus round?
 - **Word parts:** keep them in the app, or leave them to class?
