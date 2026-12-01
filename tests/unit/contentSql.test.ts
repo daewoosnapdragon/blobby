@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { parseContent } from '@/lib/content';
 import { parseBank } from '@/lib/bank';
-import { bankToSql, contentToSql } from '@/lib/contentSql';
+import { parseLadderBank } from '@/lib/ladderBank';
+import { bankToSql, contentToSql, ladderBankToSql } from '@/lib/contentSql';
 
 const pick = { type: 'pick_one', prompt: "Pick Nova's one.", choices: ['A', 'B'], answer: 0 };
 const plan = () => parseContent({
@@ -9,6 +10,7 @@ const plan = () => parseContent({
   assignTo: { grade: 3 },
   weeks: [{ skill: 'S', opensOn: '2026-01-01', lessons: [{ title: 'L1', questions: [pick, { ...pick, prompt: 'Two.' }] }] }],
 });
+const ladder = () => parseLadderBank({ code: '3.1', questions: [pick, { ...pick, stretch: true }] });
 const bank = () => parseBank({ grade: 2, skills: { 'past-tense': [pick] } });
 
 const split = (text: string) => {
@@ -23,6 +25,8 @@ describe.each([
   ['contentToSql without base', () => contentToSql(plan(), { update: true })],
   ['bankToSql', () => bankToSql(bank(), { update: true, base: bank() })],
   ['bankToSql without base', () => bankToSql(bank(), { update: true })],
+  ['ladderBankToSql', () => ladderBankToSql(ladder(), { update: true, base: ladder() })],
+  ['ladderBankToSql without base', () => ladderBankToSql(ladder(), { update: true })],
 ])('%s update mode', (_name, make) => {
   it('has a header, a read-only PART 1 and a PART 2 in one transaction', () => {
     const text = make();
