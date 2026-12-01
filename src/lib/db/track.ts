@@ -2,7 +2,7 @@ import 'server-only';
 import type postgres from 'postgres';
 import { sql } from './admin';
 import { parseQuestion } from '../questions/schema';
-import { isCode } from '../ladder';
+import { atOrBelow, isCode } from '../ladder';
 import { pickLessonBonus } from '../bonus';
 import { afterLesson, chooseReview, dueSkills, type BankItem, type RunAnswer, type TrackSkill } from '../track';
 import type { WpStudentSkill } from '../types';
@@ -44,13 +44,25 @@ async function saveTrack(tx: Tx, studentId: string, before: TrackSkill[], after:
   }
 }
 
+/** The code of the kid's class's current ladder target, or null when the class has none. */
+export async function classTargetCode(studentId: string): Promise<string | null> {
+  const [row] = await sql<{ code: string }[]>`
+    select t.code from wp_class_targets t
+    where t.class_id = (select class_id from wp_students where id = ${studentId})
+    order by t.set_at desc, t.id limit 1`;
+  return row && isCode(row.code) ? row.code : null;
+}
+
 /**
  * The kid's due review questions for one lesson, chosen from the ladder banks of their due codes. The choice is saved per kid and
  * lesson, so answering one and reloading shows the same questions; finishing the lesson clears it (forgetPicks).
- * It is chosen again only if a saved question stopped being valid (deleted, or its code no longer due).
+ * It is chosen again only if a saved question stopped being valid (deleted, or its code no longer due or now above
+ * the class's target).
  */
 export async function reviewQuestions(studentId: string, lessonId: string, seed: string): Promise<LessonQuestion[]> {
-  const due = dueSkills(await loadTrack(sql, studentId));
+  const [track, target] = await Promise.all([loadTrack(sql, studentId), classTargetCode(studentId)]);
+  // Track codes above the class's target stay on the track but aren't drilled (spec §5), as in nights.
+  const due = dueSkills(track).filter((c) => target === null || atOrBelow(c, target));
   if (due.length === 0) return [];
   const rows = await sql<{ id: string; code: string; type: string; payload: unknown; audio: unknown; correct: boolean | null; seen: string | null }[]>`
     select q.id, q.code, q.type, q.payload, q.audio, last.correct, last.created_at::text as seen

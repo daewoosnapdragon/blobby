@@ -2,7 +2,7 @@ import 'server-only';
 import type postgres from 'postgres';
 import { cookies } from 'next/headers';
 import { sql } from './admin';
-import { bonusPick, countRun, forgetPicks, mixIn, reviewQuestions, skillPractice, storedBonus } from './track';
+import { bonusPick, classTargetCode, countRun, forgetPicks, mixIn, reviewQuestions, skillPractice, storedBonus } from './track';
 import { isPracticeBonus, lessonBonusSeed } from '../bonus';
 import { SESSION_COOKIE, verifyStudent } from '../session';
 import { UUID_RE } from '../uuid';
@@ -628,15 +628,6 @@ async function practicePool(studentId: string, now: Date): Promise<LessonQuestio
     }
   }
   return pool;
-}
-
-/** The code of the kid's class's current ladder target, or null when the class has none. */
-async function classTargetCode(studentId: string): Promise<string | null> {
-  const [row] = await sql<{ code: string }[]>`
-    select t.code from wp_class_targets t
-    where t.class_id = (select class_id from wp_students where id = ${studentId})
-    order by t.set_at desc, t.id limit 1`;
-  return row && isCode(row.code) ? row.code : null;
 }
 
 /**

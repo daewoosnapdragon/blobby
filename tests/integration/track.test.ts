@@ -84,6 +84,20 @@ describe('review tracks in lessons', () => {
     expect(n).toBe(0);
   });
 
+  it('with a class target, "just for you" draws only due codes at or below it', async () => {
+    const { kid } = await db();
+    // Mina has 4.2 and 5.3 on her track; a 4.4 target leaves 5.3 out
+    const [t] = await sql`insert into wp_class_targets (class_id, code, set_on) values (${CLASS.id}, '4.4', '2026-12-07') returning id`;
+    try {
+      const forYou = (await kid.getLesson(MINA, PLAN.lessons.two.id)).questions.filter((q) => q.forYou);
+      expect(forYou.length).toBeGreaterThan(0);
+      expect(forYou.every((q) => q.skill === '4.2' && bankIds['4.2'].includes(q.id))).toBe(true);
+    } finally {
+      await sql`delete from wp_class_targets where id = ${t.id}`;
+      await sql`delete from wp_review_picks where student_id = ${MINA} and lesson_id = ${PLAN.lessons.two.id}`;
+    }
+  });
+
   it('a code with no bank questions just adds nothing', async () => {
     const { kid, teacher } = await db();
     await teacher.setStudentSkill(LEO, '8.5', 'add');
