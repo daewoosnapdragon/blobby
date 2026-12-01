@@ -947,9 +947,9 @@ listed below.
    Two days ago a hungry raccoon ~~knock~~ over our trash can and munched our leftovers.  
    Fix: knocks · **knocked** · will knock
 
-31. **4.1 · Tap them all** (picture: tropical-fish)
+31. **4.1 · Tap them all** (picture: ice-skate)
    Tap the future verb.  
-   Next · Sunday · we · **will visit** · the · aquarium.
+   Next · Sunday · we · **will visit** · the · ice · rink.
 
 32. **4.1 · Fill the blank** (picture: beach-with-umbrella)
    \_\_\_ we will build a sandcastle at the beach.   Last weekend · **Tomorrow** · Yesterday
@@ -1006,7 +1006,7 @@ listed below.
 
 45. **4.1 · Match pairs**
    Match each start to its ending.  
-   Yesterday Finn → **repaired the fence.** · Right now Finn → **is sneezing from the dust.** · Tomorrow Finn → **will paint the fence.**
+   Yesterday Finn → **washed his scooter.** · Right now Finn → **is sneezing from the bubbles.** · Tomorrow Finn → **will polish his scooter.**
 
 46. **4.1 · Picture first** (picture: cloud-with-rain)
    Look at the picture. Which sentence is right?  
@@ -1048,9 +1048,9 @@ listed below.
    Last night Ruby ~~practice~~ her magic tricks and amazed her parents.  
    Fix: practices · will practice · **practiced**
 
-56. **4.1 · Tap them all** (picture: school)
+56. **4.1 · Tap them all** (picture: bus)
    Tap the present verb.  
-   Every · day · we · **walk** · to · school.
+   Every · day · we · **ride** · the · bus · to · school.
 
 57. **⭐ 4.1 · Fill the blank** (picture: seedling)
    Last year Theo \_\_\_ a tiny seed, and next spring he will pick his own tomatoes.   will plant · **planted** · plants
@@ -1195,8 +1195,8 @@ listed below.
 
 92. **4.1 · Sort it**
    Which ones are right? Sort them.  
-   Right: **Yesterday I walked to school.**, **Tomorrow I will walk to school.**, **Last night we watched a movie.**  
-   Not right: **Yesterday I walk to school.**, **Tomorrow I walked to school.**, **Next week we watched a movie.**
+   Right: **Yesterday I climbed the rope.**, **Tomorrow I will climb the rope.**, **Last night we watched a movie.**  
+   Not right: **Yesterday I climb the rope.**, **Tomorrow I climbed the rope.**, **Next week we watched a movie.**
 
 93. **4.1 · Odd one out**
    Three of these are about the future. Which one is not?  
@@ -1272,8 +1272,8 @@ listed below.
 
 111. **⭐ 4.1 · Sort it** (picture: cherry-blossom)
    Sort the sentences.  
-   About the past: **Last spring the cherry trees bloomed.**, **Ruby painted the fence the day before yesterday.**  
-   About the future: **Next spring the cherry trees will bloom.**, **Ruby will paint the fence the day after tomorrow.**
+   About the past: **Last spring the cherry trees bloomed.**, **Ruby painted the shed the day before yesterday.**  
+   About the future: **Next spring the cherry trees will bloom.**, **Ruby will paint the shed the day after tomorrow.**
 
 112. **4.1 · Pick one** (picture: nail-polish) · *silly*
    Which sentence makes sense?  
@@ -1340,7 +1340,7 @@ listed below.
 
 128. **4.1 · Build it** (picture: onion)
    Tap the tiles in order.  
-   **Right now we are slicing onions for the soup.**   Extra tile: *sliced*
+   **Right now we are slicing onions for soup.**   Extra tile: *sliced*
 
 129. **4.1 · Sort it** (picture: calendar)
    Sort the time words.  
@@ -1405,7 +1405,7 @@ listed below.
 
 144. **⭐ 4.1 · Build it**
    Make a sentence from the tiles.  
-   **Three hours ago, Pip and I discovered a secret tunnel.**   Extra tile: *discover*
+   **Three hours ago, we discovered a secret tunnel.**   Extra tile: *discover*
 
 145. **4.1 · Match pairs** (picture: goat) · *silly*
    Match the parts.  
@@ -1464,8 +1464,8 @@ listed below.
 
 159. **4.1 · Sort it** (picture: bread)
    Every time, or just one time? Sort them.  
-   Present (every time): **Every Sunday we bake bread.**, **We walk home together every day.**  
-   Past (one time): **Last Sunday we baked bread.**, **We walked home together yesterday.**
+   Present (every time): **Every Sunday we bake bread.**, **We dust the shelves every day.**  
+   Past (one time): **Last Sunday we baked bread.**, **We dusted the shelves yesterday.**
 
 160. **4.1 · Pick one**
    Every day I walk to school. Now start with Yesterday.  
@@ -1508,7 +1508,7 @@ listed below.
    At the moment the scientists are taking notes and ~~examined~~ a strange rock.  
    Fix: examines · **examining** · will examined
 
-170. **⭐ 4.1 · Build it** (picture: moon-cake)
+170. **⭐ 4.1 · Build it**
    Build the sentence.  
    **We will celebrate Chuseok with our cousins next month.**   Extra tile: *celebrated*
 
@@ -1614,7 +1614,7 @@ listed below.
 
 196. **4.1 · Match pairs** (picture: bell)
    Match each sentence to when it happens.  
-   The bell buzzed. → **already happened** · The bell is ringing. → **happening now** · The bell will buzz. → **will happen**
+   The bell buzzed. → **already happened** · The bell is buzzing. → **happening now** · The bell will buzz. → **will happen**
 
 197. **4.1 · Sort it**
    Sort the verbs.  

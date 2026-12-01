@@ -587,12 +587,13 @@
         "we",
         "will visit",
         "the",
-        "aquarium."
+        "ice",
+        "rink."
       ],
       "answers": [
         3
       ],
-      "picture": "tropical-fish"
+      "picture": "ice-skate"
     },
     {
       "type": "fill_blank",
@@ -862,15 +863,15 @@
       "pairs": [
         {
           "left": "Yesterday Finn",
-          "right": "repaired the fence."
+          "right": "washed his scooter."
         },
         {
           "left": "Right now Finn",
-          "right": "is sneezing from the dust."
+          "right": "is sneezing from the bubbles."
         },
         {
           "left": "Tomorrow Finn",
-          "right": "will paint the fence."
+          "right": "will polish his scooter."
         }
       ]
     },
@@ -1083,14 +1084,16 @@
         "Every",
         "day",
         "we",
-        "walk",
+        "ride",
+        "the",
+        "bus",
         "to",
         "school."
       ],
       "answers": [
         3
       ],
-      "picture": "school"
+      "picture": "bus"
     },
     {
       "type": "fill_blank",
@@ -1763,19 +1766,19 @@
       ],
       "items": [
         {
-          "text": "Yesterday I walked to school.",
+          "text": "Yesterday I climbed the rope.",
           "group": 0
         },
         {
-          "text": "Yesterday I walk to school.",
+          "text": "Yesterday I climb the rope.",
           "group": 1
         },
         {
-          "text": "Tomorrow I walked to school.",
+          "text": "Tomorrow I climbed the rope.",
           "group": 1
         },
         {
-          "text": "Tomorrow I will walk to school.",
+          "text": "Tomorrow I will climb the rope.",
           "group": 0
         },
         {
@@ -2122,11 +2125,11 @@
           "group": 1
         },
         {
-          "text": "Ruby will paint the fence the day after tomorrow.",
+          "text": "Ruby will paint the shed the day after tomorrow.",
           "group": 1
         },
         {
-          "text": "Ruby painted the fence the day before yesterday.",
+          "text": "Ruby painted the shed the day before yesterday.",
           "group": 0
         }
       ],
@@ -2451,7 +2454,6 @@
         "slicing",
         "onions",
         "for",
-        "the",
         "soup."
       ],
       "distractors": [
@@ -2771,9 +2773,7 @@
         "Three",
         "hours",
         "ago,",
-        "Pip",
-        "and",
-        "I",
+        "we",
         "discovered",
         "a",
         "secret",
@@ -3060,11 +3060,11 @@
           "group": 1
         },
         {
-          "text": "We walked home together yesterday.",
+          "text": "We dusted the shelves yesterday.",
           "group": 1
         },
         {
-          "text": "We walk home together every day.",
+          "text": "We dust the shelves every day.",
           "group": 0
         }
       ],
@@ -3285,8 +3285,7 @@
       ],
       "distractors": [
         "celebrated"
-      ],
-      "picture": "moon-cake"
+      ]
     },
     {
       "type": "pick_one",
@@ -3767,7 +3766,7 @@
           "right": "already happened"
         },
         {
-          "left": "The bell is ringing.",
+          "left": "The bell is buzzing.",
           "right": "happening now"
         },
         {
