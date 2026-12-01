@@ -144,7 +144,7 @@ test('before any week opens, home shows a calm disabled card and /practice is fr
     await expect(page.getByRole('link', { name: /Free practice/ })).toHaveCount(0);
     await page.goto('/practice');
     await expect(page.getByRole('heading', { name: 'Nothing to practice yet' })).toBeVisible();
-    await expect(page.getByRole('link', { name: 'Back to my plan' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Back home' })).toBeVisible();
   } finally {
     await sql`update wp_weeks set opens_on = '2026-01-01' where id = ${PLAN.weeks.open.id}`;
   }

@@ -157,16 +157,18 @@ export async function countRun(tx: Tx, studentId: string, runId: string, now: Da
 
 /**
  * Practice again: up to 5 questions on one ladder code: the kid's missed ones first, then the code's bank (unseen
- * first), then open class questions with that code.
+ * first), then open class questions with that code. The bank is left out when `bankOpen` is false.
  */
-export async function skillPractice(studentId: string, code: string, openClassQuestionIds: Set<string>, missed: Set<string>): Promise<LessonQuestion[]> {
+export async function skillPractice(
+  studentId: string, code: string, openClassQuestionIds: Set<string>, missed: Set<string>, bankOpen = true,
+): Promise<LessonQuestion[]> {
   if (!isCode(code)) return [];
   const rows = await sql<{ id: string; type: string; payload: unknown; audio: unknown; bank: boolean; seen: boolean }[]>`
     select q.id, q.type, q.payload, q.audio, (q.lesson_id is null and q.bank_grade is null) as bank,
       exists(select 1 from wp_attempts a where a.question_id = q.id and a.student_id = ${studentId}) as seen
     from wp_questions q
     where q.code = ${code} and q.deleted_at is null and q.type <> 'watch_answer'
-      and ((q.lesson_id is null and q.bank_grade is null) or q.id = any(${[...openClassQuestionIds]}::uuid[]))
+      and ((${bankOpen} and q.lesson_id is null and q.bank_grade is null) or q.id = any(${[...openClassQuestionIds]}::uuid[]))
     order by q.position, q.id`;
   const rank = (r: { id: string; bank: boolean; seen: boolean }) => (missed.has(r.id) ? 0 : r.bank ? (r.seen ? 2 : 1) : 3);
   const out: LessonQuestion[] = [];

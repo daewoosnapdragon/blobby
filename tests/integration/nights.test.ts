@@ -199,6 +199,53 @@ describe('attempts on ladder bank questions', () => {
   });
 });
 
+describe('practice for a class with a target and no plan', () => {
+  const cleanJun = async () => {
+    await sql`delete from wp_attempts where student_id = ${JUN}`;
+    await sql`delete from wp_practice_days where student_id = ${JUN}`;
+    await sql`delete from wp_star_events where student_id = ${JUN}`;
+  };
+
+  it('practice is open with a class target and no plan; closed with neither', async () => {
+    const { kid } = await db();
+    expect(await kid.practiceAvailable(JUN, NOW)).toBe(true);
+    expect(await kid.practiceAvailable(NO_TARGET_KID, NOW)).toBe(false);
+  });
+
+  it('Practice again for a code at or below the target returns questions, and answers are accepted', async () => {
+    const { kid } = await db();
+    const set = await kid.getSkillPractice(JUN, '3.1', NOW);
+    expect(set).toHaveLength(5);
+    expect(set.every((q) => bankIds['3.1'].includes(q.id) && q.skill === '3.1')).toBe(true);
+    await expect(kid.recordAttempt(JUN, { clientAttemptId: randomUUID(), questionId: set[0].id, correct: false, context: 'free' }, NOW)).resolves.toEqual({ starsAwarded: 0 });
+    // the missed one comes back first
+    expect((await kid.getSkillPractice(JUN, '3.1', NOW))[0].id).toBe(set[0].id);
+    await cleanJun();
+  });
+
+  it('Practice again for a code above the target and off the track has no questions; on the track it does', async () => {
+    const { kid } = await db();
+    expect(await kid.getSkillPractice(JUN, '4.2', NOW)).toEqual([]);
+    // LEO has 4.2 on his track (added above)
+    const leo = await kid.getSkillPractice(LEO, '4.2', NOW);
+    expect(leo.length).toBeGreaterThan(0);
+    expect(leo.every((q) => bankIds['4.2'].includes(q.id))).toBe(true);
+  });
+
+  it('free practice draws ladder bank questions at or below the target, and answers are accepted', async () => {
+    const { kid } = await db();
+    const set = await kid.getPracticeSet(JUN, NOW);
+    expect(set).toHaveLength(8);
+    expect(new Set(set.map((q) => q.id)).size).toBe(8);
+    expect(set.every((q) => ['3.1', '2.2', '1.8', '2.4'].includes(codeOf.get(q.id)!) && q.skill === codeOf.get(q.id))).toBe(true);
+    const res = await kid.recordAttempt(JUN, { clientAttemptId: randomUUID(), questionId: set[0].id, correct: true, context: 'free' }, NOW);
+    expect(res.starsAwarded).toBeGreaterThan(0);
+    // the no-target class has nothing
+    expect(await kid.getPracticeSet(NO_TARGET_KID, NOW)).toEqual([]);
+    await cleanJun();
+  });
+});
+
 describe('completing nights', () => {
   const events = async (studentId: string) =>
     sql<{ reason: string; amount: number; ref_id: string; plan_id: string | null }[]>`

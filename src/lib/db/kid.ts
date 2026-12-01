@@ -7,7 +7,7 @@ import { isPracticeBonus, lessonBonusSeed } from '../bonus';
 import { SESSION_COOKIE, verifyStudent } from '../session';
 import { UUID_RE } from '../uuid';
 import { isWeekOpen, seoulDate, weekStartOf } from '../dates';
-import { atOrBelow, isCode } from '../ladder';
+import { LADDER, atOrBelow, isCode, targetOf } from '../ladder';
 import { rankBoard, type Board } from '../board';
 import { STAR_VALUES, weekBonusDue } from '../stars';
 import { BLOB_COLOR_KEYS, type BlobColorKey } from '../blobColors';
@@ -630,7 +630,49 @@ async function practicePool(studentId: string, now: Date): Promise<LessonQuestio
   return pool;
 }
 
-/** A free-practice set: up to 8 mixed questions, missed ones 3x as likely, in the order they'll be asked. */
+/** The code of the kid's class's current ladder target, or null when the class has none. */
+async function classTargetCode(studentId: string): Promise<string | null> {
+  const [row] = await sql<{ code: string }[]>`
+    select t.code from wp_class_targets t
+    where t.class_id = (select class_id from wp_students where id = ${studentId})
+    order by t.set_at desc, t.id limit 1`;
+  return row && isCode(row.code) ? row.code : null;
+}
+
+/**
+ * Free practice for a kid with no open plan in a class with a ladder target: ids of the playable ladder bank questions
+ * at or below the target (recordAttempt accepts those). Only the picked ones are loaded; a malformed one is skipped.
+ */
+async function ladderPracticeSet(target: string, missed: Set<string>, n: number, rand: () => number): Promise<LessonQuestion[]> {
+  const order = targetOf(target).order;
+  const codes = LADDER.filter((t) => t.order <= order).map((t) => t.code);
+  const ids = await sql<{ id: string }[]>`
+    select id from wp_questions
+    where lesson_id is null and bank_grade is null and deleted_at is null and type <> 'watch_answer'
+      and code = any(${codes}::text[])
+    order by code, position, id`;
+  const picked = pickFreePractice(ids.map((r) => ({ id: r.id, deleted: false })), missed, n, rand);
+  if (picked.length === 0) return [];
+  const rows = await sql<{ id: string; code: string; type: string; payload: unknown; audio: unknown }[]>`
+    select id, code, type, payload, audio from wp_questions where id = any(${picked}::uuid[])`;
+  const byId = new Map(rows.map((r) => [r.id, r]));
+  const out: LessonQuestion[] = [];
+  for (const qid of picked) {
+    const r = byId.get(qid);
+    if (!r) continue;
+    try {
+      out.push({ id: r.id, question: parseQuestion(r.type, r.payload), audio: audioMap(r.audio), skill: r.code });
+    } catch {
+      // skipped, like in lessons
+    }
+  }
+  return out;
+}
+
+/**
+ * A free-practice set: up to 8 mixed questions, missed ones 3x as likely, in the order they'll be asked. From the
+ * kid's open plan weeks; with none, from the ladder banks at or below the class's target.
+ */
 export async function getPracticeSet(
   studentId: string,
   now: Date = new Date(),
@@ -638,22 +680,33 @@ export async function getPracticeSet(
   rand: () => number = Math.random,
 ): Promise<LessonQuestion[]> {
   const [pool, missed] = await Promise.all([practicePool(studentId, now), getMissedIds(studentId)]);
-  const byId = new Map(pool.map((q) => [q.id, q]));
   const day = seoulDate(now);
+  const withBonus = (q: LessonQuestion) => ({ ...q, bonus: isPracticeBonus(studentId, day, q.id) });
+  if (pool.length === 0) {
+    const target = await classTargetCode(studentId);
+    return target ? (await ladderPracticeSet(target, missed, n, rand)).map(withBonus) : [];
+  }
+  const byId = new Map(pool.map((q) => [q.id, q]));
   return pickFreePractice(pool.map((q) => ({ id: q.id, deleted: false })), missed, n, rand)
-    .map((qid) => ({ ...byId.get(qid)!, bonus: isPracticeBonus(studentId, day, qid) }));
+    .map((qid) => withBonus(byId.get(qid)!));
 }
 
-/** Is there anything to practice yet? (Home shows the free-practice card as opening later when not.) */
+/**
+ * Is there anything to practice yet? (Home shows the free-practice card as opening later when not.) A class with a
+ * ladder target always has: its nights' banks.
+ */
 export async function practiceAvailable(studentId: string, now: Date = new Date()): Promise<boolean> {
-  const weeks = await sql<{ opens_on: string | null; preview: boolean }[]>`
-    select distinct w.opens_on, ${previewOf(sql, studentId)} as preview
-    from wp_questions q
-    join wp_lessons l on l.id = q.lesson_id
-    join wp_weeks w on w.id = l.week_id
-    where q.deleted_at is null and q.type <> 'watch_answer'
-      and w.plan_id in (${assignedTo(sql, studentId)})`;
-  return weeks.some((w) => weekIsOpen(w.opens_on, now, w.preview));
+  const [target, weeks] = await Promise.all([
+    classTargetCode(studentId),
+    sql<{ opens_on: string | null; preview: boolean }[]>`
+      select distinct w.opens_on, ${previewOf(sql, studentId)} as preview
+      from wp_questions q
+      join wp_lessons l on l.id = q.lesson_id
+      join wp_weeks w on w.id = l.week_id
+      where q.deleted_at is null and q.type <> 'watch_answer'
+        and w.plan_id in (${assignedTo(sql, studentId)})`,
+  ]);
+  return target !== null || weeks.some((w) => weekIsOpen(w.opens_on, now, w.preview));
 }
 
 /** What the practice screen needs besides the questions; weekStars is the pill (this Seoul week). */
@@ -662,11 +715,20 @@ export async function getPracticeStudent(studentId: string, now: Date = new Date
   return { id: student.id, displayName: student.display_name, blobColor: student.blob_color, grade: student.grade, weekStars };
 }
 
-/** Practice again: up to 5 questions on one ladder code (the kid's missed ones first, then the code's bank, then open class questions). */
+/**
+ * Practice again: up to 5 questions on one ladder code (the kid's missed ones first, then the code's bank, then open
+ * class questions). The code's bank is drawn only when recordAttempt would take its answers: the code is at or below
+ * the class's target, or on the kid's track.
+ */
 export async function getSkillPractice(studentId: string, code: string, now: Date = new Date()): Promise<LessonQuestion[]> {
   const student = await studentWithGrade(studentId);
-  const [pool, missed] = await Promise.all([practicePool(studentId, now), getMissedIds(studentId)]);
+  if (!isCode(code)) return [];
+  const [pool, missed, target, [onTrack]] = await Promise.all([
+    practicePool(studentId, now), getMissedIds(studentId), classTargetCode(studentId),
+    sql`select 1 from wp_student_skills where student_id = ${studentId} and skill = ${code} limit 1`,
+  ]);
+  const bankOpen = !!onTrack || (target !== null && atOrBelow(code, target));
   const day = seoulDate(now);
-  const set = await skillPractice(student.id, code, new Set(pool.map((q) => q.id)), missed);
+  const set = await skillPractice(student.id, code, new Set(pool.map((q) => q.id)), missed, bankOpen);
   return set.map((q) => ({ ...q, bonus: isPracticeBonus(studentId, day, q.id) }));
 }

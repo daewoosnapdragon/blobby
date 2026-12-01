@@ -18,7 +18,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
   if (!student.blob_color) redirect('/pick');
   // ?skill=<ladder code>: "Practice again" from Tricky today, 5 questions on that one code.
   const skill = (await searchParams).skill;
-  // Practice opens with the first week, for one skill too (the review bank alone doesn't open it).
+  // Practice opens with the first week, or with a class ladder target (nights); for one skill too.
   const [kid, open] = await Promise.all([getPracticeStudent(student.id), practiceAvailable(student.id)]);
   const questions = !open ? [] : isCode(skill) ? await getSkillPractice(student.id, skill) : await getPracticeSet(student.id);
 
@@ -29,7 +29,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
         message="Free practice opens when your first week does."
         parentNote={koKid.noPractice}
         color={toBlobColor(kid.blobColor)}
-        action={<PillButton href="/">Back to my plan</PillButton>}
+        action={<PillButton href="/">Back home</PillButton>}
       />
     );
   }
