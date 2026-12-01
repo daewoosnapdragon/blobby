@@ -1,5 +1,8 @@
 # Ladder banks, batch 3: spiral codes, group B (3.3, 3.4, 3.5, 3.8)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this tops up four Stage 3 spiral banks to 60 questions each. They are written for Snapdragon G1 (read aloud),
 with the ⭐ stretch questions pitched for G2 review. Questions already in a bank from the re-tag (batch 1) stay as they
 are, except the few changed after review (listed under each code). The new ones are added after them and are listed
@@ -61,7 +64,7 @@ here in full. Nothing here is in the app yet.
 
 36. **⭐ 3.3 · Build it**
    Build it!  
-   **On Friday, our class can visit a palace in Seoul.**   Extra tiles: *friday,*, *seoul.*
+   **On Friday, we can visit a palace in Seoul.**   Extra tiles: *friday,*, *seoul.*
 
 37. **3.3 · Fill the blank** (picture: artist-palette)
    Our art class is on \_\_\_.   **Tuesday** · tuesday

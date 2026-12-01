@@ -1,5 +1,8 @@
 # Ladder banks, batch 3: spiral codes, group D2 (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this file tops up three Stage 6 spiral / review banks to 60 questions each: 6.5, 6.6 and 6.7. They are written for
 G3 and G4 also sees them as review, so about a third are ⭐ stretch. 6.5 already had 3 questions from the re-tag; they stay
 as they are and the new ones are added after them. 6.6 and 6.7 are new banks. Only the new questions are listed here.
@@ -134,7 +137,7 @@ Nothing here is in the app yet.
 
 30. **6.5 · Build it** (picture: snowman)
    Build the sentence.  
-   **After the snowman melts, we find his carrot nose.**   Extra tile: *melts*
+   **After the snowman melts, we find the carrot nose.**   Extra tile: *melts*
 
 31. **6.5 · Fill the blank** (picture: snail) · *silly*
    Blobby put on his helmet \_\_\_ he rode a giant snail to school.   **before** · before, · Before
@@ -162,7 +165,7 @@ Nothing here is in the app yet.
 
 37. **6.5 · Build it** (picture: bus)
    Put it in order.  
-   **Before the bus pulls away, we buckle our seatbelts.**   Extra tile: *away*
+   **Before our bus pulls away, we buckle our seatbelts.**   Extra tile: *away*
 
 38. **6.5 · Odd one out**
    Three of these are punctuated correctly. Which one is not?  
@@ -210,7 +213,7 @@ Nothing here is in the app yet.
 
 49. **⭐ 6.5 · Build it** (picture: butterfly)
    Put it in order.  
-   **After the caterpillar forms a chrysalis, we wait for two weeks.**   Extra tile: *chrysalis*
+   **After a caterpillar forms a chrysalis, we wait for two weeks.**   Extra tile: *chrysalis*
 
 50. **⭐ 6.5 · Fill the blank** (picture: fire-engine)
    After the firefighters put out the \_\_\_ they rolled up their long hoses.   blaze · blaze. · **blaze,**

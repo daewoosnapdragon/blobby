@@ -1,5 +1,10 @@
 # Ladder banks, batch 1: re-tag (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+> Some re-tag questions were changed or marked ⭐ in later batches; they are shown here in their new form, and the
+> later file says why: spiral group B (3.3, 3.4, 3.8), spiral group C (4.4, 5.2) and bank 7.1 (#1).
+
 Kyla, this batch moves the questions you already reviewed (the four test weeks and the four review banks,
 729 questions) into the new ladder banks, one bank per ladder code. Nothing was rewritten: a kept question
 is exactly the same as before, with its old skill swapped for a ladder code. Nothing here is in the app yet.
@@ -35,17 +40,17 @@ Each question shows where it came from and its old skill.
 | 3.1 | I can tell one from more than one (singular / plural). | 6 | 0 |
 | 3.2 | I can add -s and -es to make plurals. | 12 | 4 |
 | 3.3 | I can find common and proper nouns. | 27 | 0 |
-| 3.4 | I can use is / are + -ing for now. | 56 | 1 |
+| 3.4 | I can use is / are + -ing for now. | 56 | 13 |
 | 3.5 | I can use there is / there are. | 15 | 0 |
 | 3.6 | I can use in, on, under, and next to. | 18 | 2 |
 | 3.8 | I can use don't / doesn't. | 4 | 1 |
 | 3.9 | I can use 's to show who owns something. | 10 | 1 |
 | 4.2 | I can add -ed for the past. | 46 | 1 |
 | 4.3 | I can use common irregular past verbs (went, ate, saw). | 82 | 1 |
-| 4.4 | I can use was / were. | 30 | 1 |
+| 4.4 | I can use was / were. | 30 | 4 |
 | 4.6 | I can ask and answer with did / didn't. | 9 | 0 |
 | 4.7 | I can use irregular plurals (children, mice, feet). | 31 | 3 |
-| 5.2 | I can add -s to verbs with he / she / it. | 55 | 1 |
+| 5.2 | I can add -s to verbs with he / she / it. | 55 | 13 |
 | 5.3 | I can use a, an, and the. | 18 | 1 |
 | 5.5 | I can compare with -er and -est. | 4 | 0 |
 | 5.6 | I can compare with more / most and good / better / best. | 5 | 0 |
@@ -98,7 +103,7 @@ What the reasons cover:
 
 3. **1.2 · Build it** (picture: birthday-cake) · from G1 test week, *sentence-ends* → 1.2
    Make a sentence from the tiles.
-   **The cake is in my hat.**   Extra tile: *the*
+   **The cake is for Pip.**   Extra tile: *the*
 
 4. **1.2 · Fill the blank** · from G1 review bank, *sentence-ends* → 1.2
    \_\_\_ frog can jump.   the · **The**
@@ -231,7 +236,7 @@ What the reasons cover:
 
 9. **1.8 · Build it** · from G1 review bank, *articles* → 1.8
    Build the sentence.
-   **I see an owl in the tree.**   Extra tile: *a*
+   **I see an owl in the trees.**   Extra tile: *a*
 
 10. **1.8 · Sort it** · from G1 review bank, *articles* → 1.8
    Sort the words: a or an?  
@@ -368,7 +373,7 @@ What the reasons cover:
 
 44. **1.8 · Build it** · from G2 review bank, *articles* → 1.8
    Build the sentence.
-   **Finn found an egg under his bed.**   Extra tile: *a*
+   **Finn found an egg in his boots.**   Extra tile: *a*
 
 45. **1.8 · Sort it** · from G2 review bank, *articles* → 1.8
    Does the word go with a or an?  
@@ -407,7 +412,7 @@ What the reasons cover:
 
 54. **1.8 · Build it** · from G3 review bank, *articles* → 1.8
    Build the sentence.
-   **There is an owl on the roof.**   Extra tile: *a*
+   **There is an owl in the leaves.**   Extra tile: *a*
 
 55. **⭐ 1.8 · Sort it** · from G3 review bank, *articles* → 1.8
    Which ones are right? Sort them.  
@@ -762,7 +767,7 @@ What the reasons cover:
    Not right: **milo** · **finn** · **nova**  
 
 6. **3.3 · Tap them all** (picture: dog) · from G1 test week, *capitals-names* → 3.3
-   Tap every word that needs a capital letter.
+   Tap every word that is missing its capital letter.
    **my** · dog · **pip** · is · big.
 
 7. **3.3 · Odd one out** · from G1 test week, *capitals-names* → 3.3
@@ -842,13 +847,13 @@ What the reasons cover:
    We went to the zoo on sunday.   Right · **Wrong**
 
 27. **3.3 · Tap them all** · from G3 review bank, *sentence-ends* → 3.3
-   Tap every word that needs a capital letter.
+   Tap every word that is missing its capital letter.
    **on** · Sunday, · **zara** · and · I · baked · bread. · **it** · smelled · so · good.
 
 
 ## 3.4 · I can use is / are + -ing for now.
 
-56 questions, 1 ⭐ stretch.
+56 questions, 13 ⭐ stretch.
 
 1. **3.4 · Pick one** (picture: soccer-ball) · from G1 test week, *ing* → 3.4
    Which sentence is right?
@@ -858,7 +863,7 @@ What the reasons cover:
    Which one is right?
    Two children reading. · Two children is reading. · **Two children are reading.**
 
-3. **3.4 · Pick one** (picture: chair) · from G1 test week, *ing* → 3.4
+3. **⭐ 3.4 · Pick one** (picture: chair) · from G1 test week, *ing* → 3.4
    Look closely. Which one is written correctly?
    **Three kids are sitting.** · Three kids siting. · Three Kids are sitting. · Three kids is sitting.
 
@@ -875,7 +880,7 @@ What the reasons cover:
    My mom is ~~do~~ her work.
    Fix: **doing** · does · did
 
-8. **3.4 · Find and fix** (picture: dog) · from G1 test week, *ing* → 3.4
+8. **⭐ 3.4 · Find and fix** (picture: dog) · from G1 test week, *ing* → 3.4
    The dog is ~~run~~ in the yard.
    Fix: runing · **running** · runs
 
@@ -935,7 +940,7 @@ What the reasons cover:
    Pick the sentence that sounds right.
    She is watch TV. · **She is watching TV.** · She watching TV.
 
-23. **3.4 · Pick one** · from G1 review bank, *ing* → 3.4
+23. **⭐ 3.4 · Pick one** · from G1 review bank, *ing* → 3.4
    A robot wrote these. Which one is right?
    Three kids are siting on the rug. · **Three kids are sitting on the rug.** · Three kids is sitting on the rug.
 
@@ -960,7 +965,7 @@ What the reasons cover:
    Build it!
    **The boys are playing soccer.**   Extra tile: *is*
 
-30. **3.4 · Sort it** · from G1 review bank, *ing* → 3.4
+30. **⭐ 3.4 · Sort it** · from G1 review bank, *ing* → 3.4
    Which ones are right? Sort them.  
    Right: **She is singing.** · **They are clapping.** · **The dog is barking.**  
    Not right: **He is swim.** · **We sleeping.** · **Two boys is running.**  
@@ -987,7 +992,7 @@ What the reasons cover:
    Ruby and Finn ~~is~~ running.
    Fix: **are** · am · be
 
-37. **3.4 · Find and fix** (picture: cooking) · from G2 test week, *ing* → 3.4
+37. **⭐ 3.4 · Find and fix** (picture: cooking) · from G2 test week, *ing* → 3.4
    My mom ~~cooking~~ dinner.
    Fix: are cooking · **is cooking** · be cooking
 
@@ -1002,7 +1007,7 @@ What the reasons cover:
 40. **3.4 · Fill the blank** (picture: baby) · from G2 test week, *ing* → 3.4
    Look! The babies \_\_\_ sleeping.   is · **are** · was
 
-41. **3.4 · Odd one out** · from G2 test week, *ing* → 3.4
+41. **⭐ 3.4 · Odd one out** · from G2 test week, *ing* → 3.4
    Three of these go with "are playing". Which one does not?
    Grandma and Grandpa · **Pip** · the puppies · you
 
@@ -1027,7 +1032,7 @@ What the reasons cover:
 47. **3.4 · Fill the blank** · from G2 review bank, *ing* → 3.4
    I am \_\_\_ a picture.   draw · draws · **drawing**
 
-48. **3.4 · Find and fix** · from G2 review bank, *ing* → 3.4
+48. **⭐ 3.4 · Find and fix** · from G2 review bank, *ing* → 3.4
    The baby ~~sleeping~~ on the bed.
    Fix: **is sleeping** · are sleeping · sleep
 
@@ -1039,7 +1044,7 @@ What the reasons cover:
    Build it!
    **The dog is chasing a ball.**   Extra tiles: *are*, *chase*
 
-51. **3.4 · Sort it** · from G2 review bank, *ing* → 3.4
+51. **⭐ 3.4 · Sort it** · from G2 review bank, *ing* → 3.4
    Which ones are right? Sort them.  
    right: **She is singing.** · **They are dancing.** · **The dogs are barking.**  
    not right: **We is laughing.** · **Nova running.** · **I are waiting.**  
@@ -1048,17 +1053,17 @@ What the reasons cover:
    Is this sentence right?
    Look! The cat is climb a tree.   Right · **Wrong**
 
-53. **3.4 · Pick one** · from G4 review bank, *ing* → 3.4
+53. **⭐ 3.4 · Pick one** · from G4 review bank, *ing* → 3.4
    A robot wrote these. Which one is right?
    **The boys are playing soccer in the rain.** · The boys is playing soccer in the rain. · The boys playing soccer in the rain. · The boys are play soccer in the rain.
 
-54. **3.4 · Fill the blank** · from G4 review bank, *ing* → 3.4
+54. **⭐ 3.4 · Fill the blank** · from G4 review bank, *ing* → 3.4
    Be quiet! The baby \_\_\_ in the next room.   sleeping · **is sleeping** · are sleeping
 
-55. **3.4 · Fill the blank** · from G4 review bank, *ing* → 3.4
+55. **⭐ 3.4 · Fill the blank** · from G4 review bank, *ing* → 3.4
    Look! Pip and a crab \_\_\_ a sandcastle on the beach.   **are building** · is building · building
 
-56. **3.4 · Find and fix** · from G4 review bank, *ing* → 3.4
+56. **⭐ 3.4 · Find and fix** · from G4 review bank, *ing* → 3.4
    Ruby is ~~write~~ a letter to her grandma.
    Fix: **writing** · writes · wrote
 
@@ -1204,7 +1209,7 @@ What the reasons cover:
 4 questions, 1 ⭐ stretch.
 
 1. **3.8 · Find and fix** · from G2 review bank, *third-person-s* → 3.8
-   She ~~don't~~ come to the park.
+   My sister Zara ~~don't~~ come to the park.
    Fix: **doesn't** · not · do
 
 2. **⭐ 3.8 · Pick one** · from G3 review bank, *agreement* → 3.8
@@ -1212,7 +1217,7 @@ What the reasons cover:
    One boy don't know the answer, but the other kids do. · One boy doesn't know the answer, but the other kids does. · **One boy doesn't know the answer, but the other kids do.**
 
 3. **3.8 · Find and fix** · from G3 review bank, *agreement* → 3.8
-   My little brother ~~don't~~ like ghost stories, but I do.
+   My little brother Milo ~~don't~~ like ghost stories, but I do.
    Fix: **doesn't** · isn't · aren't
 
 4. **3.8 · Pick one** · from G4 review bank, *third-person-s* → 3.8
@@ -1336,7 +1341,7 @@ What the reasons cover:
 
 19. **4.2 · Build it** (picture: giraffe) · from G3 test week, *past-tense* → 4.2
    Build it!
-   **We planned a trip to the zoo.**   Extra tile: *planed*
+   **We planned to visit the zoo.**   Extra tile: *planed*
 
 20. **4.2 · Sort it** · from G3 test week, *past-tense* → 4.2
    How do we spell the past? Sort the verbs.  
@@ -1769,7 +1774,7 @@ What the reasons cover:
 
 ## 4.4 · I can use was / were.
 
-30 questions, 1 ⭐ stretch.
+30 questions, 4 ⭐ stretch.
 
 1. **4.4 · Pick one** · from G2 test week, *was-were* → 4.4
    Pick the sentence that sounds right.
@@ -1839,7 +1844,7 @@ What the reasons cover:
 18. **4.4 · Fill the blank** · from G3 review bank, *be* → 4.4
    Last night, the stars \_\_\_ very bright.   **were** · was · is
 
-19. **4.4 · Find and fix** · from G3 review bank, *be* → 4.4
+19. **⭐ 4.4 · Find and fix** · from G3 review bank, *be* → 4.4
    Otto and Milo ~~was~~ in the library when the lights went out.
    Fix: **were** · is · am
 
@@ -1867,7 +1872,7 @@ What the reasons cover:
 25. **4.4 · Fill the blank** · from G4 review bank, *be* → 4.4
    Finn and his little sister \_\_\_ at the beach all day.   was · **were** · is
 
-26. **4.4 · Fill the blank** · from G4 review bank, *be* → 4.4
+26. **⭐ 4.4 · Fill the blank** · from G4 review bank, *be* → 4.4
    Zara, you \_\_\_ so brave at the doctor's office yesterday!   **were** · was · be
 
 27. **4.4 · Find and fix** · from G4 review bank, *be* → 4.4
@@ -1880,9 +1885,9 @@ What the reasons cover:
 
 29. **4.4 · Build it** · from G4 review bank, *be* → 4.4
    Build the sentence.
-   **Nova and her friends were at the park.**   Extra tile: *was*
+   **Nova and her friends were at school.**   Extra tile: *was*
 
-30. **4.4 · Sort it** · from G4 review bank, *be* → 4.4
+30. **⭐ 4.4 · Sort it** · from G4 review bank, *be* → 4.4
    was or were?  
    was: **the teacher** · **my best friend**  
    were: **the teachers** · **Finn and I** · **you** · **the people**  
@@ -2057,7 +2062,7 @@ What the reasons cover:
 
 ## 5.2 · I can add -s to verbs with he / she / it.
 
-55 questions, 1 ⭐ stretch.
+55 questions, 13 ⭐ stretch.
 
 1. **5.2 · Pick one** · from G1 review bank, *third-person-s* → 5.2
    A robot wrote these. Which one is right?
@@ -2139,17 +2144,17 @@ What the reasons cover:
    Tap every word that needs an s.
    Zara · **sing** · and · Milo · **dance** · every · day.
 
-22. **5.2 · Pick one** (picture: memo) · from G3 test week, *third-person-s* → 5.2
+22. **⭐ 5.2 · Pick one** (picture: memo) · from G3 test week, *third-person-s* → 5.2
    One of these is right. Tap it.
    **After school, Finn finishes his homework and plays outside.** · After school, Finn finish his homework and plays outside. · After school, Finn finishes his homework and play outside.
 
 23. **5.2 · Fill the blank** (picture: toothbrush) · from G3 test week, *third-person-s* → 5.2
    My brother \_\_\_ his teeth before bed every night.   **brushes** · brush · brushs
 
-24. **5.2 · Fill the blank** (picture: penguin) · from G3 test week, *third-person-s* → 5.2
+24. **⭐ 5.2 · Fill the blank** (picture: penguin) · from G3 test week, *third-person-s* → 5.2
    The penguin always \_\_\_ the bus because he lives far away.   take · taked · **takes**
 
-25. **5.2 · Find and fix** (picture: television) · from G3 test week, *third-person-s* → 5.2
+25. **⭐ 5.2 · Find and fix** (picture: television) · from G3 test week, *third-person-s* → 5.2
    She watches TV after dinner, but her brother ~~do~~ his homework.
    Fix: **does** · dos · doing
 
@@ -2177,7 +2182,7 @@ What the reasons cover:
 31. **5.2 · Fill the blank** (picture: books) · from G3 test week, *third-person-s* → 5.2
    Every Saturday, Ruby \_\_\_ to the library with her dad.   **goes** · go · gos
 
-32. **5.2 · Sort it** · from G3 test week, *irregular-past* → 5.2
+32. **⭐ 5.2 · Sort it** · from G3 test week, *irregular-past* → 5.2
    Finish the sentence. Sort the verbs.  
    Yesterday, he ...: **came** · **thought** · **told**  
    Every day, he ...: **tells** · **comes** · **thinks**  
@@ -2190,19 +2195,19 @@ What the reasons cover:
    Which one is right?
    **Some people think the library is haunted.** · Some people thinks the library is haunted. · Some people think the library are haunted.
 
-35. **5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
+35. **⭐ 5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
    A robot wrote these. Which one is right?
    **The librarian notices the open window and closes it.** · The librarian notice the open window and closes it. · The librarian notices the open window and close it.
 
-36. **5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
+36. **⭐ 5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
    Which one would your teacher write?
    Every day, Theo finish his work and goes outside. · **Every day, Theo finishes his work and goes outside.** · Every day, Theo finishes his work and go outside.
 
-37. **5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
+37. **⭐ 5.2 · Pick one** · from G3 review bank, *third-person-s* → 5.2
    Tap the sentence with no mistakes.
    My sister watch TV after she does her homework. · My sister watches TV after she do her homework. · **My sister watches TV after she does her homework.**
 
-38. **5.2 · Fill the blank** · from G3 review bank, *third-person-s* → 5.2
+38. **⭐ 5.2 · Fill the blank** · from G3 review bank, *third-person-s* → 5.2
    When the phone rings, Dad always \_\_\_ it right away.   **answers** · answer · answering
 
 39. **5.2 · Fill the blank** · from G3 review bank, *third-person-s* → 5.2
@@ -2211,11 +2216,11 @@ What the reasons cover:
 40. **5.2 · Fill the blank** · from G3 review bank, *third-person-s* → 5.2
    The duck \_\_\_ the bus to school every morning.   **catches** · catchs · catch
 
-41. **5.2 · Find and fix** · from G3 review bank, *third-person-s* → 5.2
+41. **⭐ 5.2 · Find and fix** · from G3 review bank, *third-person-s* → 5.2
    Ruby reads a book every night before she ~~go~~ to bed.
    Fix: **goes** · gos · going
 
-42. **5.2 · Find and fix** · from G3 review bank, *third-person-s* → 5.2
+42. **⭐ 5.2 · Find and fix** · from G3 review bank, *third-person-s* → 5.2
    He ~~call~~ his grandma on Sundays and tells her about school.
    Fix: **calls** · calling · to call
 
@@ -2246,7 +2251,7 @@ What the reasons cover:
 49. **5.2 · Fill the blank** · from G4 review bank, *third-person-s* → 5.2
    Zara \_\_\_ to be a doctor when she grows up.   **wants** · want · wanting
 
-50. **5.2 · Fill the blank** · from G4 review bank, *third-person-s* → 5.2
+50. **⭐ 5.2 · Fill the blank** · from G4 review bank, *third-person-s* → 5.2
    My cousins \_\_\_ in Busan, so we visit them every summer.   lives · living · **live**
 
 51. **5.2 · Find and fix** · from G4 review bank, *third-person-s* → 5.2
@@ -2266,7 +2271,7 @@ What the reasons cover:
    She ___: **runs** · **watches** · **has**  
    They ___: **run** · **watch** · **have**  
 
-55. **5.2 · Right or wrong** · from G4 review bank, *third-person-s* → 5.2
+55. **⭐ 5.2 · Right or wrong** · from G4 review bank, *third-person-s* → 5.2
    Is this sentence right?
    Every evening, Grandpa waters the plants and feed the cat.   Right · **Wrong**
 
@@ -2562,7 +2567,7 @@ What the reasons cover:
 1 question, 0 ⭐ stretch.
 
 1. **7.1 · Find and fix** (picture: soccer-ball) · from G2 test week, *was-were* → 7.1
-   Theo and Milo ~~was~~ playing soccer.
+   Both Theo and Milo ~~was~~ playing soccer.
    Fix: is · **were** · am
 
 

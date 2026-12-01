@@ -1,5 +1,7 @@
 # Ladder banks, batch 2: starting codes (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+
 Kyla, this batch writes new questions for the four starting targets (G1 3.1, G2 4.1, G3 6.1, G4 7.1), about 200
 per code. Questions already in a bank from the re-tag (batch 1) stay as they are; the new ones are added after
 them and are the only ones listed here. Nothing here is in the app yet.

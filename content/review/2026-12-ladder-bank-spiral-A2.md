@@ -1,5 +1,7 @@
 # Ladder banks, batch 3: spiral codes, group A2 (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+
 Kyla, this file tops up three Stage 2 spiral banks to 60 questions each: 2.3, 2.6 and 2.8. They are written for G1
 (read aloud), and G2 also sees them as review, so about a third are ⭐ stretch. Questions already in a bank from the
 re-tag (batch 1) stay as they are. Only the new ones, added after them, are listed here. 2.8 is a new bank. Nothing

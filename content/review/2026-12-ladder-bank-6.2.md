@@ -1,5 +1,7 @@
 # Ladder bank 6.2 (batch 4: next codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+
 Kyla, this is the new bank for G3's next target, 6.2. There was no 6.2 bank before (the re-tag kept nothing for
 it), so every question is new and all of them are listed below. Nothing here is in the app yet.
 

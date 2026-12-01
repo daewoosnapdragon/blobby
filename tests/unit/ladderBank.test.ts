@@ -84,11 +84,13 @@ describe('ladderBankWarnings', () => {
   it('ignores a determiner distractor that breaks a/an or matches the only slot', () => {
     expect(warn([build(['I', 'ate', 'an', 'apple.'], ['a']), build(['An', 'owl', 'sat', 'on', 'a', 'branch.'], ['A']), build(['My', 'kite', 'is', 'red.'], ['my']), build(['I', 'see', 'an', 'owl', 'in', 'the', 'trees.'], ['a'])])).toEqual([]);
   });
-  it('warns for a fill_blank whose after starts with punctuation or whose before ends with opening punctuation', () => {
-    const w = warn([fill('Theo', '. Then he left.'), fill('Pip said, "', 'home."'), fill('Otto', 'home fast.')]);
-    expect(w).toHaveLength(2);
-    expect(w[0]).toMatch(/3\.1, question 1: .*after/);
-    expect(w[1]).toMatch(/3\.1, question 2: .*before/);
+  it('warns for a fill_blank whose before ends with opening punctuation', () => {
+    const w = warn([fill('Pip said, "', 'home."'), fill('Otto', 'home fast.')]);
+    expect(w).toHaveLength(1);
+    expect(w[0]).toMatch(/3\.1, question 1: .*before/);
+  });
+  it('does not warn for a fill_blank whose after starts with punctuation (FillBlank drops that space)', () => {
+    expect(warn([fill('Theo', '. Then he left.'), fill('Ruby', ', and then she sang.'), fill('Finn', '?')])).toEqual([]);
   });
   it('does not warn for a fill_blank around a whole quotation', () => {
     expect(warn([fill('"I won!"', 'Zara.'), fill('Otto', '"Can I play?"')])).toEqual([]);

@@ -1,5 +1,8 @@
 # Ladder bank 7.2 (batch 4, next codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this is the new question bank for G4's next target after 7.1, 7.2. There was no 7.2 bank before (the re-tag
 kept nothing for it), so all 200 questions are new and all are listed here. Nothing here is in the app yet.
 

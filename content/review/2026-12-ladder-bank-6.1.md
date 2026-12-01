@@ -1,5 +1,8 @@
 # Ladder bank 6.1 (batch 2: starting codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this is the new bank for G3's starting target (updated after the first review: build-it orders, pronoun-case
 items replaced, near-duplicates varied). The re-tag kept nothing for 6.1, so every question is new and
 all of them are listed below. Nothing here is in the app yet.
@@ -597,7 +600,7 @@ all of them are listed below. Nothing here is in the app yet.
 
 139. **⭐ 6.1 · Build it** (picture: kite) · *watch for*
    Build two sentences. Each one needs a subject.  
-   **Theo lost his kite. It was stuck in a tree.**   Extra tile: *Was*
+   **Theo lost his kite. It blew far away.**   Extra tile: *Blew*
 
 140. **⭐ 6.1 · Pick one** (picture: ship)
    Which one is missing a predicate?  
@@ -681,7 +684,7 @@ all of them are listed below. Nothing here is in the app yet.
 
 160. **6.1 · Build it** (picture: t-rex) · *silly*
    Put it in order.  
-   **A dinosaur with a cold snored on the bus.**   Extra tile: *snore*
+   **A dinosaur with a cold snored on a bus.**   Extra tile: *snore*
 
 161. **6.1 · Fill the blank** (picture: giraffe) · *watch for*
    Our class visited the zoo. \_\_\_ saw a baby giraffe.   Us · **We** · Saw

@@ -1,5 +1,8 @@
 # Ladder banks, batch 3: spiral codes, group C (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this file tops up five spiral / review banks to 60 questions each: 4.4, 5.2, 5.3, 5.5 and 5.7 (4.3 already
 has 82 and is left as it is). Questions already in a bank from the re-tag stay as they are; the new ones are added
 after them and are the only ones listed here. Nothing here is in the app yet.
@@ -221,7 +224,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 26. **⭐ 5.3 · Build it**
    Put the words in order.  
-   **Otto found an old map under his bed.**   Extra tile: *a*
+   **Otto found an old map under the stairs.**   Extra tile: *a*
 
 27. **⭐ 5.3 · Find and fix** · *mentor sentence*
    I opened a box. Inside ~~a~~ box was an old submarine.  
@@ -405,7 +408,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 13. **⭐ 5.5 · Build it** (picture: tomato)
    Put the words in order.  
-   **Grandpa grows the juiciest tomatoes in our town.**   Extra tile: *juicier*
+   **Grandpa grows the juiciest tomatoes in town.**   Extra tile: *juicier*
 
 14. **5.5 · Odd one out**
    Which one does not compare?  
@@ -482,7 +485,7 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 32. **5.5 · Build it**
    Put the words in order.  
-   **Nova has the shortest hair in our class.**   Extra tile: *shorter*
+   **Nova has the shortest hair in class.**   Extra tile: *shorter*
 
 33. **5.5 · Fill the blank** (picture: hot-face)
    Yesterday was hot, but today is even \_\_\_.   **hotter** · hottest · hoter

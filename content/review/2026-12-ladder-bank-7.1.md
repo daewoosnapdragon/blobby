@@ -1,5 +1,8 @@
 # Ladder bank 7.1 (batch 2, starting codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this is the new question bank for G4's starting target, 7.1. The one question already in the bank from the
 re-tag (batch 1) stays as question 1; the 199 new ones are added after it and are all listed here. Nothing here is
 in the app yet.
@@ -242,7 +245,7 @@ in the app yet.
 
 44. **7.1 · Build it** (picture: paw-prints)
    Build the sentence.  
-   **The puppies were chasing their tails in the backyard.**   Extra tile: *was*
+   **The puppies were chasing their tails in circles.**   Extra tile: *was*
 
 45. **7.1 · Find and fix** (picture: wrapped-gift)
    Pip was ~~wrap~~ presents in his bedroom.  
@@ -321,7 +324,7 @@ in the app yet.
 
 64. **7.1 · Build it**
    Build a sentence that sets the scene.  
-   **At dawn, the rabbits were nibbling the lettuce in our garden.**   Extra tile: *was*
+   **At dawn, the rabbits were nibbling the lettuce in the garden.**   Extra tile: *was*
 
 65. **⭐ 7.1 · Find and fix** (picture: artist-palette)
    The class ~~were~~ finishing its mural before lunch.  
@@ -473,7 +476,7 @@ in the app yet.
 
 102. **7.1 · Build it** (picture: gem-stone)
    Build a sentence that shows what was happening.  
-   **Ruby was making a bracelet for her grandmother.**   Extra tile: *makeing*
+   **Ruby was making a bracelet for Grandma.**   Extra tile: *makeing*
 
 103. **7.1 · Find and fix** (picture: sneezing-face) · *silly*
    Blobby was ~~sneeze~~ glitter all over the classroom.  
@@ -561,7 +564,7 @@ in the app yet.
 
 124. **7.1 · Build it** (picture: skateboard) · *silly*
    Put it in order.  
-   **A walrus was riding a skateboard down the hallway.**   Extra tiles: *ride*, *rideing*
+   **A walrus was riding a skateboard down a hallway.**   Extra tiles: *ride*, *rideing*
 
 125. **⭐ 7.1 · Find and fix** (picture: world-map)
    My parents ~~was~~ arguing with each other about the map.  
@@ -716,7 +719,7 @@ in the app yet.
 
 163. **7.1 · Build it** (picture: fish) · *silly*
    Put it in order.  
-   **My goldfish was reading a mystery novel in its bowl.**   Extra tile: *were*
+   **My goldfish was reading comic books in its bowl.**   Extra tile: *were*
 
 164. **7.1 · Find and fix** (picture: dog)
    The tired puppy was ~~lieing~~ on the doormat.  
@@ -745,7 +748,7 @@ in the app yet.
 
 170. **7.1 · Build it** (picture: envelope)
    Build the sentence.  
-   **Zara was writing a letter to her pen pal.**   Extra tile: *writeing*
+   **Zara was writing letters to her pen pal.**   Extra tile: *writeing*
 
 171. **⭐ 7.1 · Find and fix** (picture: musical-score)
    The choir ~~were~~ rehearsing its new song in the gym.  

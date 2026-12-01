@@ -58,8 +58,8 @@ function breaksArticle(det: string, was: string, next: string | undefined): bool
  * build_it: two different determiner tiles after the first tile can often trade places and still make a correct
  * sentence ("fixing the fence when a goat…" ↔ "fixing a fence when the goat…"), but the app accepts only one order.
  * A determiner distractor that can replace a different determiner tile makes a second correct build too.
- * fill_blank: the blank renders with a space on each side, so `after` starting with punctuation (or `before` ending
- * with opening punctuation) shows a stray space.
+ * fill_blank: a `before` ending with opening punctuation or a straight quote, or with a space before punctuation,
+ * shows a stray space. (An `after` starting with punctuation is fine: FillBlank drops the space there.)
  */
 export function ladderBankWarnings(bank: LadderBankFile): string[] {
   const out: string[] = [];
@@ -88,11 +88,9 @@ export function ladderBankWarnings(bank: LadderBankFile): string[] {
       }
     }
     if (q.type === 'fill_blank') {
-      // A straight " is closing when its side has an odd number of them ("I won!" ___ Zara. is fine).
-      const after = q.after.trim();
+      // A straight " is opening when its side has an odd number of them ("I won!" ___ Zara. is fine).
       const before = q.before.trim();
       const oddQuotes = (x: string) => (x.match(/"/g) ?? []).length % 2 === 1;
-      if (/^[.,!?;:)\]'’”…]/.test(after) || (after.startsWith('"') && oddQuotes(after))) out.push(`${where}: fill_blank after starts with punctuation (stray space): ${JSON.stringify(q.after)}`);
       if (/[(\[“‘]$/.test(before) || (before.endsWith('"') && oddQuotes(before)) || /\s[.,!?;:]/.test(q.before)) out.push(`${where}: fill_blank before has a space-before-punctuation problem: ${JSON.stringify(q.before)}`);
     }
   }

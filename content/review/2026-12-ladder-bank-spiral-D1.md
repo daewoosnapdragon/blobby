@@ -1,5 +1,8 @@
 # Ladder banks, batch 3: spiral codes, group D1 (5.8, 6.3, 6.4)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this tops up three spiral banks to 60 questions each. 5.8 is written for G3. 6.3 and 6.4 are written for G3,
 with the ⭐ stretch questions pitched high enough for G4 review. Questions already in a bank from the re-tag (batch 1)
 stay as they are. The new ones are added after them, and only the new ones are listed here. Nothing here is in the app yet.
@@ -161,7 +164,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 49. **⭐ 5.8 · Build it** (picture: kite)
    Build it!  
-   **Ruby's kite got stuck in a tree, so her dad climbed up to get it.**   Extra tile: *tree*
+   **Ruby's kite got stuck in a tree, so Grandpa climbed up to get it.**   Extra tile: *tree*
 
 50. **⭐ 5.8 · Sort it**
    Sort each sentence by the joining word it needs.  
@@ -179,7 +182,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 53. **5.8 · Build it** (picture: cookie)
    Tap the tiles in order.  
-   **Milo wanted a cookie, but the jar was empty.**   Extra tile: *cookie*
+   **Milo wanted cookies, but the jar was empty.**   Extra tile: *cookies*
 
 54. **⭐ 5.8 · Match pairs** · *silly*
    Match each start to its ending.  
@@ -336,7 +339,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 31. **⭐ 6.3 · Build it** (picture: pig)
    Build it!  
-   **Every morning at six o'clock, the farmer feeds his pigs.**   Extra tile: *on*
+   **Every morning at six o'clock, the farmer feeds the pigs.**   Extra tile: *on*
 
 32. **6.3 · Sort it**
    Which ones are right? Sort them.  
@@ -412,7 +415,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 50. **6.3 · Build it** (picture: bed)
    Tap the tiles in order.  
-   **Ruby keeps her shoes under the bed.**   Extra tile: *bed*
+   **Ruby keeps her shoes under her bed.**   Extra tile: *bed*
 
 51. **6.3 · Pick one**
    Which sentence has a phrase that tells when?  
@@ -494,7 +497,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 24. **⭐ 6.4 · Build it** (picture: fog)
    Build the sentence.  
-   **The hikers went home because a thick fog rolled over the mountain.**   Extra tile: *because,*
+   **The hikers went home because thick fog rolled over the mountain.**   Extra tile: *because,*
 
 25. **⭐ 6.4 · Pick one**
    Which sentence is right?  
@@ -579,7 +582,7 @@ stay as they are. The new ones are added after them, and only the new ones are l
 
 45. **⭐ 6.4 · Build it** (picture: fireworks)
    Build it!  
-   **Theo covered his ears when the fireworks exploded above the river.**   Extra tile: *When*
+   **Theo covered his ears when fireworks exploded above his house.**   Extra tile: *When*
 
 46. **⭐ 6.4 · Tap them all**
    Tap every word in the part that tells why.  

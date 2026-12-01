@@ -1,5 +1,8 @@
 # Ladder bank 4.2 (batch 4, next codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> The "Changed …" notes in this file say what changed and why; their *Was:* lines show old versions, kept for the record only.
+
 Kyla, this is the question bank for G2's next target, 4.2. It becomes the class target when you tap "Move on"
 from 4.1. The 46 questions already in the bank from the re-tag (batch 1) stay as questions 1–46. The 154 new ones
 come after them and are all listed here. Nothing here is in the app yet.

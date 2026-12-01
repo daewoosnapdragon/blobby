@@ -1,6 +1,7 @@
 // Usage: npx tsx scripts/ladder-bank-sql.ts content/ladder/banks/3.1.json [--update [--base <old.json | git:<ref>>]]
 // Writes supabase/content/<today>-ladder-<code>.sql for the Supabase SQL editor. Without --update it only adds
 // missing questions and updates changed ones; with --update it writes the two-part PART 1 / STOP / PART 2 script.
+// The first full load uses the bundles from scripts/bundle-ladder-sql.ts; this is for a later change to one code.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';

@@ -1,5 +1,7 @@
 # Ladder bank 3.2 (batch 4: next codes, Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+
 Kyla, this is the bank for G1's next target after 3.1. It becomes the class's homework when you tap "Move on"
 from 3.1. The re-tag had already put 12 questions in this bank (listed in the re-tag review file); the 188 new
 questions are below, numbered 13–200 to match their place in the bank. Nothing here is in the app yet.

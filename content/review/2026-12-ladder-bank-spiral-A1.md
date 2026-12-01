@@ -1,5 +1,9 @@
 # Ladder banks, batch 3: spiral codes, group A1 (Dec 1)
 
+> **Up to date (checked Dec 2):** every question listed below matches the bank as it is now, including fixes made after review.
+> One change is described in the re-tag file instead (its "Changed in the determiner sweep" section): 1.2 #51 lost
+> its extra tile *my*.
+
 Kyla, this file tops up four Stage 1–2 spiral banks to 60 questions each: 1.2, 1.3, 2.1 and 2.2. They are written for G1
 (read aloud), and about a third are ⭐ stretch so they still work when older classes see them as review. Questions
 already in a bank from the re-tag (batch 1) stay as they are. Only the new ones, added after them, are listed here.
@@ -183,7 +187,7 @@ Nothing here is in the app yet.
 
 51. **1.2 · Build it** (picture: cat) · *silly*
    Tap the tiles in order.  
-   **My cat is a queen.**   Extra tiles: *my*, *Queen.*
+   **My cat is a queen.**   Extra tile: *Queen.*
 
 52. **1.2 · Find and fix** (picture: tiger)
    ~~we~~ see a tiger.  

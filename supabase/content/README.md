@@ -1,33 +1,70 @@
 # Loading the ladder banks (Dec 2026)
 
-Kyla, the ladder bank files put the new practice questions into the app, one file per ladder code
-(`<date>-ladder-<code>.sql`). Read the batch's review file in `content/review/2026-12-ladder-banks-<batch>.md`
-before you load it. You paste each file into the Supabase SQL editor, the same way as below. No terminal needed.
+Kyla, these files put the new ladder homework into the app: about 3,200 practice questions for 43 ladder codes.
+You paste each file into the Supabase SQL editor (SQL Editor → New query → paste → **Run**). No terminal needed.
+Before you load, have a look at the review index, `content/review/2026-12-ladder-README.md`: it lists every
+review file and a few things for you to decide.
 
-**Load in this order:**
+Do it in one sitting, in the evening (Korea time), when kids aren't practicing.
 
-1. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`), once. It adds the code and stretch
-   columns the bank files fill in.
-2. **The track mapping** (`2026-12-ladder-track-mapping.sql`), once. It moves kids' review tracks from the old
-   skill names to ladder codes. Read `content/review/2026-12-ladder-track-mapping.md` first.
-3. **The bank files**, in any order. Each file is one part (no PART 1 / PART 2): paste the whole file and run
-   it. It says "Success. No rows returned" when it worked. It only adds questions that aren't there yet and
-   updates ones whose text changed, so running it twice is safe.
-4. **Make the audio.** When all the bank files are in, open Plans → Read-aloud audio and press
-   **Make missing audio**, and leave the page open until it says "All sentences have audio".
+## Steps, in order
 
-**Batches:**
+1. **Deploy the app.** Then go straight on to step 2: the new app needs the migration.
+2. **Migration 0005** (`supabase/migrations/0005_ladder_homework.sql`). It adds what ladder homework needs
+   (codes on questions, class targets, nights, breaks). It starts each class at its grade's target.
+3. **The track mapping** (`supabase/content/2026-12-ladder-track-mapping.sql`). It moves each kid's review skills
+   from the old skill names to ladder codes.
+4. **The six bundles** (`ladder-bundle-1-…sql` to `ladder-bundle-6-…sql`), in any order. Paste the whole file
+   and run it. Each one is a bit under 1 MB; the editor may take a few seconds to paste and run it.
+5. **Make the audio.** Open **Plans → Read-aloud audio** and press **Make missing audio**. Leave the page open
+   until it says "All sentences have audio". It's about 3,200 new questions, so this takes a while. If it stops
+   with a message, wait a minute and press it again; what it already made is saved. You can also press **Stop**
+   and come back later. Until it's done, new questions have no "Hear it" button.
 
-| Batch | Files | Questions | Review file |
-| --- | --- | --- | --- |
-| 1. Re-tag | `2026-12-01-ladder-<code>.sql`, 35 files (1.2 to 8.8) | 650 | `content/review/2026-12-ladder-banks-retag.md` |
+## What each bundle has
 
-A later batch adds questions to the end of a bank file and makes a new SQL file for it with that day's date.
-Load the newest file for each code; it includes everything in the older one.
+| File | Codes | Questions |
+| --- | --- | --- |
+| `ladder-bundle-1-stages-1-2.sql` | 1.2, 1.3, 1.8, 2.1, 2.2, 2.3, 2.6, 2.8 | 484 |
+| `ladder-bundle-2-stage-3.sql` | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.8, 3.9 | 668 |
+| `ladder-bundle-3-stage-4.sql` | 4.1, 4.2, 4.3, 4.4, 4.6, 4.7 | 583 |
+| `ladder-bundle-4-stage-5.sql` | 5.2, 5.3, 5.5, 5.6, 5.7, 5.8 | 305 |
+| `ladder-bundle-5-stage-6.sql` | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 | 699 |
+| `ladder-bundle-6-stages-7-8.sql` | 7.1, 7.2, 7.3, 7.6, 7.7, 8.4, 8.5, 8.8 | 440 |
 
-For the developer: each bank file is checked with `npx tsx scripts/check-ladder-banks.ts` and turned into SQL
-with `npx tsx scripts/ladder-bank-sql.ts content/ladder/banks/<code>.json`. Questions are matched by code and
-position, so later batches only append to a bank file; never reorder or delete inside one.
+That's 3,179 questions in all. The top of each file lists its codes with how many questions (and stretch
+questions) each one has.
+
+## What success looks like
+
+- Each file says **"Success. No rows returned"** when it worked.
+- On a student's page, **Review skills** now shows ladder codes (like "3.2 · …") instead of the old skill names.
+- On your class page, the **Target for homework** card shows the class's starting target (G1 3.1, G2 4.1,
+  G3 6.1, G4 7.1).
+- The Read-aloud audio card counts down to "All sentences have audio".
+
+## If something goes wrong
+
+- **A bundle or the track mapping shows an error:** nothing was changed. Each of these files is all-or-nothing.
+  Copy the error message and send it to Claude.
+- **The migration shows an error:** copy the error and send it to Claude.
+- **Not sure whether a file ran?** Run it again. Every file here is safe to run more than once: the second run
+  changes nothing. Questions you deleted in the app stay deleted.
+
+## After loading
+
+Each Monday, move each class on (or not) and copy last week's stars: see `docs/mondays.md`. For winter break,
+paste the `wp_breaks` line from `docs/mondays.md` with break's first and last day, so nights mix in more review.
+
+## For the developer
+
+The bundles are made from the bank files with `npx tsx scripts/bundle-ladder-sql.ts` (it rewrites every
+`ladder-bundle-*.sql`; grouping and splitting are in `src/lib/ladderBundle.ts`, and a band that would pass
+~1 MB is split into `…-part-1`, `…-part-2`). Check the banks first with `npx tsx scripts/check-ladder-banks.ts`.
+Questions are matched by code and position, so a later change only appends to a bank file; never reorder or
+delete inside one. For a later change to one code, `npx tsx scripts/ladder-bank-sql.ts content/ladder/banks/<code>.json`
+writes a single `<date>-ladder-<code>.sql` (add `--update` for the PART 1 / PART 2 kind). The track mapping SQL
+comes from `DATABASE_URL=… npx tsx scripts/legacy-skills-sql.ts`, which also writes the per-kid review list.
 
 # Loading the Nov 26 content pass
 

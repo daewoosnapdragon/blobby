@@ -1,7 +1,7 @@
 // Usage: npx tsx scripts/check-ladder-banks.ts [content/ladder/banks/<code>.json ...]
 // Validates ladder bank files (default: every file in content/ladder/banks) and prints `code  total  stretch`.
 // A file's name must be <code>.json. Writes nothing; exits 1 on any error.
-// Also prints `WARN ...` lines (ladderBankWarnings: swappable build_it determiners, fill_blank stray spaces); warnings never fail.
+// Also prints `WARN ...` lines (ladderBankWarnings: swappable build_it determiners, fill_blank stray spaces before a blank); warnings never fail.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseLadderBank, ladderBankWarnings } from '../src/lib/ladderBank';
