@@ -2,6 +2,7 @@
 // Rules (spec + Kyla, Nov 26): a skill missed twice in one lesson joins the track; 6 right in a row masters it;
 // a mastered skill comes back every 3rd lesson, then 6th, then 12th; one miss makes it a working skill again.
 // Skills are ladder codes (src/lib/ladder.ts); the data layer keeps only rows whose skill passes isCode.
+import { rankItems, seededHash as hash } from './night';
 import type { SkillSource, SkillState } from './types';
 
 export type TrackSkill = {
@@ -26,12 +27,9 @@ export function dueSkills(skills: TrackSkill[]): string[] {
   return [...active, ...mastered].map((s) => s.skill);
 }
 
-/** FNV-1a, for choices that are stable for a seed. */
-function hash(s: string): number {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
-  return h;
-}
+// Lessons keep their old ranking (no 21-day window): with "now" this far ahead, every seen question is old enough,
+// so rankItems orders them missed, never seen, then least recently seen, and drops none.
+const NO_WINDOW = new Date('9999-12-31T00:00:00Z');
 
 /**
  * Up to n bank question ids for a lesson: skills take turns (starting from a seed-chosen skill, so lessons vary),
@@ -43,9 +41,8 @@ export function chooseReview(due: string[], bank: Map<string, BankItem[]>, seed:
   if (skills.length === 0) return [];
   const start = hash(seed) % skills.length;
   const order = [...skills.slice(start), ...skills.slice(0, start)];
-  const rank = (b: BankItem) => (b.lastAnswer === 'missed' ? 0 : b.lastSeen === null ? 1 : 2);
-  const queues = new Map(order.map((s) => [s, [...bank.get(s)!].sort((a, b) =>
-    rank(a) - rank(b) || (a.lastSeen ?? '').localeCompare(b.lastSeen ?? '') || hash(seed + a.id) - hash(seed + b.id))]));
+  const queues = new Map(order.map((s) => [s, rankItems(
+    bank.get(s)!.map((b) => ({ ...b, code: s, stretch: false })), seed, NO_WINDOW, false)]));
   const out: string[] = [];
   for (let i = 0; out.length < n; i++) {
     const live = order.filter((s) => queues.get(s)!.length > 0);

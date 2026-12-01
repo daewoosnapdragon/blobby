@@ -40,6 +40,10 @@ describe('chooseReview', () => {
     const small = new Map<string, BankItem[]>([['2.2', [{ id: 'b1', lastAnswer: null, lastSeen: null }]]]);
     expect(chooseReview(['2.2'], small, 's')).toEqual(['b1']);
   });
+  it('has no 21-day window in lessons: a question seen yesterday and answered right can still come back', () => {
+    const seen = new Map<string, BankItem[]>([['2.2', [{ id: 'y1', lastAnswer: 'right', lastSeen: new Date(Date.now() - 86_400_000).toISOString() }]]]);
+    expect(chooseReview(['2.2'], seen, 's')).toEqual(['y1']);
+  });
   it('returns nothing with no due skills or an empty bank', () => {
     expect(chooseReview([], bank, 's')).toEqual([]);
     expect(chooseReview(['3.1'], bank, 's')).toEqual([]);
