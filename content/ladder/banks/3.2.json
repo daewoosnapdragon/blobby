@@ -201,6 +201,3470 @@
         "students"
       ],
       "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Grandpa",
+        "stacks",
+        "six",
+        "heavy",
+        "boxes."
+      ],
+      "distractors": [
+        "boxs."
+      ],
+      "picture": "package"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Two",
+        "sly",
+        "foxes",
+        "hide",
+        "behind",
+        "the",
+        "prickly",
+        "bushes."
+      ],
+      "answers": [
+        2,
+        7
+      ],
+      "picture": "fox"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Mom",
+        "keeps",
+        "ten",
+        "clean",
+        "dishs",
+        "in",
+        "the",
+        "cupboard."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "dish",
+        "dishses",
+        "dishes"
+      ],
+      "answer": 2,
+      "picture": "fork-and-knife-with-plate"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which ending does each word take?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "box",
+          "group": 1
+        },
+        {
+          "text": "bag",
+          "group": 0
+        },
+        {
+          "text": "dish",
+          "group": 1
+        },
+        {
+          "text": "cup",
+          "group": 0
+        },
+        {
+          "text": "watch",
+          "group": 1
+        },
+        {
+          "text": "kite",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We repack two",
+      "after": "and three bags.",
+      "choices": [
+        "box",
+        "boxes",
+        "boxs"
+      ],
+      "answer": 1,
+      "picture": "package"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match one to more than one.",
+      "pairs": [
+        {
+          "left": "box",
+          "right": "boxes"
+        },
+        {
+          "left": "fox",
+          "right": "foxes"
+        },
+        {
+          "left": "bag",
+          "right": "bags"
+        }
+      ],
+      "picture": "fox"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "We",
+        "need",
+        "four",
+        "clean",
+        "dishes."
+      ],
+      "distractors": [
+        "dishs."
+      ],
+      "picture": "bowl-with-spoon"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "We repack two boxes and three bags. Now make it one box!",
+      "choices": [
+        "We repack one box and three bags.",
+        "We repack one boxes and three bags.",
+        "We repack one box and three bag."
+      ],
+      "answer": 0,
+      "picture": "package"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Grandma has two new dishs.",
+      "right": false,
+      "picture": "bowl-with-spoon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Finn",
+        "stacks",
+        "two",
+        "toolboxs",
+        "in",
+        "the",
+        "garage."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "toolbox",
+        "toolbox's",
+        "toolboxes"
+      ],
+      "answer": 2,
+      "picture": "toolbox"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Nova",
+        "has",
+        "three",
+        "boxes",
+        "of",
+        "crayons",
+        "and",
+        "two",
+        "bags",
+        "of",
+        "marbles."
+      ],
+      "answers": [
+        3,
+        5,
+        8,
+        10
+      ],
+      "picture": "crayon"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "-s or -es? Sort the words.",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "horse",
+          "group": 0
+        },
+        {
+          "text": "bus",
+          "group": 1
+        },
+        {
+          "text": "rose",
+          "group": 0
+        },
+        {
+          "text": "glass",
+          "group": 1
+        },
+        {
+          "text": "peach",
+          "group": 1
+        },
+        {
+          "text": "cake",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which word does not take -es?",
+      "words": [
+        "box",
+        "dish",
+        "watch",
+        "bag"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "My",
+        "brother",
+        "has",
+        "two",
+        "toy",
+        "buses."
+      ],
+      "distractors": [
+        "bus."
+      ],
+      "picture": "bus"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My little brother rebuilds two toy",
+      "after": "and three trucks.",
+      "choices": [
+        "buses",
+        "bus",
+        "buss"
+      ],
+      "answer": 0,
+      "picture": "bus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "foxs",
+        "sleep",
+        "in",
+        "a",
+        "cozy",
+        "den."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "fox",
+        "foxses",
+        "foxes"
+      ],
+      "answer": 2,
+      "picture": "fox"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "dish",
+          "right": "dishes"
+        },
+        {
+          "left": "cup",
+          "right": "cups"
+        },
+        {
+          "left": "bus",
+          "right": "buses"
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "fox",
+      "prompt": "Here is one fox. Which one means more than one?",
+      "choices": [
+        "three fox",
+        "three foxes",
+        "three foxs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word with a spelling mistake.",
+      "words": [
+        "Mom",
+        "washes",
+        "the",
+        "dishs",
+        "and",
+        "the",
+        "cupes."
+      ],
+      "answers": [
+        3,
+        6
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Three",
+        "hungry",
+        "foxes",
+        "sniff",
+        "the",
+        "peaches."
+      ],
+      "distractors": [
+        "foxs",
+        "peachs."
+      ],
+      "picture": "fox"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Theo has two lunchboxes.",
+        "Theo has two lunchboxs.",
+        "Theo has two lunchbox."
+      ],
+      "answer": 0,
+      "picture": "bento-box"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Check the plurals. Sort them.",
+      "groups": [
+        "Spelled right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "foxes",
+          "group": 0
+        },
+        {
+          "text": "dishs",
+          "group": 1
+        },
+        {
+          "text": "buses",
+          "group": 0
+        },
+        {
+          "text": "boxs",
+          "group": 1
+        },
+        {
+          "text": "lunches",
+          "group": 0
+        },
+        {
+          "text": "peachs",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "keeps",
+        "three",
+        "hairbrushs",
+        "in",
+        "her",
+        "drawer."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "hairbrush",
+        "hairbrush's",
+        "hairbrushes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Grandma bakes four",
+      "after": "pies.",
+      "choices": [
+        "peachs",
+        "peach",
+        "peaches"
+      ],
+      "answer": 1,
+      "picture": "pie"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Zara",
+        "can",
+        "carry",
+        "five",
+        "glasses",
+        "of",
+        "juice."
+      ],
+      "distractors": [
+        "glass"
+      ],
+      "picture": "tumbler-glass"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "horse",
+          "right": "horses"
+        },
+        {
+          "left": "bench",
+          "right": "benches"
+        },
+        {
+          "left": "rose",
+          "right": "roses"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Does this sound right?",
+      "sentence": "Both of the coaches are proud of us.",
+      "right": true
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Finn",
+        "wishes",
+        "for",
+        "two",
+        "watches",
+        "and",
+        "a",
+        "box",
+        "of",
+        "matches."
+      ],
+      "answers": [
+        4,
+        9
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Which word does not take -es?",
+      "words": [
+        "horse",
+        "bus",
+        "glass",
+        "peach"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "I",
+        "have",
+        "two",
+        "boxs",
+        "and",
+        "three",
+        "pens."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "box",
+        "boxses",
+        "boxes"
+      ],
+      "answer": 2,
+      "picture": "package"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the words.",
+      "groups": [
+        "One",
+        "More than one: -s",
+        "More than one: -es"
+      ],
+      "items": [
+        {
+          "text": "bench",
+          "group": 0
+        },
+        {
+          "text": "benches",
+          "group": 2
+        },
+        {
+          "text": "crayon",
+          "group": 0
+        },
+        {
+          "text": "crayons",
+          "group": 1
+        },
+        {
+          "text": "wish",
+          "group": 0
+        },
+        {
+          "text": "wishes",
+          "group": 2
+        },
+        {
+          "text": "drums",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which sentence is spelled right?",
+      "choices": [
+        "Six foxes nap under the bushs.",
+        "Six foxes nap under the bushes.",
+        "Six foxs nap under the bushes."
+      ],
+      "answer": 1,
+      "picture": "fox"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Our",
+        "goldfish",
+        "needs",
+        "two",
+        "toothbrushes."
+      ],
+      "distractors": [
+        "toothbrushs."
+      ],
+      "picture": "toothbrush"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip chews two of my",
+      "after": ".",
+      "choices": [
+        "toothbrushes",
+        "toothbrushs",
+        "toothbrush"
+      ],
+      "answer": 0,
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Both",
+        "benchs",
+        "in",
+        "the",
+        "park",
+        "are",
+        "wet."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "bench",
+        "benchses",
+        "benches"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "watch",
+      "prompt": "Here is one watch. Which one means two?",
+      "choices": [
+        "two watch",
+        "two watches",
+        "two watchs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Blobby",
+        "juggles",
+        "six",
+        "peaches,",
+        "two",
+        "melons,",
+        "and",
+        "one",
+        "pineapple."
+      ],
+      "answers": [
+        3,
+        5
+      ],
+      "picture": "melon"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the kitchen words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "spoon",
+          "group": 0
+        },
+        {
+          "text": "dish",
+          "group": 1
+        },
+        {
+          "text": "fork",
+          "group": 0
+        },
+        {
+          "text": "glass",
+          "group": 1
+        },
+        {
+          "text": "plate",
+          "group": 0
+        },
+        {
+          "text": "sandwich",
+          "group": 1
+        }
+      ],
+      "picture": "fork-and-knife-with-plate"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "box",
+          "right": "boxes"
+        },
+        {
+          "left": "bag",
+          "right": "bags"
+        },
+        {
+          "left": "dish",
+          "right": "dishes"
+        },
+        {
+          "left": "cup",
+          "right": "cups"
+        }
+      ],
+      "picture": "package"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "princess",
+        "has",
+        "seven",
+        "silk",
+        "dresses."
+      ],
+      "distractors": [
+        "dress."
+      ],
+      "picture": "dress"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "has",
+        "five",
+        "cupes",
+        "on",
+        "the",
+        "shelf."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "cups",
+        "cup",
+        "cupses"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The",
+      "after": "are full of ripe apples.",
+      "choices": [
+        "basketes",
+        "basket",
+        "baskets"
+      ],
+      "answer": 2,
+      "picture": "basket"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "We rewash the dishes and the cups. Now make it one dish!",
+      "choices": [
+        "We rewash the dishes and the cup.",
+        "We rewash the dish and the cups.",
+        "We rewash the dishs and the cups."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three are spelled right. Which one needs a fix?",
+      "words": [
+        "foxes",
+        "dishes",
+        "buses",
+        "boxs"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "The",
+        "coaches",
+        "sit",
+        "on",
+        "the",
+        "benches",
+        "near",
+        "the",
+        "field."
+      ],
+      "answers": [
+        1,
+        5
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "My",
+        "sisters",
+        "need",
+        "two",
+        "metal",
+        "lunchboxes."
+      ],
+      "distractors": [
+        "lunchboxs."
+      ],
+      "picture": "bento-box"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Six foxes in tiny dresses dance on the benches.",
+      "right": true,
+      "picture": "fox"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the beach words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "beach",
+          "group": 1
+        },
+        {
+          "text": "splash",
+          "group": 1
+        },
+        {
+          "text": "sandbox",
+          "group": 1
+        },
+        {
+          "text": "shell",
+          "group": 0
+        },
+        {
+          "text": "crab",
+          "group": 0
+        },
+        {
+          "text": "towel",
+          "group": 0
+        }
+      ],
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each plural to its word.",
+      "pairs": [
+        {
+          "left": "watches",
+          "right": "watch"
+        },
+        {
+          "left": "glasses",
+          "right": "glass"
+        },
+        {
+          "left": "peaches",
+          "right": "peach"
+        },
+        {
+          "left": "buses",
+          "right": "bus"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "wears",
+        "four",
+        "tiny",
+        "watchs",
+        "on",
+        "his",
+        "paws."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "watch",
+        "watchses",
+        "watches"
+      ],
+      "answer": 2,
+      "picture": "watch"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Pip",
+        "can",
+        "carry",
+        "two",
+        "long",
+        "branches."
+      ],
+      "distractors": [
+        "branchs."
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Otto keeps two",
+      "after": "in his toolbox.",
+      "choices": [
+        "wrench",
+        "wrenches",
+        "wrenchs"
+      ],
+      "answer": 1,
+      "picture": "wrench"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word with a spelling mistake.",
+      "words": [
+        "Ruby",
+        "packs",
+        "two",
+        "lunchs",
+        "and",
+        "three",
+        "peachs."
+      ],
+      "answers": [
+        3,
+        6
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "bus",
+      "prompt": "Here is one bus. Which one means more than one?",
+      "choices": [
+        "four buses",
+        "four bus",
+        "four buss"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort Blobby's birthday words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "box",
+          "group": 1
+        },
+        {
+          "text": "balloon",
+          "group": 0
+        },
+        {
+          "text": "wish",
+          "group": 1
+        },
+        {
+          "text": "candle",
+          "group": 0
+        },
+        {
+          "text": "kiss",
+          "group": 1
+        },
+        {
+          "text": "cupcake",
+          "group": 0
+        }
+      ],
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Blobby has nine pet ostrichs.",
+        "Blobby has nine pets ostriches.",
+        "Blobby has nine pet ostriches."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "two",
+        "glass",
+        "are",
+        "on",
+        "the",
+        "top",
+        "shelf."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "glass's",
+        "glasses",
+        "glassies"
+      ],
+      "answer": 1,
+      "picture": "tumbler-glass"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "A",
+        "polite",
+        "dragon",
+        "washes",
+        "our",
+        "dishes."
+      ],
+      "distractors": [
+        "dishs."
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match one to more than one.",
+      "pairs": [
+        {
+          "left": "one brush",
+          "right": "two brushes"
+        },
+        {
+          "left": "one crayon",
+          "right": "two crayons"
+        },
+        {
+          "left": "one sketch",
+          "right": "two sketches"
+        }
+      ],
+      "picture": "crayon"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these mean more than one. Which one means just one?",
+      "words": [
+        "wishes",
+        "compass",
+        "brushes",
+        "benches"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A grumpy octopus wears eight fancy",
+      "after": ".",
+      "choices": [
+        "watchs",
+        "watch",
+        "watches"
+      ],
+      "answer": 2,
+      "picture": "octopus"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "This",
+        "long",
+        "bus",
+        "has",
+        "six",
+        "wheels",
+        "and",
+        "forty",
+        "seats."
+      ],
+      "answers": [
+        5,
+        8
+      ],
+      "picture": "bus"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "eat",
+        "sandwichs",
+        "at",
+        "the",
+        "beach."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "sandwich's",
+        "sandwiches",
+        "sandwich"
+      ],
+      "answer": 1,
+      "picture": "sandwich"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "One or more than one? Sort them.",
+      "groups": [
+        "One",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "foxes",
+          "group": 1
+        },
+        {
+          "text": "bus",
+          "group": 0
+        },
+        {
+          "text": "benches",
+          "group": 1
+        },
+        {
+          "text": "dress",
+          "group": 0
+        },
+        {
+          "text": "lunches",
+          "group": 1
+        },
+        {
+          "text": "compass",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "We",
+        "plant",
+        "three",
+        "rows",
+        "of",
+        "radishes."
+      ],
+      "distractors": [
+        "radishs."
+      ],
+      "picture": "seedling"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Does this sound right?",
+      "sentence": "We need three boxs for the books.",
+      "right": false,
+      "picture": "books"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Both of my brushes are wet.",
+        "Both of my brushs are wet.",
+        "Both of my brush are wet."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "ostrich",
+          "right": "ostriches"
+        },
+        {
+          "left": "finch",
+          "right": "finches"
+        },
+        {
+          "left": "giraffe",
+          "right": "giraffes"
+        },
+        {
+          "left": "goat",
+          "right": "goats"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "sailors",
+        "carry",
+        "two",
+        "brass",
+        "compass."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "compasss",
+        "compass's",
+        "compasses"
+      ],
+      "answer": 2,
+      "picture": "compass"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "I",
+        "keep",
+        "two",
+        "whistles",
+        "in",
+        "my",
+        "backpack."
+      ],
+      "distractors": [
+        "whistle"
+      ],
+      "picture": "backpack"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "The",
+        "princesses",
+        "wear",
+        "golden",
+        "crowns",
+        "and",
+        "fancy",
+        "dresses."
+      ],
+      "answers": [
+        1,
+        7
+      ],
+      "picture": "princess"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Several",
+      "after": "grow along the river.",
+      "choices": [
+        "bush",
+        "bushes",
+        "bushs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the animal words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "fox",
+          "group": 1
+        },
+        {
+          "text": "cat",
+          "group": 0
+        },
+        {
+          "text": "ostrich",
+          "group": 1
+        },
+        {
+          "text": "goat",
+          "group": 0
+        },
+        {
+          "text": "finch",
+          "group": 1
+        },
+        {
+          "text": "duck",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "sandwich",
+      "prompt": "Which sentence matches the picture?",
+      "choices": [
+        "I have one sandwich.",
+        "I have one sandwiches.",
+        "I have one sandwichs."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three take just -s. Which one takes -es?",
+      "words": [
+        "pen",
+        "kite",
+        "brush",
+        "cup"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Ten",
+        "finches",
+        "sit",
+        "on",
+        "the",
+        "bird",
+        "feeder."
+      ],
+      "distractors": [
+        "finchs"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "washes",
+        "all",
+        "six",
+        "dishs",
+        "after",
+        "dinner."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "dish's",
+        "dishes",
+        "dish"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "We",
+        "pack",
+        "sandwiches,",
+        "grapes,",
+        "and",
+        "a",
+        "juice",
+        "box."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "picture": "grapes"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "The foxes refill their basket with peaches. Now give them two baskets!",
+      "choices": [
+        "The foxes refill their baskets with peaches.",
+        "The foxes refill their basketes with peaches.",
+        "The foxes refill their baskets with peachs."
+      ],
+      "answer": 0,
+      "picture": "basket"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "class",
+          "right": "classes"
+        },
+        {
+          "left": "desk",
+          "right": "desks"
+        },
+        {
+          "left": "lunch",
+          "right": "lunches"
+        }
+      ],
+      "picture": "school"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We have three art",
+      "after": "every week.",
+      "choices": [
+        "classs",
+        "class",
+        "classes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "What was added to make more than one?",
+      "groups": [
+        "Added -s",
+        "Added -es"
+      ],
+      "items": [
+        {
+          "text": "trucks",
+          "group": 0
+        },
+        {
+          "text": "foxes",
+          "group": 1
+        },
+        {
+          "text": "dishes",
+          "group": 1
+        },
+        {
+          "text": "pens",
+          "group": 0
+        },
+        {
+          "text": "buses",
+          "group": 1
+        },
+        {
+          "text": "robots",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "I",
+        "have",
+        "three",
+        "new",
+        "paintbrushes."
+      ],
+      "distractors": [
+        "paintbrush."
+      ],
+      "picture": "artist-palette"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Blobby",
+        "parks",
+        "two",
+        "pink",
+        "buss",
+        "in",
+        "the",
+        "bathtub."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "bus's",
+        "buses",
+        "bus"
+      ],
+      "answer": 1,
+      "picture": "bus"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "The horsees are in the barn.",
+      "right": false,
+      "picture": "horse"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word with a spelling mistake.",
+      "words": [
+        "The",
+        "boxs",
+        "on",
+        "the",
+        "benchs",
+        "are",
+        "heavy."
+      ],
+      "answers": [
+        1,
+        4
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Three",
+        "witches",
+        "share",
+        "one",
+        "broom."
+      ],
+      "distractors": [
+        "witchs"
+      ],
+      "picture": "broom"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Check the spelling. Sort the plurals.",
+      "groups": [
+        "Spelled right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "cupes",
+          "group": 1
+        },
+        {
+          "text": "bags",
+          "group": 0
+        },
+        {
+          "text": "bookes",
+          "group": 1
+        },
+        {
+          "text": "dresses",
+          "group": 0
+        },
+        {
+          "text": "pencils",
+          "group": 0
+        },
+        {
+          "text": "brushs",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Zara puts four",
+      "after": "on the table.",
+      "choices": [
+        "forks",
+        "forkes",
+        "fork"
+      ],
+      "answer": 0,
+      "picture": "fork-and-knife"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ruby",
+        "trims",
+        "two",
+        "branchs",
+        "from",
+        "the",
+        "tree."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "branch",
+        "branch's",
+        "branches"
+      ],
+      "answer": 2,
+      "picture": "deciduous-tree"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each plural to its word.",
+      "pairs": [
+        {
+          "left": "houses",
+          "right": "house"
+        },
+        {
+          "left": "kisses",
+          "right": "kiss"
+        },
+        {
+          "left": "sketches",
+          "right": "sketch"
+        },
+        {
+          "left": "noses",
+          "right": "nose"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Ruby wears two silvers watches.",
+        "Ruby wears two silver watches.",
+        "Ruby wears two silver watchs."
+      ],
+      "answer": 1,
+      "picture": "watch"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three are spelled right. Which one needs a fix?",
+      "words": [
+        "roses",
+        "vases",
+        "cakees",
+        "horses"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "dress",
+      "prompt": "Here is one dress. Which one means more than one?",
+      "choices": [
+        "three dresss",
+        "three dress",
+        "three dresses"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "The",
+        "foxes",
+        "refill",
+        "their",
+        "basket",
+        "with",
+        "peaches."
+      ],
+      "distractors": [
+        "foxs"
+      ],
+      "picture": "basket"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Pip",
+        "has",
+        "three",
+        "leashes,",
+        "two",
+        "bowls,",
+        "and",
+        "one",
+        "squeaky",
+        "duck."
+      ],
+      "answers": [
+        3,
+        5
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Theo",
+        "has",
+        "a",
+        "few",
+        "new",
+        "toothbrushs."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "toothbrush's",
+        "toothbrushes",
+        "toothbrush"
+      ],
+      "answer": 1,
+      "picture": "toothbrush"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the art words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "crayon",
+          "group": 0
+        },
+        {
+          "text": "paintbrush",
+          "group": 1
+        },
+        {
+          "text": "marker",
+          "group": 0
+        },
+        {
+          "text": "sketch",
+          "group": 1
+        },
+        {
+          "text": "sticker",
+          "group": 0
+        },
+        {
+          "text": "brush",
+          "group": 1
+        }
+      ],
+      "picture": "artist-palette"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "One of the",
+      "after": "has a flat tire.",
+      "choices": [
+        "bicycles",
+        "bicyclees",
+        "bicycle"
+      ],
+      "answer": 0,
+      "picture": "bicycle"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match one to more than one.",
+      "pairs": [
+        {
+          "left": "a sandwich",
+          "right": "three sandwiches"
+        },
+        {
+          "left": "a cupcake",
+          "right": "three cupcakes"
+        },
+        {
+          "left": "a peach",
+          "right": "three peaches"
+        }
+      ],
+      "picture": "sandwich"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Each",
+        "of",
+        "the",
+        "benches",
+        "has",
+        "a",
+        "cushion."
+      ],
+      "distractors": [
+        "benchs"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which word takes -es for more than one?",
+      "choices": [
+        "kite",
+        "horse",
+        "bench",
+        "drum"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Does this sound right?",
+      "sentence": "Theo packs two sandwiches for the trip.",
+      "right": true,
+      "picture": "backpack"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "rabbit",
+        "sells",
+        "nine",
+        "carrotes."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "carrot's",
+        "carrots",
+        "carrot"
+      ],
+      "answer": 1,
+      "picture": "rabbit"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Otto",
+        "keeps",
+        "his",
+        "paintbrushes",
+        "in",
+        "two",
+        "lunchboxes."
+      ],
+      "answers": [
+        3,
+        6
+      ],
+      "picture": "artist-palette"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Does it name one thing or more than one?",
+      "groups": [
+        "One",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "dishes",
+          "group": 1
+        },
+        {
+          "text": "glass",
+          "group": 0
+        },
+        {
+          "text": "boxes",
+          "group": 1
+        },
+        {
+          "text": "circus",
+          "group": 0
+        },
+        {
+          "text": "ostriches",
+          "group": 1
+        },
+        {
+          "text": "atlas",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which word does not take -es?",
+      "words": [
+        "apple",
+        "lunch",
+        "sandwich",
+        "peach"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "My",
+        "uncle",
+        "fixes",
+        "broken",
+        "watches."
+      ],
+      "distractors": [
+        "watchs."
+      ],
+      "picture": "watch"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Blobby eats soup with two",
+      "after": ".",
+      "choices": [
+        "paintbrushs",
+        "paintbrush",
+        "paintbrushes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Many",
+        "wishs",
+        "come",
+        "true",
+        "on",
+        "birthdays."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "wish's",
+        "wishes",
+        "wish"
+      ],
+      "answer": 1,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "compass",
+          "right": "compasses"
+        },
+        {
+          "left": "mattress",
+          "right": "mattresses"
+        },
+        {
+          "left": "princess",
+          "right": "princesses"
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "houses",
+      "prompt": "Which words match the picture?",
+      "choices": [
+        "two houses",
+        "two housees",
+        "two house"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Theo",
+        "always",
+        "misses",
+        "the",
+        "buses",
+        "on",
+        "rainy",
+        "mornings."
+      ],
+      "answers": [
+        4,
+        7
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Several",
+        "ostriches",
+        "race",
+        "across",
+        "the",
+        "field."
+      ],
+      "distractors": [
+        "ostrichs"
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "My little brother rebuilds two toy buses and three trucks. Now make it one bus!",
+      "choices": [
+        "My little brother rebuilds one toy buses and three trucks.",
+        "My little brother rebuilds one toy bus and three truck.",
+        "My little brother rebuilds one toy bus and three trucks."
+      ],
+      "answer": 2,
+      "picture": "bus"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the dragon's treasure. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "crown",
+          "group": 0
+        },
+        {
+          "text": "jewel",
+          "group": 0
+        },
+        {
+          "text": "box",
+          "group": 1
+        },
+        {
+          "text": "coin",
+          "group": 0
+        },
+        {
+          "text": "watch",
+          "group": 1
+        },
+        {
+          "text": "compass",
+          "group": 1
+        }
+      ],
+      "picture": "dragon"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Two",
+        "ostrichs",
+        "play",
+        "chess",
+        "with",
+        "Theo."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "ostrich's",
+        "ostriches",
+        "ostrich"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My aunt grows six",
+      "after": "in her garden.",
+      "choices": [
+        "radishes",
+        "radishs",
+        "radish"
+      ],
+      "answer": 0,
+      "picture": "seedling"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "We",
+        "pack",
+        "two",
+        "sandwiches",
+        "for",
+        "Grandpa."
+      ],
+      "distractors": [
+        "sandwichs"
+      ],
+      "picture": "sandwich"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match one to more than one.",
+      "pairs": [
+        {
+          "left": "a purple bus",
+          "right": "two purple buses"
+        },
+        {
+          "left": "a sneezy witch",
+          "right": "two sneezy witches"
+        },
+        {
+          "left": "a polka-dot box",
+          "right": "two polka-dot boxes"
+        }
+      ]
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Is this sentence right?",
+      "sentence": "My brother has a few toy buses.",
+      "right": true,
+      "picture": "bus"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word with a spelling mistake.",
+      "words": [
+        "Two",
+        "pirates",
+        "hide",
+        "coines",
+        "in",
+        "four",
+        "old",
+        "boxs."
+      ],
+      "answers": [
+        3,
+        7
+      ],
+      "picture": "treasure-chest"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these mean more than one. Which one means just one?",
+      "words": [
+        "coaches",
+        "circus",
+        "foxes",
+        "lunches"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Both",
+        "dress",
+        "are",
+        "too",
+        "long."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "dresss",
+        "dresses",
+        "dress's"
+      ],
+      "answer": 1,
+      "picture": "dress"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the school words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "class",
+          "group": 1
+        },
+        {
+          "text": "desk",
+          "group": 0
+        },
+        {
+          "text": "bench",
+          "group": 1
+        },
+        {
+          "text": "book",
+          "group": 0
+        },
+        {
+          "text": "lunch",
+          "group": 1
+        },
+        {
+          "text": "pencil",
+          "group": 0
+        }
+      ],
+      "picture": "school"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Grandma sews two patches on my jeans.",
+        "Grandma sews two patchs on my jeans.",
+        "Grandma sews two patch on my jeans."
+      ],
+      "answer": 0,
+      "picture": "jeans"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Pip",
+        "hides",
+        "three",
+        "leashes",
+        "under",
+        "the",
+        "couch."
+      ],
+      "distractors": [
+        "leashs"
+      ],
+      "picture": "dog"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Both",
+      "after": "have long, sticky tongues.",
+      "choices": [
+        "froges",
+        "frog",
+        "frogs"
+      ],
+      "answer": 2,
+      "picture": "frog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Both",
+        "school",
+        "bus",
+        "are",
+        "yellow."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "buss",
+        "buses",
+        "bus's"
+      ],
+      "answer": 1,
+      "picture": "bus"
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "peach",
+      "prompt": "Here is one peach. Which one means more than one?",
+      "choices": [
+        "a dozen peaches",
+        "a dozen peachs",
+        "a dozen peach"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Ten",
+        "ostriches",
+        "race",
+        "past",
+        "the",
+        "beaches",
+        "and",
+        "the",
+        "old",
+        "benches."
+      ],
+      "answers": [
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "toolbox",
+          "right": "toolboxes"
+        },
+        {
+          "left": "mailbox",
+          "right": "mailboxes"
+        },
+        {
+          "left": "toothbrush",
+          "right": "toothbrushes"
+        }
+      ],
+      "picture": "toolbox"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Sort the nature words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "bush",
+          "group": 1
+        },
+        {
+          "text": "tree",
+          "group": 0
+        },
+        {
+          "text": "branch",
+          "group": 1
+        },
+        {
+          "text": "marsh",
+          "group": 1
+        },
+        {
+          "text": "rock",
+          "group": 0
+        },
+        {
+          "text": "flower",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Two",
+        "circuses",
+        "visit",
+        "our",
+        "town."
+      ],
+      "distractors": [
+        "circus"
+      ],
+      "picture": "circus-tent"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "We",
+        "need",
+        "two",
+        "matchs",
+        "to",
+        "light",
+        "the",
+        "candle."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "match",
+        "match's",
+        "matches"
+      ],
+      "answer": 2,
+      "picture": "candle"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Grandpa reads two",
+      "after": "every morning.",
+      "choices": [
+        "newspaper",
+        "newspapers",
+        "newspaperes"
+      ],
+      "answer": 1,
+      "picture": "newspaper"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "A few of the glasses are cracked.",
+        "A few of the glass are cracked.",
+        "A few of the glasss are cracked."
+      ],
+      "answer": 0,
+      "picture": "tumbler-glass"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three take just -s. Which one takes -es?",
+      "words": [
+        "compass",
+        "robot",
+        "rocket",
+        "planet"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Ruby",
+        "can",
+        "carry",
+        "four",
+        "glasses,",
+        "two",
+        "plates,",
+        "and",
+        "one",
+        "big",
+        "jug."
+      ],
+      "answers": [
+        4,
+        6
+      ],
+      "picture": "tumbler-glass"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Ruby",
+        "counts",
+        "twenty",
+        "shiny",
+        "coins."
+      ],
+      "distractors": [
+        "coin."
+      ],
+      "picture": "coin"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Does this sound right?",
+      "sentence": "Pip has three leashs.",
+      "right": false,
+      "picture": "dog"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Check the plurals. Sort them.",
+      "groups": [
+        "Spelled right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "watches",
+          "group": 0
+        },
+        {
+          "text": "foxs",
+          "group": 1
+        },
+        {
+          "text": "benches",
+          "group": 0
+        },
+        {
+          "text": "wishs",
+          "group": 1
+        },
+        {
+          "text": "glasses",
+          "group": 0
+        },
+        {
+          "text": "lunchs",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "beach",
+          "right": "beaches"
+        },
+        {
+          "left": "shell",
+          "right": "shells"
+        },
+        {
+          "left": "splash",
+          "right": "splashes"
+        }
+      ],
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Pip",
+        "naps",
+        "on",
+        "one",
+        "of",
+        "the",
+        "couchs."
+      ],
+      "wrongIndex": 6,
+      "fixes": [
+        "couch's",
+        "couches",
+        "couch"
+      ],
+      "answer": 1,
+      "picture": "couch-and-lamp"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Blobby",
+        "eats",
+        "ninety",
+        "crunchy",
+        "radishes."
+      ],
+      "distractors": [
+        "radishs."
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Our soccer team has two",
+      "after": ".",
+      "choices": [
+        "coaches",
+        "coachs",
+        "coach"
+      ],
+      "answer": 0,
+      "picture": "soccer-ball"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Blobby",
+        "hides",
+        "sandwiches",
+        "under",
+        "the",
+        "couches."
+      ],
+      "answers": [
+        2,
+        5
+      ],
+      "picture": "sandwich"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "compass",
+      "prompt": "Here is one compass. Which one means more than one?",
+      "choices": [
+        "two compass",
+        "two compasss",
+        "two compasses"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Look at the end of each word. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "house",
+          "group": 0
+        },
+        {
+          "text": "box",
+          "group": 1
+        },
+        {
+          "text": "nose",
+          "group": 0
+        },
+        {
+          "text": "brush",
+          "group": 1
+        },
+        {
+          "text": "vase",
+          "group": 0
+        },
+        {
+          "text": "coach",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Pip blows kisses to two grumpy foxs.",
+        "Pip blows kisses to two grumpy foxes.",
+        "Pip blows kissies to two grumpy foxes."
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "truckes",
+        "are",
+        "stuck",
+        "in",
+        "the",
+        "mud."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "trucks",
+        "truck",
+        "truck's"
+      ],
+      "answer": 0,
+      "picture": "delivery-truck"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "They",
+        "need",
+        "two",
+        "new",
+        "mattresses."
+      ],
+      "distractors": [
+        "mattress."
+      ],
+      "picture": "bed"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each plural to its word.",
+      "pairs": [
+        {
+          "left": "eyelashes",
+          "right": "eyelash"
+        },
+        {
+          "left": "branches",
+          "right": "branch"
+        },
+        {
+          "left": "radishes",
+          "right": "radish"
+        },
+        {
+          "left": "wrenches",
+          "right": "wrench"
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three need a fix. Which one is spelled right?",
+      "words": [
+        "witchs",
+        "dragones",
+        "wizards",
+        "foxs"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "A dozen",
+      "after": "wait at the gate.",
+      "choices": [
+        "horse",
+        "horses",
+        "horsees"
+      ],
+      "answer": 1,
+      "picture": "horse"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "Each",
+        "of",
+        "the",
+        "classes",
+        "has",
+        "two",
+        "pet",
+        "hamsters."
+      ],
+      "answers": [
+        3,
+        7
+      ],
+      "picture": "hamster"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Our",
+        "town",
+        "has",
+        "two",
+        "sandy",
+        "beachs."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "beaches",
+        "beach",
+        "beach's"
+      ],
+      "answer": 0,
+      "picture": "beach-with-umbrella"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the clothes words. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "dress",
+          "group": 1
+        },
+        {
+          "text": "sock",
+          "group": 0
+        },
+        {
+          "text": "hat",
+          "group": 0
+        },
+        {
+          "text": "patch",
+          "group": 1
+        },
+        {
+          "text": "boot",
+          "group": 0
+        },
+        {
+          "text": "watch",
+          "group": 1
+        }
+      ],
+      "picture": "dress"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "One",
+        "of",
+        "my",
+        "compasses",
+        "is",
+        "broken."
+      ],
+      "distractors": [
+        "compass"
+      ],
+      "picture": "compass"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Two grumpy ostriches eat my homework.",
+      "right": true
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which word means more than one?",
+      "choices": [
+        "bus",
+        "compass",
+        "glass",
+        "dishes"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match one to more than one.",
+      "pairs": [
+        {
+          "left": "one watch",
+          "right": "four watches"
+        },
+        {
+          "left": "one kite",
+          "right": "four kites"
+        },
+        {
+          "left": "one box",
+          "right": "four boxes"
+        }
+      ],
+      "picture": "watch"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "My",
+        "hamster",
+        "owns",
+        "seven",
+        "tiny",
+        "sandboxs."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "sandbox's",
+        "sandboxes",
+        "sandbox"
+      ],
+      "answer": 1,
+      "picture": "hamster"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "A",
+        "giraffe",
+        "draws",
+        "three",
+        "pencil",
+        "sketches."
+      ],
+      "distractors": [
+        "sketchs."
+      ],
+      "picture": "giraffe"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every word with a spelling mistake.",
+      "words": [
+        "Grandma",
+        "buys",
+        "two",
+        "dishs",
+        "and",
+        "six",
+        "forkes."
+      ],
+      "answers": [
+        3,
+        6
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip makes three",
+      "after": "on a shooting star.",
+      "choices": [
+        "wishes",
+        "wishs",
+        "wish"
+      ],
+      "answer": 0,
+      "picture": "shooting-star"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "One or more than one? Sort them.",
+      "groups": [
+        "One",
+        "More than one"
+      ],
+      "items": [
+        {
+          "text": "kisses",
+          "group": 1
+        },
+        {
+          "text": "boss",
+          "group": 0
+        },
+        {
+          "text": "lunchbox",
+          "group": 0
+        },
+        {
+          "text": "lunchboxes",
+          "group": 1
+        },
+        {
+          "text": "bus",
+          "group": 0
+        },
+        {
+          "text": "sandwiches",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "tumbler-glass",
+      "prompt": "Here is one glass. Which one means more than one?",
+      "choices": [
+        "five glass",
+        "five glassies",
+        "five glasses"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which word does not take -es?",
+      "words": [
+        "fox",
+        "box",
+        "sandbox",
+        "sock"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "We",
+        "bake",
+        "a",
+        "dozen",
+        "peach",
+        "tarts."
+      ],
+      "distractors": [
+        "peaches"
+      ],
+      "picture": "pie"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Both",
+        "kitten",
+        "are",
+        "asleep."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "kittens",
+        "kitten's",
+        "kittenes"
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap every naming word that ends in -es.",
+      "words": [
+        "Milo",
+        "draws",
+        "two",
+        "witches",
+        "and",
+        "three",
+        "foxes."
+      ],
+      "answers": [
+        3,
+        6
+      ],
+      "picture": "pencil"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which plural is spelled right?",
+      "choices": [
+        "sandwichs",
+        "sandwichies",
+        "sandwiches"
+      ],
+      "answer": 2,
+      "picture": "sandwich"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "vase",
+          "right": "vases"
+        },
+        {
+          "left": "bus",
+          "right": "buses"
+        },
+        {
+          "left": "prize",
+          "right": "prizes"
+        },
+        {
+          "left": "fox",
+          "right": "foxes"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A tiny ant stacks eight",
+      "after": "in a tall tower.",
+      "choices": [
+        "block",
+        "blocks",
+        "blockes"
+      ],
+      "answer": 1,
+      "picture": "ant"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Sort the monster's snacks. -s or -es?",
+      "groups": [
+        "Add -s",
+        "Add -es"
+      ],
+      "items": [
+        {
+          "text": "peach",
+          "group": 1
+        },
+        {
+          "text": "pickle",
+          "group": 0
+        },
+        {
+          "text": "sandwich",
+          "group": 1
+        },
+        {
+          "text": "pretzel",
+          "group": 0
+        },
+        {
+          "text": "radish",
+          "group": 1
+        },
+        {
+          "text": "lemon",
+          "group": 0
+        }
+      ],
+      "picture": "ogre"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put it in order.",
+      "tiles": [
+        "Grandma",
+        "makes",
+        "three",
+        "hot",
+        "lunches."
+      ],
+      "distractors": [
+        "lunchs."
+      ],
+      "picture": "cooking"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "baker",
+        "fills",
+        "two",
+        "boxs",
+        "with",
+        "peach",
+        "tarts."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "boxes",
+        "box",
+        "box's"
+      ],
+      "answer": 0,
+      "picture": "pie"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": true,
+      "prompt": "Does this sound right?",
+      "sentence": "One of the glass is cracked.",
+      "right": false,
+      "picture": "tumbler-glass"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every naming word for more than one.",
+      "words": [
+        "My",
+        "grandpa",
+        "fixes",
+        "old",
+        "clocks,",
+        "watches,",
+        "and",
+        "radios."
+      ],
+      "answers": [
+        4,
+        5,
+        7
+      ],
+      "picture": "watch"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Those",
+        "two",
+        "toolboxes",
+        "are",
+        "full",
+        "of",
+        "nails."
+      ],
+      "distractors": [
+        "toolboxs"
+      ],
+      "picture": "toolbox"
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Check the spelling. Sort the plurals.",
+      "groups": [
+        "Spelled right",
+        "Needs a fix"
+      ],
+      "items": [
+        {
+          "text": "horses",
+          "group": 0
+        },
+        {
+          "text": "roses",
+          "group": 0
+        },
+        {
+          "text": "boxs",
+          "group": 1
+        },
+        {
+          "text": "cakees",
+          "group": 1
+        },
+        {
+          "text": "dishes",
+          "group": 0
+        },
+        {
+          "text": "benchs",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Zara",
+        "draws",
+        "ten",
+        "long",
+        "eyelashs",
+        "on",
+        "her",
+        "doll."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "eyelash",
+        "eyelash's",
+        "eyelashes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Many",
+      "after": "in our town have red roofs.",
+      "choices": [
+        "church",
+        "churches",
+        "churchs"
+      ],
+      "answer": 1,
+      "picture": "church"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its plural.",
+      "pairs": [
+        {
+          "left": "patch",
+          "right": "patches"
+        },
+        {
+          "left": "match",
+          "right": "matches"
+        },
+        {
+          "left": "peach",
+          "right": "peaches"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Otto has four sharp pencils.",
+        "Otto has four sharp pencilses.",
+        "Otto has four sharp pencil."
+      ],
+      "answer": 0,
+      "picture": "pencil"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these mean more than one. Which one means just one?",
+      "words": [
+        "a dozen boxes",
+        "both glasses",
+        "several lunches",
+        "one dress"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "octopus",
+      "prompt": "Which sentence is spelled right?",
+      "choices": [
+        "This octopus has eight tiny watch.",
+        "This octopus has eight tiny watches.",
+        "This octopus has eight tiny watchs."
+      ],
+      "answer": 1
     }
   ]
 }
