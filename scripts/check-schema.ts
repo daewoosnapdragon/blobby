@@ -7,7 +7,8 @@ import { scriptDbOptions } from '../src/lib/db/options';
 const TABLES = [
   'wp_classes', 'wp_students', 'wp_plans', 'wp_plan_assignments', 'wp_weeks',
   'wp_lessons', 'wp_questions', 'wp_attempts', 'wp_lesson_completions',
-  'wp_star_events', 'wp_practice_days',
+  'wp_star_events', 'wp_practice_days', 'wp_student_skills', 'wp_track_runs', 'wp_review_picks',
+  'wp_class_targets', 'wp_nights', 'wp_breaks',
 ];
 
 function need(name: string): string {
