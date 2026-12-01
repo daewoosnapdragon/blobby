@@ -914,6 +914,124 @@
       "stretch": false,
       "sentence": "Every evening, Grandpa waters the plants and feed the cat.",
       "right": false
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Every",
+        "winter,",
+        "Grandpa",
+        "knits",
+        "a",
+        "scarf",
+        "for",
+        "each",
+        "grandchild."
+      ],
+      "distractors": [
+        "knit"
+      ],
+      "picture": "scarf"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "scientist",
+        "studys",
+        "tiny",
+        "crabs,",
+        "and",
+        "her",
+        "assistant",
+        "counts",
+        "their",
+        "shells."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "study",
+        "studies",
+        "studyes"
+      ],
+      "answer": 1,
+      "picture": "crab"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every verb that is missing its -s or -es.",
+      "words": [
+        "Every",
+        "morning,",
+        "Grandpa",
+        "fix",
+        "breakfast,",
+        "Grandma",
+        "wash",
+        "the",
+        "dishes,",
+        "and",
+        "I",
+        "feed",
+        "the",
+        "cat."
+      ],
+      "answers": [
+        3,
+        6
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "He or she ... How does each verb change? Sort them.",
+      "groups": [
+        "add -s",
+        "add -es",
+        "y → ies"
+      ],
+      "items": [
+        {
+          "text": "paint",
+          "group": 0
+        },
+        {
+          "text": "push",
+          "group": 1
+        },
+        {
+          "text": "carry",
+          "group": 2
+        },
+        {
+          "text": "build",
+          "group": 0
+        },
+        {
+          "text": "miss",
+          "group": 1
+        },
+        {
+          "text": "worry",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": true,
+      "prompt": "Three of these are right. Which one is not?",
+      "words": [
+        "she worries",
+        "he catchs",
+        "it flies",
+        "she mixes"
+      ],
+      "answer": 1
     }
   ]
 }

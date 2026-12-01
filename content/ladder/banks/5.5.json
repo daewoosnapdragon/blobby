@@ -75,6 +75,1108 @@
       ],
       "answer": 0,
       "picture": "snowman"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Ruby",
+        "is",
+        "faster",
+        "than",
+        "her",
+        "big",
+        "brother."
+      ],
+      "distractors": [
+        "fastest"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "suitcase",
+        "is",
+        "heavyer",
+        "than",
+        "yours."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "heavier",
+        "heaviest",
+        "heavy"
+      ],
+      "answer": 0,
+      "picture": "luggage"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Which word fits? Sort them.",
+      "groups": [
+        "The tiger is ___ than the cat.",
+        "The tiger is the ___ of all."
+      ],
+      "items": [
+        {
+          "text": "bigger",
+          "group": 0
+        },
+        {
+          "text": "biggest",
+          "group": 1
+        },
+        {
+          "text": "stronger",
+          "group": 0
+        },
+        {
+          "text": "strongest",
+          "group": 1
+        },
+        {
+          "text": "louder",
+          "group": 0
+        },
+        {
+          "text": "loudest",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to its -est form.",
+      "pairs": [
+        {
+          "left": "big",
+          "right": "biggest"
+        },
+        {
+          "left": "happy",
+          "right": "happiest"
+        },
+        {
+          "left": "nice",
+          "right": "nicest"
+        },
+        {
+          "left": "cold",
+          "right": "coldest"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A giraffe is",
+      "after": "than a zebra.",
+      "choices": [
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": 0,
+      "picture": "giraffe"
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap every word that compares.",
+      "words": [
+        "In",
+        "winter,",
+        "my",
+        "sister",
+        "skates",
+        "faster",
+        "than",
+        "her",
+        "coach",
+        "and",
+        "jumps",
+        "the",
+        "highest",
+        "of",
+        "all."
+      ],
+      "answers": [
+        5,
+        12
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "My cat is bigger than my dog.",
+        "My cat is more bigger than my dog.",
+        "My cat is biger than my dog."
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Mount",
+        "Everest",
+        "is",
+        "the",
+        "higher",
+        "mountain",
+        "in",
+        "the",
+        "world."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "more high",
+        "highest",
+        "highter"
+      ],
+      "answer": 1,
+      "picture": "snow-capped-mountain"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Grandpa",
+        "grows",
+        "the",
+        "juiciest",
+        "tomatoes",
+        "in",
+        "our",
+        "town."
+      ],
+      "distractors": [
+        "juicier"
+      ],
+      "picture": "tomato"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Which one does not compare?",
+      "words": [
+        "faster",
+        "longer",
+        "teacher",
+        "smaller"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Of all the puppies at the shelter, Pip is the",
+      "after": ".",
+      "choices": [
+        "tinier",
+        "tiniest",
+        "tinyest"
+      ],
+      "answer": 1,
+      "picture": "dog"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "Today is hoter than yesterday.",
+      "right": false,
+      "picture": "sun"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each describing word to its -er word.",
+      "pairs": [
+        {
+          "left": "thin",
+          "right": "thinner"
+        },
+        {
+          "left": "scary",
+          "right": "scarier"
+        },
+        {
+          "left": "brave",
+          "right": "braver"
+        },
+        {
+          "left": "wet",
+          "right": "wetter"
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Nova",
+        "is",
+        "the",
+        "funnyest",
+        "girl",
+        "in",
+        "our",
+        "class."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "funnier",
+        "funniest",
+        "funnyer"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "How do you add -er? Sort the words.",
+      "groups": [
+        "just add -er",
+        "double the last letter",
+        "y → i, then -er"
+      ],
+      "items": [
+        {
+          "text": "fast",
+          "group": 0
+        },
+        {
+          "text": "hot",
+          "group": 1
+        },
+        {
+          "text": "busy",
+          "group": 2
+        },
+        {
+          "text": "flat",
+          "group": 1
+        },
+        {
+          "text": "loud",
+          "group": 0
+        },
+        {
+          "text": "early",
+          "group": 2
+        }
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "Theo's",
+        "kite",
+        "flew",
+        "higher",
+        "than",
+        "the",
+        "clouds."
+      ],
+      "distractors": [
+        "highest"
+      ],
+      "picture": "kite"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Antarctica is the coldest place on Earth.",
+        "Antarctica is the colder place on Earth.",
+        "Antarctica is the most cold place on Earth.",
+        "Antarctica is coldest than every place on Earth."
+      ],
+      "answer": 0,
+      "picture": "penguin"
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the words that should end in -est.",
+      "words": [
+        "Of",
+        "all",
+        "the",
+        "kids,",
+        "Finn",
+        "has",
+        "the",
+        "longer",
+        "hair",
+        "and",
+        "the",
+        "louder",
+        "laugh."
+      ],
+      "answers": [
+        7,
+        11
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "snail",
+        "is",
+        "slowest",
+        "than",
+        "a",
+        "turtle."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "slowly",
+        "slower",
+        "slowwer"
+      ],
+      "answer": 1,
+      "picture": "snail"
+    },
+    {
+      "type": "picture_first",
+      "stretch": false,
+      "picture": "elephant",
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "An elephant is heavier than a horse.",
+        "An elephant is heavyer than a horse.",
+        "An elephant is heaviest than a horse."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "Blobby",
+        "told",
+        "the",
+        "silliest",
+        "joke",
+        "at",
+        "the",
+        "party."
+      ],
+      "distractors": [
+        "sillier"
+      ],
+      "picture": "face-with-tears-of-joy"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Milo's sandwich is",
+      "after": "than mine.",
+      "choices": [
+        "biggest",
+        "bigger",
+        "more big"
+      ],
+      "answer": 1,
+      "picture": "sandwich"
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Does it compare? Sort the -er words.",
+      "groups": [
+        "Compares",
+        "Doesn't compare"
+      ],
+      "items": [
+        {
+          "text": "taller",
+          "group": 0
+        },
+        {
+          "text": "teacher",
+          "group": 1
+        },
+        {
+          "text": "colder",
+          "group": 0
+        },
+        {
+          "text": "farmer",
+          "group": 1
+        },
+        {
+          "text": "faster",
+          "group": 0
+        },
+        {
+          "text": "water",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match the two parts of each sentence.",
+      "pairs": [
+        {
+          "left": "My kite flew higher",
+          "right": "than the trees."
+        },
+        {
+          "left": "Finn is the tallest",
+          "right": "in our class."
+        },
+        {
+          "left": "Winter is colder",
+          "right": "than fall."
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Last",
+        "night",
+        "was",
+        "the",
+        "darker",
+        "night",
+        "of",
+        "the",
+        "whole",
+        "year."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "darkest",
+        "darkiest",
+        "more dark"
+      ],
+      "answer": 0,
+      "picture": "night-with-stars"
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Pick the sentence that sounds right.",
+      "choices": [
+        "Finn is younger than Otto.",
+        "Finn is more young than Otto.",
+        "Finn is youngest than Otto."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Tap the comparing words (-er and -est).",
+      "words": [
+        "The",
+        "farmer's",
+        "tractor",
+        "is",
+        "louder",
+        "than",
+        "the",
+        "river,",
+        "but",
+        "the",
+        "waterfall",
+        "is",
+        "the",
+        "loudest",
+        "sound",
+        "in",
+        "the",
+        "valley."
+      ],
+      "answers": [
+        4,
+        13
+      ]
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Nova",
+        "has",
+        "the",
+        "shortest",
+        "hair",
+        "in",
+        "our",
+        "class."
+      ],
+      "distractors": [
+        "shorter"
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Yesterday was hot, but today is even",
+      "after": ".",
+      "choices": [
+        "hotter",
+        "hottest",
+        "hoter"
+      ],
+      "answer": 0,
+      "picture": "hot-face"
+    },
+    {
+      "type": "right_wrong",
+      "stretch": false,
+      "prompt": "Is this sentence right?",
+      "sentence": "My grandma is the wisest person in our family.",
+      "right": true,
+      "picture": "old-woman"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these are spelled right. Which one is not?",
+      "words": [
+        "happiest",
+        "biggest",
+        "nicest",
+        "sadest"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Right or not right? Sort them.",
+      "groups": [
+        "Right",
+        "Not right"
+      ],
+      "items": [
+        {
+          "text": "A bus is longer than a car.",
+          "group": 0
+        },
+        {
+          "text": "Ice is colder than water.",
+          "group": 0
+        },
+        {
+          "text": "Otto is tallest than Milo.",
+          "group": 1
+        },
+        {
+          "text": "A turtle is slow than a rabbit.",
+          "group": 1
+        },
+        {
+          "text": "The moon is the bigest.",
+          "group": 1
+        },
+        {
+          "text": "Our cat is the cutest cat on our street.",
+          "group": 0
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "little",
+        "brother",
+        "is",
+        "the",
+        "noisyest",
+        "kid",
+        "on",
+        "our",
+        "street."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "noisier",
+        "noisest",
+        "noisiest"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Build the sentence.",
+      "tiles": [
+        "This",
+        "summer",
+        "was",
+        "the",
+        "sunniest",
+        "summer",
+        "in",
+        "ten",
+        "years."
+      ],
+      "distractors": [
+        "sunnier"
+      ],
+      "picture": "sun-with-face"
+    },
+    {
+      "type": "match_pairs",
+      "stretch": false,
+      "prompt": "Match each word to the word that compares two things.",
+      "pairs": [
+        {
+          "left": "young",
+          "right": "younger"
+        },
+        {
+          "left": "wise",
+          "right": "wiser"
+        },
+        {
+          "left": "red",
+          "right": "redder"
+        },
+        {
+          "left": "angry",
+          "right": "angrier"
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one would your teacher write?",
+      "choices": [
+        "Blobby's socks are the smelliest socks in the whole world.",
+        "Blobby's socks are the smellyest socks in the whole world.",
+        "Blobby's socks are the smellier socks in the whole world.",
+        "Blobby's socks are the most smelliest socks in the whole world."
+      ],
+      "answer": 0,
+      "picture": "socks"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "My",
+        "nervous",
+        "brother",
+        "is",
+        "tallest",
+        "than",
+        "me,",
+        "but",
+        "my",
+        "dad",
+        "is",
+        "the",
+        "tallest."
+      ],
+      "wrongIndex": 4,
+      "fixes": [
+        "taller",
+        "tall",
+        "tallier"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture_first",
+      "stretch": true,
+      "picture": "rocket",
+      "prompt": "Look at the picture. Which sentence is right?",
+      "choices": [
+        "The rocket flew higher than the tallest mountain on Earth.",
+        "The rocket flew highest than the tallest mountain on Earth.",
+        "The rocket flew higher than the taller mountain on Earth."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tap_all",
+      "stretch": false,
+      "prompt": "Tap the words that should end in -er.",
+      "words": [
+        "A",
+        "mouse",
+        "is",
+        "small",
+        "than",
+        "a",
+        "cat,",
+        "and",
+        "a",
+        "cat",
+        "is",
+        "small",
+        "than",
+        "a",
+        "dog."
+      ],
+      "answers": [
+        3,
+        11
+      ],
+      "picture": "mouse"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Ruby was the",
+      "after": "runner in the whole school.",
+      "choices": [
+        "faster",
+        "fastest",
+        "fastly"
+      ],
+      "answer": 1,
+      "picture": "1st-place-medal"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "An",
+        "ostrich",
+        "is",
+        "taller",
+        "than",
+        "a",
+        "kangaroo."
+      ],
+      "distractors": [
+        "tallest"
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Jupiter",
+        "is",
+        "the",
+        "larger",
+        "planet",
+        "in",
+        "the",
+        "whole",
+        "solar",
+        "system."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "largest",
+        "larggest",
+        "more large"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "sort_it",
+      "stretch": true,
+      "prompt": "Which ending fits the blank? Sort them.",
+      "groups": [
+        "-er",
+        "-est"
+      ],
+      "items": [
+        {
+          "text": "___ than a horse",
+          "group": 0
+        },
+        {
+          "text": "the ___ of all",
+          "group": 1
+        },
+        {
+          "text": "___ than yesterday",
+          "group": 0
+        },
+        {
+          "text": "the ___ in the world",
+          "group": 1
+        },
+        {
+          "text": "even ___ than before",
+          "group": 0
+        },
+        {
+          "text": "the ___ day of my life",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match the parts.",
+      "pairs": [
+        {
+          "left": "Theo's pancake is flatter",
+          "right": "than a pizza."
+        },
+        {
+          "left": "Theo's hat is the tallest",
+          "right": "hat in town."
+        },
+        {
+          "left": "Theo's dance is sillier",
+          "right": "than a clown's dance."
+        }
+      ]
+    },
+    {
+      "type": "pick_one",
+      "stretch": false,
+      "prompt": "Tap the sentence with no mistakes.",
+      "choices": [
+        "A lake is deeper than a puddle.",
+        "A lake is deepest than a puddle.",
+        "A lake is more deeper than a puddle."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "That",
+        "was",
+        "the",
+        "scaryest",
+        "movie",
+        "in",
+        "the",
+        "whole",
+        "festival."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "scarier",
+        "scariest",
+        "scaryer"
+      ],
+      "answer": 1,
+      "picture": "clapper-board"
+    },
+    {
+      "type": "build_it",
+      "stretch": true,
+      "prompt": "Put the words in order.",
+      "tiles": [
+        "Grandma",
+        "bakes",
+        "the",
+        "crunchiest",
+        "cookies",
+        "in",
+        "Busan."
+      ],
+      "distractors": [
+        "crunchier"
+      ],
+      "picture": "cookie"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "A whale is",
+      "after": "than a dolphin.",
+      "choices": [
+        "biger",
+        "biggest",
+        "bigger"
+      ],
+      "answer": 2,
+      "picture": "dolphin"
+    },
+    {
+      "type": "odd_one_out",
+      "stretch": false,
+      "prompt": "Three of these compare two things. Which one compares more than two?",
+      "words": [
+        "louder",
+        "sweeter",
+        "newest",
+        "warmer"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tap_all",
+      "stretch": true,
+      "prompt": "Find the comparing words. Tap them all.",
+      "words": [
+        "Our",
+        "silver",
+        "ladder",
+        "is",
+        "longer",
+        "than",
+        "Grandpa's",
+        "ladder,",
+        "but",
+        "his",
+        "rope",
+        "is",
+        "the",
+        "longest."
+      ],
+      "answers": [
+        4,
+        13
+      ]
+    },
+    {
+      "type": "sort_it",
+      "stretch": false,
+      "prompt": "Two things or more than two? Sort the words.",
+      "groups": [
+        "-er (two things)",
+        "-est (three or more)"
+      ],
+      "items": [
+        {
+          "text": "sweeter",
+          "group": 0
+        },
+        {
+          "text": "warmest",
+          "group": 1
+        },
+        {
+          "text": "darker",
+          "group": 0
+        },
+        {
+          "text": "kindest",
+          "group": 1
+        },
+        {
+          "text": "softer",
+          "group": 0
+        },
+        {
+          "text": "sharpest",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Grandpa's",
+        "sneeze",
+        "was",
+        "loudest",
+        "than",
+        "a",
+        "thunderstorm."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "loudly",
+        "louder",
+        "loudder"
+      ],
+      "answer": 1,
+      "picture": "sneezing-face"
+    },
+    {
+      "type": "build_it",
+      "stretch": false,
+      "prompt": "Make a sentence from the tiles.",
+      "tiles": [
+        "The",
+        "hungry",
+        "hippo",
+        "ate",
+        "the",
+        "biggest",
+        "watermelon",
+        "at",
+        "the",
+        "zoo."
+      ],
+      "distractors": [
+        "bigger"
+      ],
+      "picture": "hippopotamus"
+    },
+    {
+      "type": "pick_one",
+      "stretch": true,
+      "prompt": "Which one is right?",
+      "choices": [
+        "Seoul is bigger than Jeonju, but it is not the biggest city in the world.",
+        "Seoul is biger than Jeonju, but it is not the biggest city in the world.",
+        "Seoul is bigger than Jeonju, but it is not the bigger city in the world."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "stretch": true,
+      "prompt": "Match each describing word to its -est word.",
+      "pairs": [
+        {
+          "left": "lazy",
+          "right": "laziest"
+        },
+        {
+          "left": "sad",
+          "right": "saddest"
+        },
+        {
+          "left": "wide",
+          "right": "widest"
+        },
+        {
+          "left": "dirty",
+          "right": "dirtiest"
+        }
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "Blobby tried the",
+      "after": "pepper in the market and turned bright red.",
+      "choices": [
+        "spicier",
+        "spicyest",
+        "spiciest"
+      ],
+      "answer": 2,
+      "picture": "hot-pepper"
     }
   ]
 }
