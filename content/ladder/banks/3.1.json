@@ -85,15 +85,14 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Zara",
-        "has",
-        "four",
+        "Four",
         "kite",
+        "are",
         "in",
-        "her",
+        "the",
         "closet."
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 1,
       "fixes": [
         "a kite",
         "kites"
@@ -112,7 +111,7 @@
         "many guitars"
       ],
       "answer": 1,
-      "picture": "trumpet"
+      "picture": "musical-notes"
     },
     {
       "type": "match_pairs",
@@ -188,13 +187,13 @@
     {
       "type": "fill_blank",
       "stretch": false,
-      "before": "Theo has two fluffy",
+      "before": "We are two girls and three untidy",
       "after": ".",
       "choices": [
-        "kittens",
-        "kitten"
+        "boy",
+        "boys"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "type": "right_wrong",
@@ -256,16 +255,15 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Otto",
-        "can",
-        "see",
-        "three",
+        "Both",
         "rainbow",
+        "are",
+        "bright",
         "after",
         "the",
         "storm."
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 1,
       "fixes": [
         "a rainbow",
         "rainbows"
@@ -293,7 +291,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that mean more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "Nova",
         "has",
@@ -308,7 +306,19 @@
       "answers": [
         8
       ],
-      "picture": "kite"
+      "picture": "balloon"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My unusual dog has three",
+      "after": "and one tail.",
+      "choices": [
+        "legs",
+        "leg"
+      ],
+      "answer": 0,
+      "picture": "dog"
     },
     {
       "type": "pick_one",
@@ -321,18 +331,6 @@
       ],
       "answer": 0,
       "picture": "dog"
-    },
-    {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Nova can see",
-      "after": "owls in the barn.",
-      "choices": [
-        "three",
-        "a",
-        "one"
-      ],
-      "answer": 0
     },
     {
       "type": "find_fix",
@@ -456,6 +454,18 @@
       ]
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I have one",
+      "after": "and three unread books.",
+      "choices": [
+        "bags",
+        "bag"
+      ],
+      "answer": 1,
+      "picture": "books"
+    },
+    {
       "type": "picture_first",
       "stretch": false,
       "picture": "eyes",
@@ -466,28 +476,6 @@
         "two eyes"
       ],
       "answer": 2
-    },
-    {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "We",
-        "can",
-        "see",
-        "two",
-        "hungrys",
-        "bears",
-        "at",
-        "the",
-        "zoo."
-      ],
-      "wrongIndex": 4,
-      "fixes": [
-        "hungry",
-        "a hungry"
-      ],
-      "answer": 0,
-      "picture": "bear"
     },
     {
       "type": "build_it",
@@ -520,39 +508,26 @@
       "picture": "turtle"
     },
     {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "I want",
-      "after": "banana for my snack.",
-      "choices": [
-        "many",
-        "a",
-        "two"
-      ],
-      "answer": 1,
-      "picture": "banana"
-    },
-    {
       "type": "find_fix",
       "stretch": true,
       "words": [
-        "The",
-        "unicorn",
-        "has",
-        "one",
-        "sparkly",
-        "horns",
-        "on",
-        "its",
-        "head."
+        "We",
+        "can",
+        "see",
+        "two",
+        "hungrys",
+        "bears",
+        "at",
+        "the",
+        "zoo."
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 4,
       "fixes": [
-        "horn",
-        "a horn"
+        "hungry",
+        "a hungry"
       ],
       "answer": 0,
-      "picture": "unicorn"
+      "picture": "bear"
     },
     {
       "type": "sort_it",
@@ -611,6 +586,17 @@
       "picture": "eyes"
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Theo has two fluffy",
+      "after": ".",
+      "choices": [
+        "kittens",
+        "kitten"
+      ],
+      "answer": 0
+    },
+    {
       "type": "build_it",
       "stretch": false,
       "prompt": "Put it in order.",
@@ -639,7 +625,7 @@
         "bird"
       ],
       "answer": 3,
-      "picture": "bird"
+      "picture": "paw-prints"
     },
     {
       "type": "right_wrong",
@@ -648,6 +634,28 @@
       "sentence": "Pip has one blue backpack.",
       "right": true,
       "picture": "backpack"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "The",
+        "unicorn",
+        "has",
+        "one",
+        "sparkly",
+        "horns",
+        "on",
+        "its",
+        "head."
+      ],
+      "wrongIndex": 5,
+      "fixes": [
+        "horn",
+        "a horn"
+      ],
+      "answer": 0,
+      "picture": "unicorn"
     },
     {
       "type": "match_pairs",
@@ -670,18 +678,6 @@
       "picture": "spider"
     },
     {
-      "type": "fill_blank",
-      "stretch": true,
-      "before": "I need a pair of new",
-      "after": ".",
-      "choices": [
-        "boots",
-        "boot"
-      ],
-      "answer": 0,
-      "picture": "hiking-boot"
-    },
-    {
       "type": "pick_one",
       "stretch": false,
       "prompt": "Which sentence is about more than one?",
@@ -691,27 +687,6 @@
         "The kitten is fluffy."
       ],
       "answer": 0
-    },
-    {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Milo",
-        "has",
-        "five",
-        "crayon",
-        "in",
-        "his",
-        "pencil",
-        "case."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "a crayon",
-        "crayons"
-      ],
-      "answer": 1,
-      "picture": "crayon"
     },
     {
       "type": "picture_first",
@@ -744,6 +719,18 @@
       "picture": "shooting-star"
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Nova can see",
+      "after": "owls in the barn.",
+      "choices": [
+        "three",
+        "a",
+        "one"
+      ],
+      "answer": 0
+    },
+    {
       "type": "tap_all",
       "stretch": true,
       "prompt": "Tap the words that name more than one.",
@@ -763,6 +750,24 @@
         6
       ],
       "picture": "pie"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "All",
+        "five",
+        "crayon",
+        "are",
+        "broken."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a crayon",
+        "crayons"
+      ],
+      "answer": 1,
+      "picture": "crayon"
     },
     {
       "type": "sort_it",
@@ -800,38 +805,6 @@
       ]
     },
     {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "Ruby",
-        "has",
-        "a",
-        "pair",
-        "of",
-        "striped",
-        "sock."
-      ],
-      "wrongIndex": 6,
-      "fixes": [
-        "a sock.",
-        "socks."
-      ],
-      "answer": 1,
-      "picture": "socks"
-    },
-    {
-      "type": "fill_blank",
-      "stretch": true,
-      "before": "One of my",
-      "after": "is a firefighter.",
-      "choices": [
-        "aunts",
-        "aunt"
-      ],
-      "answer": 0,
-      "picture": "firefighter"
-    },
-    {
       "type": "build_it",
       "stretch": false,
       "prompt": "Build the sentence.",
@@ -860,6 +833,19 @@
       "picture": "cloud"
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I want",
+      "after": "banana for my snack.",
+      "choices": [
+        "many",
+        "a",
+        "two"
+      ],
+      "answer": 1,
+      "picture": "banana"
+    },
+    {
       "type": "odd_one_out",
       "stretch": true,
       "prompt": "Which one names just one?",
@@ -870,7 +856,7 @@
         "several shells"
       ],
       "answer": 2,
-      "picture": "crab"
+      "picture": "beach-with-umbrella"
     },
     {
       "type": "tap_all",
@@ -912,23 +898,23 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
-        "Pip",
-        "can",
-        "carry",
-        "three",
-        "bucket",
+        "Ruby",
+        "has",
+        "a",
+        "pair",
         "of",
-        "sand."
+        "striped",
+        "sock."
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 6,
       "fixes": [
-        "buckets",
-        "a bucket"
+        "a sock.",
+        "socks."
       ],
-      "answer": 0,
-      "picture": "bucket"
+      "answer": 1,
+      "picture": "socks"
     },
     {
       "type": "picture_first",
@@ -997,14 +983,14 @@
     {
       "type": "fill_blank",
       "stretch": true,
-      "before": "The chef can make a hundred",
+      "before": "I need a pair of new",
       "after": ".",
       "choices": [
-        "dumplings",
-        "dumpling"
+        "boots",
+        "boot"
       ],
       "answer": 0,
-      "picture": "dumpling"
+      "picture": "hiking-boot"
     },
     {
       "type": "pick_one",
@@ -1017,6 +1003,26 @@
       ],
       "answer": 2,
       "picture": "hiking-boot"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "The",
+        "three",
+        "bucket",
+        "of",
+        "sand",
+        "are",
+        "heavy."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "buckets",
+        "a bucket"
+      ],
+      "answer": 0,
+      "picture": "bucket"
     },
     {
       "type": "tap_all",
@@ -1038,26 +1044,6 @@
         3
       ],
       "picture": "duck"
-    },
-    {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Blobby",
-        "has",
-        "nine",
-        "nose",
-        "and",
-        "one",
-        "tiny",
-        "mouth."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "noses",
-        "a nose"
-      ],
-      "answer": 0
     },
     {
       "type": "right_wrong",
@@ -1099,18 +1085,6 @@
       "picture": "cookie"
     },
     {
-      "type": "fill_blank",
-      "stretch": true,
-      "before": "Zara has three",
-      "after": "hamsters.",
-      "choices": [
-        "chubbys",
-        "chubby"
-      ],
-      "answer": 1,
-      "picture": "hamster"
-    },
-    {
       "type": "match_pairs",
       "stretch": false,
       "prompt": "Match one to more than one.",
@@ -1130,25 +1104,36 @@
       ]
     },
     {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "One of my",
+      "after": "is a firefighter.",
+      "choices": [
+        "aunts",
+        "aunt"
+      ],
+      "answer": 0,
+      "picture": "firefighter"
+    },
+    {
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Theo",
-        "has",
-        "several",
-        "shiny",
-        "sticker",
-        "on",
-        "his",
-        "notebook."
+        "Nine",
+        "dinosaur",
+        "are",
+        "at",
+        "my",
+        "birthday",
+        "party."
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 1,
       "fixes": [
-        "a sticker",
-        "stickers"
+        "a dinosaur",
+        "dinosaurs"
       ],
       "answer": 1,
-      "picture": "notebook"
+      "picture": "sauropod"
     },
     {
       "type": "sort_it",
@@ -1252,32 +1237,33 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "Many",
-        "tourist",
-        "visit",
+        "Several",
+        "shiny",
+        "sticker",
+        "are",
+        "on",
         "the",
-        "old",
-        "castle."
+        "notebook."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 2,
       "fixes": [
-        "a tourist",
-        "tourists"
+        "stickers",
+        "a sticker"
       ],
-      "answer": 1,
-      "picture": "castle"
+      "answer": 0,
+      "picture": "notebook"
     },
     {
       "type": "fill_blank",
-      "stretch": false,
-      "before": "Pip has one",
+      "stretch": true,
+      "before": "The chef can make a hundred",
       "after": ".",
       "choices": [
-        "guitar",
-        "guitars"
+        "dumplings",
+        "dumpling"
       ],
       "answer": 0,
-      "picture": "guitar"
+      "picture": "dumpling"
     },
     {
       "type": "build_it",
@@ -1375,8 +1361,7 @@
         "lemon",
         "pear"
       ],
-      "answer": 1,
-      "picture": "red-apple"
+      "answer": 1
     },
     {
       "type": "match_pairs",
@@ -1395,22 +1380,22 @@
     },
     {
       "type": "find_fix",
-      "stretch": true,
+      "stretch": false,
       "words": [
-        "A",
-        "unicycle",
-        "has",
-        "only",
-        "one",
-        "wheels."
+        "Many",
+        "tourist",
+        "visit",
+        "the",
+        "old",
+        "castle."
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 1,
       "fixes": [
-        "a wheel.",
-        "wheel."
+        "a tourist",
+        "tourists"
       ],
       "answer": 1,
-      "picture": "wheel"
+      "picture": "castle"
     },
     {
       "type": "build_it",
@@ -1431,15 +1416,15 @@
     },
     {
       "type": "fill_blank",
-      "stretch": false,
-      "before": "We have four",
-      "after": "in our garden.",
+      "stretch": true,
+      "before": "Zara has three",
+      "after": "hamsters.",
       "choices": [
-        "sunflowers",
-        "sunflower"
+        "chubbys",
+        "chubby"
       ],
-      "answer": 0,
-      "picture": "sunflower"
+      "answer": 1,
+      "picture": "hamster"
     },
     {
       "type": "picture_first",
@@ -1456,7 +1441,7 @@
     {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that mean more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "I",
         "have",
@@ -1476,25 +1461,27 @@
       "type": "right_wrong",
       "stretch": false,
       "prompt": "Does this sound right?",
-      "sentence": "Blobby has three noses and one giant ear.",
+      "sentence": "Blobby has three belly buttons and one giant ear.",
       "right": true
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
-        "Both",
-        "glove",
-        "are",
-        "wet."
+        "A",
+        "unicycle",
+        "has",
+        "only",
+        "one",
+        "wheels."
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 5,
       "fixes": [
-        "a glove",
-        "gloves"
+        "a wheel.",
+        "wheel."
       ],
       "answer": 1,
-      "picture": "gloves"
+      "picture": "wheel"
     },
     {
       "type": "build_it",
@@ -1522,8 +1509,7 @@
         "a crayon",
         "one crayon"
       ],
-      "answer": 0,
-      "picture": "crayon"
+      "answer": 0
     },
     {
       "type": "sort_it",
@@ -1553,6 +1539,18 @@
       ]
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Pip has one",
+      "after": ".",
+      "choices": [
+        "guitar",
+        "guitars"
+      ],
+      "answer": 0,
+      "picture": "guitar"
+    },
+    {
       "type": "tap_all",
       "stretch": true,
       "prompt": "Tap every naming word for more than one.",
@@ -1577,49 +1575,16 @@
       "picture": "pancakes"
     },
     {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Both",
-      "after": "can swim.",
-      "choices": [
-        "ducks",
-        "duck"
-      ],
-      "answer": 0,
-      "picture": "duck"
-    },
-    {
       "type": "odd_one_out",
       "stretch": false,
       "prompt": "Three of these name more than one. Which one names just one?",
       "words": [
-        "six tiny hats",
-        "three wobbly heads",
-        "a purple mustache",
-        "two squeaky boots"
+        "nine dancing pickles",
+        "a rubber chicken",
+        "four hairy spiders",
+        "two singing teapots"
       ],
-      "answer": 2
-    },
-    {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Nova",
-        "has",
-        "a",
-        "chocolates",
-        "cake",
-        "with",
-        "three",
-        "candles."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "chocolate",
-        "a chocolate"
-      ],
-      "answer": 0,
-      "picture": "birthday-cake"
+      "answer": 1
     },
     {
       "type": "match_pairs",
@@ -1657,6 +1622,23 @@
       "picture": "umbrella"
     },
     {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Both",
+        "glove",
+        "are",
+        "wet."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "a glove",
+        "gloves"
+      ],
+      "answer": 1,
+      "picture": "gloves"
+    },
+    {
       "type": "picture_first",
       "stretch": false,
       "picture": "books",
@@ -1669,6 +1651,18 @@
       "answer": 2
     },
     {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We have four",
+      "after": "in our garden.",
+      "choices": [
+        "sunflowers",
+        "sunflower"
+      ],
+      "answer": 0,
+      "picture": "sunflower"
+    },
+    {
       "type": "pick_one",
       "stretch": true,
       "prompt": "Which one means just one?",
@@ -1679,24 +1673,6 @@
       ],
       "answer": 0,
       "picture": "feather"
-    },
-    {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Zara",
-        "has",
-        "two",
-        "reds",
-        "balloons."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "a red",
-        "red"
-      ],
-      "answer": 1,
-      "picture": "balloon"
     },
     {
       "type": "sort_it",
@@ -1753,18 +1729,6 @@
       "picture": "duck"
     },
     {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Blobby has",
-      "after": "noses.",
-      "choices": [
-        "a",
-        "one",
-        "three"
-      ],
-      "answer": 2
-    },
-    {
       "type": "build_it",
       "stretch": false,
       "prompt": "Build the sentence.",
@@ -1784,22 +1748,34 @@
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "A",
-        "cat",
+        "Nova",
         "has",
-        "one",
-        "tail",
-        "and",
-        "four",
-        "paw."
+        "a",
+        "chocolates",
+        "cake",
+        "with",
+        "three",
+        "candles."
       ],
-      "wrongIndex": 7,
+      "wrongIndex": 3,
       "fixes": [
-        "a paw.",
-        "paws."
+        "chocolate",
+        "a chocolate"
       ],
-      "answer": 1,
-      "picture": "cat"
+      "answer": 0,
+      "picture": "birthday-cake"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Both",
+      "after": "can swim.",
+      "choices": [
+        "ducks",
+        "duck"
+      ],
+      "answer": 0,
+      "picture": "duck"
     },
     {
       "type": "odd_one_out",
@@ -1882,15 +1858,22 @@
       "picture": "turtle"
     },
     {
-      "type": "fill_blank",
+      "type": "find_fix",
       "stretch": false,
-      "before": "My little sister has one",
-      "after": ".",
-      "choices": [
-        "dolls",
-        "doll"
+      "words": [
+        "Zara",
+        "has",
+        "two",
+        "reds",
+        "balloons."
       ],
-      "answer": 1
+      "wrongIndex": 3,
+      "fixes": [
+        "a red",
+        "red"
+      ],
+      "answer": 1,
+      "picture": "balloon"
     },
     {
       "type": "right_wrong",
@@ -1949,24 +1932,16 @@
       "answer": 1
     },
     {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "Three",
-        "wizard",
-        "can",
-        "turn",
-        "frogs",
-        "into",
-        "cupcakes."
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Blobby has",
+      "after": "noses.",
+      "choices": [
+        "a",
+        "one",
+        "three"
       ],
-      "wrongIndex": 1,
-      "fixes": [
-        "wizards",
-        "a wizard"
-      ],
-      "answer": 0,
-      "picture": "mage"
+      "answer": 2
     },
     {
       "type": "build_it",
@@ -2007,6 +1982,27 @@
       "picture": "astronaut"
     },
     {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "A",
+        "cat",
+        "has",
+        "one",
+        "tail",
+        "and",
+        "four",
+        "paw."
+      ],
+      "wrongIndex": 7,
+      "fixes": [
+        "a paw.",
+        "paws."
+      ],
+      "answer": 1,
+      "picture": "cat"
+    },
+    {
       "type": "pick_one",
       "stretch": false,
       "prompt": "Pick the sentence that sounds right.",
@@ -2017,40 +2013,6 @@
       ],
       "answer": 2,
       "picture": "kite"
-    },
-    {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Several",
-      "after": "hop across the pond.",
-      "choices": [
-        "frogs",
-        "frog"
-      ],
-      "answer": 0,
-      "picture": "frog"
-    },
-    {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "I",
-        "can",
-        "see",
-        "a",
-        "few",
-        "cloud",
-        "in",
-        "the",
-        "sky."
-      ],
-      "wrongIndex": 5,
-      "fixes": [
-        "clouds",
-        "a cloud"
-      ],
-      "answer": 0,
-      "picture": "cloud"
     },
     {
       "type": "odd_one_out",
@@ -2082,6 +2044,17 @@
         "friend"
       ],
       "picture": "lizard"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "My little sister has one",
+      "after": ".",
+      "choices": [
+        "dolls",
+        "doll"
+      ],
+      "answer": 1
     },
     {
       "type": "sort_it",
@@ -2133,7 +2106,26 @@
           "right": "pebbles"
         }
       ],
-      "picture": "chestnut"
+      "picture": "evergreen-tree"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Three",
+        "wizard",
+        "are",
+        "inside",
+        "my",
+        "teacup."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "wizards",
+        "a wizard"
+      ],
+      "answer": 0,
+      "picture": "mage"
     },
     {
       "type": "tap_all",
@@ -2167,24 +2159,6 @@
       "answer": 2
     },
     {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Milo",
-        "and",
-        "Theo",
-        "are",
-        "best",
-        "friend."
-      ],
-      "wrongIndex": 5,
-      "fixes": [
-        "friends.",
-        "a friend."
-      ],
-      "answer": 0
-    },
-    {
       "type": "build_it",
       "stretch": true,
       "prompt": "Build the sentence.",
@@ -2216,32 +2190,34 @@
     {
       "type": "fill_blank",
       "stretch": false,
-      "before": "I can see",
-      "after": "stars in the sky.",
+      "before": "Several",
+      "after": "hop across the pond.",
       "choices": [
-        "a",
-        "one",
-        "many"
+        "frogs",
+        "frog"
       ],
-      "answer": 2
+      "answer": 0,
+      "picture": "frog"
     },
     {
       "type": "find_fix",
       "stretch": true,
       "words": [
-        "Our",
-        "teacher",
-        "has",
-        "a",
-        "dozen",
-        "marker."
+        "A",
+        "few",
+        "cloud",
+        "are",
+        "over",
+        "the",
+        "mountain."
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 2,
       "fixes": [
-        "markers.",
-        "a marker."
+        "a cloud",
+        "clouds"
       ],
-      "answer": 0
+      "answer": 1,
+      "picture": "cloud"
     },
     {
       "type": "sort_it",
@@ -2355,44 +2331,42 @@
     {
       "type": "fill_blank",
       "stretch": false,
-      "before": "Otto has six",
-      "after": "on his kite.",
+      "before": "I can see",
+      "after": "stars in the sky.",
       "choices": [
-        "ribbons",
-        "ribbon"
+        "a",
+        "one",
+        "many"
       ],
-      "answer": 0,
-      "picture": "kite"
+      "answer": 2
     },
     {
       "type": "pick_one",
       "stretch": true,
       "prompt": "Pick the sentence that sounds right.",
       "choices": [
-        "We need a dozen eggs.",
-        "We need a dozens egg.",
-        "We need a dozen egg."
+        "Ruby can carry a dozen egg.",
+        "Ruby can carry a dozen eggs.",
+        "Ruby can carry a dozens egg."
       ],
-      "answer": 0,
-      "picture": "egg"
+      "answer": 1,
+      "picture": "basket"
     },
     {
       "type": "find_fix",
       "stretch": false,
       "words": [
-        "We",
-        "are",
-        "two",
-        "girls",
+        "Milo",
         "and",
-        "three",
-        "untidy",
-        "boy."
+        "Theo",
+        "are",
+        "best",
+        "friend."
       ],
-      "wrongIndex": 7,
+      "wrongIndex": 5,
       "fixes": [
-        "boys.",
-        "a boy."
+        "friends.",
+        "a friend."
       ],
       "answer": 0
     },
@@ -2480,38 +2454,35 @@
       "picture": "camping"
     },
     {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "My",
-        "unusual",
-        "dog",
-        "has",
-        "three",
-        "leg",
-        "and",
-        "one",
-        "tail."
-      ],
-      "wrongIndex": 5,
-      "fixes": [
-        "a leg",
-        "legs"
-      ],
-      "answer": 1,
-      "picture": "dog"
-    },
-    {
       "type": "fill_blank",
       "stretch": false,
-      "before": "We need several",
-      "after": "for the party.",
+      "before": "Otto has six",
+      "after": "on his kite.",
       "choices": [
-        "cups",
-        "cup"
+        "ribbons",
+        "ribbon"
       ],
       "answer": 0,
-      "picture": "party-popper"
+      "picture": "kite"
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "A",
+        "dozen",
+        "marker",
+        "are",
+        "in",
+        "the",
+        "cup."
+      ],
+      "wrongIndex": 2,
+      "fixes": [
+        "a marker",
+        "markers"
+      ],
+      "answer": 1
     },
     {
       "type": "build_it",
@@ -2545,15 +2516,14 @@
     {
       "type": "odd_one_out",
       "stretch": true,
-      "prompt": "Which word does not name more than one?",
+      "prompt": "Which one names more than one?",
       "words": [
-        "worms",
-        "ants",
-        "beetles",
-        "this"
+        "a worm",
+        "one beetle",
+        "a few ants",
+        "an ant"
       ],
-      "answer": 3,
-      "picture": "ant"
+      "answer": 2
     },
     {
       "type": "tap_all",
@@ -2579,8 +2549,8 @@
       "prompt": "Match the parts to make true sentences.",
       "pairs": [
         {
-          "left": "A unicycle has one",
-          "right": "wheel."
+          "left": "A giraffe has one",
+          "right": "long neck."
         },
         {
           "left": "A bicycle has two",
@@ -2591,7 +2561,19 @@
           "right": "legs."
         }
       ],
-      "picture": "bicycle"
+      "picture": "giraffe"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "We need several",
+      "after": "for the party.",
+      "choices": [
+        "cups",
+        "cup"
+      ],
+      "answer": 0,
+      "picture": "party-popper"
     },
     {
       "type": "find_fix",
@@ -2681,18 +2663,6 @@
       "picture": "zebra"
     },
     {
-      "type": "fill_blank",
-      "stretch": true,
-      "before": "My robot can eat twenty-one",
-      "after": ".",
-      "choices": [
-        "donut",
-        "donuts"
-      ],
-      "answer": 1,
-      "picture": "doughnut"
-    },
-    {
       "type": "pick_one",
       "stretch": false,
       "prompt": "I have one bag and three unread books. Now make it two bags.",
@@ -2723,24 +2693,6 @@
       "picture": "footprints"
     },
     {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Otto",
-        "can",
-        "do",
-        "ten",
-        "cartwheel."
-      ],
-      "wrongIndex": 4,
-      "fixes": [
-        "a cartwheel.",
-        "cartwheels."
-      ],
-      "answer": 1,
-      "picture": "person-cartwheeling"
-    },
-    {
       "type": "right_wrong",
       "stretch": true,
       "prompt": "Is this sentence right?",
@@ -2758,12 +2710,43 @@
         "a",
         "pair",
         "of",
-        "mittens."
+        "gloves."
       ],
       "distractors": [
-        "mitten."
+        "glove."
       ],
       "picture": "gloves"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "My robot can eat twenty-one",
+      "after": ".",
+      "choices": [
+        "donut",
+        "donuts"
+      ],
+      "answer": 1,
+      "picture": "doughnut"
+    },
+    {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Ten",
+        "cartwheel",
+        "are",
+        "easy",
+        "for",
+        "Otto."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "a cartwheel",
+        "cartwheels"
+      ],
+      "answer": 1,
+      "picture": "person-cartwheeling"
     },
     {
       "type": "odd_one_out",
@@ -2776,20 +2759,7 @@
         "two bats"
       ],
       "answer": 1,
-      "picture": "owl"
-    },
-    {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Finn has",
-      "after": "pet snake.",
-      "choices": [
-        "three",
-        "two",
-        "one"
-      ],
-      "answer": 2,
-      "picture": "snake"
+      "picture": "night-with-stars"
     },
     {
       "type": "match_pairs",
@@ -2806,26 +2776,6 @@
         }
       ],
       "picture": "lollipop"
-    },
-    {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "We",
-        "need",
-        "four",
-        "egg",
-        "for",
-        "the",
-        "pancakes."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "eggs",
-        "an egg"
-      ],
-      "answer": 0,
-      "picture": "egg"
     },
     {
       "type": "sort_it",
@@ -2916,38 +2866,35 @@
     },
     {
       "type": "find_fix",
-      "stretch": true,
+      "stretch": false,
       "words": [
-        "Our",
-        "snowman",
-        "has",
-        "two",
-        "button",
-        "eyes",
-        "and",
-        "one",
-        "carrot",
-        "noses."
+        "Four",
+        "egg",
+        "are",
+        "for",
+        "the",
+        "pancakes."
       ],
-      "wrongIndex": 9,
+      "wrongIndex": 1,
       "fixes": [
-        "a nose.",
-        "nose."
+        "eggs",
+        "an egg"
       ],
-      "answer": 1,
-      "picture": "snowman"
+      "answer": 0,
+      "picture": "egg"
     },
     {
       "type": "fill_blank",
-      "stretch": true,
-      "before": "The pirate has two treasure",
-      "after": ".",
+      "stretch": false,
+      "before": "Finn has",
+      "after": "pet snake.",
       "choices": [
-        "chests",
-        "chest"
+        "three",
+        "two",
+        "one"
       ],
-      "answer": 0,
-      "picture": "treasure-chest"
+      "answer": 2,
+      "picture": "snake"
     },
     {
       "type": "build_it",
@@ -2982,6 +2929,41 @@
       "answers": [
         3
       ]
+    },
+    {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "Our",
+        "snowman",
+        "has",
+        "two",
+        "button",
+        "eyes",
+        "and",
+        "one",
+        "carrot",
+        "noses."
+      ],
+      "wrongIndex": 9,
+      "fixes": [
+        "a nose.",
+        "nose."
+      ],
+      "answer": 1,
+      "picture": "snowman"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "The pirate has two treasure",
+      "after": ".",
+      "choices": [
+        "chests",
+        "chest"
+      ],
+      "answer": 0,
+      "picture": "treasure-chest"
     },
     {
       "type": "sort_it",
@@ -3061,26 +3043,6 @@
       "picture": "automobile"
     },
     {
-      "type": "find_fix",
-      "stretch": false,
-      "words": [
-        "Pip",
-        "has",
-        "two",
-        "hamster",
-        "and",
-        "one",
-        "turtle."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "hamsters",
-        "a hamster"
-      ],
-      "answer": 0,
-      "picture": "hamster"
-    },
-    {
       "type": "build_it",
       "stretch": true,
       "prompt": "Build the sentence.",
@@ -3095,18 +3057,6 @@
         "pencil."
       ],
       "picture": "pencil"
-    },
-    {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "I see one",
-      "after": "cat and two dogs.",
-      "choices": [
-        "unhappy",
-        "unhappys"
-      ],
-      "answer": 0,
-      "picture": "cat"
     },
     {
       "type": "picture_first",
@@ -3144,31 +3094,41 @@
       "picture": "school"
     },
     {
+      "type": "find_fix",
+      "stretch": false,
+      "words": [
+        "Both",
+        "hamster",
+        "are",
+        "fluffy."
+      ],
+      "wrongIndex": 1,
+      "fixes": [
+        "hamsters",
+        "a hamster"
+      ],
+      "answer": 0,
+      "picture": "hamster"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "I see one",
+      "after": "cat and two dogs.",
+      "choices": [
+        "unhappy",
+        "unhappys"
+      ],
+      "answer": 0,
+      "picture": "cat"
+    },
+    {
       "type": "right_wrong",
       "stretch": false,
       "prompt": "Does this sound right?",
-      "sentence": "A dragon with two heads needs two hats.",
+      "sentence": "A spider in a top hat can juggle six grapes.",
       "right": true,
-      "picture": "dragon"
-    },
-    {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "One",
-        "of",
-        "my",
-        "sister",
-        "is",
-        "a",
-        "doctor."
-      ],
-      "wrongIndex": 3,
-      "fixes": [
-        "a sister",
-        "sisters"
-      ],
-      "answer": 1
+      "picture": "spider"
     },
     {
       "type": "build_it",
@@ -3236,9 +3196,28 @@
       "picture": "dolphin"
     },
     {
+      "type": "find_fix",
+      "stretch": true,
+      "words": [
+        "One",
+        "of",
+        "my",
+        "sister",
+        "is",
+        "a",
+        "doctor."
+      ],
+      "wrongIndex": 3,
+      "fixes": [
+        "a sister",
+        "sisters"
+      ],
+      "answer": 1
+    },
+    {
       "type": "tap_all",
       "stretch": false,
-      "prompt": "Tap the words that mean more than one.",
+      "prompt": "Tap every naming word for more than one.",
       "words": [
         "My",
         "pet",
@@ -3260,18 +3239,6 @@
       "picture": "alien"
     },
     {
-      "type": "fill_blank",
-      "stretch": false,
-      "before": "Our classroom has three big",
-      "after": ".",
-      "choices": [
-        "window",
-        "windows"
-      ],
-      "answer": 1,
-      "picture": "window"
-    },
-    {
       "type": "odd_one_out",
       "stretch": false,
       "prompt": "Which one names more than one?",
@@ -3281,29 +3248,7 @@
         "one rose",
         "a lily"
       ],
-      "answer": 1,
-      "picture": "tulip"
-    },
-    {
-      "type": "find_fix",
-      "stretch": true,
-      "words": [
-        "A",
-        "hundred",
-        "penguin",
-        "can't",
-        "fit",
-        "in",
-        "my",
-        "bathtub."
-      ],
-      "wrongIndex": 2,
-      "fixes": [
-        "a penguin",
-        "penguins"
-      ],
-      "answer": 1,
-      "picture": "penguin"
+      "answer": 1
     },
     {
       "type": "match_pairs",
@@ -3320,6 +3265,18 @@
         }
       ],
       "picture": "octopus"
+    },
+    {
+      "type": "fill_blank",
+      "stretch": false,
+      "before": "Our classroom has three big",
+      "after": ".",
+      "choices": [
+        "window",
+        "windows"
+      ],
+      "answer": 1,
+      "picture": "window"
     },
     {
       "type": "build_it",
@@ -3364,24 +3321,23 @@
     },
     {
       "type": "find_fix",
-      "stretch": false,
+      "stretch": true,
       "words": [
-        "I",
-        "have",
-        "one",
-        "bag",
-        "and",
-        "three",
-        "unread",
-        "book."
+        "A",
+        "hundred",
+        "penguin",
+        "are",
+        "in",
+        "my",
+        "bathtub!"
       ],
-      "wrongIndex": 7,
+      "wrongIndex": 2,
       "fixes": [
-        "books.",
-        "a book."
+        "penguins",
+        "a penguin"
       ],
       "answer": 0,
-      "picture": "books"
+      "picture": "penguin"
     },
     {
       "type": "sort_it",
@@ -3436,18 +3392,6 @@
       "picture": "rocket"
     },
     {
-      "type": "fill_blank",
-      "stretch": true,
-      "before": "We can see dozens of",
-      "after": "at the beach.",
-      "choices": [
-        "seagull",
-        "seagulls"
-      ],
-      "answer": 1,
-      "picture": "beach-with-umbrella"
-    },
-    {
       "type": "build_it",
       "stretch": true,
       "prompt": "Make a sentence from the tiles.",
@@ -3462,6 +3406,18 @@
       "distractors": [
         "freckle."
       ]
+    },
+    {
+      "type": "fill_blank",
+      "stretch": true,
+      "before": "We can see dozens of",
+      "after": "at the beach.",
+      "choices": [
+        "seagull",
+        "seagulls"
+      ],
+      "answer": 1,
+      "picture": "beach-with-umbrella"
     }
   ]
 }

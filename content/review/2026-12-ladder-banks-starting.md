@@ -30,10 +30,10 @@ them and are the only ones listed here. Nothing here is in the app yet.
 - Mentor sentences used: 8. Silly sentences: 23.
 
 7. **3.1 · Find and fix** (picture: kite)
-   Zara has four ~~kite~~ in her closet.  
+   Four ~~kite~~ are in the closet.  
    Fix: a kite · **kites**
 
-8. **3.1 · Odd one out** (picture: trumpet)
+8. **3.1 · Odd one out** (picture: musical-notes)
    Three of these name more than one. Which one names just one?  
    two drums · **a trumpet** · four violins · many guitars
 
@@ -53,8 +53,8 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap every word that names more than one.  
    We · can · see · two · **giraffes** · and · one · zebra · at · the · zoo.
 
-13. **3.1 · Fill the blank**
-   Theo has two fluffy \_\_\_.   **kittens** · kitten
+13. **3.1 · Fill the blank** · *mentor sentence*
+   We are two girls and three untidy \_\_\_.   boy · **boys**
 
 14. **3.1 · Right or wrong** (picture: rabbit)
    Is this sentence right?  
@@ -70,23 +70,23 @@ them and are the only ones listed here. Nothing here is in the app yet.
    **two socks** · two sock · one sock
 
 17. **3.1 · Find and fix** (picture: rainbow)
-   Otto can see three ~~rainbow~~ after the storm.  
+   Both ~~rainbow~~ are bright after the storm.  
    Fix: a rainbow · **rainbows**
 
 18. **3.1 · Build it** (picture: spouting-whale)
    Make a sentence from the tiles.  
    **I can see one huge whale.**   Extra tile: *whales.*
 
-19. **3.1 · Tap them all** (picture: kite)
-   Tap the words that mean more than one.  
+19. **3.1 · Tap them all** (picture: balloon)
+   Tap every naming word for more than one.  
    Nova · has · a · blue · kite · and · six · red · **balloons.**
 
-20. **3.1 · Pick one** (picture: dog) · *mentor sentence*
+20. **3.1 · Fill the blank** (picture: dog) · *mentor sentence*
+   My unusual dog has three \_\_\_ and one tail.   **legs** · leg
+
+21. **3.1 · Pick one** (picture: dog) · *mentor sentence*
    My unusual dog has three legs and one tail. Now give it two tails!  
    **My unusual dog has three legs and two tails.** · My unusual dog has three leg and two tails. · My unusual dog has three legs and two tail.
-
-21. **3.1 · Fill the blank**
-   Nova can see \_\_\_ owls in the barn.   **three** · a · one
 
 22. **3.1 · Find and fix** (picture: lady-beetle)
    A ladybug has six ~~leg.~~  
@@ -113,13 +113,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap every naming word for more than one.  
    Theo · keeps · his · **marbles,** · **stickers,** · and · **crayons** · in · one · tin.
 
-28. **3.1 · Picture first** (picture: eyes)
+28. **3.1 · Fill the blank** (picture: books) · *mentor sentence*
+   I have one \_\_\_ and three unread books.   bags · **bag**
+
+29. **3.1 · Picture first** (picture: eyes)
    Look at the picture. Which words fit?  
    two eye · one eyes · **two eyes**
-
-29. **⭐ 3.1 · Find and fix** (picture: bear)
-   We can see two ~~hungrys~~ bears at the zoo.  
-   Fix: **hungry** · a hungry
 
 30. **3.1 · Build it** (picture: kite)
    Put the words in order.  
@@ -129,27 +128,27 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which one would your teacher write?  
    Ruby has three pets turtle. · **Ruby has three pet turtles.** · Ruby has three pet turtle.
 
-32. **3.1 · Fill the blank** (picture: banana)
-   I want \_\_\_ banana for my snack.   many · **a** · two
+32. **⭐ 3.1 · Find and fix** (picture: bear)
+   We can see two ~~hungrys~~ bears at the zoo.  
+   Fix: **hungry** · a hungry
 
-33. **⭐ 3.1 · Find and fix** (picture: unicorn)
-   The unicorn has one sparkly ~~horns~~ on its head.  
-   Fix: **horn** · a horn
-
-34. **⭐ 3.1 · Sort it**
+33. **⭐ 3.1 · Sort it**
    Does it name one thing or more than one?  
    One thing: **an empty nest**, **a single feather**, **one giant pumpkin**  
    More than one: **a hundred stars**, **both wings**, **a dozen eggs**
 
-35. **3.1 · Tap them all** (picture: eyes)
+34. **3.1 · Tap them all** (picture: eyes)
    Tap the naming words that mean more than one.  
    Milo · has · one · nose, · two · **eyes,** · and · two · **ears.**
+
+35. **3.1 · Fill the blank**
+   Theo has two fluffy \_\_\_.   **kittens** · kitten
 
 36. **3.1 · Build it** (picture: lemon)
    Put it in order.  
    **Finn can juggle five sour lemons.**   Extra tiles: *lemon.*, *sours*
 
-37. **3.1 · Odd one out** (picture: bird)
+37. **3.1 · Odd one out** (picture: paw-prints)
    Which word names just one?  
    frogs · dogs · cats · **bird**
 
@@ -157,54 +156,54 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Does this sound right?  
    Pip has one blue backpack.   **Right** · Wrong
 
-39. **3.1 · Match pairs** (picture: spider)
+39. **⭐ 3.1 · Find and fix** (picture: unicorn)
+   The unicorn has one sparkly ~~horns~~ on its head.  
+   Fix: **horn** · a horn
+
+40. **3.1 · Match pairs** (picture: spider)
    Match the parts to make true sentences.  
    A spider has eight → **legs.** · A tricycle has three → **wheels.** · An elephant has one → **trunk.**
-
-40. **⭐ 3.1 · Fill the blank** (picture: hiking-boot)
-   I need a pair of new \_\_\_.   **boots** · boot
 
 41. **3.1 · Pick one**
    Which sentence is about more than one?  
    **The kittens are fluffy.** · My kitten is fluffy. · The kitten is fluffy.
 
-42. **3.1 · Find and fix** (picture: crayon)
-   Milo has five ~~crayon~~ in his pencil case.  
-   Fix: a crayon · **crayons**
-
-43. **3.1 · Picture first** (picture: skis)
+42. **3.1 · Picture first** (picture: skis)
    Which one matches the picture?  
    **two skis** · two ski · one skis
 
-44. **⭐ 3.1 · Build it** (picture: shooting-star)
+43. **⭐ 3.1 · Build it** (picture: shooting-star)
    Make a sentence from the tiles.  
    **Ruby can count twelve shooting stars.**   Extra tiles: *shootings*, *star.*
+
+44. **3.1 · Fill the blank**
+   Nova can see \_\_\_ owls in the barn.   **three** · a · one
 
 45. **⭐ 3.1 · Tap them all** (picture: pie)
    Tap the words that name more than one.  
    This · delicious · pie · has · **apples** · and · **plums** · in · it.
 
-46. **3.1 · Sort it**
+46. **3.1 · Find and fix** (picture: crayon)
+   All five ~~crayon~~ are broken.  
+   Fix: a crayon · **crayons**
+
+47. **3.1 · Sort it**
    Which ones need -s? Sort them.  
    Add -s: **two kitten**, **many rocket**, **several cupcake**  
    No -s: **one rocket**, **an elephant**, **a kitten**
 
-47. **⭐ 3.1 · Find and fix** (picture: socks)
-   Ruby has a pair of striped ~~sock.~~  
-   Fix: a sock. · **socks.**
-
-48. **⭐ 3.1 · Fill the blank** (picture: firefighter)
-   One of my \_\_\_ is a firefighter.   **aunts** · aunt
-
-49. **3.1 · Build it** (picture: spiral-shell)
+48. **3.1 · Build it** (picture: spiral-shell)
    Build the sentence.  
    **I have one spiral shell.**   Extra tile: *shells.*
 
-50. **⭐ 3.1 · Pick one** (picture: cloud)
+49. **⭐ 3.1 · Pick one** (picture: cloud)
    Pick the sentence that sounds right.  
    A few clouds is in the sky. · A few cloud is in the sky. · **A few clouds are in the sky.**
 
-51. **⭐ 3.1 · Odd one out** (picture: crab)
+50. **3.1 · Fill the blank** (picture: banana)
+   I want \_\_\_ banana for my snack.   many · **a** · two
+
+51. **⭐ 3.1 · Odd one out** (picture: beach-with-umbrella)
    Which one names just one?  
    both oars · a few pebbles · **a crab** · several shells
 
@@ -216,9 +215,9 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Match each word to its naming word.  
    an → **owl** · a → **bat** · two → **moths**
 
-54. **3.1 · Find and fix** (picture: bucket)
-   Pip can carry three ~~bucket~~ of sand.  
-   Fix: **buckets** · a bucket
+54. **⭐ 3.1 · Find and fix** (picture: socks)
+   Ruby has a pair of striped ~~sock.~~  
+   Fix: a sock. · **socks.**
 
 55. **⭐ 3.1 · Picture first** (picture: gloves)
    Look at the picture. Which words fit?  
@@ -233,20 +232,20 @@ them and are the only ones listed here. Nothing here is in the app yet.
    With one thing: **a**, **one**, **an**  
    With more than one: **both**, **two**, **several**
 
-58. **⭐ 3.1 · Fill the blank** (picture: dumpling)
-   The chef can make a hundred \_\_\_.   **dumplings** · dumpling
+58. **⭐ 3.1 · Fill the blank** (picture: hiking-boot)
+   I need a pair of new \_\_\_.   **boots** · boot
 
 59. **⭐ 3.1 · Pick one** (picture: hiking-boot)
    Which one is right?  
    Finn has two greens boot. · Finn has two greens boots. · **Finn has two green boots.**
 
-60. **3.1 · Tap them all** (picture: duck)
+60. **3.1 · Find and fix** (picture: bucket)
+   The three ~~bucket~~ of sand are heavy.  
+   Fix: **buckets** · a bucket
+
+61. **3.1 · Tap them all** (picture: duck)
    Tap the words that tell how many.  
    **Several** · frogs · and · **many** · ducks · swim · in · the · pond.
-
-61. **3.1 · Find and fix** · *silly*
-   Blobby has nine ~~nose~~ and one tiny mouth.  
-   Fix: **noses** · a nose
 
 62. **⭐ 3.1 · Right or wrong** (picture: crayon)
    Is this sentence right?  
@@ -260,16 +259,16 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which one means more than one?  
    a cookie · a muffin · one cupcake · **a dozen cookies**
 
-65. **⭐ 3.1 · Fill the blank** (picture: hamster)
-   Zara has three \_\_\_ hamsters.   chubbys · **chubby**
-
-66. **3.1 · Match pairs**
+65. **3.1 · Match pairs**
    Match one to more than one.  
    a kite → **three kites** · a frog → **two frogs** · a star → **many stars**
 
-67. **3.1 · Find and fix** (picture: notebook)
-   Theo has several shiny ~~sticker~~ on his notebook.  
-   Fix: a sticker · **stickers**
+66. **⭐ 3.1 · Fill the blank** (picture: firefighter)
+   One of my \_\_\_ is a firefighter.   **aunts** · aunt
+
+67. **3.1 · Find and fix** (picture: sauropod) · *silly*
+   Nine ~~dinosaur~~ are at my birthday party.  
+   Fix: a dinosaur · **dinosaurs**
 
 68. **3.1 · Sort it** (picture: castle)
    Sort the castle words.  
@@ -292,12 +291,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which one matches the picture?  
    an owls · two owl · **an owl**
 
-73. **3.1 · Find and fix** (picture: castle)
-   Many ~~tourist~~ visit the old castle.  
-   Fix: a tourist · **tourists**
+73. **3.1 · Find and fix** (picture: notebook)
+   Several shiny ~~sticker~~ are on the notebook.  
+   Fix: **stickers** · a sticker
 
-74. **3.1 · Fill the blank** (picture: guitar)
-   Pip has one \_\_\_.   **guitar** · guitars
+74. **⭐ 3.1 · Fill the blank** (picture: dumpling)
+   The chef can make a hundred \_\_\_.   **dumplings** · dumpling
 
 75. **⭐ 3.1 · Build it** (picture: pancakes) · *silly*
    Build the sentence.  
@@ -316,7 +315,7 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Pick the sentence that sounds right.  
    One of my uncles are a pilot. · **One of my uncles is a pilot.** · One of my uncle is a pilot.
 
-79. **3.1 · Odd one out** (picture: red-apple)
+79. **3.1 · Odd one out**
    Which one names more than one?  
    banana · **apples** · lemon · pear
 
@@ -324,38 +323,38 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Match the silly parts.  
    Blobby has one → **purple nose.** · Blobby has six → **wobbly arms.**
 
-81. **⭐ 3.1 · Find and fix** (picture: wheel)
-   A unicycle has only one ~~wheels.~~  
-   Fix: a wheel. · **wheel.**
+81. **3.1 · Find and fix** (picture: castle)
+   Many ~~tourist~~ visit the old castle.  
+   Fix: a tourist · **tourists**
 
 82. **3.1 · Build it**
    Put the words in order.  
    **Pip can draw four funny monsters.**   Extra tiles: *funnys*, *monster.*
 
-83. **3.1 · Fill the blank** (picture: sunflower)
-   We have four \_\_\_ in our garden.   **sunflowers** · sunflower
+83. **⭐ 3.1 · Fill the blank** (picture: hamster)
+   Zara has three \_\_\_ hamsters.   chubbys · **chubby**
 
 84. **3.1 · Picture first** (picture: footprints)
    What do you see?  
    **two footprints** · one footprints · two footprint
 
 85. **3.1 · Tap them all** (picture: books) · *mentor sentence*
-   Tap the words that mean more than one.  
+   Tap every naming word for more than one.  
    I · have · one · bag · and · three · unread · **books.**
 
 86. **3.1 · Right or wrong** · *silly*
    Does this sound right?  
-   Blobby has three noses and one giant ear.   **Right** · Wrong
+   Blobby has three belly buttons and one giant ear.   **Right** · Wrong
 
-87. **3.1 · Find and fix** (picture: gloves)
-   Both ~~glove~~ are wet.  
-   Fix: a glove · **gloves**
+87. **⭐ 3.1 · Find and fix** (picture: wheel)
+   A unicycle has only one ~~wheels.~~  
+   Fix: a wheel. · **wheel.**
 
 88. **⭐ 3.1 · Build it** (picture: tulip)
    Put it in order.  
    **We can plant six tulip bulbs.**   Extra tile: *tulips*
 
-89. **3.1 · Pick one** (picture: crayon)
+89. **3.1 · Pick one**
    Which one means more than one?  
    **several crayons** · a crayon · one crayon
 
@@ -364,40 +363,39 @@ them and are the only ones listed here. Nothing here is in the app yet.
    One: **a purple mustache**, **one squeaky boot**  
    More than one: **ten tiny hats**, **three wobbly heads**
 
-91. **⭐ 3.1 · Tap them all** (picture: pancakes)
+91. **3.1 · Fill the blank** (picture: guitar)
+   Pip has one \_\_\_.   **guitar** · guitars
+
+92. **⭐ 3.1 · Tap them all** (picture: pancakes)
    Tap every naming word for more than one.  
    Two · **eggs,** · one · banana, · and · a · cup · of · milk · make · yummy · **pancakes.**
 
-92. **3.1 · Fill the blank** (picture: duck)
-   Both \_\_\_ can swim.   **ducks** · duck
-
 93. **3.1 · Odd one out** · *silly*
    Three of these name more than one. Which one names just one?  
-   six tiny hats · three wobbly heads · **a purple mustache** · two squeaky boots
+   nine dancing pickles · **a rubber chicken** · four hairy spiders · two singing teapots
 
-94. **3.1 · Find and fix** (picture: birthday-cake)
-   Nova has a ~~chocolates~~ cake with three candles.  
-   Fix: **chocolate** · a chocolate
-
-95. **⭐ 3.1 · Match pairs**
+94. **⭐ 3.1 · Match pairs**
    Match the parts to make true sentences.  
    A face has one → **nose.** · A hand has five → **fingers.** · A week has seven → **days.**
 
-96. **3.1 · Build it** (picture: umbrella)
+95. **3.1 · Build it** (picture: umbrella)
    Make a sentence from the tiles.  
    **Ruby has one red umbrella.**   Extra tile: *umbrellas.*
+
+96. **3.1 · Find and fix** (picture: gloves)
+   Both ~~glove~~ are wet.  
+   Fix: a glove · **gloves**
 
 97. **3.1 · Picture first** (picture: books)
    Look at the picture. Which words fit?  
    a stack of book · a stacks of book · **a stack of books**
 
-98. **⭐ 3.1 · Pick one** (picture: feather)
+98. **3.1 · Fill the blank** (picture: sunflower)
+   We have four \_\_\_ in our garden.   **sunflowers** · sunflower
+
+99. **⭐ 3.1 · Pick one** (picture: feather)
    Which one means just one?  
    **a single feather** · a dozen feathers · a few feathers
-
-99. **3.1 · Find and fix** (picture: balloon)
-   Zara has two ~~reds~~ balloons.  
-   Fix: a red · **red**
 
 100. **⭐ 3.1 · Sort it**
    Where does the -s go? Sort them.  
@@ -408,16 +406,16 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap the words that name more than one.  
    Ruby · can · see · four · **ducks** · in · the · pond.
 
-102. **3.1 · Fill the blank** · *silly*
-   Blobby has \_\_\_ noses.   a · one · **three**
-
-103. **3.1 · Build it** (picture: dragon) · *silly*
+102. **3.1 · Build it** (picture: dragon) · *silly*
    Build the sentence.  
    **Three dragons want my cupcakes.**   Extra tile: *dragon*
 
-104. **3.1 · Find and fix** (picture: cat)
-   A cat has one tail and four ~~paw.~~  
-   Fix: a paw. · **paws.**
+103. **3.1 · Find and fix** (picture: birthday-cake)
+   Nova has a ~~chocolates~~ cake with three candles.  
+   Fix: **chocolate** · a chocolate
+
+104. **3.1 · Fill the blank** (picture: duck)
+   Both \_\_\_ can swim.   **ducks** · duck
 
 105. **⭐ 3.1 · Odd one out**
    Which one has a mistake?  
@@ -439,8 +437,9 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap the words that tell how many.  
    Pip · has · **two** · hamsters, · **one** · turtle, · and · **ten** · snails.
 
-110. **3.1 · Fill the blank**
-   My little sister has one \_\_\_.   dolls · **doll**
+110. **3.1 · Find and fix** (picture: balloon)
+   Zara has two ~~reds~~ balloons.  
+   Fix: a red · **red**
 
 111. **⭐ 3.1 · Right or wrong** (picture: red-apple)
    Is this sentence right?  
@@ -455,9 +454,8 @@ them and are the only ones listed here. Nothing here is in the app yet.
    What do you see?  
    one tickets · **two tickets** · two ticket
 
-114. **⭐ 3.1 · Find and fix** (picture: mage) · *silly*
-   Three ~~wizard~~ can turn frogs into cupcakes.  
-   Fix: **wizards** · a wizard
+114. **3.1 · Fill the blank** · *silly*
+   Blobby has \_\_\_ noses.   a · one · **three**
 
 115. **3.1 · Build it** (picture: cow)
    Put it in order.  
@@ -467,45 +465,45 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap every naming word for more than one.  
    Both · **astronauts** · need · **helmets** · and · **gloves.**
 
-117. **3.1 · Pick one** (picture: kite)
+117. **3.1 · Find and fix** (picture: cat)
+   A cat has one tail and four ~~paw.~~  
+   Fix: a paw. · **paws.**
+
+118. **3.1 · Pick one** (picture: kite)
    Pick the sentence that sounds right.  
    Both kite are stuck in the tree. · Both kites is stuck in the tree. · **Both kites are stuck in the tree.**
 
-118. **3.1 · Fill the blank** (picture: frog)
-   Several \_\_\_ hop across the pond.   **frogs** · frog
-
-119. **⭐ 3.1 · Find and fix** (picture: cloud)
-   I can see a few ~~cloud~~ in the sky.  
-   Fix: **clouds** · a cloud
-
-120. **3.1 · Odd one out** (picture: kite)
+119. **3.1 · Odd one out** (picture: kite)
    Which one has a mistake?  
    **five kite** · one kite · five kites · a kite
 
-121. **⭐ 3.1 · Build it** (picture: lizard)
+120. **⭐ 3.1 · Build it** (picture: lizard)
    Make a sentence from the tiles.  
    **One of my friends has a lizard.**   Extra tile: *friend*
+
+121. **3.1 · Fill the blank**
+   My little sister has one \_\_\_.   dolls · **doll**
 
 122. **⭐ 3.1 · Sort it** (picture: snail)
    Sort the sentences.  
    Right: **I have two pet snails.**, **Zara has one pet snail.**  
    Not right: **I have two pets snail.**, **Zara has one pet snails.**, **I have two pet snail.**
 
-123. **⭐ 3.1 · Match pairs** (picture: chestnut)
+123. **⭐ 3.1 · Match pairs** (picture: evergreen-tree)
    Match each word to its naming word.  
    an → **acorn** · a → **pinecone** · many → **pebbles**
 
-124. **3.1 · Tap them all** (picture: carrot)
+124. **⭐ 3.1 · Find and fix** (picture: mage) · *silly*
+   Three ~~wizard~~ are inside my teacup.  
+   Fix: **wizards** · a wizard
+
+125. **3.1 · Tap them all** (picture: carrot)
    Tap the naming words that mean more than one.  
    My · **grandparents** · grow · **carrots** · and · **pumpkins.**
 
-125. **⭐ 3.1 · Picture first** (picture: dango)
+126. **⭐ 3.1 · Picture first** (picture: dango)
    Which one matches the picture?  
    three dumplings on a sticks · three dumpling on a stick · **three dumplings on a stick**
-
-126. **3.1 · Find and fix**
-   Milo and Theo are best ~~friend.~~  
-   Fix: **friends.** · a friend.
 
 127. **⭐ 3.1 · Build it** (picture: cookie)
    Build the sentence.  
@@ -515,12 +513,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which one is right?  
    **My pet dragon has two heads and one tail.** · My pet dragon has two heads and one tails. · My pet dragon has two head and one tail.
 
-129. **3.1 · Fill the blank**
-   I can see \_\_\_ stars in the sky.   a · one · **many**
+129. **3.1 · Fill the blank** (picture: frog)
+   Several \_\_\_ hop across the pond.   **frogs** · frog
 
-130. **⭐ 3.1 · Find and fix**
-   Our teacher has a dozen ~~marker.~~  
-   Fix: **markers.** · a marker.
+130. **⭐ 3.1 · Find and fix** (picture: cloud)
+   A few ~~cloud~~ are over the mountain.  
+   Fix: a cloud · **clouds**
 
 131. **3.1 · Sort it** (picture: pear)
    How many? Sort the fruit.  
@@ -547,16 +545,16 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Match the parts.  
    Zara has one → **little sister.** · Zara has three → **big brothers.**
 
-137. **3.1 · Fill the blank** (picture: kite)
-   Otto has six \_\_\_ on his kite.   **ribbons** · ribbon
+137. **3.1 · Fill the blank**
+   I can see \_\_\_ stars in the sky.   a · one · **many**
 
-138. **⭐ 3.1 · Pick one** (picture: egg)
+138. **⭐ 3.1 · Pick one** (picture: basket)
    Pick the sentence that sounds right.  
-   **We need a dozen eggs.** · We need a dozens egg. · We need a dozen egg.
+   Ruby can carry a dozen egg. · **Ruby can carry a dozen eggs.** · Ruby can carry a dozens egg.
 
-139. **3.1 · Find and fix** · *mentor sentence*
-   We are two girls and three untidy ~~boy.~~  
-   Fix: **boys.** · a boy.
+139. **3.1 · Find and fix**
+   Milo and Theo are best ~~friend.~~  
+   Fix: **friends.** · a friend.
 
 140. **3.1 · Picture first** (picture: two-hearts)
    What do you see?  
@@ -575,12 +573,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    One: **one sleeping bag**, **a flashlight**, **a map**  
    More than one: **two warm blankets**, **several apples**, **a few snacks**
 
-144. **3.1 · Find and fix** (picture: dog) · *mentor sentence*
-   My unusual dog has three ~~leg~~ and one tail.  
-   Fix: a leg · **legs**
+144. **3.1 · Fill the blank** (picture: kite)
+   Otto has six \_\_\_ on his kite.   **ribbons** · ribbon
 
-145. **3.1 · Fill the blank** (picture: party-popper)
-   We need several \_\_\_ for the party.   **cups** · cup
+145. **⭐ 3.1 · Find and fix**
+   A dozen ~~marker~~ are in the cup.  
+   Fix: a marker · **markers**
 
 146. **3.1 · Build it**
    Make a sentence from the tiles.  
@@ -590,37 +588,37 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which sentence is about one thing?  
    **The rocket is fast.** · Both rockets are fast. · The rockets are fast.
 
-148. **⭐ 3.1 · Odd one out** (picture: ant)
-   Which word does not name more than one?  
-   worms · ants · beetles · **this**
+148. **⭐ 3.1 · Odd one out**
+   Which one names more than one?  
+   a worm · one beetle · **a few ants** · an ant
 
 149. **⭐ 3.1 · Tap them all** (picture: cat)
    Tap the words that tell how many.  
    **Three** · kittens · share · **several** · hiding · spots.
 
-150. **⭐ 3.1 · Match pairs** (picture: bicycle)
+150. **⭐ 3.1 · Match pairs** (picture: giraffe)
    Match the parts to make true sentences.  
-   A unicycle has one → **wheel.** · A bicycle has two → **pedals.** · A cow has four → **legs.**
+   A giraffe has one → **long neck.** · A bicycle has two → **pedals.** · A cow has four → **legs.**
 
-151. **⭐ 3.1 · Find and fix** (picture: parrot)
+151. **3.1 · Fill the blank** (picture: party-popper)
+   We need several \_\_\_ for the party.   **cups** · cup
+
+152. **⭐ 3.1 · Find and fix** (picture: parrot)
    Many ~~colorfuls~~ parrots live in the jungle.  
    Fix: a colorful · **colorful**
 
-152. **3.1 · Picture first** (picture: rocket)
+153. **3.1 · Picture first** (picture: rocket)
    Which one matches the picture?  
    **one rocket** · one rockets · two rocket
 
-153. **3.1 · Build it** (picture: robot) · *silly*
+154. **3.1 · Build it** (picture: robot) · *silly*
    Build the sentence.  
    **My robot has seven noses and one ear.**   Extra tile: *nose*
 
-154. **3.1 · Sort it** (picture: zebra)
+155. **3.1 · Sort it** (picture: zebra)
    Sort the zoo words.  
    One: **an elephant**, **a giraffe**, **one kangaroo**  
    More than one: **many tigers**, **a few lions**, **both zebras**
-
-155. **⭐ 3.1 · Fill the blank** (picture: doughnut) · *silly*
-   My robot can eat twenty-one \_\_\_.   donut · **donuts**
 
 156. **3.1 · Pick one** (picture: backpack) · *mentor sentence*
    I have one bag and three unread books. Now make it two bags.  
@@ -630,112 +628,111 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap the words that name more than one.  
    We · can · see · **footprints** · in · the · snow.
 
-158. **3.1 · Find and fix** (picture: person-cartwheeling)
-   Otto can do ten ~~cartwheel.~~  
-   Fix: a cartwheel. · **cartwheels.**
-
-159. **⭐ 3.1 · Right or wrong** (picture: cook)
+158. **⭐ 3.1 · Right or wrong** (picture: cook)
    Is this sentence right?  
    One of my cousins is a famous chef.   **Right** · Wrong
 
-160. **⭐ 3.1 · Build it** (picture: gloves)
+159. **⭐ 3.1 · Build it** (picture: gloves)
    Put the words in order.  
-   **I need a pair of mittens.**   Extra tile: *mitten.*
+   **I need a pair of gloves.**   Extra tile: *glove.*
 
-161. **3.1 · Odd one out** (picture: owl)
+160. **⭐ 3.1 · Fill the blank** (picture: doughnut) · *silly*
+   My robot can eat twenty-one \_\_\_.   donut · **donuts**
+
+161. **3.1 · Find and fix** (picture: person-cartwheeling)
+   Ten ~~cartwheel~~ are easy for Otto.  
+   Fix: a cartwheel · **cartwheels**
+
+162. **3.1 · Odd one out** (picture: night-with-stars)
    Which one names just one?  
    five bugs · **an owl** · many moths · two bats
-
-162. **3.1 · Fill the blank** (picture: snake)
-   Finn has \_\_\_ pet snake.   three · two · **one**
 
 163. **3.1 · Match pairs** (picture: lollipop)
    Match the words that go together.  
    one → **lollipop** · many → **gumdrops**
 
-164. **3.1 · Find and fix** (picture: egg)
-   We need four ~~egg~~ for the pancakes.  
-   Fix: **eggs** · an egg
-
-165. **3.1 · Sort it** · *silly*
+164. **3.1 · Sort it** · *silly*
    Sort the monster parts.  
    One: **one giant eye**, **a long green tail**  
    More than one: **twelve pointy horns**, **seven wiggly arms**
 
-166. **⭐ 3.1 · Tap them all** (picture: parrot)
+165. **⭐ 3.1 · Tap them all** (picture: parrot)
    Tap the naming words that mean just one.  
    Two · pirates · share · one · **map** · and · one · **parrot.**
 
-167. **3.1 · Build it** (picture: world-map)
+166. **3.1 · Build it** (picture: world-map)
    Put it in order.  
    **We have two treasure maps.**   Extra tile: *treasures*
 
-168. **3.1 · Pick one** (picture: star)
+167. **3.1 · Pick one** (picture: star)
    Which one is right?  
    Nova can see a stars. · Nova can see five star. · **Nova can see five stars.**
 
-169. **⭐ 3.1 · Picture first** (picture: shopping-bags)
+168. **⭐ 3.1 · Picture first** (picture: shopping-bags)
    Look at the picture. Which words fit?  
    **two shopping bags** · two shoppings bag · two shoppings bags
 
-170. **⭐ 3.1 · Find and fix** (picture: snowman)
-   Our snowman has two button eyes and one carrot ~~noses.~~  
-   Fix: a nose. · **nose.**
+169. **3.1 · Find and fix** (picture: egg)
+   Four ~~egg~~ are for the pancakes.  
+   Fix: **eggs** · an egg
 
-171. **⭐ 3.1 · Fill the blank** (picture: treasure-chest)
-   The pirate has two treasure \_\_\_.   **chests** · chest
+170. **3.1 · Fill the blank** (picture: snake)
+   Finn has \_\_\_ pet snake.   three · two · **one**
 
-172. **3.1 · Build it** (picture: rooster)
+171. **3.1 · Build it** (picture: rooster)
    Make a sentence from the tiles.  
    **We have two noisy roosters.**   Extra tiles: *rooster.*, *noisys*
 
-173. **3.1 · Tap them all**
+172. **3.1 · Tap them all**
    Tap every word that names more than one.  
    Otto · has · three · **crackers** · and · a · pear.
 
-174. **3.1 · Sort it** (picture: carrot)
+173. **⭐ 3.1 · Find and fix** (picture: snowman)
+   Our snowman has two button eyes and one carrot ~~noses.~~  
+   Fix: a nose. · **nose.**
+
+174. **⭐ 3.1 · Fill the blank** (picture: treasure-chest)
+   The pirate has two treasure \_\_\_.   **chests** · chest
+
+175. **3.1 · Sort it** (picture: carrot)
    Does it need -s?  
    Add -s: **several pumpkin**, **two onion**, **five carrot**  
    No -s: **an onion**, **a carrot**, **one pumpkin**
 
-175. **⭐ 3.1 · Pick one** (picture: alien) · *silly*
+176. **⭐ 3.1 · Pick one** (picture: alien) · *silly*
    Pick the sentence that sounds right.  
    A hundred tinys aliens live in my sock drawer. · A hundred tiny alien live in my sock drawer. · **A hundred tiny aliens live in my sock drawer.**
 
-176. **⭐ 3.1 · Odd one out** (picture: dragon) · *silly*
+177. **⭐ 3.1 · Odd one out** (picture: dragon) · *silly*
    Which one has a mistake?  
    a dragon with two heads · **a dragon with two head** · an alien with three eyes · a dragon with one head
 
-177. **⭐ 3.1 · Match pairs** (picture: automobile)
+178. **⭐ 3.1 · Match pairs** (picture: automobile)
    Match the parts.  
    Our car has one → **steering wheel.** · Our car has four → **tires.**
-
-178. **3.1 · Find and fix** (picture: hamster)
-   Pip has two ~~hamster~~ and one turtle.  
-   Fix: **hamsters** · a hamster
 
 179. **⭐ 3.1 · Build it** (picture: pencil)
    Build the sentence.  
    **Our class has twenty-one pencils.**   Extra tile: *pencil.*
 
-180. **3.1 · Fill the blank** (picture: cat) · *mentor sentence*
-   I see one \_\_\_ cat and two dogs.   **unhappy** · unhappys
-
-181. **⭐ 3.1 · Picture first** (picture: houses)
+180. **⭐ 3.1 · Picture first** (picture: houses)
    What do you see?  
    a house · a few house · **a few houses**
 
-182. **⭐ 3.1 · Tap them all** (picture: school)
+181. **⭐ 3.1 · Tap them all** (picture: school)
    Tap every naming word for more than one.  
    Our · classroom · has · twenty · **desks,** · twenty · **chairs,** · and · one · big · board.
 
-183. **3.1 · Right or wrong** (picture: dragon) · *silly*
-   Does this sound right?  
-   A dragon with two heads needs two hats.   **Right** · Wrong
+182. **3.1 · Find and fix** (picture: hamster)
+   Both ~~hamster~~ are fluffy.  
+   Fix: **hamsters** · a hamster
 
-184. **⭐ 3.1 · Find and fix**
-   One of my ~~sister~~ is a doctor.  
-   Fix: a sister · **sisters**
+183. **3.1 · Fill the blank** (picture: cat) · *mentor sentence*
+   I see one \_\_\_ cat and two dogs.   **unhappy** · unhappys
+
+184. **3.1 · Right or wrong** (picture: spider) · *silly*
+   Does this sound right?  
+   A spider in a top hat can juggle six grapes.   **Right** · Wrong
 
 185. **3.1 · Build it** (picture: backpack)
    Put the words in order.  
@@ -750,24 +747,24 @@ them and are the only ones listed here. Nothing here is in the app yet.
    One: **a crab**, **a whale**, **one dolphin**  
    More than one: **many shells**, **two sharks**, **several seals**
 
-188. **3.1 · Tap them all** (picture: alien) · *silly*
-   Tap the words that mean more than one.  
+188. **⭐ 3.1 · Find and fix**
+   One of my ~~sister~~ is a doctor.  
+   Fix: a sister · **sisters**
+
+189. **3.1 · Tap them all** (picture: alien) · *silly*
+   Tap every naming word for more than one.  
    My · pet · alien · has · three · **eyes,** · two · **tails,** · and · one · tiny · nose.
 
-189. **3.1 · Fill the blank** (picture: window)
-   Our classroom has three big \_\_\_.   window · **windows**
-
-190. **3.1 · Odd one out** (picture: tulip)
+190. **3.1 · Odd one out**
    Which one names more than one?  
    a sunflower · **three tulips** · one rose · a lily
 
-191. **⭐ 3.1 · Find and fix** (picture: penguin) · *silly*
-   A hundred ~~penguin~~ can't fit in my bathtub.  
-   Fix: a penguin · **penguins**
-
-192. **3.1 · Match pairs** (picture: octopus) · *silly*
+191. **3.1 · Match pairs** (picture: octopus) · *silly*
    Match the silly parts.  
    An octopus needs eight → **socks.** · A unicorn needs one → **sparkly crown.**
+
+192. **3.1 · Fill the blank** (picture: window)
+   Our classroom has three big \_\_\_.   window · **windows**
 
 193. **3.1 · Build it** (picture: ringed-planet)
    Put it in order.  
@@ -781,9 +778,9 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Which sentence has a mistake?  
    Pip has three new pencils. · **Pip has three new pencil.** · Pip has one new pencil.
 
-196. **3.1 · Find and fix** (picture: books) · *mentor sentence*
-   I have one bag and three unread ~~book.~~  
-   Fix: **books.** · a book.
+196. **⭐ 3.1 · Find and fix** (picture: penguin) · *silly*
+   A hundred ~~penguin~~ are in my bathtub!  
+   Fix: **penguins** · a penguin
 
 197. **⭐ 3.1 · Sort it**
    About one or more than one?  
@@ -794,12 +791,12 @@ them and are the only ones listed here. Nothing here is in the app yet.
    Tap the words that name more than one.  
    I · like · **rockets** · and · **planets.**
 
-199. **⭐ 3.1 · Fill the blank** (picture: beach-with-umbrella)
-   We can see dozens of \_\_\_ at the beach.   seagull · **seagulls**
-
-200. **⭐ 3.1 · Build it** · *silly*
+199. **⭐ 3.1 · Build it** · *silly*
    Make a sentence from the tiles.  
    **Blobby has a hundred tiny freckles.**   Extra tile: *freckle.*
+
+200. **⭐ 3.1 · Fill the blank** (picture: beach-with-umbrella)
+   We can see dozens of \_\_\_ at the beach.   seagull · **seagulls**
 
 ---
 
