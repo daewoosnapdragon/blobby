@@ -837,3 +837,15 @@ all of them are listed below. Nothing here is in the app yet.
 199. **⭐ 6.1 · Tap them all** (picture: broom)
    "After lunch" tells when. It is not part of the subject. Tap every word of the whole subject.  
    After · lunch, · **Theo** · **and** · **his** · **classmates** · cleaned · the · classroom.
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **6.1** #139 · ⭐ Build it  
+  Was: Theo lost his kite. It was stuck in a tree. (→ "Theo lost a kite. It was stuck in his tree.")  
+  Now: **Theo lost his kite. It blew far away.**  
+  (extra tile *Was* → *Blew*)
+- **6.1** #160 · Build it  
+  Was: A dinosaur with a cold snored on the bus. (→ "…with the cold snored on a bus.")  
+  Now: **A dinosaur with a cold snored on a bus.**

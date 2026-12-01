@@ -679,3 +679,11 @@ A name was added to the subject (*She* → *My sister Zara*; *My little brother*
 3. **3.8 · Find and fix**
    My little brother Milo ~~don't~~ like ghost stories, but I do.  
    Fix: **doesn't** · isn't · aren't
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **3.3** #36 · ⭐ Build it  
+  Was: On Friday, our class can visit a palace in Seoul. (→ "…a class can visit our palace…")  
+  Now: **On Friday, we can visit a palace in Seoul.**

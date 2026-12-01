@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseLadderBank } from '@/lib/ladderBank';
+import { parseLadderBank, ladderBankWarnings } from '@/lib/ladderBank';
 import { ladderBankToSql } from '@/lib/contentSql';
 
 const pick = (n: number) => ({ type: 'pick_one', prompt: `Pick ${n}.`, choices: ['He went home.', 'He goed home.'], answer: 0 });
@@ -52,5 +52,35 @@ describe('ladderBankToSql', () => {
     expect(part2).toMatch(/begin;[\s\S]*commit;/);
     expect(part2).toContain('deleted_at is null');
     expect(part2).toContain('where not exists (select 1 from wp_questions where lesson_id is null and bank_grade is null and code = \'3.1\' and position = 1)');
+  });
+});
+
+describe('ladderBankWarnings', () => {
+  const build = (tiles: string[], distractors?: string[]) => ({ type: 'build_it', prompt: 'Build it.', tiles, ...(distractors ? { distractors } : {}) });
+  const fill = (before: string, after: string) => ({ type: 'fill_blank', before, after, choices: ['ran', 'runned'], answer: 0 });
+  const warn = (questions: unknown[]) => ladderBankWarnings(parseLadderBank({ code: '3.1', questions }));
+
+  it('warns for a build_it with two different determiners that can trade places', () => {
+    const w = warn([pick(1), build(['Grandpa', 'was', 'fixing', 'the', 'fence', 'when', 'a', 'goat', 'butted', 'him.'])]);
+    expect(w).toHaveLength(1);
+    expect(w[0]).toMatch(/3\.1, question 2: .*"the".*"a"/);
+  });
+  it('ignores a pair whose swap would break a/an agreement', () => {
+    expect(warn([build(['Nova', 'ate', 'an', 'apple', 'and', 'the', 'pear.'])])).toEqual([]);
+    expect(warn([build(['Finn', 'saw', 'a', 'cat', 'near', 'an', 'owl.'])])).toEqual([]);
+  });
+  it('does not warn for one determiner, a repeated determiner, or a capitalized first tile', () => {
+    expect(warn([build(['Milo', 'kicked', 'the', 'ball.'])])).toEqual([]);
+    expect(warn([build(['The', 'dog', 'chased', 'the', 'cat.'])])).toEqual([]);
+    expect(warn([build(['Ruby', 'put', 'the', 'cup', 'on', 'the', 'shelf.'])])).toEqual([]);
+  });
+  it('warns for a fill_blank whose after starts with punctuation or whose before ends with opening punctuation', () => {
+    const w = warn([fill('Theo', '. Then he left.'), fill('Pip said, "', 'home."'), fill('Otto', 'home fast.')]);
+    expect(w).toHaveLength(2);
+    expect(w[0]).toMatch(/3\.1, question 1: .*after/);
+    expect(w[1]).toMatch(/3\.1, question 2: .*before/);
+  });
+  it('does not warn for a fill_blank around a whole quotation', () => {
+    expect(warn([fill('"I won!"', 'Zara.'), fill('Otto', '"Can I play?"')])).toEqual([]);
   });
 });

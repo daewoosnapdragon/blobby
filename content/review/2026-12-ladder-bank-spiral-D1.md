@@ -639,3 +639,27 @@ stay as they are. The new ones are added after them, and only the new ones are l
 60. **6.4 · Picture first** (picture: umbrella-with-rain-drops)
    Which one matches the picture?  
    Milo opens his umbrella. When it rains. · **Milo opens his umbrella when it rains.** · Milo opens his umbrella when, it rains.
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **5.8** #49 · ⭐ Build it  
+  Was: Ruby's kite got stuck in a tree, so her dad climbed up to get it. (→ "…in her tree, so a dad…")  
+  Now: **Ruby's kite got stuck in a tree, so Grandpa climbed up to get it.**
+- **5.8** #53 · Build it  
+  Was: Milo wanted a cookie, but the jar was empty. (→ "…the cookie, but a jar…")  
+  Now: **Milo wanted cookies, but the jar was empty.**  
+  (extra tile *cookie* → *cookies*)
+- **6.3** #31 · ⭐ Build it  
+  Was: Every morning at six o'clock, the farmer feeds his pigs. (→ "…his farmer feeds the pigs.")  
+  Now: **Every morning at six o'clock, the farmer feeds the pigs.**
+- **6.3** #50 · Build it  
+  Was: Ruby keeps her shoes under the bed. (→ "…the shoes under her bed.")  
+  Now: **Ruby keeps her shoes under her bed.**
+- **6.4** #24 · ⭐ Build it  
+  Was: The hikers went home because a thick fog rolled over the mountain. (→ "…the thick fog rolled over a mountain.")  
+  Now: **The hikers went home because thick fog rolled over the mountain.**
+- **6.4** #45 · ⭐ Build it  
+  Was: Theo covered his ears when the fireworks exploded above the river. (→ "…when his fireworks exploded…")  
+  Now: **Theo covered his ears when fireworks exploded above his house.**

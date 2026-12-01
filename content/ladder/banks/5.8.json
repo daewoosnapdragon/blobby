@@ -904,8 +904,7 @@
         "a",
         "tree,",
         "so",
-        "her",
-        "dad",
+        "Grandpa",
         "climbed",
         "up",
         "to",
@@ -1014,8 +1013,7 @@
       "tiles": [
         "Milo",
         "wanted",
-        "a",
-        "cookie,",
+        "cookies,",
         "but",
         "the",
         "jar",
@@ -1023,7 +1021,7 @@
         "empty."
       ],
       "distractors": [
-        "cookie"
+        "cookies"
       ],
       "picture": "cookie"
     },

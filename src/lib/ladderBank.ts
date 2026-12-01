@@ -38,3 +38,50 @@ export function parseLadderBank(raw: unknown, pictureExists: (name: string) => b
   if (rules.length) throw new Error(rules.join('; '));
   return { code, questions };
 }
+
+// Warnings (printed by scripts/check-ladder-banks.ts, never fatal): patterns that are often, not always, a content bug.
+const DETERMINERS = new Set(['a', 'an', 'the', 'my', 'his', 'her', 'their', 'our', 'its', 'this', 'that', 'some', 'your']);
+const vowelStart = (word: string | undefined) => /^[aeiou]/i.test((word ?? '').replace(/^[^a-z]+/i, ''));
+
+/** True when putting `det` before `next` (in place of `was`) breaks a/an agreement. */
+function breaksArticle(det: string, was: string, next: string | undefined): boolean {
+  if (det !== 'a' && det !== 'an') return false;
+  // The original article tells us the next word's sound ("an hour"); otherwise guess from its first letter.
+  const vowel = was === 'an' ? true : was === 'a' ? false : vowelStart(next);
+  return (det === 'an') !== vowel;
+}
+
+/**
+ * build_it: two different determiner tiles after the first tile can often trade places and still make a correct
+ * sentence ("fixing the fence when a goat…" ↔ "fixing a fence when the goat…"), but the app accepts only one order.
+ * fill_blank: the blank renders with a space on each side, so `after` starting with punctuation (or `before` ending
+ * with opening punctuation) shows a stray space.
+ */
+export function ladderBankWarnings(bank: LadderBankFile): string[] {
+  const out: string[] = [];
+  for (const { position, question: q } of bank.questions) {
+    const where = `${bank.code}, question ${position}`;
+    if (q.type === 'build_it') {
+      const dets = q.tiles.map((t, i) => ({ t, i })).filter(({ t, i }) => i > 0 && DETERMINERS.has(t));
+      const pairs: string[] = [];
+      for (let x = 0; x < dets.length; x++) {
+        for (let y = x + 1; y < dets.length; y++) {
+          const [d1, d2] = [dets[x], dets[y]];
+          if (d1.t === d2.t) continue;
+          if (breaksArticle(d2.t, d1.t, q.tiles[d1.i + 1]) || breaksArticle(d1.t, d2.t, q.tiles[d2.i + 1])) continue;
+          pairs.push(`"${d1.t}"/"${d2.t}"`);
+        }
+      }
+      if (pairs.length) out.push(`${where}: build_it determiners may trade places (${pairs.join(', ')}): ${q.tiles.join(' ')}`);
+    }
+    if (q.type === 'fill_blank') {
+      // A straight " is closing when its side has an odd number of them ("I won!" ___ Zara. is fine).
+      const after = q.after.trim();
+      const before = q.before.trim();
+      const oddQuotes = (x: string) => (x.match(/"/g) ?? []).length % 2 === 1;
+      if (/^[.,!?;:)\]'’”…]/.test(after) || (after.startsWith('"') && oddQuotes(after))) out.push(`${where}: fill_blank after starts with punctuation (stray space): ${JSON.stringify(q.after)}`);
+      if (/[(\[“‘]$/.test(before) || (before.endsWith('"') && oddQuotes(before)) || /\s[.,!?;:]/.test(q.before)) out.push(`${where}: fill_blank before has a space-before-punctuation problem: ${JSON.stringify(q.before)}`);
+    }
+  }
+  return out;
+}

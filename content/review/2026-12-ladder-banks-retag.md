@@ -2932,3 +2932,26 @@ What the reasons cover:
   Which ones are right? Sort them. / Right: **the girl who is singing** · **a man that is running** · **the kids who are dancing** / Not right: **the girl who singing** · **a man that running** · **the kids who is dancing**
 - *ing* · Odd one out · above the code's grammar ceiling  
   Three of these are right. Which one is not? / the ducks that are swimming · the cat that is hiding · **the twins who is laughing** · the chef who is cooking
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **1.2** #3 · Build it  
+  Was: The cake is in my hat. (extra tile *the* → "The cake is in the hat.")  
+  Now: **The cake is for Pip.**
+- **1.8** #9 · Build it  
+  Was: I see an owl in the tree. (extra tile *a* → "I see the owl in a tree.")  
+  Now: **I see an owl in the trees.**
+- **1.8** #44 · Build it  
+  Was: Finn found an egg under his bed. (extra tile *a* → "…under a bed.")  
+  Now: **Finn found an egg in his boots.**
+- **1.8** #54 · Build it  
+  Was: There is an owl on the roof. (extra tile *a* → "There is the owl on a roof.")  
+  Now: **There is an owl in the leaves.**
+- **4.2** #19 · Build it  
+  Was: We planned a trip to the zoo. (→ "We planned the trip to a zoo.")  
+  Now: **We planned to visit the zoo.**
+- **4.4** #29 · Build it  
+  Was: Nova and her friends were at the park. (→ "…the friends were at her park.")  
+  Now: **Nova and her friends were at school.**

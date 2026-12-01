@@ -866,3 +866,29 @@ in the app yet.
    Ruby was ~~skateing~~ on the frozen pond.  
    Fix: skates · skatting · **skating**
 
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **7.1** #11 · ⭐ Build it, mentor sentence  
+  Was: The birds were singing, and a truck was transporting apples to the market. (→ "…and the truck … to a market.")  
+  Now: **The birds were singing, and a truck was transporting apples to the market.**  
+  (same mentor sentence; *a truck* and *the market.* are now one tile each, so they can't trade places)
+- **7.1** #44 · Build it  
+  Was: The puppies were chasing their tails in the backyard. (→ "…the tails in their backyard.")  
+  Now: **The puppies were chasing their tails in circles.**
+- **7.1** #64 · Build it  
+  Was: At dawn, the rabbits were nibbling the lettuce in our garden. (→ "…our rabbits … in the garden.")  
+  Now: **At dawn, the rabbits were nibbling the lettuce in the garden.**
+- **7.1** #102 · Build it  
+  Was: Ruby was making a bracelet for her grandmother. (→ "…her bracelet for a grandmother.")  
+  Now: **Ruby was making a bracelet for Grandma.**
+- **7.1** #124 · Build it  
+  Was: A walrus was riding a skateboard down the hallway. (→ "…the skateboard down a hallway.")  
+  Now: **A walrus was riding a skateboard down a hallway.**
+- **7.1** #163 · Build it  
+  Was: My goldfish was reading a mystery novel in its bowl. (→ "…its mystery novel in a bowl.")  
+  Now: **My goldfish was reading comic books in its bowl.**
+- **7.1** #170 · Build it  
+  Was: Zara was writing a letter to her pen pal. (→ "…her letter to a pen pal.")  
+  Now: **Zara was writing letters to her pen pal.**

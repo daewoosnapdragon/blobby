@@ -758,3 +758,17 @@ Nothing here is in the app yet.
 60. **⭐ 6.7 · Build it** (picture: jack-o-lantern) · *silly*
    Build the sentence.  
    **Blobby's fan club meets inside a giant pumpkin.**   Extra tile: *meet*
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **6.5** #30 · Build it  
+  Was: After the snowman melts, we find his carrot nose. (→ "After his snowman melts, we find the carrot nose.")  
+  Now: **After the snowman melts, we find the carrot nose.**
+- **6.5** #37 · Build it  
+  Was: Before the bus pulls away, we buckle our seatbelts. (→ "Before our bus…, we buckle the seatbelts.")  
+  Now: **Before our bus pulls away, we buckle our seatbelts.**
+- **6.5** #49 · ⭐ Build it  
+  Was: After the caterpillar forms a chrysalis, we wait for two weeks. (→ "After a caterpillar forms the chrysalis…")  
+  Now: **After a caterpillar forms a chrysalis, we wait for two weeks.**

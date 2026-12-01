@@ -845,3 +845,14 @@ after them and are the only ones listed here. Nothing here is in the app yet.
 
 60. **5.7 · Fill the blank** (picture: cupcake) · *silly*
    Blobby \_\_\_ ate all twelve cupcakes.   secret · **secretly** · secretful
+
+## Changed in the determiner sweep
+
+In a build_it the app accepts only one tile order. These sentences had two different determiners (a / the / his / our…) that could trade places, or an extra determiner tile that could replace one, and still make a correct sentence, so a right build was marked wrong. Each was changed in place (same position, type and stretch; same grammar point).
+
+- **5.3** #26 · ⭐ Build it  
+  Was: Otto found an old map under his bed. (extra tile *a* → "…under a bed.")  
+  Now: **Otto found an old map under the stairs.**
+- **5.5** #13 · ⭐ Build it  
+  Was: Grandpa grows the juiciest tomatoes in our town. (→ "…our juiciest tomatoes in the town.")  
+  Now: **Grandpa grows the juiciest tomatoes in town.**
