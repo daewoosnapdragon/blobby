@@ -21,7 +21,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
     <TeacherShell signOut={signOut} who={me.name ?? me.email}>
       <ClassListView classId={id} className={view.className} classCode={view.classCode} rows={view.rows} sort={sort === 'stars' ? 'stars' : 'name'}
         tryAction={tryAsStudent} resetAction={resetPracticeStudentAction} reset={reset === '1'}
-        targetCard={target ? <TargetCard classId={id} code={target.code} weeks={target.weeks} history={history} moveOnAction={moveOnAction} setTargetAction={setTargetAction} /> : null} />
+        targetCard={<TargetCard classId={id} code={target?.code ?? null} weeks={target?.weeks ?? null} history={history} moveOnAction={moveOnAction} setTargetAction={setTargetAction} />} />
     </TeacherShell>
   );
 }

@@ -22,4 +22,17 @@ describe('TargetCard', () => {
     expect(screen.queryByRole('button', { name: /Move on/ })).toBeNull();
     expect(screen.getByText('Do nothing to stay on this target.')).toBeInTheDocument();
   });
+
+  it('with no target yet, still offers Set target… (and no Move on or week line)', () => {
+    render(<TargetCard classId="c1" code={null} weeks={null} moveOnAction={noop} setTargetAction={noop} />);
+    expect(screen.getByRole('heading', { name: 'No target yet' })).toBeInTheDocument();
+    expect(screen.queryByText(/Week \d+ on this target/)).toBeNull();
+    expect(screen.queryByRole('button', { name: /Move on/ })).toBeNull();
+    expect(screen.queryByText('Do nothing to stay on this target.')).toBeNull();
+    const select = screen.getByRole('combobox', { name: 'Set target…' });
+    expect(select).toBeRequired();
+    expect(select).toHaveValue('');
+    expect(screen.getByRole('option', { name: '3.1' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Set' })).toBeInTheDocument();
+  });
 });
