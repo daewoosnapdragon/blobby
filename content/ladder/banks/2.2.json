@@ -123,30 +123,6 @@
       ]
     },
     {
-      "type": "odd_one_out",
-      "stretch": false,
-      "prompt": "Three of these go with \"is\". Which one does not?",
-      "words": [
-        "my big sister",
-        "Theo",
-        "Finn and Zara",
-        "the teacher"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "odd_one_out",
-      "stretch": false,
-      "prompt": "Three of these go with \"is\". Which one does not?",
-      "words": [
-        "Pip",
-        "the sun",
-        "two cats",
-        "Dad"
-      ],
-      "answer": 2
-    },
-    {
       "type": "pick_one",
       "stretch": false,
       "prompt": "Which one is right?",

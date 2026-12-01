@@ -20,7 +20,7 @@ is exactly the same as before, with its old skill swapped for a ladder code. Not
 - The G3 **fragments** questions are on 8.4, which was only the closest code for that old skill. The run-on
   and comma-splice questions from the G3 and G4 *sentence-ends* banks are on 8.5. Please check those two banks.
 
-**Kept:** 653 questions in 35 banks. **Dropped:** 76. Answers are in **bold**.
+**Kept:** 650 questions in 35 banks. **Dropped:** 79. Answers are in **bold**.
 Each question shows where it came from and its old skill.
 
 | Code | I can | Questions | ⭐ Stretch |
@@ -29,12 +29,12 @@ Each question shows where it came from and its old skill.
 | 1.3 | I can end a sentence with a period. | 15 | 0 |
 | 1.8 | I can use a or an before a noun. | 64 | 17 |
 | 2.1 | I can use I am / you are. | 4 | 0 |
-| 2.2 | I can use he is / she is / it is. | 17 | 1 |
-| 2.3 | I can use we are / they are. | 29 | 3 |
+| 2.2 | I can use he is / she is / it is. | 15 | 1 |
+| 2.3 | I can use we are / they are. | 30 | 2 |
 | 2.6 | I can use I / you / we / they + verb (We play.). | 1 | 0 |
 | 3.1 | I can tell one from more than one (singular / plural). | 6 | 0 |
 | 3.2 | I can add -s and -es to make plurals. | 12 | 4 |
-| 3.3 | I can find common and proper nouns. | 28 | 0 |
+| 3.3 | I can find common and proper nouns. | 27 | 0 |
 | 3.4 | I can use is / are + -ing for now. | 56 | 1 |
 | 3.5 | I can use there is / there are. | 15 | 0 |
 | 3.6 | I can use in, on, under, and next to. | 18 | 2 |
@@ -44,7 +44,7 @@ Each question shows where it came from and its old skill.
 | 4.3 | I can use common irregular past verbs (went, ate, saw). | 82 | 1 |
 | 4.4 | I can use was / were. | 30 | 1 |
 | 4.6 | I can ask and answer with did / didn't. | 9 | 0 |
-| 4.7 | I can use irregular plurals (children, mice, feet). | 32 | 3 |
+| 4.7 | I can use irregular plurals (children, mice, feet). | 31 | 3 |
 | 5.2 | I can add -s to verbs with he / she / it. | 55 | 1 |
 | 5.3 | I can use a, an, and the. | 18 | 1 |
 | 5.5 | I can compare with -er and -est. | 4 | 0 |
@@ -66,19 +66,20 @@ Each question shows where it came from and its old skill.
 | File | Questions | Kept | Dropped | Why |
 | --- | --- | --- | --- | --- |
 | `test-week-g1.json` | 75 | 72 | 3 | 3 mixes two targets |
-| `test-week-g2.json` | 75 | 73 | 2 | 1 same sentence as an earlier kept question; 1 practices no ladder code |
+| `test-week-g2.json` | 75 | 72 | 3 | 1 same sentence as an earlier kept question; 1 practices no ladder code; 1 mixes two targets |
 | `test-week-g3.json` | 75 | 69 | 6 | 2 mixes two targets; 2 uses a name outside the cast; 1 above the code's grammar ceiling; 1 practices no ladder code |
 | `test-week-g4.json` | 75 | 68 | 7 | 3 mixes two targets; 3 practices no ladder code; 1 uses a name outside the cast |
-| `review-bank-g1.json` | 110 | 98 | 12 | 10 practices no ladder code; 2 mixes two targets |
+| `review-bank-g1.json` | 110 | 97 | 13 | 10 practices no ladder code; 3 mixes two targets |
 | `review-bank-g2.json` | 110 | 100 | 10 | 7 practices no ladder code; 2 same sentence as an earlier kept question; 1 mixes two targets |
 | `review-bank-g3.json` | 99 | 85 | 14 | 11 practices no ladder code; 3 mixes two targets |
-| `review-bank-g4.json` | 110 | 88 | 22 | 12 practices no ladder code; 7 above the code's grammar ceiling; 2 same sentence as an earlier kept question; 1 mixes two targets |
+| `review-bank-g4.json` | 110 | 87 | 23 | 12 practices no ladder code; 7 above the code's grammar ceiling; 2 same sentence as an earlier kept question; 1 has a second right answer; 1 mixes two targets |
 
 What the reasons cover:
 
 - Practices no ladder code: verb + preposition pairs (listen to, look at, go to, arrive at, afraid of), capital I on its own, every / each + a singular noun, count and noncount nouns (magic, lots of), and to + verb.
 - Mixes two targets: am / is / are sorted three ways (2.1, 2.2, and 2.3 at once); every / each + a noun together with has or was; an article and he / she + -s in one choice; round-ups across several codes (for example, past verbs sorted with could see).
 - Above the grammar ceiling: the G4 "who is reading" / "that is working" questions put is + -ing inside a who / that clause (8.1), so they don't fit 3.4; one 4.2 question has an irregular past (came) in its right answer.
+- Has a second right answer: a Build it whose tiles also make another correct sentence ("bought bread and some cheese").
 - Uses a name outside the cast: Mr. Bell, Ms. Gray, Mr. Pin.
 - The same sentence as a question already kept from an earlier file.
 
@@ -182,8 +183,9 @@ What the reasons cover:
    **The little fish can swim.**   Extra tiles: *the*, *swim*
 
 13. **1.3 · Sort it** · from G1 review bank, *sentence-ends* → 1.3
-   Which ones are right? Sort them.
-   Right: **We like pizza., I can run., The bus is big.** · Not right: **we like cake., My hat is red, it is cold.**
+   Which ones are right? Sort them.  
+   Right: **We like pizza.** · **I can run.** · **The bus is big.**  
+   Not right: **we like cake.** · **My hat is red** · **it is cold.**  
 
 14. **1.3 · Pick one** · from G2 review bank, *sentence-ends* → 1.3
    Which sentence starts and ends the right way?
@@ -232,8 +234,9 @@ What the reasons cover:
    **I see an owl in the tree.**   Extra tile: *a*
 
 10. **1.8 · Sort it** · from G1 review bank, *articles* → 1.8
-   Sort the words: a or an?
-   a: **ball, hat, cup** · an: **ant, owl, egg**
+   Sort the words: a or an?  
+   a: **ball** · **hat** · **cup**  
+   an: **ant** · **owl** · **egg**  
 
 11. **1.8 · Odd one out** · from G1 review bank, *articles* → 1.8
    Three of these go with "an". Which one does not?
@@ -278,8 +281,9 @@ What the reasons cover:
    **Otto drew an elephant today.**   Extra tile: *a*
 
 22. **1.8 · Sort it** · from G2 test week, *articles* → 1.8
-   Put each word in its box.
-   a: **banana, cup, horse** · an: **egg, igloo, uncle**
+   Put each word in its box.  
+   a: **banana** · **cup** · **horse**  
+   an: **egg** · **igloo** · **uncle**  
 
 23. **1.8 · Right or wrong** (picture: egg) · from G2 test week, *articles* → 1.8
    Is this sentence right?
@@ -313,8 +317,9 @@ What the reasons cover:
    **We played with a new computer.**   Extra tile: *an*
 
 31. **1.8 · Sort it** · from G2 test week, *articles* → 1.8
-   Which ones are right? Sort them.
-   Right: **an old hat, the sky, a big egg** · Not right: **a uncle, an bus, a ugly bug**
+   Which ones are right? Sort them.  
+   Right: **an old hat** · **the sky** · **a big egg**  
+   Not right: **a uncle** · **an bus** · **a ugly bug**  
 
 32. **1.8 · Right or wrong** (picture: top-hat) · from G2 test week, *articles* → 1.8
    Is this sentence right?
@@ -366,8 +371,9 @@ What the reasons cover:
    **Finn found an egg under his bed.**   Extra tile: *a*
 
 45. **1.8 · Sort it** · from G2 review bank, *articles* → 1.8
-   Does the word go with a or an?
-   a: **cake, horse, lemon** · an: **insect, igloo, octopus**
+   Does the word go with a or an?  
+   a: **cake** · **horse** · **lemon**  
+   an: **insect** · **igloo** · **octopus**  
 
 46. **1.8 · Odd one out** · from G2 review bank, *articles* → 1.8
    Three of these are right. Which one is not?
@@ -404,8 +410,9 @@ What the reasons cover:
    **There is an owl on the roof.**   Extra tile: *a*
 
 55. **⭐ 1.8 · Sort it** · from G3 review bank, *articles* → 1.8
-   Which ones are right? Sort them.
-   Right: **I ate an orange., We go to the library., He read a book about ghosts.** · Not right: **She has a umbrella., There is cat on the bed., Theo wants an new bike.**
+   Which ones are right? Sort them.  
+   Right: **I ate an orange.** · **We go to the library.** · **He read a book about ghosts.**  
+   Not right: **She has a umbrella.** · **There is cat on the bed.** · **Theo wants an new bike.**  
 
 56. **1.8 · Right or wrong** · from G3 review bank, *articles* → 1.8
    Is this sentence right?
@@ -434,8 +441,9 @@ What the reasons cover:
    **An owl sat on a high branch.**   Extra tiles: *A*, *an*
 
 63. **⭐ 1.8 · Sort it** · from G4 review bank, *articles* → 1.8
-   a or an?
-   a: **uniform, horse, unicorn** · an: **umbrella, hour, egg**
+   a or an?  
+   a: **uniform** · **horse** · **unicorn**  
+   an: **umbrella** · **hour** · **egg**  
 
 64. **⭐ 1.8 · Odd one out** · from G4 review bank, *articles* → 1.8
    Three of these go with "an". Which one does not?
@@ -462,7 +470,7 @@ What the reasons cover:
 
 ## 2.2 · I can use he is / she is / it is.
 
-17 questions, 1 ⭐ stretch.
+15 questions, 1 ⭐ stretch.
 
 1. **2.2 · Pick one** (picture: dog) · from G1 test week, *be* → 2.2
    Which sentence is right?
@@ -498,41 +506,33 @@ What the reasons cover:
    Tap the tiles in order.
    **She is my best friend.**   Extra tile: *are*
 
-10. **2.2 · Odd one out** · from G1 test week, *be* → 2.2
-   Three of these go with "is". Which one does not?
-   my big sister · Theo · **Finn and Zara** · the teacher
-
-11. **2.2 · Odd one out** · from G1 test week, *be* → 2.2
-   Three of these go with "is". Which one does not?
-   Pip · the sun · **two cats** · Dad
-
-12. **2.2 · Pick one** · from G1 review bank, *be* → 2.2
+10. **2.2 · Pick one** · from G1 review bank, *be* → 2.2
    Which one is right?
    The boy are happy. · **The boy is happy.** · The boy am happy.
 
-13. **2.2 · Pick one** · from G1 review bank, *be* → 2.2
+11. **2.2 · Pick one** · from G1 review bank, *be* → 2.2
    A robot wrote these. Which one is right?
    He are my brother. · **He is my brother.** · He am my brother.
 
-14. **2.2 · Find and fix** · from G1 review bank, *be* → 2.2
+12. **2.2 · Find and fix** · from G1 review bank, *be* → 2.2
    Otto ~~are~~ in my class.
    Fix: **is** · am · be
 
-15. **2.2 · Build it** · from G1 review bank, *be* → 2.2
+13. **2.2 · Build it** · from G1 review bank, *be* → 2.2
    Build the sentence.
    **It is a big box.**   Extra tiles: *are*, *am*
 
-16. **2.2 · Pick one** · from G2 review bank, *be* → 2.2
+14. **2.2 · Pick one** · from G2 review bank, *be* → 2.2
    A robot wrote these. Which one is right?
    One cat are on the bed. · One cat were on the bed. · **One cat is on the bed.**
 
-17. **⭐ 2.2 · Fill the blank** · from G3 review bank, *be* → 2.2
+15. **⭐ 2.2 · Fill the blank** · from G3 review bank, *be* → 2.2
    My brother \_\_\_ scared of the dark, but I am not.   **is** · are · am
 
 
 ## 2.3 · I can use we are / they are.
 
-29 questions, 3 ⭐ stretch.
+30 questions, 2 ⭐ stretch.
 
 1. **2.3 · Pick one** (picture: red-apple) · from G1 test week, *be* → 2.3
    Which one is right?
@@ -584,8 +584,9 @@ What the reasons cover:
    **The children are in the garden.**   Extra tile: *is*
 
 14. **2.3 · Sort it** · from G1 test week, *be* → 2.3
-   Where does each one go?
-   is: **he, Ruby, it** · are: **they, my mom and dad, the dogs**
+   Where does each one go?  
+   is: **he** · **Ruby** · **it**  
+   are: **they** · **my mom and dad** · **the dogs**  
 
 15. **2.3 · Right or wrong** (picture: house) · from G1 test week, *be* → 2.3
    Is this sentence right?
@@ -616,37 +617,42 @@ What the reasons cover:
    Three bears ~~is~~ in the bath.
    Fix: **are** · am · be
 
-23. **⭐ 2.3 · Sort it** · from G2 test week, *ing* → 2.3
-   Is or are?
-   is: **my sister, one boy, every student** · are: **the kids, Milo and Nova, two birds**
-
-24. **2.3 · Pick one** · from G2 review bank, *be* → 2.3
+23. **2.3 · Pick one** · from G2 review bank, *be* → 2.3
    Which one is right?
    The kids is happy. · **The kids are happy.** · The kids am happy.
 
-25. **2.3 · Fill the blank** · from G2 review bank, *be* → 2.3
+24. **2.3 · Fill the blank** · from G2 review bank, *be* → 2.3
    Nova and Otto \_\_\_ in my class.   is · am · **are**
 
-26. **2.3 · Find and fix** · from G2 review bank, *be* → 2.3
+25. **2.3 · Find and fix** · from G2 review bank, *be* → 2.3
    My shoes ~~is~~ full of popcorn.
    Fix: **are** · am · be
 
-27. **2.3 · Sort it** · from G2 review bank, *be* → 2.3
-   Which word goes with each one: is or are?
-   is: **the cat, Nova, my mom** · are: **my friends, the books, Theo and Finn**
+26. **2.3 · Sort it** · from G2 review bank, *be* → 2.3
+   Which word goes with each one: is or are?  
+   is: **the cat** · **Nova** · **my mom**  
+   are: **my friends** · **the books** · **Theo and Finn**  
 
-28. **⭐ 2.3 · Pick one** · from G3 review bank, *be* → 2.3
+27. **⭐ 2.3 · Pick one** · from G3 review bank, *be* → 2.3
    A robot wrote these. Which one is right?
    I is in the library, and my friends are outside. · I am in the library, and my friends is outside. · **I am in the library, and my friends are outside.**
 
-29. **⭐ 2.3 · Find and fix** · from G3 review bank, *be* → 2.3
+28. **⭐ 2.3 · Find and fix** · from G3 review bank, *be* → 2.3
    The library is open today, and the books ~~is~~ on the new shelves.
    Fix: **are** · am · be
+
+29. **2.3 · Odd one out** · from G1 test week, *be* → 2.3
+   Three of these go with "is". Which one does not?
+   my big sister · Theo · **Finn and Zara** · the teacher
+
+30. **2.3 · Odd one out** · from G1 test week, *be* → 2.3
+   Three of these go with "is". Which one does not?
+   Pip · the sun · **two cats** · Dad
 
 
 ## 2.6 · I can use I / you / we / they + verb (We play.).
 
-1 questions, 0 ⭐ stretch.
+1 question, 0 ⭐ stretch.
 
 1. **2.6 · Pick one** (picture: cat) · from G1 test week, *be* → 2.6
    Which one is right?
@@ -732,7 +738,7 @@ What the reasons cover:
 
 ## 3.3 · I can find common and proper nouns.
 
-28 questions, 0 ⭐ stretch.
+27 questions, 0 ⭐ stretch.
 
 1. **3.3 · Pick one** · from G1 test week, *capitals-names* → 3.3
    Tap the one with capitals and periods in the right places.
@@ -750,8 +756,9 @@ What the reasons cover:
    **Finn has a red ball.**   Extra tile: *finn*
 
 5. **3.3 · Sort it** · from G1 test week, *capitals-names* → 3.3
-   Which ones are right? Sort them.
-   Right: **Ruby, Theo, Otto** · Not right: **milo, finn, nova**
+   Which ones are right? Sort them.  
+   Right: **Ruby** · **Theo** · **Otto**  
+   Not right: **milo** · **finn** · **nova**  
 
 6. **3.3 · Tap them all** (picture: dog) · from G1 test week, *capitals-names* → 3.3
    Tap every word that needs a capital letter.
@@ -802,41 +809,38 @@ What the reasons cover:
    Build it!
    **I see Otto at school.**   Extra tiles: *otto*, *i*
 
-19. **3.3 · Sort it** · from G1 review bank, *capitals-names* → 3.3
-   Which ones are right? Sort them.
-   Right: **Otto, Nova, I can** · Not right: **ruby, finn, i see**
-
-20. **3.3 · Right or wrong** · from G1 review bank, *capitals-names* → 3.3
+19. **3.3 · Right or wrong** · from G1 review bank, *capitals-names* → 3.3
    Is this sentence right?
    Dad and zara like soup.   Right · **Wrong**
 
-21. **3.3 · Pick one** · from G2 review bank, *sentence-ends* → 3.3
+20. **3.3 · Pick one** · from G2 review bank, *sentence-ends* → 3.3
    Tap the one with capitals and periods in the right places.
    I went to the park with nova. · **I went to the park with Nova.** · i went to the park with Nova.
 
-22. **3.3 · Fill the blank** · from G2 review bank, *sentence-ends* → 3.3
+21. **3.3 · Fill the blank** · from G2 review bank, *sentence-ends* → 3.3
    My best friend is \_\_\_ .   finn · **Finn**
 
-23. **3.3 · Fill the blank** · from G2 review bank, *sentence-ends* → 3.3
+22. **3.3 · Fill the blank** · from G2 review bank, *sentence-ends* → 3.3
    Milo has swim class on \_\_\_ .   monday · **Monday**
 
-24. **3.3 · Find and fix** · from G2 review bank, *sentence-ends* → 3.3
+23. **3.3 · Find and fix** · from G2 review bank, *sentence-ends* → 3.3
    Theo and ~~milo~~ are brothers.
    Fix: **Milo** · Milos · milo.
 
-25. **3.3 · Build it** · from G2 review bank, *sentence-ends* → 3.3
+24. **3.3 · Build it** · from G2 review bank, *sentence-ends* → 3.3
    Tap the tiles in order.
    **My sister lives in Busan.**   Extra tile: *busan.*
 
-26. **3.3 · Sort it** · from G2 review bank, *sentence-ends* → 3.3
-   Does the word always start with a capital letter?
-   always a capital: **monday, theo, korea** · no capital needed: **apple, school, dog**
+25. **3.3 · Sort it** · from G2 review bank, *sentence-ends* → 3.3
+   Does the word always start with a capital letter?  
+   always a capital: **monday** · **theo** · **korea**  
+   no capital needed: **apple** · **school** · **dog**  
 
-27. **3.3 · Right or wrong** · from G2 review bank, *sentence-ends* → 3.3
+26. **3.3 · Right or wrong** · from G2 review bank, *sentence-ends* → 3.3
    Is this sentence right?
    We went to the zoo on sunday.   Right · **Wrong**
 
-28. **3.3 · Tap them all** · from G3 review bank, *sentence-ends* → 3.3
+27. **3.3 · Tap them all** · from G3 review bank, *sentence-ends* → 3.3
    Tap every word that needs a capital letter.
    **on** · Sunday, · **zara** · and · I · baked · bread. · **it** · smelled · so · good.
 
@@ -887,8 +891,9 @@ What the reasons cover:
    **Two bears are riding bikes.**   Extra tiles: *is*, *ride*
 
 12. **3.4 · Sort it** · from G1 test week, *ing* → 3.4
-   Where does each one go?
-   is running: **the dog, my dad, it** · are running: **the dogs, Nova and Finn, we**
+   Where does each one go?  
+   is running: **the dog** · **my dad** · **it**  
+   are running: **the dogs** · **Nova and Finn** · **we**  
 
 13. **3.4 · Right or wrong** (picture: rabbit) · from G1 test week, *ing* → 3.4
    Is this sentence right?
@@ -955,8 +960,9 @@ What the reasons cover:
    **The boys are playing soccer.**   Extra tile: *is*
 
 30. **3.4 · Sort it** · from G1 review bank, *ing* → 3.4
-   Which ones are right? Sort them.
-   Right: **She is singing., They are clapping., The dog is barking.** · Not right: **He is swim., We sleeping., Two boys is running.**
+   Which ones are right? Sort them.  
+   Right: **She is singing.** · **They are clapping.** · **The dog is barking.**  
+   Not right: **He is swim.** · **We sleeping.** · **Two boys is running.**  
 
 31. **3.4 · Right or wrong** · from G1 review bank, *ing* → 3.4
    Is this sentence right?
@@ -1033,8 +1039,9 @@ What the reasons cover:
    **The dog is chasing a ball.**   Extra tiles: *are*, *chase*
 
 51. **3.4 · Sort it** · from G2 review bank, *ing* → 3.4
-   Which ones are right? Sort them.
-   right: **She is singing., They are dancing., The dogs are barking.** · not right: **We is laughing., Nova running., I are waiting.**
+   Which ones are right? Sort them.  
+   right: **She is singing.** · **They are dancing.** · **The dogs are barking.**  
+   not right: **We is laughing.** · **Nova running.** · **I are waiting.**  
 
 52. **3.4 · Right or wrong** · from G2 review bank, *ing* → 3.4
    Is this sentence right?
@@ -1094,8 +1101,9 @@ What the reasons cover:
    **There is an elephant in my lunchbox.**   Extra tile: *are*
 
 10. **3.5 · Sort it** · from G2 test week, *there-is-are* → 3.5
-   There is or there are?
-   There is: **a big tree, an old car, one cookie** · There are: **many stars, three boxes, some kids**
+   There is or there are?  
+   There is: **a big tree** · **an old car** · **one cookie**  
+   There are: **many stars** · **three boxes** · **some kids**  
 
 11. **3.5 · Right or wrong** (picture: frog) · from G2 test week, *there-is-are* → 3.5
    Is this sentence right?
@@ -1167,8 +1175,9 @@ What the reasons cover:
    **The shoes are under the bed.**   Extra tile: *of*
 
 13. **3.6 · Sort it** · from G1 review bank, *place-words* → 3.6
-   Which ones are right? Sort them.
-   Right: **in the box, on the desk, next to the bed** · Not right: **next the bed, under of the chair, in front the door**
+   Which ones are right? Sort them.  
+   Right: **in the box** · **on the desk** · **next to the bed**  
+   Not right: **next the bed** · **under of the chair** · **in front the door**  
 
 14. **3.6 · Right or wrong** · from G1 review bank, *place-words* → 3.6
    Is this sentence right?
@@ -1245,8 +1254,9 @@ What the reasons cover:
    **Ruby's shoes were wet from the rain.**   Extra tile: *Rubys*
 
 9. **3.9 · Sort it** · from G4 review bank, *apostrophes* → 3.9
-   Sort them.
-   Belongs to someone: **the cat's tail, Finn's box, the teacher's desk** · More than one: **the cats, two boxes, four desks**
+   Sort them.  
+   Belongs to someone: **the cat's tail** · **Finn's box** · **the teacher's desk**  
+   More than one: **the cats** · **two boxes** · **four desks**  
 
 10. **3.9 · Tap them all** · from G4 review bank, *apostrophes* → 3.9
    Tap every word that needs an apostrophe.
@@ -1328,8 +1338,10 @@ What the reasons cover:
    **We planned a trip to the zoo.**   Extra tile: *planed*
 
 20. **4.2 · Sort it** · from G3 test week, *past-tense* → 4.2
-   How do we spell the past? Sort the verbs.
-   Just add -ed: **jumped, played** · Double the last letter: **stopped, hopped** · Change y to i: **cried, studied**
+   How do we spell the past? Sort the verbs.  
+   Just add -ed: **jumped** · **played**  
+   Double the last letter: **stopped** · **hopped**  
+   Change y to i: **cried** · **studied**  
 
 21. **4.2 · Right or wrong** (picture: birthday-cake) · from G3 test week, *past-tense* → 4.2
    Is this sentence right?
@@ -1401,8 +1413,10 @@ What the reasons cover:
    **We hurried because the show started at six.**   Extra tile: *hurryed*
 
 39. **4.2 · Sort it** · from G4 test week, *past-tense* → 4.2
-   How do you make the past tense? Sort the words.
-   just add -ed: **played, jumped** · double the last letter + -ed: **dropped, clapped** · change y to i + -ed: **studied, carried**
+   How do you make the past tense? Sort the words.  
+   just add -ed: **played** · **jumped**  
+   double the last letter + -ed: **dropped** · **clapped**  
+   change y to i + -ed: **studied** · **carried**  
 
 40. **4.2 · Odd one out** · from G4 test week, *past-tense* → 4.2
    Three of these are spelled the right way. Which one is not?
@@ -1455,8 +1469,9 @@ What the reasons cover:
    Fix: **saw** · seed · sees
 
 6. **4.3 · Sort it** · from G1 review bank, *past-tense* → 4.3
-   Sort them out.
-   now: **play, go, see** · in the past: **played, went, saw**
+   Sort them out.  
+   now: **play** · **go** · **see**  
+   in the past: **played** · **went** · **saw**  
 
 7. **4.3 · Match pairs** · from G1 review bank, *past-tense* → 4.3
    Match each word to its past tense.
@@ -1482,8 +1497,9 @@ What the reasons cover:
    Fix: **threw** · throws · throwing
 
 13. **4.3 · Sort it** · from G2 review bank, *past-tense* → 4.3
-   Now, or in the past?
-   now: **run, fix, see** · in the past: **ran, fixed, saw**
+   Now, or in the past?  
+   now: **run** · **fix** · **see**  
+   in the past: **ran** · **fixed** · **saw**  
 
 14. **4.3 · Odd one out** · from G2 review bank, *past-tense* → 4.3
    Three of these can finish "Yesterday, I ...". Which one cannot?
@@ -1531,8 +1547,9 @@ What the reasons cover:
    **Theo thought the test was easy.**   Extra tile: *thinked*
 
 26. **4.3 · Sort it** · from G3 test week, *irregular-past* → 4.3
-   Sort the verbs.
-   -ed: **wanted, carried, listened** · Irregular: **knew, came, told**
+   Sort the verbs.  
+   -ed: **wanted** · **carried** · **listened**  
+   Irregular: **knew** · **came** · **told**  
 
 27. **4.3 · Match pairs** · from G3 test week, *irregular-past* → 4.3
    Match each verb to its past tense.
@@ -1554,8 +1571,9 @@ What the reasons cover:
    Fix: **went** · goed · goes
 
 32. **4.3 · Sort it** · from G3 test week, *irregular-past* → 4.3
-   Past or present? Sort the verbs.
-   Past: **caught, said, knew** · Present: **thinks, begins, comes**
+   Past or present? Sort the verbs.  
+   Past: **caught** · **said** · **knew**  
+   Present: **thinks** · **begins** · **comes**  
 
 33. **4.3 · Match pairs** · from G3 test week, *irregular-past* → 4.3
    Match each verb to its past tense.
@@ -1610,8 +1628,9 @@ What the reasons cover:
    **The ghost took my hat and ran.**   Extra tile: *taked*
 
 47. **4.3 · Sort it** · from G3 review bank, *past-tense* → 4.3
-   Which ones are right? Sort them.
-   Right: **We came home late., The bell rang at noon., They began to sing.** · Not right: **She sitted on the rug., He taked my pencil., I readed a funny book.**
+   Which ones are right? Sort them.  
+   Right: **We came home late.** · **The bell rang at noon.** · **They began to sing.**  
+   Not right: **She sitted on the rug.** · **He taked my pencil.** · **I readed a funny book.**  
 
 48. **4.3 · Match pairs** · from G3 review bank, *past-tense* → 4.3
    Match each verb to its past tense.
@@ -1659,8 +1678,9 @@ What the reasons cover:
    **I felt cold, so Dad brought me a blanket.**   Extra tile: *bringed*
 
 60. **4.3 · Sort it** · from G4 test week, *irregular-past* → 4.3
-   Sort the past tense verbs.
-   Regular (-ed): **carried, stopped, decided** · Irregular: **meant, caught, built**
+   Sort the past tense verbs.  
+   Regular (-ed): **carried** · **stopped** · **decided**  
+   Irregular: **meant** · **caught** · **built**  
 
 61. **4.3 · Right or wrong** (picture: musical-notes) · from G4 test week, *irregular-past* → 4.3
    Is this sentence right?
@@ -1766,8 +1786,9 @@ What the reasons cover:
    **The cookies were on the table.**   Extra tile: *was*
 
 5. **4.4 · Sort it** · from G2 test week, *was-were* → 4.4
-   Was or were?
-   was: **I, Nova, my cat** · were: **we, the dogs, Finn and Otto**
+   Was or were?  
+   was: **I** · **Nova** · **my cat**  
+   were: **we** · **the dogs** · **Finn and Otto**  
 
 6. **4.4 · Right or wrong** (picture: crescent-moon) · from G2 test week, *was-were* → 4.4
    Is this sentence right?
@@ -1826,8 +1847,9 @@ What the reasons cover:
    **My friends were in the garden.**   Extra tile: *was*
 
 21. **4.4 · Sort it** · from G3 review bank, *be* → 4.4
-   Which ones are right? Sort them.
-   Right: **You are my best friend., I am ready for the test., We were at the park.** · Not right: **The kids was happy., She are in my class., The book were on the floor.**
+   Which ones are right? Sort them.  
+   Right: **You are my best friend.** · **I am ready for the test.** · **We were at the park.**  
+   Not right: **The kids was happy.** · **She are in my class.** · **The book were on the floor.**  
 
 22. **4.4 · Right or wrong** · from G3 review bank, *be* → 4.4
    Is this sentence right?
@@ -1860,8 +1882,9 @@ What the reasons cover:
    **Nova and her friends were at the park.**   Extra tile: *was*
 
 30. **4.4 · Sort it** · from G4 review bank, *be* → 4.4
-   was or were?
-   was: **the teacher, my best friend** · were: **the teachers, Finn and I, you, the people**
+   was or were?  
+   was: **the teacher** · **my best friend**  
+   were: **the teachers** · **Finn and I** · **you** · **the people**  
 
 
 ## 4.6 · I can ask and answer with did / didn't.
@@ -1906,7 +1929,7 @@ What the reasons cover:
 
 ## 4.7 · I can use irregular plurals (children, mice, feet).
 
-32 questions, 3 ⭐ stretch.
+31 questions, 3 ⭐ stretch.
 
 1. **4.7 · Pick one** · from G1 review bank, *plurals* → 4.7
    A robot wrote these. Which one is right?
@@ -1920,8 +1943,9 @@ What the reasons cover:
    Fix: **children** · childs · childrens
 
 4. **4.7 · Sort it** · from G1 review bank, *plurals* → 4.7
-   Sort the words.
-   one: **dog, child, box** · more than one: **dogs, children, boxes**
+   Sort the words.  
+   one: **dog** · **child** · **box**  
+   more than one: **dogs** · **children** · **boxes**  
 
 5. **4.7 · Tap them all** · from G1 review bank, *plurals* → 4.7
    Tap every word that means more than one.
@@ -1946,8 +1970,9 @@ What the reasons cover:
    **The children are eating lunch.**   Extra tiles: *childs*, *is*
 
 11. **4.7 · Sort it** · from G2 review bank, *plurals* → 4.7
-   One, or more than one?
-   one: **cat, foot, child** · more than one: **cats, feet, people**
+   One, or more than one?  
+   one: **cat** · **foot** · **child**  
+   more than one: **cats** · **feet** · **people**  
 
 12. **4.7 · Match pairs** · from G2 review bank, *plurals* → 4.7
    Match each word to the word for more than one.
@@ -1968,8 +1993,9 @@ What the reasons cover:
    **My feet were wet after the rain.**   Extra tile: *foots*
 
 17. **⭐ 4.7 · Sort it** · from G3 review bank, *plurals* → 4.7
-   Which ones are right? Sort them.
-   Right: **I have three pencils., The babies are sleeping., We saw five sheep.** · Not right: **Two mouses ran away., Each chairs is blue., My foots are cold.**
+   Which ones are right? Sort them.  
+   Right: **I have three pencils.** · **The babies are sleeping.** · **We saw five sheep.**  
+   Not right: **Two mouses ran away.** · **Each chairs is blue.** · **My foots are cold.**  
 
 18. **4.7 · Match pairs** · from G3 review bank, *plurals* → 4.7
    Match each word to the word for more than one.
@@ -1991,8 +2017,9 @@ What the reasons cover:
    **Every child has two feet and ten toes.**   Extra tiles: *children*, *foots*
 
 23. **4.7 · Sort it** · from G4 test week, *irregular-plurals* → 4.7
-   Put each word in its box.
-   One: **mouse, foot, child** · More than one: **teeth, people, mice**
+   Put each word in its box.  
+   One: **mouse** · **foot** · **child**  
+   More than one: **teeth** · **people** · **mice**  
 
 24. **4.7 · Picture first** (picture: goose) · from G4 test week, *irregular-plurals* → 4.7
    Which sentence is right?
@@ -2017,15 +2044,12 @@ What the reasons cover:
    This ~~persons~~ is my new teacher.
    Fix: **person** · people · persons'
 
-30. **4.7 · Build it** · from G4 review bank, *plurals* → 4.7
-   Make a sentence from the tiles.
-   **The women bought some bread and cheese.**   Extra tiles: *womans*, *breads*
+30. **4.7 · Sort it** · from G4 review bank, *plurals* → 4.7
+   Sort the words.  
+   One: **mouse** · **foot** · **person**  
+   More than one: **mice** · **feet** · **people**  
 
-31. **4.7 · Sort it** · from G4 review bank, *plurals* → 4.7
-   Sort the words.
-   One: **mouse, foot, person** · More than one: **mice, feet, people**
-
-32. **4.7 · Match pairs** · from G4 review bank, *plurals* → 4.7
+31. **4.7 · Match pairs** · from G4 review bank, *plurals* → 4.7
    Match each word to the word for more than one.
    wolf → **wolves** · wife → **wives** · leaf → **leaves** · loaf → **loaves**
 
@@ -2068,8 +2092,9 @@ What the reasons cover:
    **My dad drives a car.**   Extra tile: *drive*
 
 10. **5.2 · Sort it** · from G1 review bank, *third-person-s* → 5.2
-   Sort the words: she or they?
-   she: **runs, plays, eats** · they: **run, play, eat**
+   Sort the words: she or they?  
+   she: **runs** · **plays** · **eats**  
+   they: **run** · **play** · **eat**  
 
 11. **5.2 · Right or wrong** · from G1 review bank, *third-person-s* → 5.2
    Is this sentence right?
@@ -2105,8 +2130,9 @@ What the reasons cover:
    **Ruby watches TV after dinner.**   Extra tile: *watch*
 
 20. **5.2 · Sort it** · from G2 review bank, *third-person-s* → 5.2
-   Which word goes with They, and which goes with She?
-   They: **run, eat, go** · She: **runs, eats, goes**
+   Which word goes with They, and which goes with She?  
+   They: **run** · **eat** · **go**  
+   She: **runs** · **eats** · **goes**  
 
 21. **5.2 · Tap them all** · from G2 review bank, *third-person-s* → 5.2
    Tap every word that needs an s.
@@ -2135,8 +2161,9 @@ What the reasons cover:
    **The ghost lives in an old library.**   Extra tile: *live*
 
 28. **5.2 · Sort it** · from G3 test week, *third-person-s* → 5.2
-   He or she ... Sort the verbs: -s or -es?
-   -s: **plays, runs, likes** · -es: **watches, fixes, goes**
+   He or she ... Sort the verbs: -s or -es?  
+   -s: **plays** · **runs** · **likes**  
+   -es: **watches** · **fixes** · **goes**  
 
 29. **5.2 · Tap them all** (picture: dog) · from G3 test week, *third-person-s* → 5.2
    Tap every word that needs an s.
@@ -2150,8 +2177,9 @@ What the reasons cover:
    Every Saturday, Ruby \_\_\_ to the library with her dad.   **goes** · go · gos
 
 32. **5.2 · Sort it** · from G3 test week, *irregular-past* → 5.2
-   Finish the sentence. Sort the verbs.
-   Yesterday, he ...: **came, thought, told** · Every day, he ...: **tells, comes, thinks**
+   Finish the sentence. Sort the verbs.  
+   Yesterday, he ...: **came** · **thought** · **told**  
+   Every day, he ...: **tells** · **comes** · **thinks**  
 
 33. **5.2 · Tap them all** (picture: bread) · from G3 test week, *third-person-s* → 5.2
    Tap every word that needs an s.
@@ -2195,8 +2223,9 @@ What the reasons cover:
    **She brushes her teeth every night.**   Extra tile: *brush*
 
 44. **5.2 · Sort it** · from G3 review bank, *third-person-s* → 5.2
-   Which ones are right? Sort them.
-   Right: **The dog barks at night., He fixes the old bike., Mom drives us to school.** · Not right: **She like pizza., It rain a lot here., The teacher teachs math.**
+   Which ones are right? Sort them.  
+   Right: **The dog barks at night.** · **He fixes the old bike.** · **Mom drives us to school.**  
+   Not right: **She like pizza.** · **It rain a lot here.** · **The teacher teachs math.**  
 
 45. **5.2 · Tap them all** · from G3 review bank, *third-person-s* → 5.2
    Tap every word that needs an s.
@@ -2232,8 +2261,9 @@ What the reasons cover:
    **Finn reads comic books before he sleeps.**   Extra tiles: *read*, *sleep*
 
 54. **5.2 · Sort it** · from G4 review bank, *third-person-s* → 5.2
-   Which one fits?
-   She ___: **runs, watches, has** · They ___: **run, watch, have**
+   Which one fits?  
+   She ___: **runs** · **watches** · **has**  
+   They ___: **run** · **watch** · **have**  
 
 55. **5.2 · Right or wrong** · from G4 review bank, *third-person-s* → 5.2
    Is this sentence right?
@@ -2392,8 +2422,9 @@ What the reasons cover:
    **It was hot, so we swam.**   Extra tile: *hot*
 
 10. **5.8 · Sort it** · from G2 review bank, *compound-comma* → 5.8
-   Is the comma in the right place?
-   yes: **The bus was late, so I walked., I have a cat, but I want a dog., Mom sang, and Dad played the piano.** · no: **The bus was late so, I walked., I have a cat but, I want a dog., Mom sang and, Dad played the piano.**
+   Is the comma in the right place?  
+   yes: **The bus was late, so I walked.** · **I have a cat, but I want a dog.** · **Mom sang, and Dad played the piano.**  
+   no: **The bus was late so, I walked.** · **I have a cat but, I want a dog.** · **Mom sang and, Dad played the piano.**  
 
 11. **5.8 · Right or wrong** · from G2 review bank, *compound-comma* → 5.8
    Is this sentence right?
@@ -2434,8 +2465,10 @@ What the reasons cover:
    We waited \_\_\_ the bus stop.   in · **at** · to
 
 2. **6.3 · Sort it** · from G2 review bank, *prepositions* → 6.3
-   Which word goes with each one: on, in, or at?
-   on: **Monday, my birthday** · in: **July, the morning** · at: **7 o'clock, night**
+   Which word goes with each one: on, in, or at?  
+   on: **Monday** · **my birthday**  
+   in: **July** · **the morning**  
+   at: **7 o'clock** · **night**  
 
 
 ## 6.4 · I can use because / when / if clauses.
@@ -2476,8 +2509,9 @@ What the reasons cover:
    **Finn is happy because it is Friday.**   Extra tile: *Because*
 
 10. **6.4 · Sort it** · from G2 review bank, *because-when* → 6.4
-   Is it a full sentence?
-   full sentence: **I ran because I was late., We sang when Mom came home., We cheered when Finn won.** · not a full sentence: **Because it was hot., When we got home., Because the dog barked.**
+   Is it a full sentence?  
+   full sentence: **I ran because I was late.** · **We sang when Mom came home.** · **We cheered when Finn won.**  
+   not a full sentence: **Because it was hot.** · **When we got home.** · **Because the dog barked.**  
 
 11. **6.4 · Right or wrong** · from G2 review bank, *because-when* → 6.4
    Is this sentence right?
@@ -2524,7 +2558,7 @@ What the reasons cover:
 
 ## 7.1 · I can use the past progressive (was / were + -ing).
 
-1 questions, 0 ⭐ stretch.
+1 question, 0 ⭐ stretch.
 
 1. **7.1 · Find and fix** (picture: soccer-ball) · from G2 test week, *was-were* → 7.1
    Theo and Milo ~~was~~ playing soccer.
@@ -2642,8 +2676,9 @@ What the reasons cover:
    **Because it was raining, we stayed inside.**   Extra tile: *staying*
 
 10. **8.4 · Sort it** · from G3 review bank, *fragments* → 8.4
-   Where does each sentence go?
-   Complete: **The old door creaked open., Finn read three books this week., Nova and Otto whispered in the library.** · Not complete: **Because the hall was so dark., A boy named Theo, who loved ghost stories., Running down the quiet hall.**
+   Where does each sentence go?  
+   Complete: **The old door creaked open.** · **Finn read three books this week.** · **Nova and Otto whispered in the library.**  
+   Not complete: **Because the hall was so dark.** · **A boy named Theo, who loved ghost stories.** · **Running down the quiet hall.**  
 
 11. **8.4 · Right or wrong** · from G3 review bank, *fragments* → 8.4
    Is this a complete sentence?
@@ -2654,8 +2689,9 @@ What the reasons cover:
    After the rain stopped. · **Theo ate a sandwich because he was hungry.** · Because Theo was hungry. · When the bell rang at noon.
 
 13. **8.4 · Sort it** · from G4 review bank, *because-when* → 8.4
-   Is it a complete sentence?
-   Complete: **The dog ate because it was hungry., When the bell rang, we lined up., Otto played after he finished his homework.** · Not complete: **Because the dog was hungry., When the bell rang., After Otto finished his homework.**
+   Is it a complete sentence?  
+   Complete: **The dog ate because it was hungry.** · **When the bell rang, we lined up.** · **Otto played after he finished his homework.**  
+   Not complete: **Because the dog was hungry.** · **When the bell rang.** · **After Otto finished his homework.**  
 
 
 ## 8.5 · I can find and fix run-ons.
@@ -2674,8 +2710,9 @@ What the reasons cover:
    Ruby closed the \_\_\_ she turned off the light.   **book. Then** · book, then · book then
 
 4. **8.5 · Sort it** · from G3 review bank, *sentence-ends* → 8.5
-   Which ones are right? Sort them.
-   Right: **The cat slept. The dog barked., I was cold, so I got a blanket., Nova smiled. She liked the book.** · Not right: **The cat slept, the dog barked., We read a story. it was funny., Finn laughed he could not stop.**
+   Which ones are right? Sort them.  
+   Right: **The cat slept. The dog barked.** · **I was cold, so I got a blanket.** · **Nova smiled. She liked the book.**  
+   Not right: **The cat slept, the dog barked.** · **We read a story. it was funny.** · **Finn laughed he could not stop.**  
 
 5. **8.5 · Pick one** · from G4 review bank, *sentence-ends* → 8.5
    Which one has the commas and periods right?
@@ -2693,8 +2730,9 @@ What the reasons cover:
    Fix: homework · **homework.** · homeworks,
 
 9. **8.5 · Sort it** · from G4 review bank, *sentence-ends* → 8.5
-   Which ones are right? Sort them.
-   Right: **I was cold, so I put on a hat., The cat jumped. It landed on the bed., When Milo laughed, his friends laughed too.** · Needs a period: **I was cold, I put on a hat., The cat jumped, it landed on the bed., Milo laughed, he couldn't stop.**
+   Which ones are right? Sort them.  
+   Right: **I was cold, so I put on a hat.** · **The cat jumped. It landed on the bed.** · **When Milo laughed, his friends laughed too.**  
+   Needs a period: **I was cold, I put on a hat.** · **The cat jumped, it landed on the bed.** · **Milo laughed, he couldn't stop.**  
 
 10. **8.5 · Tap them all** · from G4 review bank, *sentence-ends* → 8.5
    Two sentences got stuck together. Tap the word that starts the second one.
@@ -2703,7 +2741,7 @@ What the reasons cover:
 
 ## 8.8 · I can use confused words correctly (their / there / they're, your / you're, its / it's).
 
-1 questions, 0 ⭐ stretch.
+1 question, 0 ⭐ stretch.
 
 1. **8.8 · Fill the blank** · from G4 review bank, *apostrophes* → 8.8
    The bird hurt \_\_\_ wing, so it couldn't fly.   it's · its' · **its**
@@ -2715,18 +2753,20 @@ What the reasons cover:
 ### `test-week-g1.json` (3)
 
 - *be* · Sort it · mixes two targets  
-  Sort them out. / am: **I** · is: **the cat, Otto** · are: **we, you**
+  Sort them out. / am: **I** / is: **the cat** · **Otto** / are: **we** · **you**
 - *be* · Match pairs · mixes two targets  
   Match each one to am, is or are. / I → **am** · Pip → **is** · they → **are**
 - *be* · Sort it · mixes two targets  
-  Sort them out. / am: **I** · is: **Milo, the bird** · are: **my shoes, Mom and I**
+  Sort them out. / am: **I** / is: **Milo** · **the bird** / are: **my shoes** · **Mom and I**
 
-### `test-week-g2.json` (2)
+### `test-week-g2.json` (3)
 
 - *articles* · Fill the blank · same sentence as an earlier kept question (kept from G1 review bank)  
   I see \_\_\_ owl in the tree.   a · **an** · two
 - *ing* · Pick one · practices no ladder code  
   Which one is right? / Every students is reading. · **Every student is reading.** · Every student are reading.
+- *ing* · Sort it · mixes two targets  
+  Is or are? / is: **my sister** · **one boy** · **every student** / are: **the kids** · **Milo and Nova** · **two birds**
 
 ### `test-week-g3.json` (6)
 
@@ -2748,7 +2788,7 @@ What the reasons cover:
 - *irregular-past* · Pick one · uses a name outside the cast  
   Which mini-story stays in the past? / Mr. Pin opened the door. He looked outside and go back to bed. · **Mr. Pin opened the door. He looked outside and went back to bed.** · Mr. Pin opens the door. He looked outside and went back to bed. · Mr. Pin opened the door. He looks outside and went back to bed.
 - *past-tense* · Sort it · mixes two targets  
-  Which words fit a story about yesterday? Sort them. / Past: **could see, went back, turned into** · Present: **can see, go back, turn into**
+  Which words fit a story about yesterday? Sort them. / Past: **could see** · **went back** · **turned into** / Present: **can see** · **go back** · **turn into**
 - *plurals* · Pick one · mixes two targets  
   Tap the sentence with no mistakes. / Every students in our class has a library book. · **Every student in our class has a library book.** · Every student in our class have a library book. · Every students in our class have library books.
 - *plurals* · Pick one · practices no ladder code  
@@ -2758,12 +2798,12 @@ What the reasons cover:
 - *plurals* · Find and fix · practices no ladder code  
   Every ~~books~~ on this shelf has a red cover. / Fix: **book** · bookes · books'
 - *comparatives* · Sort it · mixes two targets  
-  Which ones are right? Sort them. / Right: **more beautiful, drank, children** · Not right: **gooder, throwed, childrens**
+  Which ones are right? Sort them. / Right: **more beautiful** · **drank** · **children** / Not right: **gooder** · **throwed** · **childrens**
 
-### `review-bank-g1.json` (12)
+### `review-bank-g1.json` (13)
 
 - *be* · Sort it · mixes two targets  
-  Sort the words. / am: **I** · is: **he, the bird** · are: **you, three boys, we**
+  Sort the words. / am: **I** / is: **he** · **the bird** / are: **you** · **three boys** · **we**
 - *be* · Match pairs · mixes two targets  
   Match each one to am, is or are. / I → **am** · Blobby → **is** · the cats → **are**
 - *prepositions* · Pick one · practices no ladder code  
@@ -2779,13 +2819,15 @@ What the reasons cover:
 - *prepositions* · Build it · practices no ladder code  
   What does this say? Put it in order. / **Ruby is looking at the moon.**   Extra tile: *to*
 - *prepositions* · Sort it · practices no ladder code  
-  Which ones are right? Sort them. / Right: **look at the cat, go to bed, in front of me** · Not right: **look the cat, go at bed, front of me**
+  Which ones are right? Sort them. / Right: **look at the cat** · **go to bed** · **in front of me** / Not right: **look the cat** · **go at bed** · **front of me**
 - *prepositions* · Odd one out · practices no ladder code  
   Three of these are right. Which one is not? / talk to Dad · **look the sky** · go to the zoo · look at Pip
 - *capitals-names* · Fill the blank · practices no ladder code  
   Finn and \_\_\_ like to draw.   i · **I**
 - *capitals-names* · Find and fix · practices no ladder code  
   Ruby and ~~i~~ are seven. / Fix: **I** · I. · i,
+- *capitals-names* · Sort it · mixes two targets  
+  Which ones are right? Sort them. / Right: **Otto** · **Nova** · **I can** / Not right: **ruby** · **finn** · **i see**
 
 ### `review-bank-g2.json` (10)
 
@@ -2813,7 +2855,7 @@ What the reasons cover:
 ### `review-bank-g3.json` (14)
 
 - *agreement* · Sort it · mixes two targets  
-  Which ones are right? Sort them. / Right: **My friends are at the library., One girl doesn't have a pencil., Each book has a red sticker.** · Not right: **The teacher were in the hall., Some people is waiting outside., The dogs runs across the field.**
+  Which ones are right? Sort them. / Right: **My friends are at the library.** · **One girl doesn't have a pencil.** · **Each book has a red sticker.** / Not right: **The teacher were in the hall.** · **Some people is waiting outside.** · **The dogs runs across the field.**
 - *prepositions* · Pick one · practices no ladder code  
   A robot wrote these. Which one is right? / We listened the story about a lost ghost. · **We listened to the story about a lost ghost.** · We listened at the story about a lost ghost.
 - *prepositions* · Pick one · practices no ladder code  
@@ -2833,7 +2875,7 @@ What the reasons cover:
 - *prepositions* · Build it · practices no ladder code  
   What does this say? Put it in order. / **The kids listened to a scary story.**   Extra tile: *at*
 - *prepositions* · Sort it · practices no ladder code  
-  Which ones are right? Sort them. / Right: **Look at the map., We went to the library., She arrived at the park.** · Not right: **Listen at the teacher., He looked the ghost., They arrived to school early.**
+  Which ones are right? Sort them. / Right: **Look at the map.** · **We went to the library.** · **She arrived at the park.** / Not right: **Listen at the teacher.** · **He looked the ghost.** · **They arrived to school early.**
 - *prepositions* · Odd one out · practices no ladder code  
   Three of these are right. Which one is not? / laughed at the joke · **waited the train** · talked to Grandpa · thought about lunch
 - *plurals* · Pick one · mixes two targets  
@@ -2841,7 +2883,7 @@ What the reasons cover:
 - *be* · Pick one · mixes two targets  
   Which one is right? / Every school student were at the big meeting. · **Every school student was at the big meeting.** · Every school students was at the big meeting.
 
-### `review-bank-g4.json` (22)
+### `review-bank-g4.json` (23)
 
 - *articles* · Find and fix · same sentence as an earlier kept question (kept from G2 review bank)  
   Milo saw ~~a~~ elephant at the zoo. / Fix: **an** · many · much
@@ -2862,7 +2904,7 @@ What the reasons cover:
 - *prepositions* · Build it · practices no ladder code  
   What does this say? Put it in order. / **Theo is good at math and science.**   Extra tile: *on*
 - *prepositions* · Sort it · practices no ladder code  
-  Which small word goes in the blank? / to: **listen ___ music, go ___ the park, talk ___ a friend** · at: **arrive ___ school, look ___ the board, laugh ___ a joke**
+  Which small word goes in the blank? / to: **listen ___ music** · **go ___ the park** · **talk ___ a friend** / at: **arrive ___ school** · **look ___ the board** · **laugh ___ a joke**
 - *prepositions* · Right or wrong · practices no ladder code  
   Is this sentence right? / Otto was proud of the drawing he made for Grandma.   **Right** · Wrong
 - *plurals* · Pick one · practices no ladder code  
@@ -2871,8 +2913,10 @@ What the reasons cover:
   Which one would your teacher write? / **The wizard knew a lot of magic.** · The wizard knew a lot of magics. · The wizard knew many magic.
 - *plurals* · Fill the blank · same sentence as an earlier kept question (kept from G3 review bank)  
   Three \_\_\_ were waiting at the bus stop.   peoples · person · **people**
+- *plurals* · Build it · has a second right answer  
+  Make a sentence from the tiles. / **The women bought some bread and cheese.**   Extra tiles: *womans*, *breads*
 - *past-tense* · Sort it · mixes two targets  
-  Is it past? / Past: **drank, fell, could see** · Not past: **throw, can see, go**
+  Is it past? / Past: **drank** · **fell** · **could see** / Not past: **throw** · **can see** · **go**
 - *ing* · Pick one · above the code's grammar ceiling  
   Which one is right? / The girl who reading a book is my sister. · **The girl who is reading a book is my sister.** · The girl who that reading a book is my sister. · The girl who is read a book is my sister.
 - *ing* · Pick one · above the code's grammar ceiling  
@@ -2884,6 +2928,6 @@ What the reasons cover:
 - *ing* · Build it · above the code's grammar ceiling  
   Build it! / **The man who is fixing my bike is very kind.**   Extra tile: *fix*
 - *ing* · Sort it · above the code's grammar ceiling  
-  Which ones are right? Sort them. / Right: **the girl who is singing, a man that is running, the kids who are dancing** · Not right: **the girl who singing, a man that running, the kids who is dancing**
+  Which ones are right? Sort them. / Right: **the girl who is singing** · **a man that is running** · **the kids who are dancing** / Not right: **the girl who singing** · **a man that running** · **the kids who is dancing**
 - *ing* · Odd one out · above the code's grammar ceiling  
   Three of these are right. Which one is not? / the ducks that are swimming · the cat that is hiding · **the twins who is laughing** · the chef who is cooking

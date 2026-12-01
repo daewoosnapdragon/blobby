@@ -534,24 +534,6 @@
       "answer": 0
     },
     {
-      "type": "build_it",
-      "stretch": false,
-      "prompt": "Make a sentence from the tiles.",
-      "tiles": [
-        "The",
-        "women",
-        "bought",
-        "some",
-        "bread",
-        "and",
-        "cheese."
-      ],
-      "distractors": [
-        "womans",
-        "breads"
-      ]
-    },
-    {
       "type": "sort_it",
       "stretch": false,
       "prompt": "Sort the words.",

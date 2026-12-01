@@ -274,41 +274,6 @@
       ]
     },
     {
-      "type": "sort_it",
-      "stretch": false,
-      "prompt": "Which ones are right? Sort them.",
-      "groups": [
-        "Right",
-        "Not right"
-      ],
-      "items": [
-        {
-          "text": "Otto",
-          "group": 0
-        },
-        {
-          "text": "Nova",
-          "group": 0
-        },
-        {
-          "text": "I can",
-          "group": 0
-        },
-        {
-          "text": "ruby",
-          "group": 1
-        },
-        {
-          "text": "finn",
-          "group": 1
-        },
-        {
-          "text": "i see",
-          "group": 1
-        }
-      ]
-    },
-    {
       "type": "right_wrong",
       "stretch": false,
       "sentence": "Dad and zara like soup.",

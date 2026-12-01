@@ -20,7 +20,7 @@ before you load it. You paste each file into the Supabase SQL editor, the same w
 
 | Batch | Files | Questions | Review file |
 | --- | --- | --- | --- |
-| 1. Re-tag | `2026-12-01-ladder-<code>.sql`, 35 files (1.2 to 8.8) | 653 | `content/review/2026-12-ladder-banks-retag.md` |
+| 1. Re-tag | `2026-12-01-ladder-<code>.sql`, 35 files (1.2 to 8.8) | 650 | `content/review/2026-12-ladder-banks-retag.md` |
 
 A later batch adds questions to the end of a bank file and makes a new SQL file for it with that day's date.
 Load the newest file for each code; it includes everything in the older one.
