@@ -3,6 +3,10 @@
 // pgOptions itself never sets ssl: local test databases run without it.
 export const pgOptions = {
   prepare: false,
+  // One query per connection at a time. With more queries in flight than connections (the class page sends 7 at
+  // once to a pool of 5), the driver otherwise pipelines extra queries onto busy connections, and the Supabase
+  // transaction pooler can lose those: the page then waits until Vercel kills it after 300 s.
+  max_pipeline: 1,
   types: {
     date: { to: 1082, from: [1082], serialize: (x: unknown) => x as string, parse: (x: string) => x },
   },
